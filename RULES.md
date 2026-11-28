@@ -81,3 +81,11 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
     McDaniels hit; Durant, Lendeborg, Podziemski, Keegan Murray, Scoot missed). Small stakes only.
 16. **Pregame threes overs on main lines missed** (Brunson 3+, Harden 3+). Use them only on the
     "rung below" ladder price, not the main line.
+
+## Nov 27 NBA grading (pregame card 0-5, Knicks extras 2-2, unders 3-1, live overs 15-26, live non-points unders 4-9)
+17. **No forced cards.** Friday's card was built mostly on role-change stories and near-fair prices
+    (only one model edge) and went 0-5. When the board has fewer than 3 rules-approved edges, cut
+    the card to 2-3 legs or play singles only.
+18. **Live "needs 1-2 with time left" legs are the most reliable live bet** (Klay 6+ ast, Barlow 8+,
+    Camara x2, Clingan, Turner, Brooks, Avdija, Queta, Zubac all hit). Live bench overs that need
+    4+ points went poorly on Friday (Conwell, Shead, Hauser, Goodwin, Bassey missed).
