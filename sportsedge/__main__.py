@@ -45,6 +45,10 @@ def main(argv=None):
     lv.add_argument("--force", default="", help="team abbreviations to price even if the game is close")
     lv.add_argument("--min-edge", type=float, default=0.05)
     lv.add_argument("--after-q1", action="store_true", help="price every game once the 1st quarter is over")
+    sub.add_parser("record")
+    st = sub.add_parser("stake")
+    st.add_argument("--bankroll", type=float, default=None)
+    st.add_argument("legs", nargs="*", help="model_p:price pairs, e.g. 0.62:-130 0.58:+105")
     b = sub.add_parser("backtest")
     b.add_argument("league", choices=list(config.LEAGUES))
     b.add_argument("--start", required=True)
@@ -81,6 +85,18 @@ def main(argv=None):
             print(good[["game", "player", "stat", "line", "over", "now", "need", "mins_left", "model_over", "edge_over"]].to_string(index=False))
         if credits is not None:
             print(f"\nOdds API credits left: {credits}")
+    elif args.cmd == "record":
+        from . import tracker
+        tracker.grade()
+        print(tracker.report())
+    elif args.cmd == "stake":
+        from . import staking
+        bank = args.bankroll or staking.BANKROLL
+        legs = [(float(a.split(":")[0]), float(a.split(":")[1])) for a in args.legs]
+        for m, pr in legs:
+            print(f"single p={m} price={pr:+.0f}:", staking.single(m, pr, bank))
+        if len(legs) > 1:
+            print("parlay:", staking.parlay(legs, bank))
     elif args.cmd == "backtest":
         games = store.load_games(args.league)
         lines = store.load_nfl_closing_lines() if args.league == "nfl" else None

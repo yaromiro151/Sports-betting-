@@ -73,6 +73,17 @@ props or comparing several sportsbooks.
 - `history/picks.csv`: every flagged bet and its result
 - `reports/`: one card per day; `latest.md` is always the newest
 
+## Layers added Nov 29
+
+- **Injury & usage** (`sportsedge/usage.py`): when a regular is OUT, his output is shared among
+  teammates (more to the bigger roles; rebounds to the bigs), blended with how teammates actually
+  did in games he missed. Fed into `props.price_board(..., usage_factors=...)`.
+- **Auto-grading & track record** (`sportsedge/tracker.py`, `history/prop_picks.csv`): every card
+  leg, single, under and live pick is logged and graded from box scores (VOID if the player sat).
+  `python -m sportsedge record` prints hit rate and units by kind, sport and stat.
+- **Bankroll & staking** (`sportsedge/staking.py`): `python -m sportsedge stake 0.62:-130 0.58:+105`
+  prints a $ stake per leg and for the parlay. Set `BANKROLL` (default 500).
+
 ## Settings (environment variables)
 
 `SPORTS` (default `nba,nfl`), `EDGE_THRESHOLD` (default `0.03`), `MAX_STAKE` (default `0.02`),

@@ -209,7 +209,8 @@ def _norm(name: str) -> str:
 
 
 def price_board(board: pd.DataFrame, box: pd.DataFrame, defense: pd.DataFrame,
-                out_players: set[str], b2b_teams: set[str], upset_favorites: set[str]) -> pd.DataFrame:
+                out_players: set[str], b2b_teams: set[str], upset_favorites: set[str],
+                usage_factors: dict | None = None) -> pd.DataFrame:
     """Price every over/under on a DraftKings main-line board and tag it with the rules bank.
 
     rule_ok marks overs that pass RULES.md (center/star rebounds one rung under the average,
@@ -233,6 +234,8 @@ def price_board(board: pd.DataFrame, box: pd.DataFrame, defense: pd.DataFrame,
         s = r.stat
         season, l5, l3 = g[s].mean(), g[s].tail(5).mean(), g[s].tail(3).mean()
         mu = (0.6 * season + 0.4 * l5) * (defense.loc[opp, s] / league[s]) * (0.96 if team in b2b_teams else 1)
+        usage = (usage_factors or {}).get((n, s), 1.0)        # injury & usage layer
+        mu *= usage
         rung = int(np.floor(r.line)) + 1                       # over 5.5 == 6+
         p_over = prob_at_least(mu, DISPERSION[s], rung)
         tag = ("RISING" if l3 > season * 1.15 and l3 - season >= 1 else
@@ -268,6 +271,7 @@ def price_board(board: pd.DataFrame, box: pd.DataFrame, defense: pd.DataFrame,
             edge_under=round((1 - p_over) - imp_u, 3) if pd.notna(imp_u) else np.nan,
             hit_season=round((g[s] >= rung).mean(), 2), hit_l10=round((g[s].tail(10) >= rung).mean(), 2),
             hit_l5=round((g[s].tail(5) >= rung).mean(), 2), tag=tag, rule_ok=ok, rule_note=why,
+            usage=round(usage, 3),
             opp_rank=int(defense.loc[opp, f"{s}_rank"]), log=", ".join(str(int(x)) for x in g[s].tail(5)),
         ))
     return pd.DataFrame(rows)

@@ -93,3 +93,18 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 ## Nov 28 NBA grading (card: 3 voids from late scratches, 0-4 on the rest with two misses by 1; unders 2-2; live overs 17-28, live non-points unders 8-12)
 19. **Re-check every card leg 30 minutes before tip.** AD, Diabate and Giddey were all late scratches
     on Saturday. DraftKings voids those legs, but the card loses its best pieces.
+
+## Track record check, Nov 29 (auto-graded, 130 picks: `python -m sportsedge record`)
+- **NFL props: 13-9, +2.8 units (+13%).** Keep going.
+- **NBA: 50-58, -15.6 units (-14%).** The leaks are clear:
+  - **Pregame NBA points overs: 19 of 48, -26%.** Stop betting pregame points overs unless the
+    edge holds after the usage layer AND the hit rates agree (last 10 at 60%+).
+  - **Threes overs: 3 of 12, -48%.** No threes overs pregame.
+  - **Rebounds (59%, +8%) and assists (57%, +3%) are the only NBA props making money.** Build NBA
+    cards from rebounds and assists first.
+  - Live overs are about break-even (+3%); live unders are losing (-16%). Live unders only when
+    the player needs to stay at what he has (e.g. 0 threes, a center under on boards).
+- **Staking:** stakes now come from `sportsedge/staking.py` (quarter-Kelly on a probability shrunk
+  halfway to the market, capped at 2% of bankroll for singles and 1% for parlays).
+- **Usage layer:** `sportsedge/usage.py` boosts teammates when a regular is out (60% of the
+  theoretical share, capped at +25%, blended with games-without evidence).
