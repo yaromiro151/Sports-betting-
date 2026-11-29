@@ -20,13 +20,16 @@ def events() -> list[dict]:
     return r.json()
 
 
-def props(event_ids: list[str], book: str = "draftkings") -> tuple[pd.DataFrame, int | None]:
+def props(event_ids: list[str], book: str = "draftkings",
+          markets: list[str] | None = None) -> tuple[pd.DataFrame, int | None]:
+    """markets: subset of MARKETS keys to save credits (each market costs 1 credit per game)."""
+    use = markets or list(MARKETS)
     evs = {e["id"]: e for e in events()}
     rows, remaining = [], None
     for eid in event_ids:
         e = evs[eid]
         r = requests.get(f"{BASE}/events/{eid}/odds", timeout=30, params=dict(
-            apiKey=_key(), regions="us", bookmakers=book, markets=",".join(MARKETS), oddsFormat="american"))
+            apiKey=_key(), regions="us", bookmakers=book, markets=",".join(use), oddsFormat="american"))
         r.raise_for_status()
         remaining = r.headers.get("x-requests-remaining", remaining)
         for b in r.json().get("bookmakers", []):
