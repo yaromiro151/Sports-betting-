@@ -1,0 +1,40 @@
+# Challenge Account playbook ("Grow it")
+
+A separate $500 bankroll, started Nov 29, 2026. The user places exactly these bets on DraftKings
+at the stakes shown. It is kept apart from every other pick: ledger `history/challenge_bets.csv`,
+code `sportsedge/challenge.py`, dashboard https://claude.ai/artifact/79ftw532kd7bqfmADK2Nhu
+(its store: `data/challenge/bets/<id>` and `data/challenge/days/<date>`).
+
+## Daily routine (about 11:50am ET)
+1. `git checkout claude/sports-prediction-setup-lbls46 && git pull`; ODDS_API_KEY comes from the
+   environment (never write it to a file).
+2. `python -m sportsedge update --leagues nba,nfl`.
+3. Grade: `challenge.grade()` (yesterday's pending bets from box scores; a DNP is a void).
+4. Price today's boards:
+   - NBA: `oddsapi.props()` -> `props.price_board(board, box, defense, out, b2b, upset_favs,
+     usage.league_factors(...))` (b2b = teams that played yesterday; upset favorites from
+     `card.build("nba", 1)` as in RULES.md).
+   - NFL (game days): `oddsapi_nfl.props(ids)` for today's games -> `nflprops.price(..., windy_homes)`
+     with ESPN weather (wind 20+ mph outdoors) and the upset check (override where a QB change
+     explains the gap).
+5. `challenge.select(today, nba_priced, nfl_priced)`. It applies the rules below and logs the bets.
+   Other American sports (NHL, college) have no model yet: no bets there until one is built and
+   backtested.
+6. Write the dashboard: `challenge.dashboard_docs()` gives every bet and day document. Read the
+   collections first (ArtifactData list) and pass each existing doc's `version` as `if_version`
+   in one batch.
+7. Commit and push `history/`. Push-notify the user: "Challenge: N bets today, $X at risk:
+   <pick price stake> ...".
+
+## Rules
+- Bet types with a winning track record only: NFL props (catches, receiving/rushing/passing yards,
+  carries, QB attempts/completions) and NBA rebounds/assists overs; NFL unders only when hit rates
+  agree. No NBA points or threes overs, no anytime TDs, no long-shot parlays.
+- NBA overs need: rules-approved, edge 4%+ after the usage layer, hit 60%+ of the last 10.
+- NFL overs need: rules-approved, edge 4-15%, hit 60%+ this season.
+- Edge after shrinking the model halfway to DraftKings' price must be at least 1.5%.
+- Stake = quarter-Kelly on that shrunk probability, clipped to 2%-5% of the current bankroll.
+- Max 6 bets a day; max 20% of the bankroll at risk on a day; one bet per player.
+- Re-check injuries 30 minutes before tip/kickoff; a scratched player's bet is void.
+- Review after 2 weeks: if return on stakes is below -10% over 40+ bets, cut stakes to 1-2% and
+  tighten the edge minimums.
