@@ -26,6 +26,12 @@ code `sportsedge/challenge.py`, dashboard https://claude.ai/artifact/79ftw532kd7
 7. Commit and push `history/`. Push-notify the user: "Challenge: N bets today, $X at risk:
    <pick price stake> ...".
 
+## Weekly learning review (Mondays)
+`python -m sportsedge learn` grades everything, then `sportsedge/learn.py` turns bet types on/off
+(30+ bets of evidence), refits how much to trust the model vs DraftKings (40+ bets), and applies the
+drawdown brake (stakes halve below 85% of peak, quarter below 70%). Changes go to LEARNING.md and
+history/learned.json, which `challenge.select` reads automatically.
+
 ## Rules
 - Bet types with a winning track record only: NFL props (catches, receiving/rushing/passing yards,
   carries, QB attempts/completions) and NBA rebounds/assists overs; NFL unders only when hit rates

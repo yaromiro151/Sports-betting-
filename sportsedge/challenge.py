@@ -58,10 +58,12 @@ def pick_text(r) -> str:
 
 
 def _stake(model_p: float, price: float, bank: float) -> float:
-    p = shrunk(model_p, price)
+    from .learn import load as learned
+    L = learned()
+    p = shrunk(model_p, price, L["model_weight"])
     if p - implied_prob(price) < 0.015:
         return 0.0
-    f = float(np.clip(0.25 * kelly_fraction(p, price), MIN_F, MAX_F))
+    f = float(np.clip(0.25 * kelly_fraction(p, price), MIN_F, MAX_F)) * L["stake_mult"]   # drawdown brake
     return float(round(f * bank))
 
 
@@ -95,7 +97,12 @@ def candidates(nba: pd.DataFrame | None, nfl: pd.DataFrame | None, windy_homes: 
     c = pd.DataFrame(rows)
     if c.empty:
         return c
-    c["p_shrunk"] = [shrunk(m, p) for m, p in zip(c.model_p, c.price)]
+    from .learn import load as learned, is_disabled
+    L = learned()
+    c = c[[not is_disabled(sp, st, sd, L) for sp, st, sd in zip(c.sport, c.stat, c.side)]]
+    if c.empty:
+        return c
+    c["p_shrunk"] = [shrunk(m, p, L["model_weight"]) for m, p in zip(c.model_p, c.price)]
     c["edge"] = c.p_shrunk - [implied_prob(p) for p in c.price]
     return c.sort_values("edge", ascending=False)
 

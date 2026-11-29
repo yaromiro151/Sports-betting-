@@ -46,6 +46,7 @@ def main(argv=None):
     lv.add_argument("--min-edge", type=float, default=0.05)
     lv.add_argument("--after-q1", action="store_true", help="price every game once the 1st quarter is over")
     sub.add_parser("record")
+    sub.add_parser("learn")
     st = sub.add_parser("stake")
     st.add_argument("--bankroll", type=float, default=None)
     st.add_argument("legs", nargs="*", help="model_p:price pairs, e.g. 0.62:-130 0.58:+105")
@@ -89,6 +90,12 @@ def main(argv=None):
         from . import tracker
         tracker.grade()
         print(tracker.report())
+    elif args.cmd == "learn":
+        from . import learn, tracker, challenge
+        tracker.grade(); challenge.grade()
+        r = learn.review()
+        print(r["summary"].to_string()); print("model weight:", r["weight"]); print("drawdown:", r["drawdown"])
+        print("changes:", r["changes"] or "none")
     elif args.cmd == "stake":
         from . import staking
         bank = args.bankroll or staking.BANKROLL
