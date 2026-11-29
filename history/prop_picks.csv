@@ -233,3 +233,8 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-11-29,nba,live,LAL @ MEM,Jaylen Wells,pts,over,12.5,114.0,0.697,5.0,,,
 2026-11-29,nba,live,LAL @ MEM,Austin Reaves,reb,over,9.5,154.0,0.585,5.0,,,
 2026-11-29,nba,live,LAL @ MEM,Jake LaRavia,reb,over,5.5,150.0,0.574,5.0,,,
+2026-11-29,nba,live,PHX @ UTAH,Jusuf Nurkic,ast,over,10.5,-145.0,0.797,5.0,,,
+2026-11-29,nba,live,PHX @ UTAH,Oso Ighodaro,ast,over,4.5,145.0,0.521,5.0,,,
+2026-11-29,nba,live,PHX @ UTAH,Jordan Goodwin,ast,over,4.5,150.0,0.457,5.0,,,
+2026-11-29,nba,live,PHX @ UTAH,Dillon Brooks,pts,over,14.5,-120.0,0.73,5.0,,,
+2026-11-29,nba,live,PHX @ UTAH,Khaman Maluach,pts,over,8.5,-110.0,0.765,5.0,,,
