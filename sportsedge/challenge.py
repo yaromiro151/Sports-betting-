@@ -29,7 +29,7 @@ START_DATE = "2026-11-29"
 PATH = config.HISTORY_DIR / "challenge_bets.csv"
 COLS = ["id", "date", "sport", "game", "player", "stat", "side", "line", "price", "stake", "model_p",
         "why", "status", "final", "profit"]
-MIN_F, MAX_F, DAY_CAP, MAX_BETS = 0.02, 0.05, 0.20, 6
+MIN_F, MAX_F, DAY_CAP, MAX_BETS, MAX_UNDERS = 0.02, 0.05, 0.20, 6, 3
 STAT_WORDS = {"pts": "pts", "reb": "reb", "ast": "ast", "3pm": "threes", "rec": "catches", "rec_yds": "rec yds",
               "rush_yds": "rush yds", "pass_yds": "pass yds", "pass_cmp": "completions", "pass_att": "pass attempts",
               "rush_att": "carries", "pass_tds": "pass TDs", "pass_int": "INTs"}
@@ -65,7 +65,7 @@ def _stake(model_p: float, price: float, bank: float) -> float:
     return float(round(f * bank))
 
 
-def candidates(nba: pd.DataFrame | None, nfl: pd.DataFrame | None) -> pd.DataFrame:
+def candidates(nba: pd.DataFrame | None, nfl: pd.DataFrame | None, windy_homes: set | None = None) -> pd.DataFrame:
     rows = []
     if nba is not None and not nba.empty:
         n = nba[nba.rule_ok & nba.stat.isin(["reb", "ast"]) & (nba.edge_over >= 0.04) & (nba.hit_l10 >= 0.6)
@@ -86,6 +86,9 @@ def candidates(nba: pd.DataFrame | None, nfl: pd.DataFrame | None) -> pd.DataFra
         u = nfl[nfl.stat.isin(keep) & (nfl.edge_under >= 0.06) & (nfl.hit_season <= 0.4) & (nfl.hit_l3 <= 0.34)
                 & nfl.under.between(-200, 150) & ~nfl.note.fillna("").str.contains("low volume|QUESTIONABLE")]
         for r in u.itertuples(index=False):
+            # wind and rain push teams to run: no rushing unders in those games
+            if r.stat in ("rush_att", "rush_yds") and windy_homes and r.game.split(" @ ")[-1] in windy_homes:
+                continue
             rows.append(dict(sport="nfl", game=r.game, player=r.player, stat=r.stat, side="under", line=r.line,
                              price=r.under, model_p=1 - r.model_over,
                              why=f"Under: model {1 - r.model_over:.0%}; over in only {r.hit_season:.0%} of games"))
@@ -97,21 +100,27 @@ def candidates(nba: pd.DataFrame | None, nfl: pd.DataFrame | None) -> pd.DataFra
     return c.sort_values("edge", ascending=False)
 
 
-def select(day: str, nba: pd.DataFrame | None = None, nfl: pd.DataFrame | None = None) -> pd.DataFrame:
+def select(day: str, nba: pd.DataFrame | None = None, nfl: pd.DataFrame | None = None,
+           windy_homes: set | None = None) -> pd.DataFrame:
     """Pick today's bets (one per player), size them, log them. Returns the new rows."""
     df = load()
     if (df.date == day).any():
         return df[df.date == day]
     bank = bankroll(df)
-    c = candidates(nba, nfl)
-    picks, used, risk = [], set(), 0.0
+    c = candidates(nba, nfl, windy_homes)
+    picks, used, games, risk, unders = [], set(), set(), 0.0, 0
     for r in c.to_dict("records"):
-        if len(picks) >= MAX_BETS or _norm(r["player"]) in used:
+        # spread the risk: one bet per player and per game, and at most 3 unders a day
+        if len(picks) >= MAX_BETS or _norm(r["player"]) in used or r["game"] in games:
+            continue
+        if r["side"] == "under" and unders >= MAX_UNDERS:
             continue
         stake = _stake(r["model_p"], r["price"], bank)
         if stake <= 0 or risk + stake > DAY_CAP * bank:
             continue
         used.add(_norm(r["player"]))
+        games.add(r["game"])
+        unders += r["side"] == "under"
         risk += stake
         picks.append({**r, "date": day, "stake": stake, "status": "pending"})
     new = pd.DataFrame(picks).reindex(columns=COLS)

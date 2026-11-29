@@ -17,7 +17,7 @@ code `sportsedge/challenge.py`, dashboard https://claude.ai/artifact/79ftw532kd7
    - NFL (game days): `oddsapi_nfl.props(ids)` for today's games -> `nflprops.price(..., windy_homes)`
      with ESPN weather (wind 20+ mph outdoors) and the upset check (override where a QB change
      explains the gap).
-5. `challenge.select(today, nba_priced, nfl_priced)`. It applies the rules below and logs the bets.
+5. `challenge.select(today, nba_priced, nfl_priced, windy_homes)`. It applies the rules below and logs the bets.
    Other American sports (NHL, college) have no model yet: no bets there until one is built and
    backtested.
 6. Write the dashboard: `challenge.dashboard_docs()` gives every bet and day document. Read the
@@ -34,7 +34,8 @@ code `sportsedge/challenge.py`, dashboard https://claude.ai/artifact/79ftw532kd7
 - NFL overs need: rules-approved, edge 4-15%, hit 60%+ this season.
 - Edge after shrinking the model halfway to DraftKings' price must be at least 1.5%.
 - Stake = quarter-Kelly on that shrunk probability, clipped to 2%-5% of the current bankroll.
-- Max 6 bets a day; max 20% of the bankroll at risk on a day; one bet per player.
+- Max 6 bets a day; max 20% of the bankroll at risk on a day; one bet per player and one per game;
+  at most 3 unders a day; no rushing unders in wind/rain games (pass `windy_homes` to `select`).
 - Re-check injuries 30 minutes before tip/kickoff; a scratched player's bet is void.
 - Review after 2 weeks: if return on stakes is below -10% over 40+ bets, cut stakes to 1-2% and
   tighten the edge minimums.
