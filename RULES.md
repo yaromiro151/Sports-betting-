@@ -89,3 +89,7 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 18. **Live "needs 1-2 with time left" legs are the most reliable live bet** (Klay 6+ ast, Barlow 8+,
     Camara x2, Clingan, Turner, Brooks, Avdija, Queta, Zubac all hit). Live bench overs that need
     4+ points went poorly on Friday (Conwell, Shead, Hauser, Goodwin, Bassey missed).
+
+## Nov 28 NBA grading (card: 3 voids from late scratches, 0-4 on the rest with two misses by 1; unders 2-2; live overs 17-28, live non-points unders 8-12)
+19. **Re-check every card leg 30 minutes before tip.** AD, Diabate and Giddey were all late scratches
+    on Saturday. DraftKings voids those legs, but the card loses its best pieces.
