@@ -203,3 +203,8 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-11-29,nba,live,MIA @ CLE,Giannis Antetokounmpo,ast,over,5.5,-120.0,0.637,5.0,,,
 2026-11-29,nba,live,MIA @ CLE,Andrew Wiggins,pts,over,7.5,-125.0,0.75,5.0,,,
 2026-11-29,nba,live,MIA @ CLE,Bam Adebayo,reb,under,8.5,-135.0,0.755,5.0,,,
+2026-11-29,nba,live,MIA @ CLE,Pelle Larsson,reb,over,4.5,114.0,0.582,5.0,,,
+2026-11-29,nba,live,MIA @ CLE,Giannis Antetokounmpo,reb,over,10.5,-105.0,0.592,5.0,,,
+2026-11-29,nba,live,MIA @ CLE,Jarrett Allen,reb,over,11.5,-130.0,0.615,5.0,,,
+2026-11-29,nba,live,MIA @ CLE,Pelle Larsson,pts,over,10.5,-110.0,0.648,5.0,,,
+2026-11-29,nba,live,MIA @ CLE,Jaylon Tyson,reb,under,2.5,130.0,0.543,5.0,,,
