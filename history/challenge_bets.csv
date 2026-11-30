@@ -4,3 +4,4 @@ id,date,sport,game,player,stat,side,line,price,stake,model_p,why,status,final,pr
 2026-11-29-3,2026-11-29,nfl,NYJ @ MIA,Geno Smith,pass_cmp,under,20.5,-133.0,23.0,0.726,Under: model 73%; over in only 27% of games,won,14.0,17.29
 2026-11-29-4,2026-11-29,nfl,LV @ CLE,Tre Tucker,rec_yds,over,31.5,-111.0,18.0,0.664,Model 66% vs DK 53%; hit 73% this season,lost,24.0,-18.0
 2026-11-29-5,2026-11-29,nfl,BAL @ HOU,Jacoby Brissett,pass_yds,over,233.5,-113.0,10.0,0.603,Model ~61% vs DK 53%; hit 60% this season; line moved down from 236.5 in our favor,won,251.0,8.85
+2026-11-30-1,2026-11-30,nfl,CAR @ TB,Bryce Young,pass_cmp,over,20.5,-117.0,15.0,0.689,Model 69% vs DK 54%; hit 70% this season,pending,,
