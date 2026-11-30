@@ -312,3 +312,5 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-11-29,nba,live,MIN @ SAC,Bones Hyland,ast,under,3.5,114.0,0.658,5.0,,,
 2026-11-29,nba,live,MIN @ SAC,Emanuel Sharp,3pm,under,0.5,154.0,0.575,5.0,,,
 2026-11-29,nba,live,MIN @ SAC,Trey Lyles,pts,under,8.5,-135.0,0.754,5.0,,,
+2026-11-29,nfl,live,LV @ CLE,Deshaun Watson,pass_cmp,over,20.5,-105.0,0.722,5.0,,,
+2026-11-29,nfl,live,LV @ CLE,KC Concepcion,rec,over,5.5,-160.0,0.754,5.0,,,
