@@ -217,7 +217,7 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-11-29,nba,live,BOS @ SA,Keldon Johnson,reb,over,3.5,-145.0,0.831,5.0,L,2.0,-1.0
 2026-11-29,nba,live,BOS @ SA,Payton Pritchard,ast,over,8.5,-145.0,0.739,5.0,W,9.0,0.6896551724137931
 2026-11-29,nba,live,BOS @ SA,Paul George,ast,over,4.5,100.0,0.667,5.0,L,4.0,-1.0
-2026-11-29,nba,live,BOS @ SA,Keldon Johnson,pts,over,7.5,-105.0,0.753,5.0,W,9.0,0.9523809523809523
+2026-11-29,nba,live,BOS @ SA,Keldon Johnson,pts,over,7.5,-105.0,0.753,5.0,W,9.0,0.9523809523809524
 2026-11-29,nba,live,LAL @ MEM,Austin Reaves,reb,over,7.5,-115.0,0.716,5.0,W,8.0,0.8695652173913042
 2026-11-29,nba,live,LAL @ MEM,Luka Doncic,reb,over,9.5,-154.0,0.775,5.0,L,7.0,-1.0
 2026-11-29,nba,live,LAL @ MEM,Jake LaRavia,reb,over,3.5,-135.0,0.732,5.0,W,6.0,0.7407407407407407
@@ -239,7 +239,7 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-11-29,nba,live,PHX @ UTAH,Dillon Brooks,pts,over,14.5,-120.0,0.73,5.0,L,13.0,-1.0
 2026-11-29,nba,live,PHX @ UTAH,Khaman Maluach,pts,over,8.5,-110.0,0.765,5.0,L,7.0,-1.0
 2026-11-29,nba,live,ATL @ NY,Dyson Daniels,ast,over,6.5,-140.0,0.66,5.0,L,6.0,-1.0
-2026-11-29,nba,live,ATL @ NY,Kingston Flemings,ast,over,6.5,-105.0,0.574,5.0,W,7.0,0.9523809523809523
+2026-11-29,nba,live,ATL @ NY,Kingston Flemings,ast,over,6.5,-105.0,0.574,5.0,W,7.0,0.9523809523809524
 2026-11-29,nba,live,ATL @ NY,OG Anunoby,reb,over,5.5,-135.0,0.637,5.0,L,5.0,-1.0
 2026-11-29,nba,live,ATL @ NY,Jalen Brunson,reb,under,2.5,-115.0,0.697,5.0,W,2.0,0.8695652173913042
 2026-11-29,nba,live,DEN @ TOR,Scottie Barnes,reb,over,8.5,120.0,0.557,5.0,W,10.0,1.2000000000000002
@@ -254,7 +254,7 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-11-29,nba,live,ORL @ DET,Anthony Black,reb,over,3.5,124.0,0.576,5.0,L,2.0,-1.0
 2026-11-29,nba,live,ORL @ DET,Kevin Huerter,ast,under,3.5,110.0,0.636,5.0,W,3.0,1.1
 2026-11-29,nba,live,ATL @ NY,Jalen Johnson,reb,over,11.5,-140.0,0.782,5.0,W,12.0,0.7142857142857144
-2026-11-29,nba,live,ATL @ NY,Jalen Johnson,ast,over,6.5,-105.0,0.659,5.0,W,7.0,0.9523809523809523
+2026-11-29,nba,live,ATL @ NY,Jalen Johnson,ast,over,6.5,-105.0,0.659,5.0,W,7.0,0.9523809523809524
 2026-11-29,nba,live,ATL @ NY,Dyson Daniels,reb,over,11.5,-110.0,0.64,5.0,L,9.0,-1.0
 2026-11-29,nba,live,ATL @ NY,Karl-Anthony Towns,reb,under,10.5,105.0,0.649,5.0,L,11.0,-1.0
 2026-11-29,nba,live,DEN @ TOR,Jamal Shead,ast,over,3.5,-160.0,0.815,5.0,W,6.0,0.625
@@ -298,3 +298,5 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-11-29,nba,live,NO @ POR,Jrue Holiday,reb,under,3.5,-175.0,0.782,5.0,W,3.0,0.5714285714285714
 2026-11-29,nfl,single,LV @ CLE,Fernando Mendoza,pass_att,over,30.5,-112.0,0.58,5.0,,,
 2026-11-29,nfl,single,LV @ CLE,Fernando Mendoza,rush_yds,over,18.5,-111.0,0.57,5.0,,,
+2026-11-29,nfl,live,LV @ CLE,Michael Mayer,rec,over,4.5,135.0,0.645,5.0,,,
+2026-11-29,nfl,live,LV @ CLE,Deshaun Watson,rush_yds,over,29.5,-120.0,0.702,5.0,,,
