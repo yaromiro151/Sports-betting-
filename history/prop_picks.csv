@@ -296,3 +296,5 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-11-29,nba,live,ORL @ DET,Kevin Huerter,pts,over,9.5,-140.0,0.686,5.0,,,
 2026-11-29,nba,live,ORL @ DET,Paul Reed Jr,reb,under,5.5,105.0,0.616,5.0,,,
 2026-11-29,nba,live,NO @ POR,Jrue Holiday,reb,under,3.5,-175.0,0.782,5.0,,,
+2026-11-29,nfl,single,LV @ CLE,Fernando Mendoza,pass_att,over,30.5,-112.0,0.58,5.0,,,
+2026-11-29,nfl,single,LV @ CLE,Fernando Mendoza,rush_yds,over,18.5,-111.0,0.57,5.0,,,
