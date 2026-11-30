@@ -74,6 +74,45 @@ def _nfl_finals(date: str) -> dict:
     for r in w.itertuples(index=False):
         for k, col in NFL_STAT.items():
             out[(_norm(r.player), k)] = getattr(r, col)
+    # nflverse lags a day: fill finished games from ESPN's box scores
+    from .nfllive import live_state
+    live_cols = {"pass_cmp": "completions", "pass_att": "attempts", "pass_yds": "pass_yds", "pass_tds": "pass_tds",
+                 "pass_int": "ints", "rush_att": "carries", "rush_yds": "rush_yds", "rec": "rec",
+                 "rec_yds": "rec_yds", "anytime_td": "tds"}
+    for g in games[(games.game_date == date) & games.espn_id.notna()].itertuples(index=False):
+        try:
+            game, now = live_state(str(g.espn_id))
+        except Exception:
+            continue
+        if "Final" not in str(game.get("detail", "")):
+            continue
+        for r in now.itertuples(index=False):
+            for k, col in live_cols.items():
+                key = (_norm(r.player), k)
+                if key not in out and hasattr(r, col):
+                    v = float(getattr(r, col))
+                    out[key] = (1.0 if v > 0 else 0.0) if k == "anytime_td" else v
+    return out
+
+
+ESPN_FIX = {"WSH": "WAS"}
+
+
+def final_games(sport: str, date: str) -> set:
+    """Games ("AWAY @ HOME") that ESPN lists as finished on that date. Picks from other games wait."""
+    from .sources.espn import get_json
+    path = "basketball/nba" if sport == "nba" else "football/nfl"
+    try:
+        data = get_json(f"https://site.api.espn.com/apis/site/v2/sports/{path}/scoreboard?dates={date.replace('-', '')}")
+    except Exception:
+        return set()
+    out = set()
+    for e in data.get("events", []):
+        if not e.get("status", {}).get("type", {}).get("completed"):
+            continue
+        t = {c["homeAway"]: ESPN_FIX.get(c["team"]["abbreviation"], c["team"]["abbreviation"])
+             for c in e["competitions"][0]["competitors"]}
+        out.add(f"{t['away']} @ {t['home']}")
     return out
 
 
@@ -83,9 +122,13 @@ def grade() -> pd.DataFrame:
     df["final"] = pd.to_numeric(df["final"], errors="coerce")
     df["profit"] = pd.to_numeric(df["profit"], errors="coerce")
     todo = df[df.result.isna()]
-    cache = {}
+    cache, done = {}, {}
     for i, r in todo.iterrows():
         k = (r.sport, r.date)
+        if k not in done:
+            done[k] = final_games(r.sport, r.date)
+        if isinstance(r.game, str) and r.game.split(" (")[0] not in done[k]:
+            continue                                   # game not finished: never void it early
         if k not in cache:
             try:
                 cache[k] = _nba_finals(r.date) if r.sport == "nba" else _nfl_finals(r.date)

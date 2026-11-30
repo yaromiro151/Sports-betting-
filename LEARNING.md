@@ -6,3 +6,8 @@ Guardrails it never changes: 5% max per bet, 20% max per day, injury re-check, w
 ## Review 2026-11-29
 - Graded bets: 130; model weight kept at 0.50 (0 bets with a model probability; need 40); no settled Challenge bets yet
 - No changes: not enough new evidence.
+
+## Review 2026-11-30
+- Graded bets: 270; model weight 0.50 -> 0.40 (best fit 0.25 on 132 bets); bankroll $478 vs peak $500 (96%) -> stakes x1.0
+- OFF nba reb over: 50 bets, return -10%
+- model weight 0.50 -> 0.40 (best fit 0.25 on 132 bets)

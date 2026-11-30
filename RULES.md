@@ -108,3 +108,12 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
   halfway to the market, capped at 2% of bankroll for singles and 1% for parlays).
 - **Usage layer:** `sportsedge/usage.py` boosts teammates when a regular is out (60% of the
   theoretical share, capped at +25%, blended with games-without evidence).
+
+## Nov 29 lessons (learning review, 270 graded bets)
+
+- **NBA rebound overs are OFF** (50 bets, -10%; live reb overs went 17 of 41 today). Rebounds only when the player needs 1 more with 8+ minutes left.
+- **NBA live assists are the best live bet** (18 of 28 today, +4.8 units). Primary handlers and bench guards in a close game first.
+- **NFL live: catches beat yards.** Live catch overs 5 of 7; live yardage overs 6 of 14. Bet volume (catches, carries, attempts), not yards.
+- **Pregame unders went 6 for 6** (Fox x2, Graves, Murray, Geno INT, Brissett TDs). Keep them as singles.
+- **Trust DraftKings more:** model weight 0.50 -> 0.40 (best fit on 132 bets with a model probability).
+- Grading fix: picks from unfinished games now wait instead of being voided; NFL grades from ESPN box scores when nflverse is a day behind.

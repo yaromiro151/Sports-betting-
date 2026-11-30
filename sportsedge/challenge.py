@@ -145,9 +145,14 @@ def grade() -> pd.DataFrame:
         df[col] = df[col].astype(object)
     df["final"] = pd.to_numeric(df.final, errors="coerce")
     df["profit"] = pd.to_numeric(df.profit, errors="coerce")
-    cache = {}
+    from .tracker import final_games
+    cache, done = {}, {}
     for i, r in df[df.status == "pending"].iterrows():
         k = (r.sport, r.date)
+        if k not in done:
+            done[k] = final_games(r.sport, r.date)
+        if r.game not in done[k]:
+            continue                                   # game not finished: never void it early
         if k not in cache:
             try:
                 cache[k] = _nba_finals(r.date) if r.sport == "nba" else _nfl_finals(r.date)
