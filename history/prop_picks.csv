@@ -300,3 +300,5 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-11-29,nfl,single,LV @ CLE,Fernando Mendoza,rush_yds,over,18.5,-111.0,0.57,5.0,,,
 2026-11-29,nfl,live,LV @ CLE,Michael Mayer,rec,over,4.5,135.0,0.645,5.0,,,
 2026-11-29,nfl,live,LV @ CLE,Deshaun Watson,rush_yds,over,29.5,-120.0,0.702,5.0,,,
+2026-11-29,nfl,live,LV @ CLE,Mike Washington Jr.,rush_yds,over,39.5,-115.0,0.745,5.0,,,
+2026-11-29,nfl,live,LV @ CLE,Michael Mayer,rec,over,3.5,-195.0,0.747,5.0,,,
