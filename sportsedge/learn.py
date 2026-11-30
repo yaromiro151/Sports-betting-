@@ -55,7 +55,9 @@ def _graded() -> pd.DataFrame:
     a = a[a.result.isin(["W", "L"])].assign(win=lambda d: (d.result == "W").astype(float))
     b = challenge.load()
     b = b[b.status.isin(["won", "lost"])].assign(win=lambda d: (d.status == "won").astype(float))
-    cols = ["date", "sport", "stat", "side", "price", "model_p", "win"]
+    a = a.assign(phase=np.where(a.kind.eq("live"), "live", "pre"))
+    b = b.assign(phase="pre")
+    cols = ["date", "sport", "stat", "side", "phase", "price", "model_p", "win"]
     df = pd.concat([a.reindex(columns=cols), b.reindex(columns=cols)], ignore_index=True)
     df["price"] = pd.to_numeric(df.price, errors="coerce")
     df["model_p"] = pd.to_numeric(df.model_p, errors="coerce")
@@ -96,16 +98,17 @@ def review(write: bool = True) -> dict:
     df = _graded()
     changes = []
     disabled = [list(x) for x in learned["disabled"]]
-    for (sport, stat, side), g in df.dropna(subset=["profit"]).groupby(["sport", "stat", "side"]):
-        key = [sport, stat, side]
+    # pregame and live are judged separately: live results never switch off a pregame bet type
+    for (sport, stat, side, phase), g in df.dropna(subset=["profit"]).groupby(["sport", "stat", "side", "phase"]):
+        key = [sport, stat, side] if phase == "pre" else [sport, stat, side, "live"]
         roi_all = g.profit.mean()
         last = g.tail(MIN_N_SWITCH)
         if key not in disabled and len(g) >= MIN_N_SWITCH and roi_all < OFF_ROI:
             disabled.append(key)
-            changes.append(f"OFF {sport} {stat} {side}: {len(g)} bets, return {roi_all:+.0%}")
+            changes.append(f"OFF {' '.join(key)}: {len(g)} bets, return {roi_all:+.0%}")
         elif key in disabled and len(last) >= MIN_N_SWITCH and last.profit.mean() > ON_ROI:
             disabled.remove(key)
-            changes.append(f"ON {sport} {stat} {side}: last {len(last)} bets return {last.profit.mean():+.0%}")
+            changes.append(f"ON {' '.join(key)}: last {len(last)} bets return {last.profit.mean():+.0%}")
     w, wmsg = _fit_weight(df, learned["model_weight"])
     mult, dmsg = _drawdown()
     if w != learned["model_weight"]:
@@ -114,7 +117,7 @@ def review(write: bool = True) -> dict:
         changes.append(f"drawdown brake: {dmsg}")
     out = {"model_weight": w, "disabled": disabled, "stake_mult": mult,
            "updated": datetime.now(timezone.utc).strftime("%Y-%m-%d")}
-    summary = (df.dropna(subset=["profit"]).groupby(["sport", "stat", "side"])
+    summary = (df.dropna(subset=["profit"]).groupby(["sport", "stat", "side", "phase"])
                .agg(n=("win", "size"), hit=("win", "mean"), roi=("profit", "mean")).round(3))
     if write:
         save(out)
