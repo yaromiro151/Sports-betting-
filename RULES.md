@@ -117,3 +117,4 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 - **Pregame unders went 6 for 6** (Fox x2, Graves, Murray, Geno INT, Brissett TDs). Keep them as singles.
 - **Trust DraftKings more:** model weight 0.50 -> 0.40 (best fit on 132 bets with a model probability).
 - Grading fix: picks from unfinished games now wait instead of being voided; NFL grades from ESPN box scores when nflverse is a day behind.
+- **Missed: Jerry Jeudy, SNF.** He averaged 3 targets and 2 catches, so the model leaned under on his catches, and the low-volume flag blocked his 30+ yds over (+7% edge). He had 4 catches for 66 yds by halftime. The miss: Watson's attempts had climbed to 36, 39, 40, but each receiver was priced only from his own history. To do: lift receiver volume when his QB's recent attempts run well above his season average, and let a positive-edge yards over through the low-volume flag when the QB trend backs it.
