@@ -314,3 +314,7 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-11-29,nba,live,MIN @ SAC,Trey Lyles,pts,under,8.5,-135.0,0.754,5.0,,,
 2026-11-29,nfl,live,LV @ CLE,Deshaun Watson,pass_cmp,over,20.5,-105.0,0.722,5.0,,,
 2026-11-29,nfl,live,LV @ CLE,KC Concepcion,rec,over,5.5,-160.0,0.754,5.0,,,
+2026-11-29,nba,live,MIN @ SAC,Darius Acuff Jr.,pts,over,34.5,-120.0,0.627,5.0,,,
+2026-11-29,nba,live,MIN @ SAC,Rudy Gobert,pts,over,10.5,110.0,0.532,5.0,,,
+2026-11-29,nba,live,MIN @ SAC,Terrence Shannon Jr.,3pm,under,0.5,124.0,0.613,5.0,,,
+2026-11-29,nba,live,MIN @ SAC,Domantas Sabonis,ast,under,3.5,-140.0,0.691,5.0,,,
