@@ -347,3 +347,4 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-01,nba,under,TOR @ HOU,Scottie Barnes,reb,under,6.5,-103.0,0.731,10.0,,,
 2026-12-01,nba,under,MEM @ PHI,Kris Murray,reb,under,3.5,-110.0,0.735,10.0,,,
 2026-12-01,nba,under,MIN @ POR,Ja Morant,reb,under,3.5,-168.0,0.744,10.0,,,
+2026-12-01,nba,single,UTAH @ GS,Jaxson Hayes,reb,over,4.5,-112.0,0.77,10.0,,,
