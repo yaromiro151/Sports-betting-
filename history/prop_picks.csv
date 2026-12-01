@@ -349,3 +349,8 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-01,nba,under,MIN @ POR,Ja Morant,reb,under,3.5,-168.0,0.744,10.0,,,
 2026-12-01,nba,single,UTAH @ GS,Jaxson Hayes,reb,over,4.5,-112.0,0.77,10.0,,,
 2026-12-01,nba,card,UTAH @ GS,Jusuf Nurkic,ast,over,6.5,-113.0,0.901,0.0,,,
+2026-12-01,nba,single,NY @ CHI,Tre Jones,pts,over,9.5,-131.0,0.75,10.0,,,
+2026-12-01,nba,single,NY @ CHI,Josh Giddey,reb,over,6.5,106.0,0.708,10.0,,,
+2026-12-01,nba,single,NY @ CHI,Josh Hart,ast,over,4.5,105.0,0.671,10.0,,,
+2026-12-01,nba,under,NY @ CHI,Jalen Brunson,ast,under,6.5,102.0,0.596,10.0,,,
+2026-12-01,nba,under,NY @ CHI,Nic Claxton,reb,under,4.5,104.0,0.672,10.0,,,
