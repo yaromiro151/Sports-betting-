@@ -362,3 +362,5 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-01,nba,live,ATL @ MIA,Bam Adebayo,ast,over,5.5,-130.0,0.648,5.0,,,
 2026-12-01,nba,live,NY @ CHI,Landry Shamet,ast,over,3.5,-154.0,0.77,5.0,,,
 2026-12-01,nba,live,TOR @ HOU,Marcus Smart,ast,over,5.5,145.0,0.54,5.0,,,
+2026-12-01,nba,live,LAC @ PHX,Jordan Goodwin,ast,over,2.5,135.0,0.538,5.0,,,
+2026-12-01,nba,live,LAC @ PHX,Max Strus,ast,over,3.5,-110.0,0.596,5.0,,,
