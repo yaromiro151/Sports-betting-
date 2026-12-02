@@ -95,5 +95,26 @@ date,bet_id,placed_et,game,bet_type,odds,wager,result,paid,player,prop,leg_resul
 2026-11-30,DK0435,12:43pm,BOS@DAL,single,-126,15.0,W,26.9,Derrick White,U14.5 pts,W
 2026-11-30,DK0436,12:42pm,SA@MIL,single,-204,15.0,W,22.35,De'Aaron Fox,U1.5 3pm,W
 2026-11-30,DK0437,12:42pm,SA@MIL,single,-106,10.0,L,0.0,De'Aaron Fox,U12.5 pts,L
-2026-11-30,DK0438,12:39pm,CAR@TB,single (Challenge),-119,15.0,W,27.6,Bryce Young,21+ completions,W
 2026-11-30,DK0439,,OKC@BKN,7-pick SGP,7000,12.0,L,0.0,(user's own SGP),"legs 3+,3+,11+,1+,4+,3+,2+",L
+2026-12-01,D101,,MIN@POR,single live,-125,20.0,L,0.0,Bones Hyland,U12.5 pts,L
+2026-12-01,D102,,MIN@POR,single live,-160,10.0,L,0.0,Ja Morant,U2.5 reb,L
+2026-12-01,D103,,UTAH@GS,single live,-160,9.0,W,14.62,Brandin Podziemski,5+ ast,W
+2026-12-01,D104,,UTAH@GS,single,-113,15.0,W,28.27,Jusuf Nurkic,7+ ast,W
+2026-12-01,D105,,TOR@HOU,single,-122,25.0,W,45.49,Immanuel Quickley,7+ ast,W
+2026-12-01,D106,,NY@CHI,single (Challenge),-136,24.0,W,41.64,Josh Giddey,8+ ast,W
+2026-12-01,D107,,LAC@PHX,single (cashed out),-111,10.0,W,3.24,Brandon Ingram,U18.5 pts (cashed out $3.24; would have paid $19.01),W
+2026-12-01,D108,,LAC@PHX,single,-141,10.0,L,0.0,Brandon Ingram,U1.5 3pm,L
+2026-12-01,D109,,TOR@HOU,single,-116,10.0,L,0.0,Reed Sheppard,U11.5 pts,L
+2026-12-01,D110,,UTAH@GS,single (cashed out),-110,15.0,W,24.91,Jaxson Hayes,5+ reb (cashed out $24.91; would have paid $28.64),W
+2026-12-01,D111,,NY@CHI,single,-109,10.0,L,0.0,Josh Giddey,7+ reb,L
+2026-12-01,D112,,multi,3-pick parlay (1 leg void),215,10.0,W,31.57,Quickley/Giddey/Harden,"7+ ast, 8+ ast, 7+ ast",W
+2026-12-01,D113,,multi,3-pick parlay (cashed out),895,20.0,W,42.48,Giddey/Quickley/Nurkic,"8+ ast x3 (cashed out $42.48; all hit, would have paid $199)",W
+2026-12-01,D114,,MIN@POR,4-pick SGP,1000,10.0,L,0.0,Avdija/Henderson/McDaniels,"2+ 3pm, 2+ 3pm, 4+ ast, 6+ reb",L
+2026-12-01,D115,,UTAH@GS,2-pick SGP,1800,10.0,L,0.0,Nurkic/Bassey,"2+ 3pm, 12+ pts",L
+2026-12-01,D116,,multi,4-pick SGPx,609,10.0,L,0.0,Lendeborg/Melton/Clingan,"4+ 3pm, 2+ 3pm, 3+ blk, 11+ reb",L
+2026-12-01,D117,,multi,5-pick SGPx,4820,6.0,L,0.0,Zubac/Allen/Embiid/LeBron,"12+ reb, 15+ pts, 5+ ast, 3+ 3pm, 7+ reb",L
+2026-12-01,D118,,multi,5-pick SGPx,5581,4.0,L,0.0,Claxton/Watson/Oubre/Siakam/Thomas,"blocks, pts, 3pm",L
+2026-12-01,D119,,NY@CHI,7-pick SGP,5500,5.0,L,0.0,Giddey/Brunson/KAT/Anunoby/Bridges,"7+ reb, 25+ pts, 5+ ast, 6+ reb, 22+ pts, 4+ reb, 3+",L
+2026-12-01,D120,,multi,6-pick parlay,4100,5.0,L,0.0,Giddey/Shamet/Bridges/KAT,"7+ reb, 3+ 3pm, 4+ ast, 4+ reb, 22+ pts, 6+",L
+2026-12-01,D121,,ATL@MIA,5-pick parlay (+15% boost),2530,10.0,L,0.0,J.Johnson/Daniels/Adebayo,"11+ reb, 9+ reb, 6+ ast, 3+ stl, 2+ stl",L
+2026-11-30,D100,,CAR@TB,4-pick parlay (boosted),1300,10.0,L,0.0,MNF parlay,"40+, 26+, Bucky Irving, 170+",L
