@@ -154,3 +154,4 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
     - Won: Tre Jones pts, Hayes reb, McDaniels reb.
     - Points overs that followed the bar went 3-0.
 
+- **NFL backfield role shifts (Dec 3, KC @ LA):** the model liked Kyren Williams and Kenneth Walker rushing overs; the market said no, and the logs show why. Kyren's carries ran 16-16-15-12-12 while Blake Corum's jumped to 17 and then 32 (184 yds), so Corum is now the lead back. Walker returns after missing weeks 10-12, during which Emmett Johnson took 22-23 carries a game, so expect a committee. Rule: when a teammate's carries jumped in the last 1-2 games, or the player is back from missed weeks, weight the last 2 games' role, not the season, and take no rushing over the market disagrees with.
