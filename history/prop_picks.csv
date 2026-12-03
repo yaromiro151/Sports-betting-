@@ -424,3 +424,5 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-03,nfl,under,KC @ LA,Colby Parkinson,rec_yds,under,22.5,-114.0,0.882,10.0,,,
 2026-12-03,nfl,under,KC @ LA,Patrick Mahomes,rush_yds,under,10.5,-113.0,0.778,10.0,,,
 2026-12-03,nfl,under,KC @ LA,Patrick Mahomes,pass_cmp,under,21.5,-106.0,0.653,10.0,,,
+2026-12-03,nfl,under,KC @ LA,Patrick Mahomes,pass_att,under,34.5,-120.0,0.671,9.0,,,
+2026-12-03,nfl,under,KC @ LA,Josh Downs,rec,under,3.5,-118.0,0.654,7.0,,,
