@@ -63,6 +63,18 @@ def live_box(espn_id: str, game: dict) -> pd.DataFrame:
     return pd.DataFrame(P._parse_box(g, data))
 
 
+HOT = 1.5          # scoring at 1.5x his usual per-minute rate (with real volume) = on a heater
+
+
+def heat_ratio(row: pd.Series, season: pd.DataFrame) -> float:
+    """Tonight's points per minute vs his season rate. Needs 8+ minutes and 10+ points to count."""
+    hist = season[season._n == row._n]
+    if row["min"] < 8 or row["pts"] < 10 or not len(hist) or hist["min"].sum() <= 0:
+        return 1.0
+    base = hist["pts"].sum() / hist["min"].sum()
+    return float(row["pts"] / row["min"] / base) if base > 0 else 1.0
+
+
 def project(row: pd.Series, season: pd.DataFrame, game: dict, stat: str) -> tuple[float, float]:
     """(expected remaining output, expected remaining minutes) for one player."""
     hist = season[season._n == row._n]
@@ -78,6 +90,8 @@ def project(row: pd.Series, season: pd.DataFrame, game: dict, stat: str) -> tupl
     # tonight's minutes pace counts when a player is clearly in a bigger role than usual
     pace_min = row["min"] / max(game["played"], 1.0) * GAME_MIN * 0.9 if game["played"] >= 12 else 0.0
     mins_left = min(max(max(season_min, pace_min) - row["min"], 0.0), left_game)
+    if 24 <= game["played"] < 36 and game["lead"] >= 20 and row.get("starter", 0) == 1:
+        mins_left *= 0.85                                 # big halftime lead: starters' 4th is at risk
     if game["played"] >= 36 and game["lead"] >= 20:      # garbage time is coming
         if row.get("starter", 0) == 1:
             mins_left *= 0.5 if game["played"] >= 40 else 0.8                      # starters sit late
@@ -102,6 +116,10 @@ def price_live(board: pd.DataFrame, box_now: pd.DataFrame, season_box: pd.DataFr
             b = b.iloc[0]
         cur = float(b[r.stat])
         exp_left, mins_left = project(b, season_box, game, r.stat)
+        heat = heat_ratio(b, season_box)
+        if r.stat == "ast" and heat >= HOT:
+            # a player on a scoring heater looks for his own shot: fewer assists the rest of the way
+            exp_left *= float(np.clip(1.0 / np.sqrt(heat), 0.6, 1.0))
         need = int(np.floor(r.line)) + 1 - cur            # more needed to cash the over
         if need <= 0:
             p_over = 1.0
@@ -126,6 +144,7 @@ def price_live(board: pd.DataFrame, box_now: pd.DataFrame, season_box: pd.DataFr
             # rule 10: role players on the team in control, low rungs only
             rule10=bool(lead_team and game["lead"] >= 10 and need <= max(2, 0.6 * exp_left)),
             role=is_role,
+            heat=round(heat, 2), hot=bool(heat >= HOT),
         ))
     return pd.DataFrame(rows)
 
