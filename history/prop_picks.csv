@@ -411,3 +411,16 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-02,nba,live,MIN @ LAC,Jaden McDaniels,ast,over,6.5,110.0,0.623,5.0,W,7.0,1.1
 2026-12-02,nba,live,MIN @ LAC,Bones Hyland,3pm,over,5.5,160.0,0.468,5.0,W,8.0,1.6
 2026-12-02,nba,live,MIN @ LAC,Keaton Wagler,ast,over,4.5,160.0,0.385,5.0,L,4.0,-1.0
+2026-12-03,nba,single,CLE @ CHI,Josh Giddey,ast,over,10.5,110.0,0.701,10.0,,,
+2026-12-03,nba,under,UTAH @ POR,Brice Sensabaugh,pts,under,15.5,-102.0,0.826,10.0,,,
+2026-12-03,nba,under,CLE @ CHI,Donovan Mitchell,3pm,under,2.5,-115.0,0.765,10.0,,,
+2026-12-03,nba,under,CLE @ CHI,Nic Claxton,reb,under,4.5,102.0,0.678,10.0,,,
+2026-12-03,nba,under,CLE @ CHI,Donovan Mitchell,reb,under,4.5,-130.0,0.72,10.0,,,
+2026-12-03,nba,under,UTAH @ POR,Josh Okogie,reb,under,2.5,121.0,0.6,10.0,,,
+2026-12-03,nba,under,CLE @ CHI,Jaylon Tyson,reb,under,4.5,110.0,0.583,6.0,,,
+2026-12-03,nba,under,UTAH @ POR,Ja Morant,reb,under,3.5,-157.0,0.714,6.0,,,
+2026-12-03,nfl,under,KC @ LA,Matthew Stafford,pass_tds,under,1.5,-193.0,0.819,10.0,,,
+2026-12-03,nfl,under,KC @ LA,Tyler Higbee,rec,under,3.5,-141.0,0.75,10.0,,,
+2026-12-03,nfl,under,KC @ LA,Colby Parkinson,rec_yds,under,22.5,-114.0,0.882,10.0,,,
+2026-12-03,nfl,under,KC @ LA,Patrick Mahomes,rush_yds,under,10.5,-113.0,0.778,10.0,,,
+2026-12-03,nfl,under,KC @ LA,Patrick Mahomes,pass_cmp,under,21.5,-106.0,0.653,10.0,,,
