@@ -394,3 +394,6 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-02,nba,live,NY @ MIL,OG Anunoby,ast,over,5.5,145.0,0.645,5.0,,,
 2026-12-02,nba,live,TOR @ SA,Julian Champagnie,ast,over,2.5,-160.0,0.775,5.0,,,
 2026-12-02,nba,live,LAL @ NO,Zion Williamson,ast,over,5.5,-175.0,0.736,5.0,,,
+2026-12-02,nba,live,NY @ MIL,Jaime Jaquez Jr,ast,over,3.5,-175.0,0.801,5.0,,,
+2026-12-02,nba,live,BKN @ OKC,Egor Demin,ast,over,2.5,-180.0,0.848,5.0,,,
+2026-12-02,nba,live,ORL @ DAL,Jalen Suggs,ast,over,5.5,-140.0,0.768,5.0,,,
