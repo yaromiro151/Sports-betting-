@@ -122,9 +122,9 @@ date,bet_id,placed_et,game,bet_type,odds,wager,result,paid,player,prop,leg_resul
 2026-12-02,D201,1:13pm,DEN@PHI,4-pick SGPx (Bet & Get),1028,50.0,L,0.0,VJ Edgecombe,U16.5 pts,L
 2026-12-02,D201,1:13pm,ORL@DAL,4-pick SGPx (Bet & Get),1028,50.0,L,0.0,Anthony Black,4+ ast,
 2026-12-02,D201,1:13pm,TOR@SA,4-pick SGPx (Bet & Get),1028,50.0,L,0.0,Victor Wembanyama,30+ pts,
-2026-12-02,D202,11:40pm,MIN@LAC,6-pick SGP live,2400,120.0,,,Brook Lopez,10+ reb,
-2026-12-02,D202,11:40pm,MIN@LAC,6-pick SGP live,2400,120.0,,,Terrence Shannon Jr.,3+ 3pm,
-2026-12-02,D202,11:40pm,MIN@LAC,6-pick SGP live,2400,120.0,,,Keaton Wagler,5+ ast,
-2026-12-02,D202,11:40pm,MIN@LAC,6-pick SGP live,2400,120.0,,,Bones Hyland,6+ 3pm,
-2026-12-02,D202,11:40pm,MIN@LAC,6-pick SGP live,2400,120.0,,,Jaden McDaniels,7+ ast,
-2026-12-02,D202,11:40pm,MIN@LAC,6-pick SGP live,2400,120.0,,,Darius Garland,10+ ast,
+2026-12-02,D202,11:40pm,MIN@LAC,6-pick SGP live,2400,120.0,L,0.0,Brook Lopez,10+ reb,W
+2026-12-02,D202,11:40pm,MIN@LAC,6-pick SGP live,2400,120.0,L,0.0,Terrence Shannon Jr.,3+ 3pm,W
+2026-12-02,D202,11:40pm,MIN@LAC,6-pick SGP live,2400,120.0,L,0.0,Keaton Wagler,5+ ast,L
+2026-12-02,D202,11:40pm,MIN@LAC,6-pick SGP live,2400,120.0,L,0.0,Bones Hyland,6+ 3pm,W
+2026-12-02,D202,11:40pm,MIN@LAC,6-pick SGP live,2400,120.0,L,0.0,Jaden McDaniels,7+ ast,W
+2026-12-02,D202,11:40pm,MIN@LAC,6-pick SGP live,2400,120.0,L,0.0,Darius Garland,10+ ast,L
