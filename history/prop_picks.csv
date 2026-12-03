@@ -402,3 +402,7 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-02,nba,single,MIN @ LAC,Ayo Dosunmu,pts,over,19.5,-113.0,0.673,10.0,,,
 2026-12-02,nba,single,MIN @ LAC,Kris Dunn,reb,over,3.5,-128.0,0.684,10.0,,,
 2026-12-02,nba,single,MIN @ LAC,Jonathan Kuminga,ast,over,2.5,-101.0,0.603,10.0,,,
+2026-12-02,nba,live,SAC @ PHX,Keegan Murray,ast,over,3.5,-135.0,0.704,5.0,,,
+2026-12-02,nba,live,SAC @ PHX,Dillon Brooks,ast,over,2.5,-180.0,0.753,5.0,,,
+2026-12-02,nba,live,SAC @ PHX,Emanuel Sharp,pts,over,11.5,-115.0,0.74,5.0,,,
+2026-12-02,nba,live,SAC @ PHX,Oso Ighodaro,ast,over,3.5,120.0,0.659,5.0,,,
