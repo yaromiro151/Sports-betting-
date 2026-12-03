@@ -387,3 +387,7 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-02,nba,under,DEN @ PHI,Tyrese Maxey,pts,under,27.5,-121.0,0.728,10.0,,,
 2026-12-02,nba,under,IND @ ATL,Dyson Daniels,pts,under,10.5,-125.0,0.741,10.0,,,
 2026-12-02,nba,under,TOR @ SA,Scottie Barnes,reb,under,6.5,-121.0,0.714,10.0,,,
+2026-12-02,nba,live,CHA @ BOS,Payton Pritchard,ast,over,3.5,-166.0,0.749,5.0,,,
+2026-12-02,nba,live,CHA @ BOS,Paul George,ast,over,5.5,-180.0,0.754,5.0,,,
+2026-12-02,nba,live,MEM @ DET,Ty Jerome,ast,over,3.5,-160.0,0.728,5.0,,,
+2026-12-02,nba,live,MEM @ DET,Kevin Huerter,ast,over,4.5,110.0,0.617,5.0,,,
