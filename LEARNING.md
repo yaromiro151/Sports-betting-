@@ -27,3 +27,8 @@ Guardrails it never changes: 5% max per bet, 20% max per day, injury re-check, w
 - Not changed: model weight stays at 0.40 until Monday's learn run (its dry run says 0.30, best fit
   0.25 on 242 bets). No bet-type switch has 30+ new bets: pregame NBA rebound overs are 3-9 (watch).
 
+
+## Market consensus started (2026-12-03)
+- New `sportsedge/consensus.py`: pulls the same props from 7 US books, removes each book's margin, and compares DraftKings to the other books' fair price at the same line. Snapshots are saved to `history/consensus/` every run.
+- First NFL read (207 props with 3+ books): DraftKings tracks the consensus closely (gap sd 1.1 points, mean -0.3). Its biggest outliers shade **overs on catches** by 2-4 points (Klare, Waddle, Cook, Kupp, Chase), so DK's unders there are the cheaper side.
+- Use for now: a filter, not a stake driver. Skip a pick when DK's price is 3+ points worse than the other books' fair price; prefer picks where DK is cheaper. After ~2 weeks of snapshots, the learning coach tests whether anchoring the model to the no-vig consensus (instead of DK's own price) predicts results better.
