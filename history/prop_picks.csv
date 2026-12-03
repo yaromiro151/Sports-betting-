@@ -406,3 +406,8 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-02,nba,live,SAC @ PHX,Dillon Brooks,ast,over,2.5,-180.0,0.753,5.0,,,
 2026-12-02,nba,live,SAC @ PHX,Emanuel Sharp,pts,over,11.5,-115.0,0.74,5.0,,,
 2026-12-02,nba,live,SAC @ PHX,Oso Ighodaro,ast,over,3.5,120.0,0.659,5.0,,,
+2026-12-02,nba,live,MIN @ LAC,Darius Garland,ast,over,9.5,-125.0,0.768,5.0,,,
+2026-12-02,nba,live,MIN @ LAC,Brook Lopez,reb,over,9.5,-160.0,0.806,5.0,,,
+2026-12-02,nba,live,MIN @ LAC,Jaden McDaniels,ast,over,6.5,110.0,0.623,5.0,,,
+2026-12-02,nba,live,MIN @ LAC,Bones Hyland,3pm,over,5.5,160.0,0.468,5.0,,,
+2026-12-02,nba,live,MIN @ LAC,Keaton Wagler,ast,over,4.5,160.0,0.385,5.0,,,
