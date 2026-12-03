@@ -57,10 +57,10 @@ def pick_text(r) -> str:
     return f"{r['player']} under {r['line']} {STAT_WORDS.get(r['stat'], r['stat'])}"
 
 
-def _stake(model_p: float, price: float, bank: float) -> float:
+def _stake(model_p: float, price: float, bank: float, other: float | None = None) -> float:
     from .learn import load as learned
     L = learned()
-    p = shrunk(model_p, price, L["model_weight"])
+    p = shrunk(model_p, price, L["model_weight"], other)
     if p - implied_prob(price) < 0.015:
         return 0.0
     f = float(np.clip(0.25 * kelly_fraction(p, price), MIN_F, MAX_F)) * L["stake_mult"]   # drawdown brake
@@ -74,7 +74,7 @@ def candidates(nba: pd.DataFrame | None, nfl: pd.DataFrame | None, windy_homes: 
                 & nba.over.between(-200, 150)]
         for r in n.itertuples(index=False):
             rows.append(dict(sport="nba", game=r.matchup, player=r.player, stat=r.stat, side="over", line=r.line,
-                             price=r.over, model_p=r.model_over,
+                             price=r.over, other=r.under, model_p=r.model_over,
                              why=f"Model {r.model_over:.0%} vs DK {implied_prob(r.over):.0%}; hit {r.hit_l10:.0%} of last 10"
                                  + (f"; usage +{(r.usage - 1):.0%} from injuries" if getattr(r, "usage", 1) > 1.02 else "")))
     if nfl is not None and not nfl.empty:
@@ -83,7 +83,7 @@ def candidates(nba: pd.DataFrame | None, nfl: pd.DataFrame | None, windy_homes: 
                 & nfl.over.between(-200, 150)]
         for r in o.itertuples(index=False):
             rows.append(dict(sport="nfl", game=r.game, player=r.player, stat=r.stat, side="over", line=r.line,
-                             price=r.over, model_p=r.model_over,
+                             price=r.over, other=r.under, model_p=r.model_over,
                              why=f"Model {r.model_over:.0%} vs DK {implied_prob(r.over):.0%}; hit {r.hit_season:.0%} this season"))
         u = nfl[nfl.stat.isin(keep) & (nfl.edge_under >= 0.06) & (nfl.hit_season <= 0.4) & (nfl.hit_l3 <= 0.34)
                 & nfl.under.between(-200, 150) & ~nfl.note.fillna("").str.contains("low volume|QUESTIONABLE")]
@@ -92,7 +92,7 @@ def candidates(nba: pd.DataFrame | None, nfl: pd.DataFrame | None, windy_homes: 
             if r.stat in ("rush_att", "rush_yds") and windy_homes and r.game.split(" @ ")[-1] in windy_homes:
                 continue
             rows.append(dict(sport="nfl", game=r.game, player=r.player, stat=r.stat, side="under", line=r.line,
-                             price=r.under, model_p=1 - r.model_over,
+                             price=r.under, other=r.over, model_p=1 - r.model_over,
                              why=f"Under: model {1 - r.model_over:.0%}; over in only {r.hit_season:.0%} of games"))
     c = pd.DataFrame(rows)
     if c.empty:
@@ -102,7 +102,7 @@ def candidates(nba: pd.DataFrame | None, nfl: pd.DataFrame | None, windy_homes: 
     c = c[[not is_disabled(sp, st, sd, L) for sp, st, sd in zip(c.sport, c.stat, c.side)]]
     if c.empty:
         return c
-    c["p_shrunk"] = [shrunk(m, p, L["model_weight"]) for m, p in zip(c.model_p, c.price)]
+    c["p_shrunk"] = [shrunk(m, p, L["model_weight"], o) for m, p, o in zip(c.model_p, c.price, c.other)]
     c["edge"] = c.p_shrunk - [implied_prob(p) for p in c.price]
     return c.sort_values("edge", ascending=False)
 
@@ -122,7 +122,7 @@ def select(day: str, nba: pd.DataFrame | None = None, nfl: pd.DataFrame | None =
             continue
         if r["side"] == "under" and unders >= MAX_UNDERS:
             continue
-        stake = _stake(r["model_p"], r["price"], bank)
+        stake = _stake(r["model_p"], r["price"], bank, r.get("other"))
         if stake <= 0 or risk + stake > DAY_CAP * bank:
             continue
         used.add(_norm(r["player"]))

@@ -32,3 +32,11 @@ Guardrails it never changes: 5% max per bet, 20% max per day, injury re-check, w
 - New `sportsedge/consensus.py`: pulls the same props from 7 US books, removes each book's margin, and compares DraftKings to the other books' fair price at the same line. Snapshots are saved to `history/consensus/` every run.
 - First NFL read (207 props with 3+ books): DraftKings tracks the consensus closely (gap sd 1.1 points, mean -0.3). Its biggest outliers shade **overs on catches** by 2-4 points (Klare, Waddle, Cook, Kupp, Chase), so DK's unders there are the cheaper side.
 - Use for now: a filter, not a stake driver. Skip a pick when DK's price is 3+ points worse than the other books' fair price; prefer picks where DK is cheaper. After ~2 weeks of snapshots, the learning coach tests whether anchoring the model to the no-vig consensus (instead of DK's own price) predicts results better.
+
+## Outside research applied (2026-12-03)
+Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresight Arena, DeVig-AI). Every serious public test found the market hard to beat and the best blend gives the model only ~15-20% weight.
+- **No-vig anchor:** `staking.shrunk` now blends the model with the market's no-vig price (de-vigged with the other side when known, otherwise implied/1.045). Blending with DK's vigged price had been leaving the book's margin on our side on paper.
+- **Weight search floor 0.25 -> 0.10:** the old "best fit 0.25" was the search floor. A full search on 233 graded picks gives 0.20 overall (NBA pregame 0.15, NBA live 0.05). The weekly review still moves at most 0.1 per week (0.40 -> 0.30 next).
+- **One weight everywhere:** `python -m sportsedge stake` and staking.single/parlay now use the learned weight instead of a fixed 0.5.
+- Watch: the model said 71% on average on picks that won 55% (DK implied 54%). Overconfidence is the core issue; the lower weight and the no-vig anchor both address it.
+- Next: log closing prices for CLV (about 1,700 credits a month), per-sport and pregame/live weights, and reuse the consensus call's DK rows for pricing to save credits.

@@ -8,7 +8,7 @@ What it can change, and the evidence it needs:
   below -8%; switched back on when the last 30 return above +3%. Small samples never move a switch.
 - **How much to trust the model** (`model_weight`, the blend of model vs DraftKings' price): refit
   on graded bets that recorded a model probability, once there are 40+, by the blend that would have
-  predicted results best (log loss). It moves at most 0.1 per review and stays within 0.25-0.75.
+  predicted results best (log loss). It moves at most 0.1 per review and stays within 0.10-0.75.
 - **Stake size** (`stake_mult`): a drawdown brake for real life's bad runs. Below 85% of the
   account's peak, stakes halve; below 70%, they quarter. They return to normal at a new peak.
 
@@ -31,6 +31,7 @@ LOG = config.ROOT / "LEARNING.md"
 DEFAULT = {"model_weight": 0.5, "disabled": [["nba", "pts", "over"], ["nba", "3pm", "over"]], "stake_mult": 1.0,
            "updated": None}
 MIN_N_SWITCH, OFF_ROI, ON_ROI, MIN_N_FIT = 30, -0.08, 0.03, 40
+W_MIN, W_MAX = 0.10, 0.75     # floor lowered from 0.25 (Dec 3): the old search stopped at its own floor
 
 
 def load() -> dict:
@@ -71,12 +72,12 @@ def _fit_weight(df: pd.DataFrame, current: float) -> tuple[float, str]:
         return current, f"kept at {current:.2f} ({len(d)} bets with a model probability; need {MIN_N_FIT})"
     imp = np.array([implied_prob(p) for p in d.price])
     best, best_ll = current, np.inf
-    for w in np.arange(0.25, 0.751, 0.05):
+    for w in np.arange(W_MIN, W_MAX + 0.001, 0.05):
         p = np.clip(w * d.model_p.to_numpy() + (1 - w) * imp, 0.01, 0.99)
         ll = -np.mean(d.win * np.log(p) + (1 - d.win) * np.log(1 - p))
         if ll < best_ll:
             best, best_ll = w, ll
-    new = float(np.clip(best, current - 0.1, current + 0.1))
+    new = float(np.clip(best, max(current - 0.1, W_MIN), min(current + 0.1, W_MAX)))
     return round(new, 2), f"{current:.2f} -> {new:.2f} (best fit {best:.2f} on {len(d)} bets)"
 
 
