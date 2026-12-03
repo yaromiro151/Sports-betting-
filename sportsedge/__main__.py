@@ -43,7 +43,7 @@ def main(argv=None):
     r.add_argument("league", choices=list(config.LEAGUES))
     lv = sub.add_parser("live")
     lv.add_argument("--force", default="", help="team abbreviations to price even if the game is close")
-    lv.add_argument("--min-edge", type=float, default=0.05)
+    lv.add_argument("--min-edge", type=float, default=None, help="default: live.LIVE_MIN_EDGE (10%%)")
     lv.add_argument("--after-q1", action="store_true", help="price every game once the 1st quarter is over")
     sub.add_parser("record")
     sub.add_parser("learn")
@@ -73,6 +73,8 @@ def main(argv=None):
         print(f"home edge: {model.hfa:.2f} pts")
     elif args.cmd == "live":
         from . import live
+        if args.min_edge is None:
+            args.min_edge = live.LIVE_MIN_EDGE
         force = [t.strip().upper() for t in args.force.split(",") if t.strip()]
         games, priced, credits = live.check(force=force, min_edge=args.min_edge, after_q1=args.after_q1)
         if not games:

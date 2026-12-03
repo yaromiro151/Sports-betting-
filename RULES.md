@@ -120,5 +120,37 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 - **Missed: Jerry Jeudy, SNF.** He averaged 3 targets and 2 catches, so the model leaned under on his catches, and the low-volume flag blocked his 30+ yds over (+7% edge). He had 4 catches for 66 yds by halftime. The miss: Watson's attempts had climbed to 36, 39, 40, but each receiver was priced only from his own history. To do: lift receiver volume when his QB's recent attempts run well above his season average, and let a positive-edge yards over through the low-volume flag when the QB trend backs it.
 - **Late-starter trap (Dec 2):** when a starter is ruled out, the player who replaces him gets a DraftKings line far above his history (Kobe Sanders 9.5 pts with 0 of 10 over; Beringer 8.5 reb with 1 of 10). The model's huge "under edge" there is backward-looking and wrong: the market knows he starts. No unders on a likely replacement starter.
 - **Bug fixed (Dec 2):** usage factors need ESPN team names (`usage.NBA_TEAM_NAMES`, "LA Clippers"), not the Odds API names; Clippers injuries were being missed.
-- **Hot scorers stop passing (Dec 2, from the user):** Wagler had 15 pts in 11 minutes at the half and finished with 29 pts but only 4 assists; his 5+ ast leg missed by one. The live model now measures each player's scoring "heat" (tonight's points per minute vs his season rate, 8+ minutes and 10+ points). At 1.5x or more, his remaining assist projection is cut (by 1/sqrt(heat), at most 40%), and live output shows `hot`. Wagler's 5+ ast drops from 38% to 24%: no bet at +160. Don't bet a hot scorer's assists; his points and threes are the live side.
+- **Hot scorers stop passing (Dec 2, from the user):** Wagler had 15 pts in 11 minutes at the half and finished with 29 pts but only 4 assists; his 5+ ast leg missed by one. The live model now measures each player's scoring "heat" (tonight's points per minute vs his season rate, 8+ minutes and 10+ points). At 1.5x or more, his remaining assist projection is cut (by 1/sqrt(heat), at most 40%), and live output shows `hot`. Wagler's 5+ ast drops from 38% to 24%: no bet at +160. Don't bet a hot scorer's assists; his points and threes are the live side. _(Resized Dec 3 by the learning review: now a flat 10% cut on top of the general live assist calibration; Wagler comes out about 31%, still no bet. See below.)_
 - **Big halftime leads (Dec 2):** Garland played only 20 minutes (he left injured; Early Exit protection covered that leg, so this is about blowouts in general, not him). With a 20+ lead from halftime on, starters' remaining minutes are cut 15% before the 4th-quarter garbage-time cut.
+
+## Dec 3 learning review (nights Nov 30 to Dec 2; full write-up: history/reviews/2026-12-02.md)
+
+- **Live model calibration (in code: `live.LIVE_CAL`).** 1,192 live lines from Nov 29, Dec 1 and
+  Dec 2 were graded against the final box scores. The model projected remaining **assists 10% too
+  high** (actual 0.895 of projected, 220 lines), **threes 7% too high** (0.930) and **rebounds 5%
+  too high** (0.947). **Points were right** (0.999). Minutes were right (1.01), so the per-minute
+  rates were too high. Every night agreed on assists (0.88, 0.89, 0.91). Remaining output is now
+  scaled by assists 0.90, rebounds 0.95, threes 0.93, points 1.00. This is why live assist and
+  rebound overs lost while live points overs won.
+- **Live minimum edge is now 10% (`live.LIVE_MIN_EDGE`, the default for `sportsedge live`; it was
+  5%).**
+  - Under the calibrated numbers, logged live overs below 10% edge went 25 of 56 (-8.7 units),
+    losing on 4 of 5 nights.
+  - At 10% and up they went 31 of 55 (+3.2). That profit came on Nov 29, so live bets stay small.
+- **Hot-scorer assists cut resized to a flat 10% (`live.HOT_AST`).** It was up to 40%.
+  - Over 3,526 box scores, playmakers scoring at 1.5x+ their pace had 8-12% fewer assists than
+    their own rate (all players 3-4%).
+  - In live snapshots, the 28 players flagged hot got 64 more assists vs 63.1 projected (no drop).
+  - The user's lesson stands: no hot scorer's assists unless the edge survives both cuts.
+- **Correction to Nov 29: live assists are break-even, not "the best live bet."** All time 35 of
+  66 (-2%); 12 of 29 since Nov 29, and 11 of those 17 losses were by one. The calibration above
+  is the fix.
+- **The existing pregame rules hold. Follow them for singles too:**
+  - Points overs only from stars against below-average defenses, with 60%+ of the last 10.
+  - No pregame threes overs.
+  - Rebound overs only from centers and stars.
+  - In three nights, bets that broke these went 3-8.
+    - Lost: Randle, Herro, Jerome, Giddey reb, Kenrich reb, McDaniels pts, Dosunmu, Dunn reb.
+    - Won: Tre Jones pts, Hayes reb, McDaniels reb.
+    - Points overs that followed the bar went 3-0.
+

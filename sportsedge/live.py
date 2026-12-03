@@ -64,6 +64,19 @@ def live_box(espn_id: str, game: dict) -> pd.DataFrame:
 
 
 HOT = 1.5          # scoring at 1.5x his usual per-minute rate (with real volume) = on a heater
+# Extra cut to a hot scorer's remaining assists. Sized by the learning review of Dec 2 (written Dec 3):
+# over 3,500 full games, playmakers scoring at 1.5x+ their rate had 8-12% fewer assists than their own
+# rate; in 203 live snapshots the 28 hot players did NOT pass less than the uncut projection. 10% is
+# the top of that evidence (the first version cut up to 40%).
+HOT_AST = 0.90
+# Measured bias of the live projection (same review): 1,192 live snapshots from Nov 29, Dec 1 and Dec 2
+# graded against the final box scores. Remaining minutes were right (actual/projected 1.01), but the
+# per-minute rates ran high for assists (actual/projected 0.895), threes (0.930) and rebounds (0.947);
+# points were right (0.999). Each night agreed (assists 0.88, 0.89, 0.91).
+LIVE_CAL = {"pts": 1.00, "reb": 0.95, "ast": 0.90, "3pm": 0.93}
+# Live bets need this edge on the calibrated probability. With the calibration above, logged live overs
+# at 10%+ went 31 of 55 (+3.2 units, nearly all on Nov 29); the rest went 25 of 56 (-8.7 units).
+LIVE_MIN_EDGE = 0.10
 
 
 def heat_ratio(row: pd.Series, season: pd.DataFrame) -> float:
@@ -99,7 +112,7 @@ def project(row: pd.Series, season: pd.DataFrame, game: dict, stat: str) -> tupl
             mins_left = min(mins_left * 1.4 + 2.0, left_game)                      # bench plays more
     if row.get("pf", 0) >= 5:
         mins_left *= 0.6                                  # foul trouble
-    return rate * mins_left, mins_left
+    return rate * LIVE_CAL.get(stat, 1.0) * mins_left, mins_left
 
 
 def price_live(board: pd.DataFrame, box_now: pd.DataFrame, season_box: pd.DataFrame, game: dict) -> pd.DataFrame:
@@ -118,8 +131,8 @@ def price_live(board: pd.DataFrame, box_now: pd.DataFrame, season_box: pd.DataFr
         exp_left, mins_left = project(b, season_box, game, r.stat)
         heat = heat_ratio(b, season_box)
         if r.stat == "ast" and heat >= HOT:
-            # a player on a scoring heater looks for his own shot: fewer assists the rest of the way
-            exp_left *= float(np.clip(1.0 / np.sqrt(heat), 0.6, 1.0))
+            # a player on a scoring heater looks for his own shot: a few fewer assists the rest of the way
+            exp_left *= HOT_AST
         need = int(np.floor(r.line)) + 1 - cur            # more needed to cash the over
         if need <= 0:
             p_over = 1.0
@@ -150,7 +163,7 @@ def price_live(board: pd.DataFrame, box_now: pd.DataFrame, season_box: pd.DataFr
 
 
 def check(event_map: dict[str, str] | None = None, force: list[str] | None = None,
-          min_edge: float = 0.05, after_q1: bool = False) -> tuple[list[dict], pd.DataFrame, int | None]:
+          min_edge: float = LIVE_MIN_EDGE, after_q1: bool = False) -> tuple[list[dict], pd.DataFrame, int | None]:
     """One live check. event_map: ESPN id -> Odds API event id (built automatically if omitted)."""
     from .sources import oddsapi
     games = live_games()
