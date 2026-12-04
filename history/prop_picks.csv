@@ -432,3 +432,7 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-03,nfl,live,KC @ LA,Xavier Worthy,rec,over,2.5,-185.0,0.808,5.0,,,
 2026-12-03,nfl,live,KC @ LA,Emmett Johnson,rec,over,3.5,-225.0,0.862,5.0,,,
 2026-12-03,nfl,live,KC @ LA,Patrick Mahomes,pass_cmp,over,30.5,-110.0,0.707,5.0,,,
+2026-12-03,nba,single,UTAH @ POR,Donovan Clingan,reb,over,11.5,-130.0,0.638,2.0,,,
+2026-12-03,nba,under,UTAH @ POR,Ja Morant,ast,under,6.5,-138.0,0.72,10.0,,,
+2026-12-03,nba,under,UTAH @ POR,Darryn Peterson,3pm,under,1.5,146.0,0.517,6.0,,,
+2026-12-03,nba,under,UTAH @ POR,Brice Sensabaugh,reb,under,4.5,-154.0,0.713,6.0,,,
