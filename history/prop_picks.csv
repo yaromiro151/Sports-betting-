@@ -426,3 +426,6 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-03,nfl,under,KC @ LA,Patrick Mahomes,pass_cmp,under,21.5,-106.0,0.653,10.0,,,
 2026-12-03,nfl,under,KC @ LA,Patrick Mahomes,pass_att,under,34.5,-120.0,0.671,9.0,,,
 2026-12-03,nfl,under,KC @ LA,Josh Downs,rec,under,3.5,-118.0,0.654,7.0,,,
+2026-12-03,nfl,live,KC @ LA,Tutu Atwell,rec,over,1.5,-135.0,0.765,5.0,,,
+2026-12-03,nfl,live,KC @ LA,Rashee Rice,rec,over,4.5,-160.0,0.73,5.0,,,
+2026-12-03,nfl,live,KC @ LA,Patrick Mahomes,pass_att,over,35.5,-105.0,0.645,5.0,,,
