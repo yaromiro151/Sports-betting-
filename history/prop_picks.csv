@@ -436,3 +436,7 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-03,nba,under,UTAH @ POR,Ja Morant,ast,under,6.5,-138.0,0.72,10.0,,,
 2026-12-03,nba,under,UTAH @ POR,Darryn Peterson,3pm,under,1.5,146.0,0.517,6.0,,,
 2026-12-03,nba,under,UTAH @ POR,Brice Sensabaugh,reb,under,4.5,-154.0,0.713,6.0,,,
+2026-12-03,nba,live,UTAH @ POR,Brice Sensabaugh,pts,under,13.5,100.0,0.675,5.0,,,
+2026-12-03,nba,live,UTAH @ POR,Ace Bailey,3pm,under,0.5,150.0,0.573,5.0,,,
+2026-12-03,nba,live,UTAH @ POR,Jrue Holiday,pts,over,13.5,-120.0,0.66,5.0,,,
+2026-12-03,nba,live,UTAH @ POR,Jrue Holiday,reb,over,5.5,-135.0,0.727,5.0,,,
