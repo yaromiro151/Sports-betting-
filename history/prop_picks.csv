@@ -446,3 +446,4 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-04,nba,under,PHI @ ATL,Dyson Daniels,pts,under,10.5,-111.0,0.69,10.0,,,
 2026-12-04,nba,under,PHI @ ATL,Nickeil Alexander-Walker,pts,under,21.5,-116.0,0.662,9.0,,,
 2026-12-04,nba,under,SA @ DAL,Daniel Gafford,reb,under,6.5,-122.0,0.696,10.0,,,
+2026-12-04,nba,single,PHI @ ATL,VJ Edgecombe,ast,over,4.5,106.0,0.582,10.0,,,
