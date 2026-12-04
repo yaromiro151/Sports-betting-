@@ -95,7 +95,7 @@ def _nfl_finals(date: str) -> dict:
     return out
 
 
-ESPN_FIX = {"WSH": "WAS"}
+ESPN_FIX = {"WSH": "WAS", "LAR": "LA"}
 
 
 def final_games(sport: str, date: str) -> set:
