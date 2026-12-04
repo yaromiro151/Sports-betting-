@@ -429,3 +429,6 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-03,nfl,live,KC @ LA,Tutu Atwell,rec,over,1.5,-135.0,0.765,5.0,,,
 2026-12-03,nfl,live,KC @ LA,Rashee Rice,rec,over,4.5,-160.0,0.73,5.0,,,
 2026-12-03,nfl,live,KC @ LA,Patrick Mahomes,pass_att,over,35.5,-105.0,0.645,5.0,,,
+2026-12-03,nfl,live,KC @ LA,Xavier Worthy,rec,over,2.5,-185.0,0.808,5.0,,,
+2026-12-03,nfl,live,KC @ LA,Emmett Johnson,rec,over,3.5,-225.0,0.862,5.0,,,
+2026-12-03,nfl,live,KC @ LA,Patrick Mahomes,pass_cmp,over,30.5,-110.0,0.707,5.0,,,
