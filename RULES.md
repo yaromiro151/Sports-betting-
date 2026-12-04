@@ -157,3 +157,21 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 - **NFL backfield role shifts (Dec 3, KC @ LA):** the model liked Kyren Williams and Kenneth Walker rushing overs; the market said no, and the logs show why. Kyren's carries ran 16-16-15-12-12 while Blake Corum's jumped to 17 and then 32 (184 yds), so Corum is now the lead back. Walker returns after missing weeks 10-12, during which Emmett Johnson took 22-23 carries a game, so expect a committee. Rule: when a teammate's carries jumped in the last 1-2 games, or the player is back from missed weeks, weight the last 2 games' role, not the season, and take no rushing over the market disagrees with.
 - **When to place unders (Dec 3, CLV lesson):** waiting for the pre-tip check cost value. Between 11:47 and 7:05 the market moved toward 10 of our 15 picks (Sensabaugh under -102 to -126, Tyson +110 to -116, Parkinson 22.5 to 20.5, Giddey ast 10.5 to 9.5, Downs -118 to -133), so most were priced out by tip. Rule: place unders EARLY when no teammate is questionable; wait for the pre-tip check only when a teammate's status is open (Harden for the Mitchell and Tyson unders). Track closing prices to measure it.
 - **Star concentration by game state (Dec 3, user's idea, tested):** 342 star-games (18 players averaging 24+), play-by-play halftime score vs. second-half output relative to each star's own average. Trailing 10+ at the half: pts +2%, ast -5%. Trailing 4-9: pts +2%. Within 3: **pts +7%**, ast +3%. Leading 4-9: pts +2%, ast +5%. **Leading 10+: pts -10%** (rest). Verdict: concentration is real mainly in **close** games, not simply when trailing; a big deficit doesn't boost stars much. Watch list (n is small, about 60-80 per bucket): live star points +5% when within 3 at the half; -8% when leading 10+. Data: history/reviews/star_halftime_state.csv. The learning coach re-tests as play-by-play accumulates.
+
+## Dec 4 learning review (night of Dec 3; full write-up: history/reviews/2026-12-03.md)
+
+- **Usage boosts now fade for old absences (in code: `usage.fresh_share`).** A teammate who has
+  already missed the team's recent games is in everyone's recent averages, and boosting again double
+  counted it.
+  - 329 boosted props came in at 0.88 of projection: 0.85 for old absences, 1.02 for new ones.
+  - Giddey's 11+ assists on Dec 3 was the example. Powell and Wilson had missed CHI's last 5 games,
+    yet the layer gave him +24%. He had 5 assists. Without the boost it was 51% vs DK's 48%, no bet.
+- **Rules broken on Dec 3 went 1-5.** These are existing rules; follow them for live and singles too:
+  - Holiday live points with `rule10 = False` in a 1-point game, and Holiday live rebounds needing 2.
+  - Atwell live catches (a 1-5 target receiver).
+  - Mahomes completions and Downs catches unders whose hit rates disagreed (rule 5).
+  - Stafford's TD under also broke rule 5 and won.
+- **Measure CLV, don't assume it.** Save a DK snapshot at the pre-tip check and near tip, then run
+  `python -m sportsedge.review clv <snapshot.csv> <date>`.
+  - Correction to the Dec 3 CLV note: Giddey's line falling 10.5 → 9.5 moved *against* our over.
+  - From saved prices: 6 picks moved toward us, 2 against, 3 were flat and 4 couldn't be measured.

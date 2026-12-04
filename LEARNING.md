@@ -41,3 +41,19 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 - Watch: the model said 71% on average on picks that won 55% (DK implied 54%). Overconfidence is the core issue; the lower weight and the no-vig anchor both address it.
 - Next: log closing prices for CLV (about 1,700 credits a month), per-sport and pregame/live weights, and reuse the consensus call's DK rows for pricing to save credits.
 - **Pinnacle added (Dec 3):** the sharp book (takes syndicate money, low margin) is available for NBA props through the Odds API's EU region (~3 credits per game). `consensus.py` now reports `sharp_over` and edges versus Pinnacle alone. First NBA read: 95 DK props matched; DK again shades overs (Clingan reb, Trae Young threes, Giannis pts, Harden pts 3-5 points richer than Pinnacle's fair price), so those unders are the cheaper side. Kalshi's public market API is reachable (next); the NBA's official injury-report PDFs are blocked from this server.
+
+## Learning coach review 2026-12-03 (written Dec 4; full write-up: history/reviews/2026-12-03.md)
+- Night: logged picks 12-17 (-7.2 units); the bets actually kept went 7-10 (-3.9). The 12 picks
+  dropped at the 7:05 pre-tip check would have gone 5-7 (-3.3), so dropping them helped. TNF was
+  4-9 (-6.3); the four KC passing unders lost together. The Challenge had no bet; the skipped
+  Kyren/Walker overs would both have lost (14 and 60 yds vs 38.5 and 62.5).
+- All time: NBA 153-144 (-10.9 units), NFL 56-47 (-0.7). Challenge $450.39 (9 bets, 4-5).
+- **Usage freshness (`usage.fresh_share`, in `league_factors`):** each injury boost is now scaled by
+  the share of the team's last 5 games the missing players still played. On 329 boosted props
+  (Nov 29 to Dec 3), output came in at 0.877 of the boosted projection (0.85-0.90 every night). It
+  was 0.85 when the teammate had already sat the previous game and 1.02 for new absences. With the
+  scaling, 0.967. Medium confidence: a projection with no usage layer had about the same average error.
+- **CLV helper (`review.clv`, `python -m sportsedge.review clv <snapshot> <date>`).** On Dec 3, 8
+  picks had a saved later price: +0.56 points toward us on average. Only 8 of 18 pregame picks could
+  be measured; no later consensus snapshot was saved.
+- Not changed: model weight (Monday's learn run), bet-type switches (none has 30+ new bets).

@@ -280,3 +280,19 @@ date,kind,game,player,stat,side,line,final,result,minutes,usual_min,exit,near_mi
 2026-12-02,live,MIN @ LAC,Jaden McDaniels,ast,over,6.5,7.0,W,37.0,33.9,False,False,Rudy Gobert,Brandon Ingram; Rui Hachimura
 2026-12-02,live,MIN @ LAC,Bones Hyland,3pm,over,5.5,8.0,W,25.0,18.9,False,False,Rudy Gobert,Brandon Ingram; Rui Hachimura
 2026-12-02,live,MIN @ LAC,Keaton Wagler,ast,over,4.5,4.0,L,29.0,18.6,False,True,Brandon Ingram; Rui Hachimura,Rudy Gobert
+2026-12-03,single,CLE @ CHI,Josh Giddey,ast,over,10.5,5.0,L,26.0,29.3,False,False,,
+2026-12-03,under,UTAH @ POR,Brice Sensabaugh,pts,under,15.5,12.0,W,28.0,24.6,False,False,,
+2026-12-03,under,CLE @ CHI,Donovan Mitchell,3pm,under,2.5,2.0,W,36.0,33.4,False,False,,
+2026-12-03,under,CLE @ CHI,Nic Claxton,reb,under,4.5,5.0,L,17.0,21.1,False,True,,
+2026-12-03,under,CLE @ CHI,Donovan Mitchell,reb,under,4.5,6.0,L,36.0,33.4,False,False,,
+2026-12-03,under,UTAH @ POR,Josh Okogie,reb,under,2.5,3.0,L,17.0,17.4,False,True,,
+2026-12-03,under,CLE @ CHI,Jaylon Tyson,reb,under,4.5,5.0,L,28.0,24.3,False,True,,
+2026-12-03,under,UTAH @ POR,Ja Morant,reb,under,3.5,1.0,W,26.0,26.8,False,False,,
+2026-12-03,single,UTAH @ POR,Donovan Clingan,reb,over,11.5,14.0,W,31.0,29.0,False,False,,
+2026-12-03,under,UTAH @ POR,Ja Morant,ast,under,6.5,4.0,W,26.0,26.8,False,False,,
+2026-12-03,under,UTAH @ POR,Darryn Peterson,3pm,under,1.5,1.0,W,37.0,31.1,False,False,,
+2026-12-03,under,UTAH @ POR,Brice Sensabaugh,reb,under,4.5,0.0,W,28.0,24.6,False,False,,
+2026-12-03,live,UTAH @ POR,Brice Sensabaugh,pts,under,13.5,12.0,W,28.0,24.6,False,False,,
+2026-12-03,live,UTAH @ POR,Ace Bailey,3pm,under,0.5,1.0,L,38.0,29.7,False,True,,
+2026-12-03,live,UTAH @ POR,Jrue Holiday,pts,over,13.5,12.0,L,27.0,30.3,False,False,,
+2026-12-03,live,UTAH @ POR,Jrue Holiday,reb,over,5.5,5.0,L,27.0,30.3,False,True,,

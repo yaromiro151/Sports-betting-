@@ -8,8 +8,13 @@ rotation player and stat this returns a multiplier for the prop model's mean:
    more shots; bigs soak up more rebounds): weight = share ** 1.3.
 2. Evidence: if the team has played 3+ games without the missing player(s), compare each
    teammate's average with and without them, and blend that in (more games, more weight).
+3. Freshness (learning review, Dec 4): the prop model's mean leans on the last 5 games, so a player who
+   has already sat for a while is in his teammates' recent numbers. `league_factors` scales each boost
+   by `fresh_share` (how much of the team's last 5 games the missing players still played). On 329
+   boosted props from Nov 29 to Dec 3, output came in at 0.88 of the boosted projection (0.85-0.90
+   on every night); with this scaling, 0.97. A brand-new absence keeps its full boost.
 
-Factors are capped to [0.85, 1.40] so one odd game can't run away with the projection.
+Factors are capped to [0.85, 1.25] so one odd game can't run away with the projection.
 """
 from __future__ import annotations
 
@@ -21,6 +26,7 @@ from .props import STATS, _norm
 CAP = (0.85, 1.25)
 ABSORB = 0.6   # share of the missing output teammates really pick up (pace and efficiency drop)
 ROTATION_MIN = 15.0
+FRESH_GAMES = 5   # the prop model's recent window (mu = 0.6 x season + 0.4 x last 5)
 
 
 def team_games(box: pd.DataFrame, team: str) -> pd.DataFrame:
@@ -95,9 +101,22 @@ def league_factors(box: pd.DataFrame, injuries: pd.DataFrame, teams: list[str],
         if not outs:
             continue
         f = factors(box, t, outs)
+        share = fresh_share(box, t, outs)
         for r in f.itertuples(index=False):
-            out[(_norm(r.player), r.stat)] = r.factor
+            out[(_norm(r.player), r.stat)] = round(1 + (r.factor - 1) * share, 3)
     return out
+
+
+def fresh_share(box: pd.DataFrame, team: str, out_players: list[str], games: int = FRESH_GAMES) -> float:
+    """How new tonight's absences are: the share of the team's last `games` games that the missing
+    players still played (1.0 = they all just went out; 0.0 = they all missed every one of those games,
+    so their teammates' recent averages already carry the extra load)."""
+    tb = team_games(box, team)
+    dates = sorted(tb.game_date.unique())[-games:]
+    if not dates or not out_players:
+        return 1.0
+    played = tb[tb.game_date.isin(dates) & (tb["min"] > 0)]
+    return float(np.mean([played[played.player == p].game_date.nunique() / len(dates) for p in out_players]))
 
 
 NBA_TEAM_NAMES = {

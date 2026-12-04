@@ -7,7 +7,11 @@ For every graded NBA pick it reconstructs what changed on the night from the box
 - **exit**: the player himself played under 65% of his usual minutes (left injured, foul trouble, blowout).
 - **near_miss**: lost by one (one rebound, one assist, one point short or over).
 
+- **clv**: closing-line value. Each pick's logged price against a LATER DraftKings snapshot of the same
+  player and stat (a history/consensus/ file or a priced board saved at the pre-tip check).
+
     python -m sportsedge.review            # writes history/reviews/injury_audit.csv and prints the summary
+    python -m sportsedge.review clv <snapshot.csv> <YYYY-MM-DD>   # CLV of that day's picks vs the snapshot
 """
 from __future__ import annotations
 
@@ -99,5 +103,50 @@ def run() -> str:
                         "By kind:\n" + s["by_kind"].to_string()])
 
 
+def clv(picks: pd.DataFrame, snap: pd.DataFrame) -> pd.DataFrame:
+    """Each pick vs a later snapshot (columns player, stat, line, over, under in American odds).
+
+    - move: at the same line, the implied probability of our side in the snapshot minus at our logged
+      price, in points. Positive = the market moved toward us (we beat the later price).
+    - line_move: when the line itself moved, the points it moved toward our side (under: down, over: up).
+    Picks the snapshot doesn't carry are left out. Vig-inclusive on both ends, since only our side's
+    logged price is known.
+    """
+    from .pricing import implied_prob
+    s = snap.assign(_n=snap.player.map(_norm))
+    rows = []
+    for r in picks.itertuples(index=False):
+        if pd.isna(r.price):
+            continue
+        m = s[(s._n == _norm(r.player)) & (s.stat == r.stat)]
+        if m.empty:
+            continue
+        same = m[np.isclose(m.line.astype(float), float(r.line))]
+        row = dict(date=r.date, player=r.player, stat=r.stat, side=r.side, line=float(r.line),
+                   price=float(r.price), result=r.result, move=np.nan, line_move=0.0)
+        if not same.empty:
+            later = same.iloc[0][r.side]
+            if pd.notna(later):
+                row["move"] = round(100 * (implied_prob(float(later)) - implied_prob(float(r.price))), 2)
+        else:
+            new_line = float(m.iloc[0].line)
+            row["line_move"] = (new_line - row["line"]) if r.side == "over" else (row["line"] - new_line)
+        rows.append(row)
+    return pd.DataFrame(rows, columns=["date", "player", "stat", "side", "line", "price", "result", "move",
+                                       "line_move"])
+
+
 if __name__ == "__main__":
-    print(run())
+    import sys
+    if len(sys.argv) >= 4 and sys.argv[1] == "clv":
+        from .tracker import load
+        picks = load()
+        picks = picks[(picks.date == sys.argv[3]) & (picks.kind != "live")]
+        out = clv(picks, pd.read_csv(sys.argv[2]))
+        print(out.to_string(index=False))
+        moved = out.move.dropna()
+        print(f"\nSame-line picks: {len(moved)}, average move {moved.mean():+.2f} points "
+              f"({(moved > 0).sum()} toward us, {(moved < 0).sum()} against); "
+              f"line moves toward us: {(out.line_move > 0).sum()}, against: {(out.line_move < 0).sum()}")
+    else:
+        print(run())
