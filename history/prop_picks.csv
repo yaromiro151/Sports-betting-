@@ -1,0 +1,442 @@
+date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,profit
+2026-11-25,nba,card,,Jalen Brunson,3pm,over,2.5,-133.0,,,L,2.0,-1.0
+2026-11-25,nba,card,,Karl-Anthony Towns,reb,over,12.5,-135.0,,,L,10.0,-1.0
+2026-11-25,nba,card,,Julius Randle,pts,over,21.5,-112.0,,,W,28.0,0.8928571428571428
+2026-11-25,nba,card,,James Harden,3pm,over,2.5,112.0,,,L,1.0,-1.0
+2026-11-25,nba,single,,Kevin Durant,pts,over,21.5,-105.0,,,L,20.0,-1.0
+2026-11-25,nba,single,,Jalen Brunson,pts,over,25.5,-121.0,,,L,19.0,-1.0
+2026-11-25,nba,single,,Jaylen Brown,pts,over,22.5,-109.0,,,L,6.0,-1.0
+2026-11-25,nba,single,,Josh Giddey,ast,over,8.5,-142.0,,,L,7.0,-1.0
+2026-11-25,nba,single,,Davion Mitchell,ast,over,7.5,-142.0,,,W,10.0,0.704225352112676
+2026-11-25,nba,under,,Mikal Bridges,pts,under,13.5,-122.0,,,L,19.0,-1.0
+2026-11-25,nba,under,,Josh Hart,pts,under,10.5,-106.0,,,L,15.0,-1.0
+2026-11-25,nba,live,,Tyrese Maxey,ast,over,4.5,-154.0,,,W,6.0,0.6493506493506493
+2026-11-25,nba,live,,Jabari Walker,pts,over,8.5,-154.0,,,L,7.0,-1.0
+2026-11-25,nba,live,,LeBron James,3pm,over,4.5,105.0,,,L,4.0,-1.0
+2026-11-25,nba,live,,VJ Edgecombe,ast,over,6.5,-125.0,,,L,5.0,-1.0
+2026-11-25,nba,live,,Naz Reid,reb,over,10.5,-115.0,,,L,8.0,-1.0
+2026-11-25,nba,live,,Jaden McDaniels,pts,over,18.5,-110.0,,,W,32.0,0.9090909090909092
+2026-11-25,nba,live,,Isaiah Hartenstein,ast,over,5.5,-160.0,,,W,6.0,0.625
+2026-11-25,nba,live,,Zach Edey,pts,over,11.5,-110.0,,,L,7.0,-1.0
+2026-11-25,nba,live,,Zach Edey,reb,over,7.5,124.0,,,L,4.0,-1.0
+2026-11-25,nba,live,,Cam Spencer,pts,over,9.5,-110.0,,,W,16.0,0.9090909090909092
+2026-11-25,nba,live,,Kel'el Ware,reb,over,8.5,105.0,,,W,14.0,1.0499999999999998
+2026-11-25,nba,live,,Day'Ron Sharpe,reb,over,11.5,-125.0,,,W,14.0,0.8
+2026-11-25,nba,live,,Devin Booker,ast,over,6.5,-105.0,,,L,5.0,-1.0
+2026-11-25,nba,live,,Jaylen Wells,pts,over,17.5,105.0,,,W,19.0,1.0499999999999998
+2026-11-25,nba,live,,Cam Spencer,3pm,over,0.5,-110.0,,,W,2.0,0.9090909090909092
+2026-11-25,nba,live,,Ty Jerome,ast,over,6.5,-130.0,,,W,7.0,0.7692307692307692
+2026-11-25,nba,live,,Kevin Durant,pts,over,23.5,-115.0,,,L,20.0,-1.0
+2026-11-25,nba,live,,Reed Sheppard,pts,over,5.5,110.0,,,W,7.0,1.1
+2026-11-25,nba,live,,De'Anthony Melton,ast,over,5.5,-135.0,,,W,7.0,0.7407407407407407
+2026-11-25,nba,live,,Malik Monk,ast,over,2.5,-110.0,,,W,4.0,0.9090909090909092
+2026-11-25,nba,live,,Domantas Sabonis,pts,over,19.5,-140.0,,,W,27.0,0.7142857142857144
+2026-11-25,nba,live,,Yaxel Lendeborg,pts,over,18.5,-110.0,,,L,15.0,-1.0
+2026-11-25,nba,live,,Brandin Podziemski,pts,over,14.5,-120.0,,,L,13.0,-1.0
+2026-11-25,nba,live,,Keegan Murray,pts,over,21.5,100.0,,,L,18.0,-1.0
+2026-11-25,nba,live,,Sidy Cissoko,pts,over,7.5,-105.0,,,W,16.0,0.9523809523809524
+2026-11-25,nba,live,,Scoot Henderson,pts,over,14.5,-115.0,,,L,10.0,-1.0
+2026-11-25,nba,live,,Toumani Camara,pts,over,6.5,-105.0,,,W,8.0,0.9523809523809524
+2026-11-25,nba,live,,James Harden,pts,over,22.5,-130.0,,,W,28.0,0.7692307692307692
+2026-11-25,nba,live,,Donovan Mitchell,ast,over,6.5,135.0,,,L,4.0,-1.0
+2026-11-25,nba,live,,Bam Adebayo,pts,under,12.5,-130.0,,,L,17.0,-1.0
+2026-11-25,nba,live,,Brandon Miller,pts,under,25.5,-115.0,,,L,35.0,-1.0
+2026-11-25,nba,live,,Josh Hart,pts,under,11.5,-110.0,,,L,15.0,-1.0
+2026-11-25,nba,live,,Mikal Bridges,3pm,under,1.5,130.0,,,W,1.0,1.2999999999999998
+2026-11-25,nba,live,,Jarrett Allen,reb,under,6.5,-145.0,,,W,5.0,0.6896551724137931
+2026-11-25,nba,live,,Karl-Anthony Towns,pts,under,18.5,-110.0,,,W,12.0,0.9090909090909092
+2026-11-25,nba,live,,Tyler Herro,pts,under,18.5,-120.0,,,L,28.0,-1.0
+2026-11-25,nba,live,,Darius Garland,ast,under,4.5,-130.0,,,W,4.0,0.7692307692307692
+2026-11-25,nba,live,,Jonathan Kuminga,pts,under,12.5,100.0,,,W,7.0,1.0
+2026-11-25,nba,live,,Alperen Sengun,reb,under,9.5,-140.0,,,L,11.0,-1.0
+2026-11-25,nba,live,,Keegan Murray,reb,under,3.5,114.0,,,L,4.0,-1.0
+2026-11-25,nba,live,,Devin Vassell,pts,under,17.5,-125.0,,,L,18.0,-1.0
+2026-11-25,nba,live,,Stephon Castle,pts,under,19.5,-125.0,,,L,20.0,-1.0
+2026-11-25,nba,live,,LeBron James,pts,under,28.5,-125.0,,,W,25.0,0.8
+2026-11-27,nba,card,,Jalen Brunson,3pm,over,2.5,-172.0,,,L,2.0,-1.0
+2026-11-27,nba,card,,Keyonte George,ast,over,6.5,-139.0,,,L,4.0,-1.0
+2026-11-27,nba,card,,Jaden McDaniels,pts,over,19.5,-114.0,,,L,13.0,-1.0
+2026-11-27,nba,card,,Victor Wembanyama,pts,over,30.5,-107.0,,,L,25.0,-1.0
+2026-11-27,nba,card,,Jaxson Hayes,reb,over,5.5,106.0,,,L,5.0,-1.0
+2026-11-27,nba,single,,Giannis Antetokounmpo,reb,over,11.5,-139.0,,,W,23.0,0.7194244604316546
+2026-11-27,nba,single,,Davion Mitchell,pts,over,14.5,-109.0,,,L,12.0,-1.0
+2026-11-27,nba,single,,Karl-Anthony Towns,pts,over,21.5,-121.0,,,L,19.0,-1.0
+2026-11-27,nba,single,,Karl-Anthony Towns,ast,over,3.5,-144.0,,,W,4.0,0.6944444444444444
+2026-11-27,nba,under,,Josh Hart,reb,under,9.5,-130.0,,,W,9.0,0.7692307692307692
+2026-11-27,nba,under,,Jalen Brunson,pts,under,28.5,-120.0,,,W,27.0,0.8333333333333335
+2026-11-27,nba,under,,Scoot Henderson,ast,under,3.5,-143.0,,,L,7.0,-1.0
+2026-11-27,nba,under,,Klay Thompson,reb,under,2.5,-167.0,,,W,2.0,0.5988023952095807
+2026-11-27,nba,live,,Klay Thompson,ast,over,5.5,-166.0,,,W,7.0,0.6024096385542168
+2026-11-27,nba,live,,Ryan Conwell,pts,over,9.5,-125.0,,,L,8.0,-1.0
+2026-11-27,nba,live,,Hugo Gonzalez,pts,over,8.5,-120.0,,,W,9.0,0.8333333333333335
+2026-11-27,nba,live,,Hugo Gonzalez,pts,over,11.5,-125.0,,,L,9.0,-1.0
+2026-11-27,nba,live,,Jayson Tatum,reb,over,7.5,-135.0,,,W,9.0,0.7407407407407407
+2026-11-27,nba,live,,Ivica Zubac,reb,over,15.5,-115.0,,,W,16.0,0.8695652173913042
+2026-11-27,nba,live,,Tyrese Maxey,ast,over,6.5,-140.0,,,L,6.0,-1.0
+2026-11-27,nba,live,,Jamal Shead,pts,over,6.5,-135.0,,,L,4.0,-1.0
+2026-11-27,nba,live,,Day'Ron Sharpe,reb,over,4.5,110.0,,,L,4.0,-1.0
+2026-11-27,nba,live,,Dominick Barlow,pts,over,7.5,-175.0,,,W,12.0,0.5714285714285714
+2026-11-27,nba,live,,Neemias Queta,reb,over,16.5,124.0,,,W,22.0,1.2400000000000002
+2026-11-27,nba,live,,Sam Hauser,pts,over,8.5,120.0,,,L,8.0,-1.0
+2026-11-27,nba,live,,Zach Edey,reb,over,8.5,-145.0,,,L,6.0,-1.0
+2026-11-27,nba,live,,Cam Spencer,pts,over,11.5,-125.0,,,W,16.0,0.8
+2026-11-27,nba,live,,Cedric Coward,pts,over,14.5,-120.0,,,W,22.0,0.8333333333333335
+2026-11-27,nba,live,,Jaxson Hayes,reb,over,6.5,-110.0,,,L,5.0,-1.0
+2026-11-27,nba,live,,Darryn Peterson,reb,over,4.5,-125.0,,,W,5.0,0.8
+2026-11-27,nba,live,,Dillon Brooks,ast,over,2.5,-188.0,,,W,3.0,0.5319148936170213
+2026-11-27,nba,live,,Jordan Goodwin,pts,over,11.5,105.0,,,L,8.0,-1.0
+2026-11-27,nba,live,,Toumani Camara,reb,over,6.5,-195.0,,,W,8.0,0.5128205128205128
+2026-11-27,nba,live,,Deni Avdija,reb,over,5.5,140.0,,,W,7.0,1.4
+2026-11-27,nba,live,,Toumani Camara,pts,over,16.5,-160.0,,,W,20.0,0.625
+2026-11-27,nba,live,,Donovan Clingan,reb,over,11.5,-125.0,,,W,12.0,0.8
+2026-11-27,nba,live,,Charles Bassey,pts,over,14.5,110.0,,,L,12.0,-1.0
+2026-11-27,nba,live,,Myles Turner,reb,over,11.5,-175.0,,,W,12.0,0.5714285714285714
+2026-11-27,nba,live,,LeBron James,3pm,over,3.5,150.0,,,L,3.0,-1.0
+2026-11-27,nba,live,,Jalen Brunson,ast,under,5.5,-130.0,,,L,8.0,-1.0
+2026-11-27,nba,live,,Mikal Bridges,3pm,under,0.5,110.0,,,L,2.0,-1.0
+2026-11-27,nba,live,,Jalen Johnson,3pm,under,0.5,130.0,,,L,2.0,-1.0
+2026-11-27,nba,live,,Scottie Barnes,reb,under,4.5,-154.0,,,W,1.0,0.6493506493506493
+2026-11-27,nba,live,,Rudy Gobert,reb,under,7.5,100.0,,,W,5.0,1.0
+2026-11-27,nba,live,,Jamal Murray,ast,under,3.5,124.0,,,W,1.0,1.2400000000000002
+2026-11-27,nba,live,,Cooper Flagg,reb,under,5.5,110.0,,,L,7.0,-1.0
+2026-11-27,nba,live,,Cooper Flagg,3pm,under,0.5,150.0,,,L,1.0,-1.0
+2026-11-27,nba,live,,Scoot Henderson,3pm,under,2.5,100.0,,,W,2.0,1.0
+2026-11-28,nba,card,,Anthony Davis,pts,over,22.5,-108.0,,,VOID,,0.0
+2026-11-28,nba,card,,Moussa Diabate,reb,over,9.5,-136.0,,,VOID,,0.0
+2026-11-28,nba,card,,Josh Giddey,ast,over,8.5,-117.0,,,VOID,,0.0
+2026-11-28,nba,card,,Wendell Carter Jr.,reb,over,7.5,-133.0,,,L,7.0,-1.0
+2026-11-28,nba,card,,Trae Young,ast,over,8.5,101.0,,,L,7.0,-1.0
+2026-11-28,nba,under,,Aaron Nesmith,3pm,under,1.5,100.0,,,L,3.0,-1.0
+2026-11-28,nba,under,,Jabari Walker,pts,under,10.5,-111.0,,,W,6.0,0.900900900900901
+2026-11-28,nba,under,,Kentavious Caldwell-Pope,pts,under,8.5,-129.0,,,L,14.0,-1.0
+2026-11-28,nba,under,,Nic Claxton,ast,under,1.5,136.0,,,W,1.0,1.3600000000000003
+2026-11-25,nfl,card,,Matthew Stafford,pass_int,over,0.5,-130.0,,,W,1.0,0.7692307692307692
+2026-11-25,nfl,card,,Christian Watson,rec_yds,over,71.5,-114.0,,,L,65.0,-1.0
+2026-11-25,nfl,card,,Blake Corum,anytime_td,over,0.5,135.0,,,W,1.0,1.35
+2026-11-25,nfl,under,,Tucker Kraft,rec,under,3.5,129.0,,,W,3.0,1.29
+2026-11-26,nfl,card,,Caleb Williams,pass_cmp,over,21.5,-122.0,,,W,30.0,0.819672131147541
+2026-11-26,nfl,under,,Amon-Ra St. Brown,rec,under,7.5,-131.0,,,W,7.0,0.7633587786259541
+2026-11-26,nfl,card,,D'Andre Swift,anytime_td,over,0.5,-115.0,,,W,1.0,0.8695652173913042
+2026-11-26,nfl,card,,Rome Odunze,rec_yds,over,48.5,-110.0,,,W,87.0,0.9090909090909092
+2026-11-26,nfl,card,,George Pickens,rec_yds,over,70.5,-112.0,,,L,67.0,-1.0
+2026-11-26,nfl,card,,CeeDee Lamb,rec_yds,over,91.5,-111.0,,,W,134.0,0.900900900900901
+2026-11-26,nfl,card,,Dak Prescott,pass_yds,over,265.5,-111.0,,,W,291.0,0.900900900900901
+2026-11-26,nfl,under,,Saquon Barkley,rush_att,under,16.5,-119.0,,,W,5.0,0.8403361344537816
+2026-11-26,nfl,under,,Dak Prescott,pass_int,under,0.5,-152.0,,,L,1.0,-1.0
+2026-11-26,nfl,card,,James Cook,rush_yds,over,82.5,-110.0,,,W,117.0,0.9090909090909092
+2026-11-26,nfl,card,,Emmett Johnson,rush_yds,over,79.5,-112.0,,,L,72.0,-1.0
+2026-11-26,nfl,under,,Josh Allen,pass_tds,under,1.5,-166.0,,,W,0.0,0.6024096385542168
+2026-11-26,nfl,under,,Jared Goff,pass_cmp,under,23.5,-108.0,,,L,25.0,-1.0
+2026-11-27,nfl,card,,Pat Freiermuth,rec_yds,over,22.5,-116.0,,,L,1.0,-1.0
+2026-11-27,nfl,under,,Jaylen Waddle,rec,under,3.5,102.0,,,L,5.0,-1.0
+2026-11-27,nfl,under,,DK Metcalf,rec,under,2.5,106.0,,,L,3.0,-1.0
+2026-11-27,nfl,card,,Jonah Coleman,anytime_td,over,0.5,-135.0,,,L,0.0,-1.0
+2026-11-27,nfl,under,,Mason Rudolph,pass_yds,under,174.5,-112.0,,,W,142.0,0.8928571428571428
+2026-11-29,nba,card,,Stephon Castle,ast,over,5.5,-152.0,,,W,9.0,0.6578947368421053
+2026-11-29,nba,card,,Victor Wembanyama,reb,over,11.5,-139.0,,,L,10.0,-1.0
+2026-11-29,nba,card,,Deni Avdija,ast,over,6.5,105.0,,,L,0.0,-1.0
+2026-11-29,nba,single,,Donovan Mitchell,pts,over,25.5,-114.0,,,W,27.0,0.8771929824561404
+2026-11-29,nba,under,,De'Aaron Fox,pts,under,12.5,-113.0,,,W,2.0,0.8849557522123894
+2026-11-29,nba,under,,De'Aaron Fox,3pm,under,1.5,-230.0,,,W,0.0,0.4347826086956521
+2026-11-29,nba,under,,Brandon Ingram,pts,under,19.5,-113.0,,,VOID,,0.0
+2026-11-29,nba,under,,Allen Graves,pts,under,10.5,-120.0,,,W,7.0,0.8333333333333335
+2026-11-29,nba,under,,Kris Murray,reb,under,3.5,124.0,,,W,1.0,1.2400000000000002
+2026-11-29,nfl,card,BAL @ HOU,Jacoby Brissett,pass_cmp,over,22.5,-101.0,0.631,10.0,L,13.0,-1.0
+2026-11-29,nfl,card,ATL @ MIN,Justin Jefferson,rec_yds,under,87.5,-114.0,0.738,10.0,W,74.0,0.8771929824561404
+2026-11-29,nfl,card,WAS @ ARI,Stefon Diggs,rec_yds,over,44.5,-111.0,0.67,10.0,W,66.0,0.900900900900901
+2026-11-29,nfl,card,ATL @ MIN,Aaron Jones,rush_yds,over,36.5,-109.0,0.66,10.0,W,40.0,0.9174311926605504
+2026-11-29,nfl,card,NYG @ IND,Isaiah Likely,rec_yds,over,50.5,-113.0,0.66,10.0,L,30.0,-1.0
+2026-11-29,nfl,card,WAS @ ARI,Trey McBride,rec,over,7.5,105.0,0.585,10.0,L,6.0,-1.0
+2026-11-29,nfl,card,LV @ CLE,Tre Tucker,rec_yds,over,33.5,-109.0,0.639,10.0,L,24.0,-1.0
+2026-11-29,nfl,card,LV @ CLE,Deshaun Watson,pass_tds,under,1.5,-167.0,0.863,10.0,W,1.0,0.5988023952095807
+2026-11-29,nfl,card,LV @ CLE,KC Concepcion,rec,under,4.5,-148.0,0.716,10.0,L,5.0,-1.0
+2026-11-29,nfl,card,CAR @ TB,Bryce Young,pass_cmp,over,20.5,-126.0,0.676,10.0,,,
+2026-11-29,nfl,card,CAR @ TB,Chuba Hubbard,rush_att,over,15.5,-116.0,0.663,10.0,,,
+2026-11-29,nfl,card,CAR @ TB,Tetairoa McMillan,rec_yds,over,56.5,-111.0,0.582,7.0,,,
+2026-11-29,nfl,under,NYJ @ MIA,Geno Smith,pass_int,under,0.5,-130.0,0.833,10.0,W,0.0,0.7692307692307692
+2026-11-29,nfl,under,BAL @ HOU,Jacoby Brissett,pass_tds,under,1.5,-207.0,0.868,10.0,W,1.0,0.4830917874396134
+2026-11-29,nfl,under,CAR @ TB,Baker Mayfield,pass_tds,under,1.5,-138.0,0.863,10.0,,,
+2026-11-29,nfl,live,ATL @ MIN,T.J. Hockenson,rec_yds,over,57.5,-115.0,0.731,5.0,W,73.0,0.8695652173913042
+2026-11-29,nfl,live,ATL @ MIN,Bijan Robinson,rec_yds,over,38.5,-115.0,0.73,5.0,L,32.0,-1.0
+2026-11-29,nfl,live,ATL @ MIN,Michael Penix Jr.,pass_cmp,under,17.5,-115.0,0.698,5.0,W,14.0,0.8695652173913042
+2026-11-29,nfl,live,BAL @ HOU,Woody Marks,rush_att,over,6.5,-145.0,0.797,5.0,W,7.0,0.6896551724137931
+2026-11-29,nfl,live,BAL @ HOU,Justice Hill,rush_yds,over,34.5,-120.0,0.782,5.0,W,41.0,0.8333333333333335
+2026-11-29,nfl,live,BAL @ HOU,Nico Collins,rec,under,5.5,-155.0,0.784,5.0,L,6.0,-1.0
+2026-11-29,nfl,live,NO @ CIN,Travis Etienne Jr.,rec,over,4.5,-115.0,0.719,5.0,W,5.0,0.8695652173913042
+2026-11-29,nfl,live,NO @ CIN,Devaughn Vele,rec_yds,over,37.5,-115.0,0.674,5.0,L,27.0,-1.0
+2026-11-29,nfl,live,NYG @ IND,Jonathan Taylor,rush_yds,over,85.5,-115.0,0.754,5.0,W,133.0,0.8695652173913042
+2026-11-29,nfl,live,NYG @ IND,Jonathan Taylor,rec_yds,over,23.5,-110.0,0.767,5.0,W,46.0,0.9090909090909092
+2026-11-29,nfl,live,NYG @ IND,Malachi Fields,rec,over,3.5,-110.0,0.706,5.0,W,4.0,0.9090909090909092
+2026-11-29,nfl,live,NYJ @ MIA,Ollie Gordon II,rec,over,4.5,-155.0,0.841,5.0,W,7.0,0.6451612903225805
+2026-11-29,nfl,live,NYJ @ MIA,Kenyon Sadiq,rec_yds,over,21.5,-120.0,0.672,5.0,L,9.0,-1.0
+2026-11-29,nfl,live,TEN @ JAX,Gunnar Helm,rec_yds,over,28.5,-115.0,0.706,5.0,L,25.0,-1.0
+2026-11-29,nfl,live,TEN @ JAX,Xavier Restrepo,rec_yds,over,0.5,-115.0,0.7,5.0,W,7.0,0.8695652173913042
+2026-11-29,nfl,card,WAS @ ARI,Stefon Diggs,rec_yds,over,43.5,-113.0,0.687,10.0,W,66.0,0.8849557522123894
+2026-11-29,nfl,card,NE @ LAC,Hunter Henry,rec_yds,over,26.5,-108.0,0.673,10.0,W,38.0,0.925925925925926
+2026-11-29,nfl,card,SEA @ SF,Sam Darnold,pass_int,over,0.5,-152.0,0.745,10.0,W,2.0,0.6578947368421053
+2026-11-29,nfl,card,WAS @ ARI,Jacory Croskey-Merritt,rush_att,over,13.5,-119.0,0.598,7.0,L,12.0,-1.0
+2026-11-29,nfl,single,WAS @ ARI,Trey McBride,rec,over,7.5,105.0,0.585,10.0,L,6.0,-1.0
+2026-11-29,nfl,single,WAS @ ARI,Jayden Daniels,pass_yds,over,232.5,-112.0,0.6,9.0,L,160.0,-1.0
+2026-11-29,nfl,single,NE @ LAC,Mack Hollins,rec_yds,over,31.5,-109.0,0.758,10.0,W,32.0,0.9174311926605504
+2026-11-29,nfl,single,NE @ LAC,Rhamondre Stevenson,rush_att,under,13.5,-108.0,0.711,10.0,L,18.0,-1.0
+2026-11-29,nfl,single,SEA @ SF,Deebo Samuel,rush_yds,over,8.5,-120.0,0.798,10.0,W,22.0,0.8333333333333335
+2026-11-29,nfl,single,WAS @ ARI,Rachaad White,rush_yds,over,10.5,-106.0,0.926,10.0,W,12.0,0.9433962264150944
+2026-11-29,nfl,live,ATL @ MIN,Bijan Robinson,rush_att,over,28.5,-140.0,0.798,5.0,L,27.0,-1.0
+2026-11-29,nfl,live,ATL @ MIN,Michael Penix Jr.,pass_att,under,26.5,-115.0,0.71,5.0,W,21.0,0.8695652173913042
+2026-11-29,nfl,live,BAL @ HOU,Tank Dell,rec_yds,over,70.5,-115.0,0.747,5.0,L,64.0,-1.0
+2026-11-29,nfl,live,BAL @ HOU,Zay Flowers,rec_yds,over,98.5,-120.0,0.755,5.0,W,110.0,0.8333333333333335
+2026-11-29,nfl,live,NO @ CIN,Travis Etienne Jr.,rec_yds,over,26.5,-125.0,0.805,5.0,L,22.0,-1.0
+2026-11-29,nfl,live,NO @ CIN,Travis Etienne Jr.,rush_att,over,12.5,-160.0,0.821,5.0,W,15.0,0.625
+2026-11-29,nfl,live,NYG @ IND,Jonathan Taylor,rec,over,3.5,-180.0,0.845,5.0,L,3.0,-1.0
+2026-11-29,nfl,live,NYG @ IND,Tyler Warren,rec_yds,over,28.5,-125.0,0.693,5.0,W,63.0,0.8
+2026-11-29,nfl,live,NYJ @ MIA,Mason Taylor,rec,over,3.5,-135.0,0.818,5.0,L,3.0,-1.0
+2026-11-29,nfl,live,TEN @ JAX,Jakobi Meyers,rec_yds,over,64.5,-115.0,0.775,5.0,L,60.0,-1.0
+2026-11-29,nba,live,BOS @ SA,Keldon Johnson,reb,over,4.5,110.0,0.698,5.0,L,2.0,-1.0
+2026-11-29,nba,live,BOS @ SA,Dylan Harper,ast,over,4.5,-115.0,0.701,5.0,W,6.0,0.8695652173913042
+2026-11-29,nba,live,BOS @ SA,Payton Pritchard,ast,over,6.5,130.0,0.609,5.0,W,9.0,1.2999999999999998
+2026-11-29,nba,live,BOS @ SA,Derrick White,reb,over,4.5,-110.0,0.618,5.0,W,5.0,0.9090909090909092
+2026-11-29,nba,live,BOS @ SA,De'Aaron Fox,3pm,under,0.5,110.0,0.629,5.0,W,0.0,1.1
+2026-11-29,nba,live,LAL @ MEM,Jake LaRavia,reb,over,4.5,-110.0,0.716,5.0,W,6.0,0.9090909090909092
+2026-11-29,nba,live,LAL @ MEM,Austin Reaves,reb,over,5.5,-115.0,0.707,5.0,W,8.0,0.8695652173913042
+2026-11-29,nba,live,LAL @ MEM,Luka Doncic,ast,over,7.5,-130.0,0.699,5.0,L,6.0,-1.0
+2026-11-29,nba,live,LAL @ MEM,Quentin Grimes,reb,over,2.5,-145.0,0.754,5.0,L,1.0,-1.0
+2026-11-29,nba,live,MIA @ CLE,Giannis Antetokounmpo,ast,over,5.5,-120.0,0.637,5.0,L,4.0,-1.0
+2026-11-29,nba,live,MIA @ CLE,Andrew Wiggins,pts,over,7.5,-125.0,0.75,5.0,W,9.0,0.8
+2026-11-29,nba,live,MIA @ CLE,Bam Adebayo,reb,under,8.5,-135.0,0.755,5.0,L,9.0,-1.0
+2026-11-29,nba,live,MIA @ CLE,Pelle Larsson,reb,over,4.5,114.0,0.582,5.0,L,4.0,-1.0
+2026-11-29,nba,live,MIA @ CLE,Giannis Antetokounmpo,reb,over,10.5,-105.0,0.592,5.0,L,9.0,-1.0
+2026-11-29,nba,live,MIA @ CLE,Jarrett Allen,reb,over,11.5,-130.0,0.615,5.0,L,11.0,-1.0
+2026-11-29,nba,live,MIA @ CLE,Pelle Larsson,pts,over,10.5,-110.0,0.648,5.0,W,12.0,0.9090909090909092
+2026-11-29,nba,live,MIA @ CLE,Jaylon Tyson,reb,under,2.5,130.0,0.543,5.0,L,4.0,-1.0
+2026-11-29,nfl,live,SEA @ SF,Keenan Allen,rec_yds,over,27.5,-120.0,0.775,5.0,L,13.0,-1.0
+2026-11-29,nfl,live,SEA @ SF,Deebo Samuel,rec_yds,over,21.5,-120.0,0.74,5.0,W,87.0,0.8333333333333335
+2026-11-29,nfl,live,WAS @ ARI,Stefon Diggs,rec,over,6.5,-115.0,0.701,5.0,W,7.0,0.8695652173913042
+2026-11-29,nfl,live,NE @ LAC,Tre Harris,rec,over,3.5,-165.0,0.789,5.0,W,6.0,0.606060606060606
+2026-11-29,nfl,live,NE @ LAC,Kimani Vidal,rush_yds,over,24.5,-125.0,0.705,5.0,L,19.0,-1.0
+2026-11-29,nfl,live,SEA @ SF,Sam Darnold,pass_cmp,under,20.5,-140.0,0.753,5.0,W,19.0,0.7142857142857144
+2026-11-29,nba,live,BOS @ SA,Keldon Johnson,reb,over,3.5,-145.0,0.831,5.0,L,2.0,-1.0
+2026-11-29,nba,live,BOS @ SA,Payton Pritchard,ast,over,8.5,-145.0,0.739,5.0,W,9.0,0.6896551724137931
+2026-11-29,nba,live,BOS @ SA,Paul George,ast,over,4.5,100.0,0.667,5.0,L,4.0,-1.0
+2026-11-29,nba,live,BOS @ SA,Keldon Johnson,pts,over,7.5,-105.0,0.753,5.0,W,9.0,0.9523809523809524
+2026-11-29,nba,live,LAL @ MEM,Austin Reaves,reb,over,7.5,-115.0,0.716,5.0,W,8.0,0.8695652173913042
+2026-11-29,nba,live,LAL @ MEM,Luka Doncic,reb,over,9.5,-154.0,0.775,5.0,L,7.0,-1.0
+2026-11-29,nba,live,LAL @ MEM,Jake LaRavia,reb,over,3.5,-135.0,0.732,5.0,W,6.0,0.7407407407407407
+2026-11-29,nba,live,LAL @ MEM,Cam Spencer,ast,over,6.5,100.0,0.629,5.0,L,6.0,-1.0
+2026-11-29,nba,live,LAL @ MEM,Kris Murray,reb,under,2.5,114.0,0.632,5.0,W,1.0,1.1399999999999997
+2026-11-29,nba,live,PHX @ UTAH,Jusuf Nurkic,ast,over,9.5,-130.0,0.803,5.0,W,13.0,0.7692307692307692
+2026-11-29,nba,live,PHX @ UTAH,Oso Ighodaro,reb,over,6.5,-130.0,0.682,5.0,L,6.0,-1.0
+2026-11-29,nba,live,PHX @ UTAH,Jordan Goodwin,ast,over,3.5,-110.0,0.7,5.0,L,3.0,-1.0
+2026-11-29,nba,live,PHX @ UTAH,Dillon Brooks,ast,over,2.5,-115.0,0.667,5.0,L,1.0,-1.0
+2026-11-29,nba,live,PHX @ UTAH,Jusuf Nurkic,reb,under,7.5,-115.0,0.699,5.0,L,13.0,-1.0
+2026-11-29,nba,live,PHX @ UTAH,Devin Booker,reb,under,2.5,-140.0,0.759,5.0,L,4.0,-1.0
+2026-11-29,nba,live,LAL @ MEM,Cedric Coward,reb,over,10.5,-140.0,0.771,5.0,W,13.0,0.7142857142857144
+2026-11-29,nba,live,LAL @ MEM,Jaylen Wells,pts,over,12.5,114.0,0.697,5.0,W,13.0,1.1399999999999997
+2026-11-29,nba,live,LAL @ MEM,Austin Reaves,reb,over,9.5,154.0,0.585,5.0,L,8.0,-1.0
+2026-11-29,nba,live,LAL @ MEM,Jake LaRavia,reb,over,5.5,150.0,0.574,5.0,W,6.0,1.5
+2026-11-29,nba,live,PHX @ UTAH,Jusuf Nurkic,ast,over,10.5,-145.0,0.797,5.0,W,13.0,0.6896551724137931
+2026-11-29,nba,live,PHX @ UTAH,Oso Ighodaro,ast,over,4.5,145.0,0.521,5.0,W,5.0,1.4500000000000002
+2026-11-29,nba,live,PHX @ UTAH,Jordan Goodwin,ast,over,4.5,150.0,0.457,5.0,L,3.0,-1.0
+2026-11-29,nba,live,PHX @ UTAH,Dillon Brooks,pts,over,14.5,-120.0,0.73,5.0,L,13.0,-1.0
+2026-11-29,nba,live,PHX @ UTAH,Khaman Maluach,pts,over,8.5,-110.0,0.765,5.0,L,7.0,-1.0
+2026-11-29,nba,live,ATL @ NY,Dyson Daniels,ast,over,6.5,-140.0,0.66,5.0,L,6.0,-1.0
+2026-11-29,nba,live,ATL @ NY,Kingston Flemings,ast,over,6.5,-105.0,0.574,5.0,W,7.0,0.9523809523809524
+2026-11-29,nba,live,ATL @ NY,OG Anunoby,reb,over,5.5,-135.0,0.637,5.0,L,5.0,-1.0
+2026-11-29,nba,live,ATL @ NY,Jalen Brunson,reb,under,2.5,-115.0,0.697,5.0,W,2.0,0.8695652173913042
+2026-11-29,nba,live,DEN @ TOR,Scottie Barnes,reb,over,8.5,120.0,0.557,5.0,W,10.0,1.2000000000000002
+2026-11-29,nba,live,DEN @ TOR,Jamal Murray,reb,over,5.5,130.0,0.56,5.0,L,3.0,-1.0
+2026-11-29,nba,live,NO @ POR,Ja Morant,ast,over,7.5,-140.0,0.688,5.0,W,10.0,0.7142857142857144
+2026-11-29,nba,live,NO @ POR,Saddiq Bey,ast,over,2.5,100.0,0.641,5.0,W,5.0,1.0
+2026-11-29,nba,live,NO @ POR,Scoot Henderson,reb,over,4.5,124.0,0.55,5.0,W,5.0,1.2400000000000002
+2026-11-29,nba,live,NO @ POR,Toumani Camara,reb,under,3.5,-145.0,0.76,5.0,L,5.0,-1.0
+2026-11-29,nba,live,ORL @ DET,Jalen Suggs,reb,over,5.5,-160.0,0.72,5.0,W,8.0,0.625
+2026-11-29,nba,live,ORL @ DET,Jalen Suggs,ast,over,5.5,-125.0,0.668,5.0,W,6.0,0.8
+2026-11-29,nba,live,ORL @ DET,Ausar Thompson,reb,over,8.5,-140.0,0.702,5.0,L,7.0,-1.0
+2026-11-29,nba,live,ORL @ DET,Anthony Black,reb,over,3.5,124.0,0.576,5.0,L,2.0,-1.0
+2026-11-29,nba,live,ORL @ DET,Kevin Huerter,ast,under,3.5,110.0,0.636,5.0,W,3.0,1.1
+2026-11-29,nba,live,ATL @ NY,Jalen Johnson,reb,over,11.5,-140.0,0.782,5.0,W,12.0,0.7142857142857144
+2026-11-29,nba,live,ATL @ NY,Jalen Johnson,ast,over,6.5,-105.0,0.659,5.0,W,7.0,0.9523809523809524
+2026-11-29,nba,live,ATL @ NY,Dyson Daniels,reb,over,11.5,-110.0,0.64,5.0,L,9.0,-1.0
+2026-11-29,nba,live,ATL @ NY,Karl-Anthony Towns,reb,under,10.5,105.0,0.649,5.0,L,11.0,-1.0
+2026-11-29,nba,live,DEN @ TOR,Jamal Shead,ast,over,3.5,-160.0,0.815,5.0,W,6.0,0.625
+2026-11-29,nba,live,DEN @ TOR,Scottie Barnes,reb,over,10.5,105.0,0.584,5.0,L,10.0,-1.0
+2026-11-29,nba,live,DEN @ TOR,Ja'Kobe Walter,reb,over,5.5,-145.0,0.654,5.0,L,4.0,-1.0
+2026-11-29,nba,live,DEN @ TOR,Jakob Poeltl,reb,under,6.5,100.0,0.62,5.0,L,7.0,-1.0
+2026-11-29,nba,live,NO @ POR,Saddiq Bey,ast,over,4.5,160.0,0.603,5.0,W,5.0,1.6
+2026-11-29,nba,live,NO @ POR,Jrue Holiday,ast,under,2.5,105.0,0.656,5.0,W,0.0,1.0499999999999998
+2026-11-29,nba,live,ORL @ DET,Goga Bitadze,pts,over,6.5,-115.0,0.695,5.0,L,4.0,-1.0
+2026-11-29,nfl,single,LV @ CLE,Deshaun Watson,pass_tds,under,1.5,-180.0,0.86,10.0,W,1.0,0.5555555555555556
+2026-11-29,nfl,single,LV @ CLE,Deshaun Watson,pass_att,over,29.5,-123.0,0.654,10.0,W,37.0,0.8130081300813008
+2026-11-29,nfl,single,LV @ CLE,Ashton Jeanty,rec,over,3.5,-118.0,0.593,7.0,L,3.0,-1.0
+2026-11-29,nfl,single,LV @ CLE,Ashton Jeanty,rec_yds,over,30.5,-111.0,0.689,10.0,W,66.0,0.900900900900901
+2026-11-29,nfl,single,LV @ CLE,Quinshon Judkins,rush_att,under,16.5,-131.0,0.682,10.0,W,12.0,0.7633587786259541
+2026-11-29,nfl,single,LV @ CLE,Ashton Jeanty,rush_att,under,12.5,-115.0,0.649,10.0,L,15.0,-1.0
+2026-11-29,nfl,single,LV @ CLE,Dylan Sampson,rec_yds,over,19.5,-115.0,0.798,10.0,W,20.0,0.8695652173913042
+2026-11-29,nfl,single,LV @ CLE,Deshaun Watson,pass_yds,over,203.5,-113.0,0.855,10.0,W,270.0,0.8849557522123894
+2026-11-29,nba,single,LAC @ GS,De'Anthony Melton,ast,over,3.5,118.0,0.664,10.0,VOID,,0.0
+2026-11-29,nba,single,LAC @ GS,Will Richard,pts,over,6.5,-102.0,0.737,10.0,VOID,,0.0
+2026-11-29,nba,single,LAC @ GS,Charles Bassey,pts,over,10.5,-119.0,0.6,8.0,VOID,,0.0
+2026-11-29,nba,single,LAC @ GS,Rui Hachimura,reb,over,5.5,117.0,0.63,10.0,VOID,,0.0
+2026-11-29,nba,single,LAC @ GS,Brandon Ingram,pts,under,19.5,-110.0,0.745,10.0,VOID,,0.0
+2026-11-29,nba,single,LAC @ GS,Al Horford,pts,under,5.5,-108.0,0.768,10.0,VOID,,0.0
+2026-11-29,nba,single,MIN @ SAC,Jaden McDaniels,pts,over,19.5,-125.0,0.774,10.0,VOID,,0.0
+2026-11-29,nba,single,MIN @ SAC,Jaden McDaniels,ast,over,3.5,-117.0,0.62,10.0,VOID,,0.0
+2026-11-29,nba,single,MIN @ SAC,Domantas Sabonis,reb,over,12.5,100.0,0.578,10.0,VOID,,0.0
+2026-11-29,nba,single,MIN @ SAC,Domantas Sabonis,pts,over,14.5,-123.0,0.648,10.0,VOID,,0.0
+2026-11-29,nba,single,MIN @ SAC,Bones Hyland,pts,under,14.5,-126.0,0.778,10.0,VOID,,0.0
+2026-11-29,nba,single,MIN @ SAC,Emanuel Sharp,pts,under,6.5,-121.0,0.824,10.0,VOID,,0.0
+2026-11-29,nba,live,ATL @ NY,Jalen Johnson,reb,over,12.5,-154.0,0.814,5.0,L,12.0,-1.0
+2026-11-29,nba,live,ATL @ NY,Mikal Bridges,ast,over,5.5,135.0,0.612,5.0,L,5.0,-1.0
+2026-11-29,nba,live,DEN @ TOR,Jamal Shead,ast,over,4.5,-154.0,0.771,5.0,W,6.0,0.6493506493506493
+2026-11-29,nba,live,DEN @ TOR,Christian Braun,ast,over,3.5,114.0,0.669,5.0,W,4.0,1.1399999999999997
+2026-11-29,nba,live,DEN @ TOR,Jamal Murray,ast,over,4.5,124.0,0.559,5.0,L,4.0,-1.0
+2026-11-29,nba,live,NO @ POR,Sidy Cissoko,pts,over,16.5,-135.0,0.771,5.0,W,18.0,0.7407407407407407
+2026-11-29,nba,live,NO @ POR,Sidy Cissoko,reb,over,4.5,-110.0,0.594,5.0,W,6.0,0.9090909090909092
+2026-11-29,nba,live,ORL @ DET,Jalen Suggs,reb,over,6.5,-215.0,0.788,5.0,W,8.0,0.4651162790697674
+2026-11-29,nba,live,ORL @ DET,Jalen Suggs,ast,over,4.5,-180.0,0.707,5.0,W,6.0,0.5555555555555556
+2026-11-29,nba,live,ORL @ DET,Kevin Huerter,pts,over,9.5,-140.0,0.686,5.0,W,12.0,0.7142857142857144
+2026-11-29,nba,live,ORL @ DET,Paul Reed Jr,reb,under,5.5,105.0,0.616,5.0,W,4.0,1.0499999999999998
+2026-11-29,nba,live,NO @ POR,Jrue Holiday,reb,under,3.5,-175.0,0.782,5.0,W,3.0,0.5714285714285714
+2026-11-29,nfl,single,LV @ CLE,Fernando Mendoza,pass_att,over,30.5,-112.0,0.58,5.0,L,15.0,-1.0
+2026-11-29,nfl,single,LV @ CLE,Fernando Mendoza,rush_yds,over,18.5,-111.0,0.57,5.0,L,10.0,-1.0
+2026-11-29,nfl,live,LV @ CLE,Michael Mayer,rec,over,4.5,135.0,0.645,5.0,W,5.0,1.35
+2026-11-29,nfl,live,LV @ CLE,Deshaun Watson,rush_yds,over,29.5,-120.0,0.702,5.0,L,26.0,-1.0
+2026-11-29,nfl,live,LV @ CLE,Mike Washington Jr.,rush_yds,over,39.5,-115.0,0.745,5.0,L,19.0,-1.0
+2026-11-29,nfl,live,LV @ CLE,Michael Mayer,rec,over,3.5,-195.0,0.747,5.0,W,5.0,0.5128205128205128
+2026-11-29,nba,live,LAC @ GS,Max Strus,pts,over,15.5,-120.0,0.775,5.0,VOID,,0.0
+2026-11-29,nba,live,LAC @ GS,Derrick Jones,pts,over,13.5,-125.0,0.769,5.0,VOID,,0.0
+2026-11-29,nba,live,LAC @ GS,Brook Lopez,pts,over,10.5,-140.0,0.691,5.0,VOID,,0.0
+2026-11-29,nba,live,LAC @ GS,Max Strus,ast,over,3.5,160.0,0.494,5.0,VOID,,0.0
+2026-11-29,nba,live,LAC @ GS,Brandin Podziemski,pts,over,17.5,-110.0,0.683,5.0,VOID,,0.0
+2026-11-29,nba,live,LAC @ GS,De'Anthony Melton,pts,under,5.5,-125.0,0.716,5.0,VOID,,0.0
+2026-11-29,nba,live,LAC @ GS,Yaxel Lendeborg,ast,under,2.5,120.0,0.613,5.0,VOID,,0.0
+2026-11-29,nba,live,MIN @ SAC,Bones Hyland,ast,under,3.5,114.0,0.658,5.0,VOID,,0.0
+2026-11-29,nba,live,MIN @ SAC,Emanuel Sharp,3pm,under,0.5,154.0,0.575,5.0,VOID,,0.0
+2026-11-29,nba,live,MIN @ SAC,Trey Lyles,pts,under,8.5,-135.0,0.754,5.0,VOID,,0.0
+2026-11-29,nfl,live,LV @ CLE,Deshaun Watson,pass_cmp,over,20.5,-105.0,0.722,5.0,W,24.0,0.9523809523809524
+2026-11-29,nfl,live,LV @ CLE,KC Concepcion,rec,over,5.5,-160.0,0.754,5.0,L,5.0,-1.0
+2026-11-29,nba,live,MIN @ SAC,Darius Acuff Jr.,pts,over,34.5,-120.0,0.627,5.0,VOID,,0.0
+2026-11-29,nba,live,MIN @ SAC,Rudy Gobert,pts,over,10.5,110.0,0.532,5.0,VOID,,0.0
+2026-11-29,nba,live,MIN @ SAC,Terrence Shannon Jr.,3pm,under,0.5,124.0,0.613,5.0,VOID,,0.0
+2026-11-29,nba,live,MIN @ SAC,Domantas Sabonis,ast,under,3.5,-140.0,0.691,5.0,VOID,,0.0
+2026-11-30,nba,card,OKC @ BKN,Shai Gilgeous-Alexander,pts,over,30.5,-113.0,0.705,10.0,W,31.0,0.8849557522123894
+2026-11-30,nba,card,OKC @ BKN,Julius Randle,pts,over,20.5,-118.0,0.785,10.0,L,20.0,-1.0
+2026-11-30,nba,card,SA @ MIL,Dylan Harper,pts,over,14.5,-120.0,0.754,10.0,VOID,,0.0
+2026-11-30,nba,single,SA @ MIL,Tyler Herro,3pm,over,2.5,106.0,0.605,10.0,L,2.0,-1.0
+2026-11-30,nba,single,NO @ SAC,Jeremiah Fears,ast,over,5.5,101.0,0.528,4.0,W,6.0,1.0099999999999998
+2026-11-30,nba,single,DEN @ DET,Christian Braun,pts,over,11.5,100.0,0.666,10.0,VOID,,0.0
+2026-11-30,nba,under,SA @ MIL,De'Aaron Fox,pts,under,12.5,-106.0,0.755,10.0,L,17.0,-1.0
+2026-11-30,nba,under,SA @ MIL,De'Aaron Fox,3pm,under,1.5,-204.0,0.915,15.0,W,1.0,0.4901960784313726
+2026-11-30,nba,under,BOS @ DAL,Derrick White,pts,under,14.5,-126.0,0.798,15.0,W,12.0,0.7936507936507935
+2026-11-30,nba,under,SA @ MIL,Nate Ament,pts,under,7.5,-118.0,0.798,10.0,W,0.0,0.847457627118644
+2026-11-30,nba,under,OKC @ BKN,Isaiah Hartenstein,pts,under,10.5,-137.0,0.763,15.0,W,6.0,0.7299270072992701
+2026-11-30,nba,under,OKC @ BKN,Alex Caruso,reb,under,3.5,-121.0,0.748,10.0,W,3.0,0.8264462809917354
+2026-11-30,nba,under,DEN @ DET,Aaron Gordon,3pm,under,1.5,-215.0,0.841,15.0,VOID,,0.0
+2026-11-30,nba,under,DEN @ DET,Isaiah Joe,reb,under,2.5,-101.0,0.686,15.0,L,8.0,-1.0
+2026-12-01,nba,card,NY @ CHI,Josh Giddey,ast,over,7.5,-137.0,0.788,10.0,W,12.0,0.7299270072992701
+2026-12-01,nba,card,TOR @ HOU,Immanuel Quickley,ast,over,6.5,-124.0,0.748,10.0,W,9.0,0.8064516129032258
+2026-12-01,nba,card,IND @ CLE,James Harden,ast,over,6.5,-140.0,0.63,7.0,VOID,,0.0
+2026-12-01,nba,single,UTAH @ GS,Jusuf Nurkic,ast,over,6.5,-113.0,0.901,10.0,W,9.0,0.8849557522123894
+2026-12-01,nba,single,IND @ CLE,Donovan Mitchell,pts,over,26.5,-110.0,0.704,10.0,W,27.0,0.9090909090909092
+2026-12-01,nba,single,MEM @ PHI,Ty Jerome,pts,over,21.5,-110.0,0.709,10.0,L,12.0,-1.0
+2026-12-01,nba,single,NY @ CHI,Tre Jones,ast,over,3.5,-156.0,0.814,10.0,W,7.0,0.641025641025641
+2026-12-01,nba,under,LAC @ PHX,Brandon Ingram,pts,under,18.5,-111.0,0.798,10.0,W,18.0,0.900900900900901
+2026-12-01,nba,under,LAC @ PHX,Brandon Ingram,3pm,under,1.5,-141.0,0.901,10.0,L,4.0,-1.0
+2026-12-01,nba,under,TOR @ HOU,Reed Sheppard,pts,under,11.5,-116.0,0.88,10.0,L,12.0,-1.0
+2026-12-01,nba,under,TOR @ HOU,Amen Thompson,ast,under,4.5,-121.0,0.805,10.0,W,1.0,0.8264462809917354
+2026-12-01,nba,under,MIN @ POR,Bones Hyland,pts,under,14.5,-126.0,0.793,10.0,L,16.0,-1.0
+2026-12-01,nba,under,TOR @ HOU,Scottie Barnes,reb,under,6.5,-103.0,0.731,10.0,W,4.0,0.970873786407767
+2026-12-01,nba,under,MEM @ PHI,Kris Murray,reb,under,3.5,-110.0,0.735,10.0,L,7.0,-1.0
+2026-12-01,nba,under,MIN @ POR,Ja Morant,reb,under,3.5,-168.0,0.744,10.0,L,4.0,-1.0
+2026-12-01,nba,single,UTAH @ GS,Jaxson Hayes,reb,over,4.5,-112.0,0.77,10.0,W,10.0,0.8928571428571428
+2026-12-01,nba,card,UTAH @ GS,Jusuf Nurkic,ast,over,6.5,-113.0,0.901,0.0,W,9.0,0.8849557522123894
+2026-12-01,nba,single,NY @ CHI,Tre Jones,pts,over,9.5,-131.0,0.75,10.0,W,16.0,0.7633587786259541
+2026-12-01,nba,single,NY @ CHI,Josh Giddey,reb,over,6.5,106.0,0.708,10.0,L,4.0,-1.0
+2026-12-01,nba,single,NY @ CHI,Josh Hart,ast,over,4.5,105.0,0.671,10.0,VOID,,0.0
+2026-12-01,nba,under,NY @ CHI,Jalen Brunson,ast,under,6.5,102.0,0.596,10.0,W,6.0,1.02
+2026-12-01,nba,under,NY @ CHI,Nic Claxton,reb,under,4.5,104.0,0.672,10.0,W,3.0,1.04
+2026-12-01,nba,live,ATL @ MIA,Kingston Flemings,ast,over,3.5,-140.0,0.712,5.0,L,3.0,-1.0
+2026-12-01,nba,live,ATL @ MIA,Bam Adebayo,ast,over,4.5,-175.0,0.698,5.0,W,5.0,0.5714285714285714
+2026-12-01,nba,live,IND @ CLE,Tyrese Haliburton,ast,over,9.5,-140.0,0.678,5.0,L,6.0,-1.0
+2026-12-01,nba,live,NY @ CHI,Tre Jones,ast,over,4.5,-115.0,0.69,5.0,W,7.0,0.8695652173913042
+2026-12-01,nba,live,NY @ CHI,Karl-Anthony Towns,ast,over,6.5,-105.0,0.602,5.0,W,7.0,0.9523809523809524
+2026-12-01,nba,live,ATL @ MIA,Bam Adebayo,ast,over,5.5,-130.0,0.648,5.0,L,5.0,-1.0
+2026-12-01,nba,live,NY @ CHI,Landry Shamet,ast,over,3.5,-154.0,0.77,5.0,W,5.0,0.6493506493506493
+2026-12-01,nba,live,TOR @ HOU,Marcus Smart,ast,over,5.5,145.0,0.54,5.0,L,4.0,-1.0
+2026-12-01,nba,live,LAC @ PHX,Jordan Goodwin,ast,over,2.5,135.0,0.538,5.0,L,1.0,-1.0
+2026-12-01,nba,live,LAC @ PHX,Max Strus,ast,over,3.5,-110.0,0.596,5.0,W,4.0,0.9090909090909092
+2026-12-01,nba,live,LAC @ PHX,Kris Dunn,ast,over,2.5,130.0,0.59,5.0,L,1.0,-1.0
+2026-12-01,nba,live,UTAH @ GS,Brandin Podziemski,ast,over,4.5,-135.0,0.652,5.0,W,5.0,0.7407407407407407
+2026-12-01,nba,live,LAC @ PHX,Devin Booker,ast,over,6.5,110.0,0.575,5.0,L,6.0,-1.0
+2026-12-01,nba,live,LAC @ PHX,Rui Hachimura,pts,over,16.5,-140.0,0.657,5.0,W,17.0,0.7142857142857144
+2026-12-01,nba,live,UTAH @ GS,Yaxel Lendeborg,3pm,over,3.5,-160.0,0.702,5.0,W,4.0,0.625
+2026-12-01,nba,under,MIN @ POR,Bones Hyland,reb,under,2.5,-118.0,0.724,10.0,L,5.0,-1.0
+2026-12-01,nba,under,MIN @ POR,Sidy Cissoko,ast,under,1.5,114.0,0.592,10.0,W,1.0,1.1399999999999997
+2026-12-02,nba,card,TOR @ SA,Immanuel Quickley,ast,over,6.5,-129.0,0.772,10.0,VOID,,0.0
+2026-12-02,nba,card,ORL @ DAL,Anthony Black,ast,over,3.5,-102.0,0.679,10.0,W,8.0,0.9803921568627452
+2026-12-02,nba,card,DEN @ PHI,VJ Edgecombe,ast,over,4.5,-148.0,0.72,10.0,L,4.0,-1.0
+2026-12-02,nba,single,TOR @ SA,Victor Wembanyama,pts,over,29.5,-116.0,0.784,10.0,W,34.0,0.8620689655172413
+2026-12-02,nba,single,CHA @ BOS,Grayson Allen,ast,over,2.5,-137.0,0.747,10.0,W,3.0,0.7299270072992701
+2026-12-02,nba,single,BKN @ OKC,Kenrich Williams,reb,over,3.5,-157.0,0.759,10.0,L,1.0,-1.0
+2026-12-02,nba,single,CHA @ BOS,Moussa Diabate,ast,over,1.5,-172.0,0.761,10.0,W,3.0,0.5813953488372094
+2026-12-02,nba,under,TOR @ SA,Allen Graves,ast,under,1.5,-137.0,0.885,10.0,L,3.0,-1.0
+2026-12-02,nba,under,IND @ ATL,Aaron Nesmith,pts,under,12.5,-127.0,0.816,10.0,L,16.0,-1.0
+2026-12-02,nba,under,IND @ ATL,Aaron Nesmith,3pm,under,1.5,115.0,0.741,10.0,L,2.0,-1.0
+2026-12-02,nba,under,ORL @ DAL,Goga Bitadze,pts,under,5.5,113.0,0.786,10.0,W,5.0,1.13
+2026-12-02,nba,under,ORL @ DAL,Jalen Suggs,pts,under,11.5,-121.0,0.782,10.0,W,4.0,0.8264462809917354
+2026-12-02,nba,under,DEN @ PHI,VJ Edgecombe,pts,under,17.5,-125.0,0.771,10.0,L,26.0,-1.0
+2026-12-02,nba,under,DEN @ PHI,Tyrese Maxey,pts,under,27.5,-121.0,0.728,10.0,W,26.0,0.8264462809917354
+2026-12-02,nba,under,IND @ ATL,Dyson Daniels,pts,under,10.5,-125.0,0.741,10.0,L,16.0,-1.0
+2026-12-02,nba,under,TOR @ SA,Scottie Barnes,reb,under,6.5,-121.0,0.714,10.0,VOID,,0.0
+2026-12-02,nba,live,CHA @ BOS,Payton Pritchard,ast,over,3.5,-166.0,0.749,5.0,W,5.0,0.6024096385542168
+2026-12-02,nba,live,CHA @ BOS,Paul George,ast,over,5.5,-180.0,0.754,5.0,L,5.0,-1.0
+2026-12-02,nba,live,MEM @ DET,Ty Jerome,ast,over,3.5,-160.0,0.728,5.0,W,4.0,0.625
+2026-12-02,nba,live,MEM @ DET,Kevin Huerter,ast,over,4.5,110.0,0.617,5.0,W,5.0,1.1
+2026-12-02,nba,live,NY @ MIL,OG Anunoby,ast,over,5.5,145.0,0.645,5.0,W,7.0,1.4500000000000002
+2026-12-02,nba,live,TOR @ SA,Julian Champagnie,ast,over,2.5,-160.0,0.775,5.0,L,2.0,-1.0
+2026-12-02,nba,live,LAL @ NO,Zion Williamson,ast,over,5.5,-175.0,0.736,5.0,L,5.0,-1.0
+2026-12-02,nba,live,NY @ MIL,Jaime Jaquez Jr,ast,over,3.5,-175.0,0.801,5.0,L,3.0,-1.0
+2026-12-02,nba,live,BKN @ OKC,Egor Demin,ast,over,2.5,-180.0,0.848,5.0,W,6.0,0.5555555555555556
+2026-12-02,nba,live,ORL @ DAL,Jalen Suggs,ast,over,5.5,-140.0,0.768,5.0,L,4.0,-1.0
+2026-12-02,nba,single,MIN @ LAC,Jaden McDaniels,reb,over,5.5,-153.0,0.786,10.0,W,12.0,0.65359477124183
+2026-12-02,nba,single,MIN @ LAC,Jaden McDaniels,pts,over,17.5,-121.0,0.744,10.0,L,11.0,-1.0
+2026-12-02,nba,single,MIN @ LAC,Ayo Dosunmu,pts,over,19.5,-113.0,0.673,10.0,L,10.0,-1.0
+2026-12-02,nba,single,MIN @ LAC,Kris Dunn,reb,over,3.5,-128.0,0.684,10.0,L,2.0,-1.0
+2026-12-02,nba,single,MIN @ LAC,Jonathan Kuminga,ast,over,2.5,-101.0,0.603,10.0,W,4.0,0.99009900990099
+2026-12-02,nba,live,SAC @ PHX,Keegan Murray,ast,over,3.5,-135.0,0.704,5.0,L,3.0,-1.0
+2026-12-02,nba,live,SAC @ PHX,Dillon Brooks,ast,over,2.5,-180.0,0.753,5.0,L,2.0,-1.0
+2026-12-02,nba,live,SAC @ PHX,Emanuel Sharp,pts,over,11.5,-115.0,0.74,5.0,W,17.0,0.8695652173913042
+2026-12-02,nba,live,SAC @ PHX,Oso Ighodaro,ast,over,3.5,120.0,0.659,5.0,L,3.0,-1.0
+2026-12-02,nba,live,MIN @ LAC,Darius Garland,ast,over,9.5,-125.0,0.768,5.0,L,8.0,-1.0
+2026-12-02,nba,live,MIN @ LAC,Brook Lopez,reb,over,9.5,-160.0,0.806,5.0,W,11.0,0.625
+2026-12-02,nba,live,MIN @ LAC,Jaden McDaniels,ast,over,6.5,110.0,0.623,5.0,W,7.0,1.1
+2026-12-02,nba,live,MIN @ LAC,Bones Hyland,3pm,over,5.5,160.0,0.468,5.0,W,8.0,1.6
+2026-12-02,nba,live,MIN @ LAC,Keaton Wagler,ast,over,4.5,160.0,0.385,5.0,L,4.0,-1.0
+2026-12-03,nba,single,CLE @ CHI,Josh Giddey,ast,over,10.5,110.0,0.701,10.0,,,
+2026-12-03,nba,under,UTAH @ POR,Brice Sensabaugh,pts,under,15.5,-102.0,0.826,10.0,,,
+2026-12-03,nba,under,CLE @ CHI,Donovan Mitchell,3pm,under,2.5,-115.0,0.765,10.0,,,
+2026-12-03,nba,under,CLE @ CHI,Nic Claxton,reb,under,4.5,102.0,0.678,10.0,,,
+2026-12-03,nba,under,CLE @ CHI,Donovan Mitchell,reb,under,4.5,-130.0,0.72,10.0,,,
+2026-12-03,nba,under,UTAH @ POR,Josh Okogie,reb,under,2.5,121.0,0.6,10.0,,,
+2026-12-03,nba,under,CLE @ CHI,Jaylon Tyson,reb,under,4.5,110.0,0.583,6.0,,,
+2026-12-03,nba,under,UTAH @ POR,Ja Morant,reb,under,3.5,-157.0,0.714,6.0,,,
+2026-12-03,nfl,under,KC @ LA,Matthew Stafford,pass_tds,under,1.5,-193.0,0.819,10.0,,,
+2026-12-03,nfl,under,KC @ LA,Tyler Higbee,rec,under,3.5,-141.0,0.75,10.0,,,
+2026-12-03,nfl,under,KC @ LA,Colby Parkinson,rec_yds,under,22.5,-114.0,0.882,10.0,,,
+2026-12-03,nfl,under,KC @ LA,Patrick Mahomes,rush_yds,under,10.5,-113.0,0.778,10.0,,,
+2026-12-03,nfl,under,KC @ LA,Patrick Mahomes,pass_cmp,under,21.5,-106.0,0.653,10.0,,,
+2026-12-03,nfl,under,KC @ LA,Patrick Mahomes,pass_att,under,34.5,-120.0,0.671,9.0,,,
+2026-12-03,nfl,under,KC @ LA,Josh Downs,rec,under,3.5,-118.0,0.654,7.0,,,
+2026-12-03,nfl,live,KC @ LA,Tutu Atwell,rec,over,1.5,-135.0,0.765,5.0,,,
+2026-12-03,nfl,live,KC @ LA,Rashee Rice,rec,over,4.5,-160.0,0.73,5.0,,,
+2026-12-03,nfl,live,KC @ LA,Patrick Mahomes,pass_att,over,35.5,-105.0,0.645,5.0,,,
+2026-12-03,nfl,live,KC @ LA,Xavier Worthy,rec,over,2.5,-185.0,0.808,5.0,,,
+2026-12-03,nfl,live,KC @ LA,Emmett Johnson,rec,over,3.5,-225.0,0.862,5.0,,,
+2026-12-03,nfl,live,KC @ LA,Patrick Mahomes,pass_cmp,over,30.5,-110.0,0.707,5.0,,,
+2026-12-03,nba,single,UTAH @ POR,Donovan Clingan,reb,over,11.5,-130.0,0.638,2.0,,,
+2026-12-03,nba,under,UTAH @ POR,Ja Morant,ast,under,6.5,-138.0,0.72,10.0,,,
+2026-12-03,nba,under,UTAH @ POR,Darryn Peterson,3pm,under,1.5,146.0,0.517,6.0,,,
+2026-12-03,nba,under,UTAH @ POR,Brice Sensabaugh,reb,under,4.5,-154.0,0.713,6.0,,,
+2026-12-03,nba,live,UTAH @ POR,Brice Sensabaugh,pts,under,13.5,100.0,0.675,5.0,,,
+2026-12-03,nba,live,UTAH @ POR,Ace Bailey,3pm,under,0.5,150.0,0.573,5.0,,,
+2026-12-03,nba,live,UTAH @ POR,Jrue Holiday,pts,over,13.5,-120.0,0.66,5.0,,,
+2026-12-03,nba,live,UTAH @ POR,Jrue Holiday,reb,over,5.5,-135.0,0.727,5.0,,,

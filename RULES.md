@@ -1,0 +1,158 @@
+# Prop rules bank
+
+The working rules for NBA prop cards. Every rule here was earned by a graded result, and the
+season doc (NBA Props Card) holds the full write-ups. Bet logs live in `history/dk_bets.csv`.
+Update this file whenever a night's grading confirms, breaks or adds a rule.
+
+_Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,994.70 paid, +$2,245.70)._
+
+## Core rules (each confirmed again on Nov 24)
+
+1. **Center/star rebounds are the backbone**, set one rung below the average. Nov 24: 5 of 7
+   (Franz 6+ and 8+, Carter 9+, Ausar 8+, Dybantsa 7+ hit). Both misses broke a rule: Reed 8+ was
+   above his 6.8 average, and Jokic 12+ was on a favorite that lost by 19.
+2. **No wing or guard rebounds.** 0 of 3 (Suggs, Black, Gordon 5+).
+3. **Threes only from high-volume shooters** (7+ attempts a game) at rungs they clear most nights.
+   Low-volume threes: 0 of 3 (Hauser twice, Jenkins). Even high-volume shooters miss on stretched
+   rungs (Bane 5+, Murray 4+).
+4. **Assists only from the primary handler.** (Exception that worked: a role player's trend-ticket
+   assists at his floor, like Queta 2+ and Braun 3+, both hit.) Secondary handlers and bigs went 1 of 4 (Pritchard,
+   Kyshawn George, Black missed). Gafford 4+ and 5+ assists missed too.
+5. **No steals or blocks, ever.** 0 of 4 on Nov 24 (Murray 2+ steals twice, George 2+ and 3+,
+   Jokic 1+ block).
+6. **Back a healthy star's points against a bad defense.** Tatum 25+/26+, Davis 20+ and George
+   18+ hit. The misses were all Denver stars in an upset (rule 9).
+7. No leg on more than 2 tickets; 4–6 legs a ticket.
+8. Questionable stars are swaps, not legs. Check the injury report again within 30 minutes of
+   tip (Cade was scratched at 6:36pm for a 7pm game).
+
+## New / adapted rules (from Nov 24)
+
+9. **Underdog-upset check (new).** When the game model makes the underdog 4+ points closer than
+   the DK spread, don't stack the favorite's star overs. Nov 24: the model had DEN -3.7 against
+   DK's -8.5 and flagged Dallas ML at +251. Dallas won 120-101, and Denver star overs went 0 of 8.
+10. **Live role-player ticket (adapted).** Role-player points stay off pregame cards. They're
+    allowed **live**, once the game script is clear, at low rungs (at or under the player's recent
+    floor), for the team in control. Nov 24, Dallas role players live: 13 of 17, including both
+    winning tickets ($1,350 and $960). The rungs above their recent form (Martin 15+ and 18+)
+    missed, while 12+ and lower hit.
+11. **Unders are singles, not parlay legs (adapted).** An overpriced over is a reason to skip the
+    over, not to put the under in a parlay. Unders went 4 of 10 as legs (Trae, Queta, Pritchard,
+    Carter and Flagg unders lost).
+12. **Tough-matchup assists drop a rung.** Franz 7+ assists missed against Detroit, the #3
+    assist defense, but Franz 6+ assists (one rung lower) hit on the same night. Against a top-5
+   assist defense, use one rung lower or skip it.
+
+## Model notes
+- Prop model: `sportsedge/props.py` (negative binomial on verified ESPN box scores). The rules
+  above are applied in `apply_rules` where they can be checked automatically.
+- Game model: `python -m sportsedge card` gives the spread view that rule 9 uses.
+
+## NFL rules (started Nov 25, 2026; ungraded until Week 12 settles)
+
+1. **Volume only:** starting QBs (25+ attempts), RBs with 12+ carries, receivers with 6+ targets.
+   No backups or gadget players, even with big model edges (those are thin samples).
+2. **Wind:** outdoors at 20+ mph, no passing, receiving-yards or reception overs. Rushing overs
+   and passing unders are fine. Check the forecast on game day; domes and closed roofs don't count.
+3. **Upset check (NFL version):** when the game model makes the underdog 4+ points closer than the
+   spread, skip the **favorite's rushing** overs (a trailing favorite throws more and runs less).
+4. **A main-line edge of 15% or more means missing news** (role change, injury, weather), not a bet.
+5. **Anytime TDs and unders are singles**, never parlay legs. Unders only when the hit rates agree.
+6. **Questionable QBs put their whole passing game on the swap list** (e.g. Darnold, Week 12).
+7. Re-check inactives 90 minutes before kickoff (NFL inactives come out then).
+
+### NFL lesson, Nov 26 (PHI 39, DAL 38 after trailing 21-3)
+8. **A big lead by a bad defense is not safe.** Dallas (29th in points allowed) led 21-3 and lost.
+   Live player props still went 11-4 (Javonte carries/yards, Lamb, Saquon unders), but the projected
+   final was badly wrong. When the leading team has a bottom-5 defense, add the **trailing team's
+   WR1 over** live (DeVonta Smith went 11-200-2) instead of assuming the trailing offense is dead,
+   and don't fade the leading QB's yards: the shootout keeps him throwing.
+9. **Live NFL: carries and attempts are steadier than yards.** Bet volume first (Javonte 21+/22+
+   carries hit easily), yards second.
+
+## Nov 25 NBA grading (pregame card 1-4, fair bets 1-5, live overs 16-29, live unders 6-14)
+13. **Rule 10 confirmed hard: live bench players on the team in control, low numbers.** Spencer
+    10+ and 1+ three, Sheppard 6+, Melton 6+ ast, Monk 3+ ast, Cissoko 8+, Camara 7+, Ty Jerome 7+
+    ast, Wells 18+: about 9 of 10.
+14. **No live points unders on starters.** 3 of 10 (Brandon Miller scored 35 against U25.5, Herro
+    28 against U18.5, Bam 17 against U12.5). Scorers who start cold usually catch up; the live
+    model leaned too hard on the cold start.
+15. **Live star points overs off a hot start are a coin flip** (about 4 of 9: Harden, Sabonis,
+    McDaniels hit; Durant, Lendeborg, Podziemski, Keegan Murray, Scoot missed). Small stakes only.
+16. **Pregame threes overs on main lines missed** (Brunson 3+, Harden 3+). Use them only on the
+    "rung below" ladder price, not the main line.
+
+## Nov 27 NBA grading (pregame card 0-5, Knicks extras 2-2, unders 3-1, live overs 15-26, live non-points unders 4-9)
+17. **No forced cards.** Friday's card was built mostly on role-change stories and near-fair prices
+    (only one model edge) and went 0-5. When the board has fewer than 3 rules-approved edges, cut
+    the card to 2-3 legs or play singles only.
+18. **Live "needs 1-2 with time left" legs are the most reliable live bet** (Klay 6+ ast, Barlow 8+,
+    Camara x2, Clingan, Turner, Brooks, Avdija, Queta, Zubac all hit). Live bench overs that need
+    4+ points went poorly on Friday (Conwell, Shead, Hauser, Goodwin, Bassey missed).
+
+## Nov 28 NBA grading (card: 3 voids from late scratches, 0-4 on the rest with two misses by 1; unders 2-2; live overs 17-28, live non-points unders 8-12)
+19. **Re-check every card leg 30 minutes before tip.** AD, Diabate and Giddey were all late scratches
+    on Saturday. DraftKings voids those legs, but the card loses its best pieces.
+
+## Track record check, Nov 29 (auto-graded, 130 picks: `python -m sportsedge record`)
+- **NFL props: 13-9, +2.8 units (+13%).** Keep going.
+- **NBA: 50-58, -15.6 units (-14%).** The leaks are clear:
+  - **Pregame NBA points overs: 19 of 48, -26%.** Stop betting pregame points overs unless the
+    edge holds after the usage layer AND the hit rates agree (last 10 at 60%+).
+  - **Threes overs: 3 of 12, -48%.** No threes overs pregame.
+  - **Rebounds (59%, +8%) and assists (57%, +3%) are the only NBA props making money.** Build NBA
+    cards from rebounds and assists first.
+  - Live overs are about break-even (+3%); live unders are losing (-16%). Live unders only when
+    the player needs to stay at what he has (e.g. 0 threes, a center under on boards).
+- **Staking:** stakes now come from `sportsedge/staking.py` (quarter-Kelly on a probability shrunk
+  halfway to the market, capped at 2% of bankroll for singles and 1% for parlays).
+- **Usage layer:** `sportsedge/usage.py` boosts teammates when a regular is out (60% of the
+  theoretical share, capped at +25%, blended with games-without evidence).
+
+## Nov 29 lessons (learning review, 270 graded bets)
+
+- **NBA rebound overs are OFF** (50 bets, -10%; live reb overs went 17 of 41 today). Rebounds only when the player needs 1 more with 8+ minutes left.
+- **NBA live assists are the best live bet** (18 of 28 today, +4.8 units). Primary handlers and bench guards in a close game first.
+- **NFL live: catches beat yards.** Live catch overs 5 of 7; live yardage overs 6 of 14. Bet volume (catches, carries, attempts), not yards.
+- **Pregame unders went 6 for 6** (Fox x2, Graves, Murray, Geno INT, Brissett TDs). Keep them as singles.
+- **Trust DraftKings more:** model weight 0.50 -> 0.40 (best fit on 132 bets with a model probability).
+- Grading fix: picks from unfinished games now wait instead of being voided; NFL grades from ESPN box scores when nflverse is a day behind.
+- **Missed: Jerry Jeudy, SNF.** He averaged 3 targets and 2 catches, so the model leaned under on his catches, and the low-volume flag blocked his 30+ yds over (+7% edge). He had 4 catches for 66 yds by halftime. The miss: Watson's attempts had climbed to 36, 39, 40, but each receiver was priced only from his own history. To do: lift receiver volume when his QB's recent attempts run well above his season average, and let a positive-edge yards over through the low-volume flag when the QB trend backs it.
+- **Late-starter trap (Dec 2):** when a starter is ruled out, the player who replaces him gets a DraftKings line far above his history (Kobe Sanders 9.5 pts with 0 of 10 over; Beringer 8.5 reb with 1 of 10). The model's huge "under edge" there is backward-looking and wrong: the market knows he starts. No unders on a likely replacement starter.
+- **Bug fixed (Dec 2):** usage factors need ESPN team names (`usage.NBA_TEAM_NAMES`, "LA Clippers"), not the Odds API names; Clippers injuries were being missed.
+- **Hot scorers stop passing (Dec 2, from the user):** Wagler had 15 pts in 11 minutes at the half and finished with 29 pts but only 4 assists; his 5+ ast leg missed by one. The live model now measures each player's scoring "heat" (tonight's points per minute vs his season rate, 8+ minutes and 10+ points). At 1.5x or more, his remaining assist projection is cut (by 1/sqrt(heat), at most 40%), and live output shows `hot`. Wagler's 5+ ast drops from 38% to 24%: no bet at +160. Don't bet a hot scorer's assists; his points and threes are the live side. _(Resized Dec 3 by the learning review: now a flat 10% cut on top of the general live assist calibration; Wagler comes out about 31%, still no bet. See below.)_
+- **Big halftime leads (Dec 2):** Garland played only 20 minutes (he left injured; Early Exit protection covered that leg, so this is about blowouts in general, not him). With a 20+ lead from halftime on, starters' remaining minutes are cut 15% before the 4th-quarter garbage-time cut.
+
+## Dec 3 learning review (nights Nov 30 to Dec 2; full write-up: history/reviews/2026-12-02.md)
+
+- **Live model calibration (in code: `live.LIVE_CAL`).** 1,192 live lines from Nov 29, Dec 1 and
+  Dec 2 were graded against the final box scores. The model projected remaining **assists 10% too
+  high** (actual 0.895 of projected, 220 lines), **threes 7% too high** (0.930) and **rebounds 5%
+  too high** (0.947). **Points were right** (0.999). Minutes were right (1.01), so the per-minute
+  rates were too high. Every night agreed on assists (0.88, 0.89, 0.91). Remaining output is now
+  scaled by assists 0.90, rebounds 0.95, threes 0.93, points 1.00. This is why live assist and
+  rebound overs lost while live points overs won.
+- **Live minimum edge is now 10% (`live.LIVE_MIN_EDGE`, the default for `sportsedge live`; it was
+  5%).**
+  - Under the calibrated numbers, logged live overs below 10% edge went 25 of 56 (-8.7 units),
+    losing on 4 of 5 nights.
+  - At 10% and up they went 31 of 55 (+3.2). That profit came on Nov 29, so live bets stay small.
+- **Hot-scorer assists cut resized to a flat 10% (`live.HOT_AST`).** It was up to 40%.
+  - Over 3,526 box scores, playmakers scoring at 1.5x+ their pace had 8-12% fewer assists than
+    their own rate (all players 3-4%).
+  - In live snapshots, the 28 players flagged hot got 64 more assists vs 63.1 projected (no drop).
+  - The user's lesson stands: no hot scorer's assists unless the edge survives both cuts.
+- **Correction to Nov 29: live assists are break-even, not "the best live bet."** All time 35 of
+  66 (-2%); 12 of 29 since Nov 29, and 11 of those 17 losses were by one. The calibration above
+  is the fix.
+- **The existing pregame rules hold. Follow them for singles too:**
+  - Points overs only from stars against below-average defenses, with 60%+ of the last 10.
+  - No pregame threes overs.
+  - Rebound overs only from centers and stars.
+  - In three nights, bets that broke these went 3-8.
+    - Lost: Randle, Herro, Jerome, Giddey reb, Kenrich reb, McDaniels pts, Dosunmu, Dunn reb.
+    - Won: Tre Jones pts, Hayes reb, McDaniels reb.
+    - Points overs that followed the bar went 3-0.
+
+- **NFL backfield role shifts (Dec 3, KC @ LA):** the model liked Kyren Williams and Kenneth Walker rushing overs; the market said no, and the logs show why. Kyren's carries ran 16-16-15-12-12 while Blake Corum's jumped to 17 and then 32 (184 yds), so Corum is now the lead back. Walker returns after missing weeks 10-12, during which Emmett Johnson took 22-23 carries a game, so expect a committee. Rule: when a teammate's carries jumped in the last 1-2 games, or the player is back from missed weeks, weight the last 2 games' role, not the season, and take no rushing over the market disagrees with.
+- **When to place unders (Dec 3, CLV lesson):** waiting for the pre-tip check cost value. Between 11:47 and 7:05 the market moved toward 10 of our 15 picks (Sensabaugh under -102 to -126, Tyson +110 to -116, Parkinson 22.5 to 20.5, Giddey ast 10.5 to 9.5, Downs -118 to -133), so most were priced out by tip. Rule: place unders EARLY when no teammate is questionable; wait for the pre-tip check only when a teammate's status is open (Harden for the Mitchell and Tyson unders). Track closing prices to measure it.
