@@ -1,0 +1,14 @@
+date,player,stat,side,line,price,result,move,line_move,snapshot
+2026-12-03,Brice Sensabaugh,pts,under,15.5,-102.0,W,4.26,0.0,priced_2026-12-03_utapor
+2026-12-03,Josh Okogie,reb,under,2.5,121.0,L,0.83,0.0,priced_2026-12-03_utapor
+2026-12-03,Ja Morant,reb,under,3.5,-157.0,W,-0.15,0.0,priced_2026-12-03_utapor
+2026-12-04,Kyrie Irving,pts,under,22.5,-115.0,W,,1.0,nba_2026-12-04T2343
+2026-12-04,Kyrie Irving,3pm,under,3.5,-164.0,W,0.0,0.0,nba_2026-12-04T2343
+2026-12-04,Jalen Johnson,ast,under,6.5,104.0,W,0.49,0.0,nba_2026-12-04T2343
+2026-12-04,Dyson Daniels,pts,under,10.5,-111.0,L,-0.23,0.0,nba_2026-12-04T2343
+2026-12-04,Nickeil Alexander-Walker,pts,under,21.5,-116.0,W,,1.0,nba_2026-12-04T2343
+2026-12-04,Daniel Gafford,reb,under,6.5,-122.0,L,4.39,0.0,nba_2026-12-04T2343
+2026-12-04,VJ Edgecombe,ast,over,4.5,106.0,W,-0.47,0.0,nba_2026-12-04T2343
+2026-12-04,Kyrie Irving,pts,under,22.5,-115.0,W,,1.0,nba_2026-12-05T0241
+2026-12-04,Kyrie Irving,3pm,under,3.5,-164.0,W,0.14,0.0,nba_2026-12-05T0241
+2026-12-04,Daniel Gafford,reb,under,6.5,-122.0,L,4.56,0.0,nba_2026-12-05T0241

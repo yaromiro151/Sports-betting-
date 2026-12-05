@@ -57,3 +57,29 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   picks had a saved later price: +0.56 points toward us on average. Only 8 of 18 pregame picks could
   be measured; no later consensus snapshot was saved.
 - Not changed: model weight (Monday's learn run), bet-type switches (none has 30+ new bets).
+
+## Learning coach review 2026-12-05 (night of Dec 4; full write-up: history/reviews/2026-12-05.md)
+- Night: logged picks 5-2 (+2.4 units); the bets actually kept went 4-1 (+2.6). The two unders
+  dropped at 6:40pm split 1-1 (-0.1).
+  - Daniels U10.5 (17) was a hot night: 8 of 10 shooting, plus 4 extra minutes after Dort hurt his
+    shoulder.
+  - Gafford U6.5 (11) was a minutes misread: 33 minutes vs a 23.4 average. Lawal was irrelevant.
+  - The user's $20 Hawks-unders parlay lost on Daniels.
+- All time: NBA 158-146 (-8.5 units), NFL 60-47 (+2.6; the CAR @ TB picks now grade, 4-0).
+  Challenge $450.39 (9 bets, 4-5); no bet on Dec 3 or Dec 4.
+- **Market-check test (2 nights, NBA boards):**
+  - The 3 Challenge candidates it blocked all lost (about $18 saved).
+  - On 64 model-edge sides it's a coin flip: blocked 21-11 vs passed 18-14 counting every side, but
+    8-9 vs 14-9 counting each player once.
+  - DraftKings' margin averages 3.3 points per side, so the -3 threshold blocks 57% of the board. 29
+    of the 32 blocked model sides had DraftKings and Pinnacle agreeing within 2 points (no-vig).
+  - Model log loss 0.712, vs 0.693 for a coin flip and 0.685 for DraftKings (249 props).
+  - Kept as is. The user decides on two proposals: require Pinnacle or 3+ books before the check can
+    block, and possibly a no-vig version at 30 blocked candidates.
+- **Waitlist trigger clarified (RULES.md):** a questionable teammate counts only if he averages 20+
+  minutes and played the team's last game.
+- **CLV log started** (`history/reviews/clv_log.csv`): 10 pregame picks measured at the close; 6
+  moved toward us, 1 against, 3 flat. The CLV helper now skips live rows.
+- Audit: flags regular teammates who left early. New `review.market_test`. 5 new tests (25 pass).
+- Not changed: stakes, caps, bet-type switches (none has 30+ new bets), model weight (Monday's
+  learn run).

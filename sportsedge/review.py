@@ -6,12 +6,18 @@ For every graded NBA pick it reconstructs what changed on the night from the box
   their team's previous game but not this one. That is the footprint of a late scratch or a new injury.
 - **exit**: the player himself played under 65% of his usual minutes (left injured, foul trouble, blowout).
 - **near_miss**: lost by one (one rebound, one assist, one point short or over).
+- **exit_team / exit_opp**: regulars who DID play but under half their usual minutes (an in-game injury,
+  foul trouble or a benching). Dec 4: Dort left with a shoulder injury after 4 minutes, and the
+  new-absence check could not see it because he had played.
 
 - **clv**: closing-line value. Each pick's logged price against a LATER DraftKings snapshot of the same
-  player and stat (a history/consensus/ file or a priced board saved at the pre-tip check).
+  player and stat (a history/consensus/ file or a priced board saved at the pre-tip check). Rows for
+  games that had already started when the snapshot was taken are live prices and are skipped.
 
     python -m sportsedge.review            # writes history/reviews/injury_audit.csv and prints the summary
-    python -m sportsedge.review clv <snapshot.csv> <YYYY-MM-DD>   # CLV of that day's picks vs the snapshot
+    python -m sportsedge.review clv <snapshot.csv> <YYYY-MM-DD>         # CLV of that day's picks vs the snapshot
+    python -m sportsedge.review clv <snapshot.csv> <YYYY-MM-DD> --log   # ...and append it to clv_log.csv
+    python -m sportsedge.review market data/priced_2026-12-0*.csv        # did the market check help?
 """
 from __future__ import annotations
 
@@ -23,19 +29,22 @@ from .props import _norm, load_boxscores
 
 OUT = config.HISTORY_DIR / "reviews"
 REG_MIN, LOOKBACK = 24.0, 10
+EXIT_SHARE = 0.5                     # a regular who played under half his usual minutes left early
+CLV_LOG = OUT / "clv_log.csv"
 
 
-def _team_regulars(box: pd.DataFrame, team: str, date: str) -> tuple[set, set]:
-    """(regulars before `date`, players who played the team's previous game)."""
+def _team_regulars(box: pd.DataFrame, team: str, date: str, with_minutes: bool = False):
+    """(regulars before `date`, players who played the team's previous game[, regulars' usual minutes])."""
     prior = box[(box.team == team) & (box.game_date < date)]
     if prior.empty:
-        return set(), set()
+        return (set(), set(), {}) if with_minutes else (set(), set())
     games = sorted(prior.game_date.unique())[-LOOKBACK:]
     recent = prior[prior.game_date.isin(games)]
     avg = recent.groupby("_n")["min"].agg(["mean", "size"])
-    regs = set(avg[(avg["mean"] >= REG_MIN) & (avg["size"] >= 4)].index)
+    ok = avg[(avg["mean"] >= REG_MIN) & (avg["size"] >= 4)]
+    regs = set(ok.index)
     last = set(recent[recent.game_date == games[-1]]._n)
-    return regs, last
+    return (regs, last, ok["mean"].to_dict()) if with_minutes else (regs, last)
 
 
 def audit(picks: pd.DataFrame | None = None, box: pd.DataFrame | None = None) -> pd.DataFrame:
@@ -57,15 +66,18 @@ def audit(picks: pd.DataFrame | None = None, box: pd.DataFrame | None = None) ->
         opp = opp_rows.team.iloc[0] if len(opp_rows) else None
         hist = box[(box._n == n) & (box.game_date < r.date)].sort_values("game_date").tail(LOOKBACK)
         usual = hist["min"].mean() if len(hist) else np.nan
-        played_tonight = set(tonight[tonight.game_id == me.game_id]._n)
-        out = {}
+        game_box = tonight[tonight.game_id == me.game_id]
+        played_tonight = set(game_box._n)
+        out, left = {}, {}
         for side, t in (("team", team), ("opp", opp)):
             if t is None:
-                out[side] = []
+                out[side], left[side] = [], []
                 continue
-            regs, last = _team_regulars(box, t, r.date)
+            regs, last, usual_min = _team_regulars(box, t, r.date, with_minutes=True)
             names = box[box._n.isin(regs - played_tonight - {n}) & (box.team == t)].drop_duplicates("_n")
             out[side] = sorted(names[names._n.isin(last)].player)          # played last game, not tonight
+            mine = game_box[(game_box.team == t) & game_box._n.isin(regs - {n})]
+            left[side] = sorted(mine[mine["min"] < EXIT_SHARE * mine._n.map(usual_min)].player)
         final, line = float(r.final), float(r.line)
         lost_by_one = (r.result == "L") and (
             (r.side == "over" and final == np.floor(line)) or (r.side == "under" and final == np.floor(line) + 1))
@@ -73,13 +85,15 @@ def audit(picks: pd.DataFrame | None = None, box: pd.DataFrame | None = None) ->
                          line=line, final=final, result=r.result, minutes=me["min"], usual_min=round(usual, 1),
                          exit=bool(usual >= 20 and me["min"] < 0.65 * usual),
                          near_miss=bool(lost_by_one),
-                         new_absence_team="; ".join(out["team"]), new_absence_opp="; ".join(out["opp"])))
+                         new_absence_team="; ".join(out["team"]), new_absence_opp="; ".join(out["opp"]),
+                         exit_team="; ".join(left["team"]), exit_opp="; ".join(left["opp"])))
     return pd.DataFrame(rows)
 
 
 def summary(a: pd.DataFrame) -> dict:
-    a = a.assign(win=(a.result == "W").astype(int), late_team=a.new_absence_team.ne(""),
-                 late_opp=a.new_absence_opp.ne(""))
+    a = a.assign(win=(a.result == "W").astype(int), late_team=a.new_absence_team.fillna("").ne(""),
+                 late_opp=a.new_absence_opp.fillna("").ne(""),
+                 left_team=a.get("exit_team", pd.Series("", index=a.index)).fillna("").ne(""))
     by = lambda keys: a.groupby(keys).agg(n=("win", "size"), hit=("win", "mean")).round(3)
     losses = a[a.result == "L"]
     why = pd.Series({
@@ -87,8 +101,9 @@ def summary(a: pd.DataFrame) -> dict:
         "player left early / limited minutes": int(losses.exit.sum()),
         "a teammate was a new absence": int(losses.late_team.sum()),
         "an opponent was a new absence": int(losses.late_opp.sum()),
+        "a regular teammate left early (under half his minutes)": int(losses.left_team.sum()),
         "none of these (model or role error)": int((~losses.near_miss & ~losses.exit & ~losses.late_team
-                                                     & ~losses.late_opp).sum()),
+                                                     & ~losses.late_opp & ~losses.left_team).sum()),
         "total losses": len(losses)})
     return dict(by_teammate_absence=by(["side", "late_team"]), by_kind=by(["kind", "late_team"]), why=why)
 
@@ -103,7 +118,25 @@ def run() -> str:
                         "By kind:\n" + s["by_kind"].to_string()])
 
 
-def clv(picks: pd.DataFrame, snap: pd.DataFrame) -> pd.DataFrame:
+def _started(snap: pd.DataFrame, taken_at=None) -> pd.Series:
+    """True for snapshot rows whose game had already tipped when the snapshot was taken (live prices).
+
+    The time comes from `taken_at` or the file's `snapshot` column (UTC, e.g. 2026-12-05T0241); with no
+    time or no `commence` column nothing is dropped."""
+    if "commence" not in snap.columns:
+        return pd.Series(False, index=snap.index)
+    if taken_at is None and "snapshot" in snap.columns:
+        taken_at = pd.to_datetime(snap.snapshot.astype(str), format="%Y-%m-%dT%H%M", utc=True, errors="coerce")
+    elif taken_at is not None:
+        taken_at = pd.Timestamp(taken_at)
+        taken_at = taken_at.tz_localize("UTC") if taken_at.tzinfo is None else taken_at
+    if taken_at is None:
+        return pd.Series(False, index=snap.index)
+    tip = pd.to_datetime(snap.commence, utc=True, errors="coerce")
+    return (tip <= taken_at).fillna(False).astype(bool)
+
+
+def clv(picks: pd.DataFrame, snap: pd.DataFrame, taken_at=None) -> pd.DataFrame:
     """Each pick vs a later snapshot (columns player, stat, line, over, under in American odds).
 
     - move: at the same line, the implied probability of our side in the snapshot minus at our logged
@@ -113,7 +146,8 @@ def clv(picks: pd.DataFrame, snap: pd.DataFrame) -> pd.DataFrame:
     logged price is known.
     """
     from .pricing import implied_prob
-    s = snap.assign(_n=snap.player.map(_norm))
+    s = snap[~_started(snap, taken_at)]
+    s = s.assign(_n=s.player.map(_norm))
     rows = []
     for r in picks.itertuples(index=False):
         if pd.isna(r.price):
@@ -136,17 +170,101 @@ def clv(picks: pd.DataFrame, snap: pd.DataFrame) -> pd.DataFrame:
                                        "line_move"])
 
 
+def market_test(paths, box: pd.DataFrame | None = None, block: float = -0.03) -> pd.DataFrame:
+    """Grade every side of saved priced boards (with cons_over / sharp_over) and the market check's verdict.
+
+    mkt = the market's fair probability for the side (Pinnacle no-vig, else the other books' consensus)
+    minus DraftKings' implied probability; blocked = mkt < block (DK 3+ points worse than fair).
+    nv_gap = fair minus DK's own no-vig probability, i.e. a real disagreement rather than DK's margin.
+    challenge = the side would be a Challenge candidate (NBA reb/ast over rules, shrunk edge 1.5%+).
+    The date comes from the file name; later boards for the same prop replace earlier ones.
+    """
+    import re
+    from pathlib import Path
+    from .pricing import decimal, implied_prob
+    from .staking import shrunk
+    from .learn import load as learned
+    box = load_boxscores(2027) if box is None else box
+    box = box.assign(_n=box.player.map(_norm))
+    frames = []
+    for f in sorted(paths, key=lambda x: Path(x).name):
+        b = pd.read_csv(f)
+        if "cons_over" not in b.columns:
+            continue
+        m = re.search(r"\d{4}-\d{2}-\d{2}", Path(f).name)
+        frames.append(b.assign(date=m.group(0) if m else "", board=Path(f).name))
+    if not frames:
+        return pd.DataFrame()
+    B = pd.concat(frames, ignore_index=True).drop_duplicates(["date", "player", "stat", "line"], keep="last")
+    sharp = B["sharp_over"] if "sharp_over" in B.columns else pd.Series(np.nan, index=B.index)
+    B["fair_over"] = sharp.where(sharp.notna(), B.cons_over)
+    finals = {(d, n): r for d, n, r in zip(box.game_date, box._n, box.to_dict("records"))}
+    w = learned()["model_weight"]
+    rows = []
+    for r in B.itertuples(index=False):
+        key = (r.date, _norm(r.player))
+        if pd.isna(r.fair_over) or key not in finals:
+            continue
+        final = float(finals[key][r.stat])
+        for side in ("over", "under"):
+            price, other = (r.over, r.under) if side == "over" else (r.under, r.over)
+            if pd.isna(price) or pd.isna(other) or final == r.line:
+                continue
+            fair = r.fair_over if side == "over" else 1 - r.fair_over
+            model_p = r.model_over if side == "over" else 1 - r.model_over
+            p, q = implied_prob(price), implied_prob(other)
+            won = final > r.line if side == "over" else final < r.line
+            edge = r.edge_over if side == "over" else r.edge_under
+            chal = bool(side == "over" and r.rule_ok and r.stat in ("reb", "ast") and edge >= 0.04
+                        and r.hit_l10 >= 0.6 and -200 <= price <= 150
+                        and shrunk(model_p, price, w, other) - p >= 0.015)
+            rows.append(dict(date=r.date, game=r.matchup, player=r.player, stat=r.stat, side=side, line=r.line,
+                             price=price, model_p=model_p, edge=edge, mkt=fair - p, nv_gap=fair - p / (p + q),
+                             blocked=bool(fair - p < block), challenge=chal, rule_ok=bool(r.rule_ok),
+                             final=final, won=bool(won), units=(decimal(price) - 1) if won else -1.0))
+    return pd.DataFrame(rows)
+
+
+def log_clv(out: pd.DataFrame, snapshot: str, path=None) -> pd.DataFrame:
+    """Append a clv() result to the running CLV log (one row per pick and snapshot; re-runs replace)."""
+    from pathlib import Path
+    path = Path(path) if path is not None else CLV_LOG
+    new = out.assign(snapshot=snapshot)
+    if path.exists():
+        new = pd.concat([pd.read_csv(path), new], ignore_index=True)
+    new = new.drop_duplicates(["date", "player", "stat", "side", "line", "snapshot"], keep="last")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    new.to_csv(path, index=False)
+    return new
+
+
 if __name__ == "__main__":
     import sys
+    from pathlib import Path
     if len(sys.argv) >= 4 and sys.argv[1] == "clv":
         from .tracker import load
         picks = load()
         picks = picks[(picks.date == sys.argv[3]) & (picks.kind != "live")]
         out = clv(picks, pd.read_csv(sys.argv[2]))
+        if "--log" in sys.argv[4:]:
+            log_clv(out, Path(sys.argv[2]).stem)
         print(out.to_string(index=False))
         moved = out.move.dropna()
         print(f"\nSame-line picks: {len(moved)}, average move {moved.mean():+.2f} points "
               f"({(moved > 0).sum()} toward us, {(moved < 0).sum()} against); "
               f"line moves toward us: {(out.line_move > 0).sum()}, against: {(out.line_move < 0).sum()}")
+    elif len(sys.argv) >= 3 and sys.argv[1] == "market":
+        t = market_test(sys.argv[2:])
+
+        def rec(d):
+            return f"{int(d.won.sum())}-{int((~d.won).sum())}, {d.units.sum():+.2f} units (n={len(d)})"
+        pool = t[(t.edge >= 0.04) & t.price.between(-200, 150) & ((t.side == "under") | t.rule_ok)]
+        one = pool.sort_values("edge", ascending=False).drop_duplicates(["date", "player", "side"])
+        print(f"Sides with market data: {len(t)}; failing the check: {t.blocked.mean():.0%}")
+        for name, d in (("Challenge candidates", t[t.challenge]), ("Model-edge sides (4%+)", pool),
+                        ("...one per player and side", one)):
+            print(f"{name}: blocked {rec(d[d.blocked])} | passed {rec(d[~d.blocked])}")
+        print(f"Blocked model-edge sides where DK and the market agree within 2 points (no-vig): "
+              f"{int((pool.blocked & (pool.nv_gap >= -0.02)).sum())} of {int(pool.blocked.sum())}")
     else:
         print(run())

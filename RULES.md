@@ -175,3 +175,29 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
   `python -m sportsedge.review clv <snapshot.csv> <date>`.
   - Correction to the Dec 3 CLV note: Giddey's line falling 10.5 → 9.5 moved *against* our over.
   - From saved prices: 6 picks moved toward us, 2 against, 3 were flat and 4 couldn't be measured.
+
+## Dec 5 learning review (night of Dec 4; full write-up: history/reviews/2026-12-05.md)
+
+- **Waitlist only for a questionable teammate who matters (clarifies the Dec 3 "place unders early"
+  rule).** Hold an under for the pre-tip check only when the questionable teammate averages 20+
+  minutes over his last 10 games AND played in his team's last game. Otherwise place it early.
+  - An absence that's already in the player's recent games is priced in. In the usage review, boosts
+    for teammates who had already sat came in at 0.85 of projection (271 props), vs 1.02 for new
+    absences (58).
+  - Dec 4: all three triggers were non-factors. Martin had missed DAL's last 2 games, Sasser averages
+    14 minutes, and Lawal averages 4.6 minutes and hadn't played since Nov 15.
+  - Meanwhile 2 of the 3 held unders moved toward us before we could bet them: Gafford -122 → -146,
+    and Kyrie's line 22.5 → 21.5.
+  - Medium confidence: the principle rests on 329 props; the direct test is 3 picks.
+- **Correction (Gafford, Dec 4):** Lawal sitting did not mean more rebounds for Gafford. Lawal wasn't
+  on the injury report and barely plays.
+  - Gafford's 11 came from 33 minutes (the same as DAL's previous game, vs a 23.4 average) and a
+    7-rebound 4th quarter.
+  - Watch list: after a 30%+ minutes spike, the model's projection runs 8-12% low (159 player-games).
+- **Measurement tools (`sportsedge/review.py`):**
+  - `python -m sportsedge.review clv <snapshot> <date> --log` appends to
+    `history/reviews/clv_log.csv`. Rows for games already under way at snapshot time (live prices)
+    are skipped.
+  - `python -m sportsedge.review market data/priced_*.csv` re-runs the market-check test.
+  - The injury audit now flags regular teammates who played under half their minutes (`exit_team`,
+    `exit_opp`; Dort left after 4 minutes on Dec 4).
