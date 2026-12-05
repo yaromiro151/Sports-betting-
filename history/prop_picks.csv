@@ -447,3 +447,12 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-04,nba,under,PHI @ ATL,Nickeil Alexander-Walker,pts,under,21.5,-116.0,0.662,9.0,W,21.0,0.8620689655172413
 2026-12-04,nba,under,SA @ DAL,Daniel Gafford,reb,under,6.5,-122.0,0.696,10.0,L,11.0,-1.0
 2026-12-04,nba,single,PHI @ ATL,VJ Edgecombe,ast,over,4.5,106.0,0.582,10.0,W,6.0,1.06
+2026-12-05,nba,under,BOS @ DET,Jayson Tatum,3pm,under,2.5,119.0,0.666,6.0,,,
+2026-12-05,nba,under,BOS @ DET,Jayson Tatum,pts,under,25.5,-104.0,0.621,4.0,,,
+2026-12-05,nba,under,MEM @ POR,Ty Jerome,pts,under,20.5,-103.0,0.636,9.0,,,
+2026-12-05,nba,under,BOS @ DET,Daniss Jenkins,pts,under,14.5,-116.0,0.71,10.0,,,
+2026-12-05,nba,under,MEM @ POR,Cedric Coward,ast,under,3.5,-115.0,0.7,10.0,,,
+2026-12-05,nba,under,MEM @ POR,Kris Murray,pts,under,7.5,-126.0,0.818,10.0,,,
+2026-12-05,nba,under,MEM @ POR,Ja Morant,ast,under,6.5,-142.0,0.737,7.0,,,
+2026-12-05,nba,under,MEM @ POR,Ja Morant,pts,under,18.5,-122.0,0.652,3.0,,,
+2026-12-05,nba,under,MEM @ POR,Deni Avdija,pts,under,25.5,-107.0,0.676,10.0,,,
