@@ -440,10 +440,10 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-03,nba,live,UTAH @ POR,Ace Bailey,3pm,under,0.5,150.0,0.573,5.0,L,1.0,-1.0
 2026-12-03,nba,live,UTAH @ POR,Jrue Holiday,pts,over,13.5,-120.0,0.66,5.0,L,12.0,-1.0
 2026-12-03,nba,live,UTAH @ POR,Jrue Holiday,reb,over,5.5,-135.0,0.727,5.0,L,5.0,-1.0
-2026-12-04,nba,under,SA @ DAL,Kyrie Irving,pts,under,22.5,-115.0,0.796,5.0,,,
-2026-12-04,nba,under,SA @ DAL,Kyrie Irving,3pm,under,3.5,-164.0,0.77,5.0,,,
-2026-12-04,nba,under,PHI @ ATL,Jalen Johnson,ast,under,6.5,104.0,0.666,10.0,,,
-2026-12-04,nba,under,PHI @ ATL,Dyson Daniels,pts,under,10.5,-111.0,0.69,10.0,,,
-2026-12-04,nba,under,PHI @ ATL,Nickeil Alexander-Walker,pts,under,21.5,-116.0,0.662,9.0,,,
-2026-12-04,nba,under,SA @ DAL,Daniel Gafford,reb,under,6.5,-122.0,0.696,10.0,,,
-2026-12-04,nba,single,PHI @ ATL,VJ Edgecombe,ast,over,4.5,106.0,0.582,10.0,,,
+2026-12-04,nba,under,SA @ DAL,Kyrie Irving,pts,under,22.5,-115.0,0.796,5.0,W,16.0,0.8695652173913042
+2026-12-04,nba,under,SA @ DAL,Kyrie Irving,3pm,under,3.5,-164.0,0.77,5.0,W,2.0,0.6097560975609757
+2026-12-04,nba,under,PHI @ ATL,Jalen Johnson,ast,under,6.5,104.0,0.666,10.0,W,6.0,1.04
+2026-12-04,nba,under,PHI @ ATL,Dyson Daniels,pts,under,10.5,-111.0,0.69,10.0,L,17.0,-1.0
+2026-12-04,nba,under,PHI @ ATL,Nickeil Alexander-Walker,pts,under,21.5,-116.0,0.662,9.0,W,21.0,0.8620689655172413
+2026-12-04,nba,under,SA @ DAL,Daniel Gafford,reb,under,6.5,-122.0,0.696,10.0,L,11.0,-1.0
+2026-12-04,nba,single,PHI @ ATL,VJ Edgecombe,ast,over,4.5,106.0,0.582,10.0,W,6.0,1.06
