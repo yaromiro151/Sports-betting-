@@ -83,3 +83,11 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 - Audit: flags regular teammates who left early. New `review.market_test`. 5 new tests (25 pass).
 - Not changed: stakes, caps, bet-type switches (none has 30+ new bets), model weight (Monday's
   learn run).
+
+## Dec 5: market check requires Pinnacle or 3+ books (user approved)
+- The coach proposed it from the Kyrie points drop on Dec 4 (medium-low confidence, one case). The
+  user said yes.
+- Effect on the Dec 5 board: it unblocks 11 thin-market sides, none of which the rules allow tonight
+  (role-player overs, guard rebounds, low-volume threes, a second Coward under). So no pick changed.
+- Measured going forward: blocked vs passed candidates are logged in the snapshots, and
+  `review.market_test` re-runs at 30 blocked Challenge candidates.

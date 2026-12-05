@@ -201,3 +201,9 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
   - `python -m sportsedge.review market data/priced_*.csv` re-runs the market-check test.
   - The injury audit now flags regular teammates who played under half their minutes (`exit_team`,
     `exit_opp`; Dort left after 4 minutes on Dec 4).
+- **Market check needs a solid read (Dec 5, user decision).** The check (skip when DraftKings is 3+
+  points worse than the market's fair price) may only block a bet when Pinnacle prices the prop or 3+
+  other books do. With a thinner market, show the gap as a caution but don't block. Code:
+  `consensus.add_market(board, cons)` adds `mkt_o`, `mkt_u`, `mkt_solid`, `mkt_ok_o` and `mkt_ok_u`.
+  Why: on Dec 4 Kyrie U22.5→21.5 was dropped on one book's quote (-3.6). At tip, 4 books read -1.8,
+  and he scored 16.

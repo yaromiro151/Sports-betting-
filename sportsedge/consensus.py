@@ -98,6 +98,33 @@ def compare(df: pd.DataFrame, target: str = "draftkings") -> pd.DataFrame:
     return out.drop(columns=["book"])
 
 
+# The market check: skip a bet when DraftKings' price is 3+ points worse than the market's fair price.
+# It may only block when the market read is solid: Pinnacle prices the prop, or 3+ other books do
+# (user decision, Dec 5: Kyrie U22.5 was dropped Dec 4 on one book's quote and would have won).
+MKT_BLOCK, MIN_BOOKS = -0.03, 3
+
+
+def add_market(board: pd.DataFrame, cons: pd.DataFrame) -> pd.DataFrame:
+    """Merge the consensus into a priced board and add the market check for each side.
+
+    mkt_o / mkt_u: market fair probability (Pinnacle when it prices the prop, else the other books'
+    average) minus DraftKings' implied probability, per side. mkt_solid: Pinnacle or 3+ books.
+    mkt_ok_o / mkt_ok_u: False only when the read is solid and DraftKings is 3+ points worse.
+    """
+    keep = ["player", "stat", "line", "cons_over", "sharp_over", "n_books"]
+    n = board.drop(columns=[c for c in keep[3:] if c in board.columns]).merge(
+        cons[keep], on=["player", "stat", "line"], how="left")
+    fair = n.sharp_over.where(n.sharp_over.notna(), n.cons_over)
+    imp = lambda col: np.array([implied_prob(p) if pd.notna(p) else np.nan for p in n[col]], dtype=float)
+    n["mkt_o"] = fair - imp("over")
+    n["mkt_u"] = (1 - fair) - imp("under")
+    n["mkt_solid"] = n.sharp_over.notna() | (n.n_books.fillna(0) >= MIN_BOOKS)
+    for side in ("o", "u"):
+        gap = n[f"mkt_{side}"]
+        n[f"mkt_ok_{side}"] = ~n.mkt_solid | gap.isna() | (gap > MKT_BLOCK)
+    return n
+
+
 def snapshot(sport: str) -> tuple[pd.DataFrame, int | None]:
     raw, credits = _fetch(sport)
     out = compare(raw)
