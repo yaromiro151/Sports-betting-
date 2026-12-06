@@ -303,3 +303,16 @@ date,kind,game,player,stat,side,line,final,result,minutes,usual_min,exit,near_mi
 2026-12-04,under,PHI @ ATL,Nickeil Alexander-Walker,pts,under,21.5,21.0,W,31.0,32.2,False,False,,,Luguentz Dort,
 2026-12-04,under,SA @ DAL,Daniel Gafford,reb,under,6.5,11.0,L,33.0,23.4,False,False,,,,
 2026-12-04,single,PHI @ ATL,VJ Edgecombe,ast,over,4.5,6.0,W,36.0,34.5,False,False,,,,Luguentz Dort
+2026-12-05,under,BOS @ DET,Jayson Tatum,3pm,under,2.5,4.0,L,37.0,35.6,False,False,,,,Paul Reed
+2026-12-05,under,BOS @ DET,Jayson Tatum,pts,under,25.5,27.0,L,37.0,35.6,False,False,,,,Paul Reed
+2026-12-05,under,MEM @ POR,Ty Jerome,pts,under,20.5,15.0,W,27.0,28.3,False,False,,Jrue Holiday,,
+2026-12-05,under,BOS @ DET,Daniss Jenkins,pts,under,14.5,22.0,L,37.0,35.1,False,False,,,Paul Reed,
+2026-12-05,under,MEM @ POR,Cedric Coward,ast,under,3.5,2.0,W,28.0,29.1,False,False,,Jrue Holiday,,
+2026-12-05,under,MEM @ POR,Kris Murray,pts,under,7.5,9.0,L,27.0,21.4,False,False,,Jrue Holiday,,
+2026-12-05,under,MEM @ POR,Ja Morant,ast,under,6.5,1.0,W,33.0,26.7,False,False,Jrue Holiday,,,
+2026-12-05,under,MEM @ POR,Ja Morant,pts,under,18.5,26.0,L,33.0,26.7,False,False,Jrue Holiday,,,
+2026-12-05,under,MEM @ POR,Deni Avdija,pts,under,25.5,23.0,W,39.0,32.2,False,False,Jrue Holiday,,,
+2026-12-05,live,BOS @ DET,Paul George,pts,over,16.5,16.0,L,34.0,30.0,False,True,,,,Paul Reed
+2026-12-05,live,BOS @ DET,Derrick White,ast,over,7.5,8.0,W,34.0,30.4,False,False,,,,Paul Reed
+2026-12-05,live,BOS @ DET,Paul Reed Jr,pts,over,6.5,2.0,L,12.0,25.8,True,False,,,,
+2026-12-05,live,BOS @ DET,Paul George,reb,over,6.5,10.0,W,34.0,30.0,False,False,,,,Paul Reed
