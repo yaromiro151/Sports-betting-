@@ -112,6 +112,10 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 ## Nov 29 lessons (learning review, 270 graded bets)
 
 - **NBA rebound overs are OFF** (50 bets, -10%; live reb overs went 17 of 41 today). Rebounds only when the player needs 1 more with 8+ minutes left.
+  - **Updated Dec 6 (user decision): live rebound overs needing 2+ are back ON** when the calibrated live
+    probability clears the 10% live edge. Calibrated snapshots show 2+-needed sides at 33-23 (+8.3 units, 56 sides),
+    but that is in-sample and logged bets were 25-23. Trial: re-judge at 30 logged bets; switch off if under 50%.
+    Pregame rebound overs are still OFF.
 - **NBA live assists are the best live bet** (18 of 28 today, +4.8 units). Primary handlers and bench guards in a close game first.
 - **NFL live: catches beat yards.** Live catch overs 5 of 7; live yardage overs 6 of 14. Bet volume (catches, carries, attempts), not yards.
 - **Pregame unders went 6 for 6** (Fox x2, Graves, Murray, Geno INT, Brissett TDs). Keep them as singles.

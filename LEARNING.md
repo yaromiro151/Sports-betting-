@@ -131,3 +131,10 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   - New `tests/test_review_dec6.py`, including "Paul Reed Jr" grading against ESPN's "Paul Reed".
     33 tests pass.
 - Not changed: RULES.md, stakes, caps, bet-type switches, the market check (user decision).
+
+## Dec 6: live rebound overs needing 2+ turned back on (user approved, trial)
+- Evidence (coach, Dec 6 review): calibrated live snapshots, 2+-needed rebound overs at 10%+ edge went 33-23
+  (+8.3 units). That is in-sample for the calibration, and logged bets were 25-23 (low-medium confidence).
+- Rule: allowed when the calibrated probability clears LIVE_MIN_EDGE (10%). Re-judge at 30 logged bets, and
+  switch off if they hit under 50%. Pregame rebound overs stay off.
+- Not changed: the market check on unders (proposal 1). The user chose to wait; re-test at ~60 blocked unders.
