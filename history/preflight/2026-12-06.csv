@@ -1,6 +1,6 @@
 source,sport,game,team,player,stat,side,line,verdict,reasons
 mine,nfl,SF @ NYG,SF,Brock Purdy,pass_att,under,30.5,WARN,"WARN: raw edge 17%: too big, find the reason before betting"
-mine,nfl,DET @ ATL,ATL,Michael Penix Jr.,pass_tds,under,1.5,WARN,"WARN: raw edge 16%: too big, find the reason before betting"
+mine,nfl,DET @ ATL,ATL,Michael Penix Jr.,pass_tds,under,1.5,BLOCK,"BLOCK: player is Out | BLOCK: QB change: Michael Penix Jr. is out; history is with him | WARN: raw edge 16%: too big, find the reason before betting"
 mine,nfl,GB @ NO,NO,Chris Olave,rec,over,5.5,BLOCK,BLOCK: QB change: Tyler Shough is out; history is with him
 mine,nfl,PHI @ ARI,PHI,Joe Milton,pass_cmp,under,18.5,WARN,"WARN: only 3 games of history | WARN: raw edge 29%: too big, find the reason before betting"
 mine,nfl,MIA @ DEN,DEN,Bo Nix,pass_tds,under,1.5,PASS,
