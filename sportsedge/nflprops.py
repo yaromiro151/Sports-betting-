@@ -123,6 +123,9 @@ def price(board: pd.DataFrame, w: pd.DataFrame, dfac: pd.DataFrame, inj: pd.Data
     from .pricing import implied_prob
     w = w.assign(_n=w.player.map(_norm))
     status = {_norm(p): s for p, s in zip(inj.player, inj.status)} if not inj.empty else {}
+    # QB change: when a team's most recent starter is out, its passing and receiving history no longer applies
+    last_qb = {t: gg.player.iloc[-1] for t, gg in w[w.attempts >= 10].sort_values("week").groupby("team")}
+    qb_out = {t for t, p in last_qb.items() if status.get(_norm(p), "") in ("Out", "Doubtful", "Injured Reserve")}
     out = []
     for r in board.dropna(subset=["over"]).itertuples(index=False):
         n = _norm(r.player)
@@ -178,6 +181,8 @@ def price(board: pd.DataFrame, w: pd.DataFrame, dfac: pd.DataFrame, inj: pd.Data
             vol, note = False, "upset check (favorite may trail and abandon the run)"
         if vol and home in windy_homes and stat in ("pass_yds", "rec_yds", "rec", "completions", "pass_tds"):
             vol, note = False, "wind 20+ mph"
+        if team in qb_out and stat in ("pass_yds", "rec_yds", "rec", "completions", "attempts", "pass_tds", "ints"):
+            vol, note = False, "QB change: history is with the old starter"
         if p_over - implied_prob(r.over) >= 0.15 and vol:
             vol, note = False, "edge too big: check role/news"
         if st == "Questionable":

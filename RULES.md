@@ -221,3 +221,5 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
   - **Save every halftime snapshot**, even on nights with no live bets.
   - **Pick log:** `prop_picks.csv` now has `placed` (False = dropped at the pre-tip check) and
     `logged_at`. Mark drops with `tracker.set_placed(date, player, stat, False)`.
+
+- **QB change = new history (Dec 6).** If a team's most recent starting QB is out, skip every passing and receiving prop on that team (overs and unders) until the new QB has 2+ starts. The old numbers belong to the old QB. DK posting no props for a team's QB is a warning sign. This is now enforced in nflprops.price ("QB change" note).

@@ -86,7 +86,7 @@ def candidates(nba: pd.DataFrame | None, nfl: pd.DataFrame | None, windy_homes: 
                              price=r.over, other=r.under, model_p=r.model_over,
                              why=f"Model {r.model_over:.0%} vs DK {implied_prob(r.over):.0%}; hit {r.hit_season:.0%} this season"))
         u = nfl[nfl.stat.isin(keep) & (nfl.edge_under >= 0.06) & (nfl.hit_season <= 0.4) & (nfl.hit_l3 <= 0.34)
-                & nfl.under.between(-200, 150) & ~nfl.note.fillna("").str.contains("low volume|QUESTIONABLE")]
+                & nfl.under.between(-200, 150) & ~nfl.note.fillna("").str.contains("low volume|QUESTIONABLE|QB change")]
         for r in u.itertuples(index=False):
             # wind and rain push teams to run: no rushing unders in those games
             if r.stat in ("rush_att", "rush_yds") and windy_homes and r.game.split(" @ ")[-1] in windy_homes:

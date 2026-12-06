@@ -462,7 +462,7 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-05,nba,live,BOS @ DET,Paul George,reb,over,6.5,105.0,0.615,5.0,W,10.0,1.0499999999999998,True,
 2026-12-06,nfl,pregame,SF @ NYG,Brock Purdy,pass_att,under,30.5,-120.0,0.713,10.0,,,,True,2026-12-06T16:55Z
 2026-12-06,nfl,pregame,DET @ ATL,Michael Penix Jr.,pass_tds,under,1.5,-110.0,0.688,10.0,,,,True,2026-12-06T16:55Z
-2026-12-06,nfl,pregame,GB @ NO,Chris Olave,rec,over,5.5,-105.0,0.624,7.0,,,,True,2026-12-06T16:55Z
+2026-12-06,nfl,pregame,GB @ NO,Chris Olave,rec,over,5.5,-105.0,0.624,7.0,,,,False,2026-12-06T16:55Z
 2026-12-06,nfl,pregame,PHI @ ARI,Joe Milton,pass_cmp,under,18.5,-110.0,0.811,10.0,,,,True,2026-12-06T16:55Z
 2026-12-06,nfl,pregame,MIA @ DEN,Bo Nix,pass_tds,under,1.5,-126.0,0.651,5.0,,,,True,2026-12-06T16:55Z
 2026-12-06,nfl,pregame,BUF @ NE,Josh Allen,pass_tds,under,1.5,-139.0,0.707,9.0,,,,True,2026-12-06T16:55Z

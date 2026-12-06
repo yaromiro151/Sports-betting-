@@ -138,3 +138,9 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 - Rule: allowed when the calibrated probability clears LIVE_MIN_EDGE (10%). Re-judge at 30 logged bets, and
   switch off if they hit under 50%. Pregame rebound overs stay off.
 - Not changed: the market check on unders (proposal 1). The user chose to wait; re-test at ~60 blocked unders.
+
+## 2026-12-06: Olave priced on the wrong QB
+- Chris Olave O5.5 catches went out (Challenge $9, user single, parlay leg) on history built entirely with Tyler Shough. Shough was inactive and Spencer Rattler started. The user caught it.
+- DK's 5.5 at -105 already priced in Rattler, and 4 books agreed, so the real edge was about zero, not 11%.
+- Fix: nflprops.price flags "QB change" when a team's last starter is Out, Doubtful or on IR, and blocks that team's passing and receiving props. The Challenge under filter skips them too. 2 new tests.
+- Also: I wrongly paired Joe Milton with ARI. He is PHI's QB, so McBride (ARI) never conflicted with the Milton under. Check team membership from data, not memory.
