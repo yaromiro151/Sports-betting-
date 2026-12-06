@@ -30,3 +30,19 @@ def test_same_qb_no_flag():
     inj = pd.DataFrame(columns=["team", "player", "status", "comment"])
     p = nflprops.price(_board(), _weekly(), pd.DataFrame(), inj, set())
     assert "QB change" not in p.note.iloc[0]
+
+
+def test_backup_with_partial_game_still_flags():
+    """Mistake caught Dec 6: Rudolph threw 15 passes in relief, so a 'last passer' check missed the change."""
+    w = _weekly()
+    w = w[~((w.player == "Old Starter") & (w.week == 5))]
+    relief = dict(opp="CIN", week=5, pass_yds=142, carries=0, rush_yds=0, completions=9, ints=0, pass_tds=1,
+                  targets=0, rec=0, rec_yds=0, tds=0, attempts=15, player="Backup Guy", pos="QB", team="NO")
+    w = pd.concat([w, pd.DataFrame([relief])], ignore_index=True)
+    board = pd.concat([_board(), pd.DataFrame([dict(player="Backup Guy", stat="pass_att", line=26.5, over=-110,
+                                                    under=-110, home="NO", away="GB",
+                                                    commence="2026-12-06T18:00:00Z")])], ignore_index=True)
+    inj = pd.DataFrame(columns=["team", "player", "status", "comment"])
+    p = nflprops.price(board, w, pd.DataFrame(), inj, set())
+    wo = p[p.player == "Wide Out"].iloc[0]
+    assert not wo.rule_ok and "QB change" in wo.note

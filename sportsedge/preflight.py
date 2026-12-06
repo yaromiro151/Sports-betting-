@@ -64,8 +64,8 @@ def _market_edge(r, side: str, out: list) -> None:
 def nfl_checks(picks: pd.DataFrame, priced: pd.DataFrame, w: pd.DataFrame, inj: pd.DataFrame,
                wx_homes: set) -> list[list]:
     status = {_norm(p): s for p, s in zip(inj.player, inj.status)} if not inj.empty else {}
-    last_qb = {t: g.player.iloc[-1] for t, g in w[w.attempts >= 10].sort_values("week").groupby("team")}
-    qb_out = {t: p for t, p in last_qb.items() if status.get(_norm(p), "") in OUT}
+    from .nflprops import qb_changes
+    qb_out = qb_changes(w, inj, priced if "stat" in priced.columns else None)
     per_week = w.groupby("week").team.nunique()
     complete = int(per_week[per_week >= 20].index.max()) if (per_week >= 20).any() else int(w.week.max())
     team_last = w.groupby("team").week.max()
@@ -85,7 +85,7 @@ def nfl_checks(picks: pd.DataFrame, priced: pd.DataFrame, w: pd.DataFrame, inj: 
         elif st == "Questionable":
             out.append(("WAIT", "player is questionable"))
         if team in qb_out and p.stat in PASS_REC:
-            out.append(("BLOCK", f"QB change: {qb_out[team]} is out; history is with him"))
+            out.append(("BLOCK", f"QB change: history is with {qb_out[team]}, who is not starting today"))
         if home in wx_homes:
             if p.side == "over" and p.stat in PASS_REC:
                 out.append(("BLOCK", f"weather at {home}: no passing/receiving overs"))

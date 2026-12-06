@@ -123,9 +123,9 @@ def price(board: pd.DataFrame, w: pd.DataFrame, dfac: pd.DataFrame, inj: pd.Data
     from .pricing import implied_prob
     w = w.assign(_n=w.player.map(_norm))
     status = {_norm(p): s for p, s in zip(inj.player, inj.status)} if not inj.empty else {}
-    # QB change: when a team's most recent starter is out, its passing and receiving history no longer applies
-    last_qb = {t: gg.player.iloc[-1] for t, gg in w[w.attempts >= 10].sort_values("week").groupby("team")}
-    qb_out = {t for t, p in last_qb.items() if status.get(_norm(p), "") in ("Out", "Doubtful", "Injured Reserve")}
+    # QB change: when the team's main passer is out (or today's board prices a different QB),
+    # its passing and receiving history no longer applies
+    qb_out = set(qb_changes(w, inj, board))
     out = []
     for r in board.dropna(subset=["over"]).itertuples(index=False):
         n = _norm(r.player)
@@ -199,3 +199,25 @@ def price(board: pd.DataFrame, w: pd.DataFrame, dfac: pd.DataFrame, inj: pd.Data
             log=", ".join(str(int(x)) for x in g[stat].tail(5)),
         ))
     return pd.DataFrame(out)
+
+
+def qb_changes(w: pd.DataFrame, inj: pd.DataFrame, board: pd.DataFrame | None = None) -> dict:
+    """{team: main passer} for teams whose main passer (most attempts over the team's last 3 games)
+    is out, or whose QB priced on today's board (pass_att prop) is someone else. A backup who threw
+    15 passes in relief is not the history the receivers' numbers were built with."""
+    status = {_norm(p): s for p, s in zip(inj.player, inj.status)} if not inj.empty else {}
+    out_status = ("Out", "Doubtful", "Injured Reserve")
+    recent = w[w.attempts > 0].sort_values("week")
+    primary = {}
+    for t, gg in recent.groupby("team"):
+        weeks = sorted(gg.week.unique())[-3:]
+        primary[t] = gg[gg.week.isin(weeks)].groupby("player").attempts.sum().idxmax()
+    today = {}
+    if board is not None and not board.empty:
+        team_of = w.sort_values("week").assign(_n=w.player.map(_norm)).groupby("_n").team.last()
+        for pl in board.loc[board.stat == "pass_att", "player"].unique():
+            t = team_of.get(_norm(pl))
+            if t is not None:
+                today[t] = pl
+    return {t: p for t, p in primary.items()
+            if status.get(_norm(p), "") in out_status or (t in today and _norm(today[t]) != _norm(p))}
