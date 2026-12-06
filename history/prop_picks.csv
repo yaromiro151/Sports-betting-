@@ -471,6 +471,6 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-06,nba,pregame,SAC @ DEN,Aaron Gordon,pts,under,11.5,102.0,0.666,10.0,,,,True,2026-12-06T16:55Z
 2026-12-06,nba,pregame,ORL @ CLE,Desmond Bane,reb,under,3.5,112.0,0.587,7.0,,,,True,2026-12-06T16:55Z
 2026-12-06,nba,pregame,PHX @ HOU,Collin Gillespie,ast,under,3.5,-105.0,0.633,7.0,,,,True,2026-12-06T16:55Z
-2026-12-06,nba,pregame,MIL @ UTAH,Brice Sensabaugh,pts,under,15.5,-110.0,0.781,10.0,,,,True,2026-12-06T16:55Z
+2026-12-06,nba,pregame,MIL @ UTAH,Brice Sensabaugh,pts,under,15.5,-110.0,0.781,10.0,,,,False,2026-12-06T16:55Z
 2026-12-06,nba,pregame,WSH @ NY,Jalen Brunson,3pm,under,2.5,-117.0,0.642,6.0,,,,False,2026-12-06T16:55Z
 2026-12-06,nba,pregame,PHX @ HOU,Alperen Sengun,pts,over,19.5,-117.0,0.629,5.0,,,,True,2026-12-06T16:55Z

@@ -49,3 +49,11 @@ Write `history/reviews/<YYYY-MM-DD>.md` for the night reviewed, phone-friendly, 
 - Be honest: say when the system was simply wrong, and when it was unlucky.
 - Never print or store the Odds API key; you should not need it.
 - Finish with a 6–10 line summary for the main session to relay to the user.
+
+## Mistakes vs losses (added Dec 6)
+When a pick lost (or nearly went out) because of bad information or a bad read (wrong QB, wrong team,
+stale role, weather the model missed, a data error), it is a **mistake**, not variance. Add it to
+`MISTAKES.md` the same day, with the check that stops it. The pick-auditor (`.claude/agents/pick-auditor.md`)
+turns it into a coded preflight check with a test. Each morning, also re-run
+`python -m sportsedge.preflight <yesterday>` and note any pick that lost while flagged WARN, so the
+WARN thresholds can be tuned with evidence.

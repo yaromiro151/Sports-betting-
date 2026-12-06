@@ -1,0 +1,237 @@
+"""Preflight: every pick is checked against past mistakes before it goes to the user.
+
+Each check here exists because a real pick went wrong. MISTAKES.md lists them, and a new mistake
+should end up as a new check here, with a test.
+
+Verdicts:
+  BLOCK  do not bet (a rule says no, or the data contradicts the pick)
+  WAIT   hold until news clears (questionable player or teammate)
+  WARN   allowed, but the auditor must write one line on why it is still fine
+  PASS   nothing found
+
+Usage: python -m sportsedge.preflight 2026-12-06 [--wx TEN,CHI] [--csv extra_picks.csv]
+"""
+from __future__ import annotations
+
+import argparse
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+from .props import _norm
+
+ROOT = Path(__file__).resolve().parent.parent
+PASS_REC = {"pass_yds", "pass_cmp", "pass_att", "pass_tds", "pass_int", "rec", "rec_yds"}
+LOW_COUNT = {"pass_tds", "pass_int", "anytime_td", "3pm"}   # too small for ratio checks
+OUT = {"Out", "Doubtful", "Injured Reserve", "Suspension"}
+RANK = {"BLOCK": 3, "WAIT": 2, "WARN": 1, "PASS": 0}
+
+
+def _side_cols(side: str) -> tuple[str, str]:
+    return ("over", "under") if side == "over" else ("under", "over")
+
+
+def _ratio_checks(r, out: list) -> None:
+    """Line far from his history means a role or news change. Model far from line means a data error."""
+    if r["stat"] in LOW_COUNT:
+        return
+    season, line, mu = r.get("season"), r["line"], r.get("mu")
+    if pd.notna(season) and season >= 3 and line > 0:
+        q = line / season
+        if q > 1.35 or q < 0.7:
+            out.append(("BLOCK", f"line {line} vs season avg {season:.1f}: role or news changed (new role = new history)"))
+        elif q > 1.2 or q < 0.8:
+            out.append(("WARN", f"line {line} vs season avg {season:.1f}: check role"))
+    if pd.notna(mu) and line > 0 and abs(mu / line - 1) > 0.35:
+        out.append(("BLOCK", f"model {mu:.1f} vs line {line}: data error or news the model doesn't know (weather, QB, role)"))
+
+
+def _market_edge(r, side: str, out: list) -> None:
+    ok = r.get(f"mkt_ok_{side[0]}")
+    if ok is not None and pd.notna(ok) and not bool(ok):
+        out.append(("BLOCK", "market check: DK 3+ pts worse than a solid read"))
+    from .pricing import implied_prob
+    mp = r["model_over"] if side == "over" else 1 - r["model_over"]
+    price = r[_side_cols(side)[0]]
+    if pd.notna(price):
+        e = mp - implied_prob(price)
+        if e >= 0.15:
+            out.append(("BLOCK" if side == "over" else "WARN",
+                        f"raw edge {e:.0%}: too big, find the reason before betting"))
+
+
+def nfl_checks(picks: pd.DataFrame, priced: pd.DataFrame, w: pd.DataFrame, inj: pd.DataFrame,
+               wx_homes: set) -> list[list]:
+    status = {_norm(p): s for p, s in zip(inj.player, inj.status)} if not inj.empty else {}
+    last_qb = {t: g.player.iloc[-1] for t, g in w[w.attempts >= 10].sort_values("week").groupby("team")}
+    qb_out = {t: p for t, p in last_qb.items() if status.get(_norm(p), "") in OUT}
+    per_week = w.groupby("week").team.nunique()
+    complete = int(per_week[per_week >= 20].index.max()) if (per_week >= 20).any() else int(w.week.max())
+    team_last = w.groupby("team").week.max()
+    res = []
+    for p in picks.itertuples(index=False):
+        out = []
+        m = priced[(priced.player.map(_norm) == _norm(p.player)) & (priced.stat == p.stat)]
+        m = m.iloc[(m.line - p.line).abs().argsort()] if len(m) else m
+        g = w[w.player.map(_norm) == _norm(p.player)].sort_values("week")
+        team = g.team.iloc[-1] if len(g) else "?"
+        home = p.game.split(" @ ")[-1]
+        if team != "?" and team not in p.game.split(" @ "):
+            out.append(("BLOCK", f"data says he plays for {team}, not in {p.game}"))
+        st = status.get(_norm(p.player), "")
+        if st in OUT:
+            out.append(("BLOCK", f"player is {st}"))
+        elif st == "Questionable":
+            out.append(("WAIT", "player is questionable"))
+        if team in qb_out and p.stat in PASS_REC:
+            out.append(("BLOCK", f"QB change: {qb_out[team]} is out; history is with him"))
+        if home in wx_homes:
+            if p.side == "over" and p.stat in PASS_REC:
+                out.append(("BLOCK", f"weather at {home}: no passing/receiving overs"))
+            if p.side == "under" and p.stat in ("rush_att", "rush_yds"):
+                out.append(("BLOCK", f"weather at {home}: no rushing unders"))
+        if team in team_last.index and team_last[team] < complete - 1:
+            out.append(("WARN", f"{team}'s last game in data is week {team_last[team]}: data may be stale"))
+        if len(g) < 3:
+            out.append(("BLOCK", f"only {len(g)} games of history"))
+        elif len(g) < 5:
+            out.append(("WARN", f"only {len(g)} games of history"))
+        if len(m):
+            r = m.iloc[0].to_dict()
+            if p.side == "over" and not bool(r.get("rule_ok", True)):
+                out.append(("BLOCK", f"rule: {r.get('note') or 'not rule-ok'}"))
+            _ratio_checks(r, out)
+            _market_edge(r, p.side, out)
+        else:
+            out.append(("WARN", "not on today's priced board: can't re-check model or market"))
+        res.append([p, team, out])
+    return res
+
+
+def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj: pd.DataFrame,
+               names: dict) -> list[list]:
+    full2abbr = {v: k for k, v in names.items()}
+    inj = inj.assign(abbr=inj.team_name.map(full2abbr)) if not inj.empty else inj
+    status = {_norm(p): s for p, s in zip(inj.player, inj.status)} if not inj.empty else {}
+    box = box.assign(_n=box.player.map(_norm)).sort_values("game_date")
+    res = []
+    for p in picks.itertuples(index=False):
+        out = []
+        m = priced[(priced.player.map(_norm) == _norm(p.player)) & (priced.stat == p.stat)]
+        m = m.iloc[(m.line - p.line).abs().argsort()] if len(m) else m
+        g = box[box._n == _norm(p.player)]
+        team = g.team.iloc[-1] if len(g) else "?"
+        if team != "?" and team not in p.game.split(" @ "):
+            out.append(("BLOCK", f"data says he plays for {team}, not in {p.game}"))
+        st = status.get(_norm(p.player), "")
+        if st in OUT:
+            out.append(("BLOCK", f"player is {st}"))
+        elif st in ("Questionable", "Day-To-Day", "Doubtful"):
+            out.append(("WAIT", f"player is {st}"))
+        if len(g) >= 6:
+            season_min, l3_min = g["min"].mean(), g["min"].tail(3).mean()
+            if season_min > 0 and (l3_min / season_min > 1.25 or l3_min / season_min < 0.75):
+                out.append(("BLOCK", f"role changed: {l3_min:.0f} min last 3 vs {season_min:.0f} season (new role = new history)"))
+        tb = box[box.team == team]
+        dates = sorted(tb.game_date.unique())
+        last2 = set(dates[-2:])
+        if team != "?" and not inj.empty:
+            for q in inj[(inj.abbr == team) & (inj.player.map(_norm) != _norm(p.player))].itertuples(index=False):
+                qg = tb[tb._n == _norm(q.player)]
+                if qg.empty:
+                    continue
+                avg_min, played_last = qg["min"].mean(), dates and qg.game_date.max() == dates[-1]
+                if q.status in ("Questionable", "Day-To-Day") and avg_min >= 20 and played_last and p.side == "under":
+                    out.append(("WAIT", f"teammate {q.player} questionable ({avg_min:.0f} min, played last game)"))
+                if q.status == "Out" and avg_min >= 25 and qg.game_date.max() in last2 and p.side == "under":
+                    out.append(("WARN", f"fresh absence: {q.player} ({avg_min:.0f} min) just went out; usage may rise"))
+        if len(m):
+            r = m.iloc[0].to_dict()
+            if p.side == "over" and not bool(r.get("rule_ok", True)):
+                out.append(("BLOCK", f"rule: {r.get('rule_note') or 'not rule-ok'}"))
+            _ratio_checks(r, out)
+            _market_edge(r, p.side, out)
+        else:
+            out.append(("WARN", "not on today's priced board: can't re-check model or market"))
+        res.append([p, team, out])
+    return res
+
+
+def cross_checks(picks: pd.DataFrame) -> dict:
+    """Stacks: several unders on one player, or on one passing game, are one bet."""
+    extra = {}
+    for _, g in picks.groupby([picks.source, picks.player.map(_norm)]):
+        if len(g) > 1:
+            for i in g.index:
+                extra.setdefault(i, []).append(("WARN", "stacked on one player: counts as one bet"))
+    un = picks[(picks.side == "under") & picks.stat.isin(PASS_REC)]
+    for (_, game), g in un.groupby(["source", "game"]):
+        if g.player.nunique() > 1:
+            for i in g.index:
+                extra.setdefault(i, []).append(("WARN", f"several passing-game unders in {game}: one bet"))
+    return extra
+
+
+def load_picks(date: str, extra_csv: str | None = None) -> pd.DataFrame:
+    rows = []
+    pp = pd.read_csv(ROOT / "history/prop_picks.csv")
+    pp = pp[(pp.date == date) & (pp.kind != "live")]
+    rows.append(pp.assign(source="mine")[["source", "sport", "game", "player", "stat", "side", "line"]])
+    cb = pd.read_csv(ROOT / "history/challenge_bets.csv")
+    cb = cb[cb.date == date]
+    if not cb.empty:
+        rows.append(cb.assign(source="challenge", sport=cb.sport.str.lower())[
+            ["source", "sport", "game", "player", "stat", "side", "line"]])
+    if extra_csv:
+        rows.append(pd.read_csv(extra_csv).assign(source="extra"))
+    return pd.concat(rows, ignore_index=True)
+
+
+def run(date: str, wx_homes: set | None = None, extra_csv: str | None = None) -> pd.DataFrame:
+    picks = load_picks(date, extra_csv)
+    results = []
+    nfl = picks[picks.sport == "nfl"]
+    if not nfl.empty:
+        from . import nflprops
+        f = ROOT / f"data/nfl_priced_{date}.csv"
+        priced = pd.read_csv(f) if f.exists() else pd.DataFrame(columns=["player", "stat", "line"])
+        season = int(date[:4]) if date[5:7] >= "08" else int(date[:4]) - 1
+        results += nfl_checks(nfl, priced, nflprops.weekly(season), nflprops.injuries(), wx_homes or set())
+    nba = picks[picks.sport == "nba"]
+    if not nba.empty:
+        from . import props as P, usage as U
+        f = ROOT / f"data/priced_{date}.csv"
+        priced = pd.read_csv(f) if f.exists() else pd.DataFrame(columns=["player", "stat", "line"])
+        season = int(date[:4]) + 1 if date[5:7] >= "08" else int(date[:4])
+        results += nba_checks(nba, priced, P.load_boxscores(season), P.load_injuries(), U.NBA_TEAM_NAMES)
+    extra = cross_checks(picks)
+    rows = []
+    for (p, team, out), idx in zip(results, list(nfl.index) + list(nba.index)):
+        out = out + extra.get(idx, [])
+        verdict = max((lvl for lvl, _ in out), key=RANK.get, default="PASS")
+        rows.append(dict(source=p.source, sport=p.sport, game=p.game, team=team, player=p.player, stat=p.stat,
+                         side=p.side, line=p.line, verdict=verdict,
+                         reasons=" | ".join(f"{lvl}: {msg}" for lvl, msg in sorted(out, key=lambda x: -RANK[x[0]]))))
+    return pd.DataFrame(rows)
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("date")
+    ap.add_argument("--wx", default="", help="home teams with bad weather, comma separated")
+    ap.add_argument("--csv", default=None, help="extra picks to check (sport,game,player,stat,side,line)")
+    a = ap.parse_args(argv)
+    df = run(a.date, {t for t in a.wx.split(",") if t}, a.csv)
+    pd.set_option("display.width", 250)
+    pd.set_option("display.max_colwidth", 140)
+    out = ROOT / f"history/preflight/{a.date}.csv"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    df.to_csv(out, index=False)
+    print(df.to_string(index=False))
+    print(f"\n{(df.verdict == 'BLOCK').sum()} BLOCK, {(df.verdict == 'WAIT').sum()} WAIT, "
+          f"{(df.verdict == 'WARN').sum()} WARN, {(df.verdict == 'PASS').sum()} PASS -> {out}")
+
+
+if __name__ == "__main__":
+    main()

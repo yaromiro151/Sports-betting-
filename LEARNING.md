@@ -144,3 +144,12 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 - DK's 5.5 at -105 already priced in Rattler, and 4 books agreed, so the real edge was about zero, not 11%.
 - Fix: nflprops.price flags "QB change" when a team's last starter is Out, Doubtful or on IR, and blocks that team's passing and receiving props. The Challenge under filter skips them too. 2 new tests.
 - Also: I wrongly paired Joe Milton with ARI. He is PHI's QB, so McBride (ARI) never conflicted with the Milton under. Check team membership from data, not memory.
+
+## 2026-12-06: Pick auditor and preflight gate (user request)
+- New `sportsedge/preflight.py`: coded checks built from every past mistake.
+  - BLOCK: QB change, wrong team, player out, weather, role change (minutes ±25%), line vs season >35%, model vs line >35%, market check, over not rule-ok, raw over edge ≥15%.
+  - WAIT: questionable player or teammate.
+  - WARN: big under edge, short history, fresh absence, stacks.
+- 7 new tests.
+- New `MISTAKES.md` (9 entries plus a manual checklist) and a `pick-auditor` agent. The learning coach now logs process mistakes there.
+- First run caught Sensabaugh U15.5 (minutes 20 → 29 over the last 3 games). It was dropped before tip.
