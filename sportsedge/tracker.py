@@ -20,7 +20,9 @@ from .props import _norm
 
 PATH = config.HISTORY_DIR / "prop_picks.csv"
 COLS = ["date", "sport", "kind", "game", "player", "stat", "side", "line", "price", "model_p", "stake",
-        "result", "final", "profit"]
+        "result", "final", "profit", "placed", "logged_at"]
+# placed: True when the pick was kept (bet), False when it was dropped at the pre-tip check, blank before
+# Dec 4 (not recorded). logged_at: UTC time the pick was logged (blank before Dec 6).
 NFL_STAT = {"pass_yds": "pass_yds", "rush_yds": "rush_yds", "rec_yds": "rec_yds", "rec": "rec",
             "anytime_td": "tds", "pass_att": "attempts", "pass_cmp": "completions", "pass_int": "ints",
             "pass_tds": "pass_tds", "rush_att": "carries"}
@@ -29,7 +31,10 @@ NFL_STAT = {"pass_yds": "pass_yds", "rush_yds": "rush_yds", "rec_yds": "rec_yds"
 def load() -> pd.DataFrame:
     if not PATH.exists():
         return pd.DataFrame(columns=COLS)
-    return pd.read_csv(PATH)
+    df = pd.read_csv(PATH).reindex(columns=COLS)
+    df["placed"] = df["placed"].astype(object)
+    df["logged_at"] = df["logged_at"].astype(object)
+    return df
 
 
 def save(df: pd.DataFrame) -> None:
@@ -41,6 +46,9 @@ def log(rows: list[dict] | pd.DataFrame) -> pd.DataFrame:
     """Add picks (skips exact duplicates of date/sport/kind/player/stat/side/line)."""
     df = load()
     new = pd.DataFrame(rows).reindex(columns=COLS)
+    from datetime import datetime, timezone
+    new["placed"] = new["placed"].fillna(True)
+    new["logged_at"] = new["logged_at"].fillna(datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"))
     key = ["date", "sport", "kind", "player", "stat", "side", "line"]
     if not df.empty:
         seen = set(map(tuple, df[key].astype(str).values))
@@ -48,6 +56,14 @@ def log(rows: list[dict] | pd.DataFrame) -> pd.DataFrame:
     df = pd.concat([df, new], ignore_index=True)
     save(df)
     return df
+
+
+def set_placed(date: str, player: str, stat: str, placed: bool) -> None:
+    """Mark a logged pick as kept (True) or dropped at the pre-tip check (False)."""
+    df = load()
+    m = (df.date == date) & (df.player.map(_norm) == _norm(player)) & (df.stat == stat) & (df.kind != "live")
+    df.loc[m, "placed"] = placed
+    save(df)
 
 
 def _nba_finals(date: str) -> dict:

@@ -207,3 +207,13 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
   `consensus.add_market(board, cons)` adds `mkt_o`, `mkt_u`, `mkt_solid`, `mkt_ok_o` and `mkt_ok_u`.
   Why: on Dec 4 Kyrie U22.5→21.5 was dropped on one book's quote (-3.6). At tip, 4 books read -1.8,
   and he scored 16.
+- **Process notes (Dec 6 review; no stake change):**
+  - **New role = new history.** Price a player who has changed role (a new starter, or a line 1.4x+ his
+    season average) from his games in that role, or skip the under. On Dec 5, Kris Murray was priced off
+    a 3.8 season average that included 13 bench games; as a starter since Nov 23 he averages 8.0. Pregame
+    unders with the line 1.4x+ the season average are 8-10.
+  - **Pre-tip waitlist check:** re-price the held under with the news (usage layer), then apply the
+    normal market check. Don't drop just because the price moved. Judge this at 20 cases (0 so far).
+  - **Save every halftime snapshot**, even on nights with no live bets.
+  - **Pick log:** `prop_picks.csv` now has `placed` (False = dropped at the pre-tip check) and
+    `logged_at`. Mark drops with `tracker.set_placed(date, player, stat, False)`.
