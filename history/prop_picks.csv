@@ -456,3 +456,7 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-05,nba,under,MEM @ POR,Ja Morant,ast,under,6.5,-142.0,0.737,7.0,,,
 2026-12-05,nba,under,MEM @ POR,Ja Morant,pts,under,18.5,-122.0,0.652,3.0,,,
 2026-12-05,nba,under,MEM @ POR,Deni Avdija,pts,under,25.5,-107.0,0.676,10.0,,,
+2026-12-05,nba,live,BOS @ DET,Paul George,pts,over,16.5,-130.0,0.694,9.0,,,
+2026-12-05,nba,live,BOS @ DET,Derrick White,ast,over,7.5,130.0,0.603,8.0,,,
+2026-12-05,nba,live,BOS @ DET,Paul Reed Jr,pts,over,6.5,110.0,0.696,8.0,,,
+2026-12-05,nba,live,BOS @ DET,Paul George,reb,over,6.5,105.0,0.615,5.0,,,
