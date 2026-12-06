@@ -91,3 +91,43 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   (role-player overs, guard rebounds, low-volume threes, a second Coward under). So no pick changed.
 - Measured going forward: blocked vs passed candidates are logged in the snapshots, and
   `review.market_test` re-runs at 30 blocked Challenge candidates.
+
+## Learning coach review 2026-12-06 (night of Dec 5; full write-up: history/reviews/2026-12-06.md)
+- Night: placed bets 4-6 (-1.81 units). The 11:47 unders went 2-4 (-2.16) and live went 2-2 (+0.35).
+  The three POR unders dropped at 7:10 (Holiday ruled out) would have gone 2-1 (+0.64).
+- **Variance vs error:**
+  - All six placed unders moved toward us or stayed flat by tip. Same line, +1.7 points vig-inclusive;
+    about fair (-0.3) against the no-vig close.
+  - At closing prices they were worth 3.1 wins; 2-4 happens about 1 night in 3.
+  - The model claimed 69% (4.15 wins). Overconfidence, not bad picks, is the error. Monday's scheduled
+    weight step (0.40 -> 0.30) addresses it.
+- **One model error: Kris Murray U7.5 (9).** He has started since Nov 23 (8.0 points a game), but
+  the 60/40 season blend priced him on a 3.8 average that includes 13 bench games, so the 26% edge
+  was fake.
+  - Pregame unders with the line 1.4x+ the season average are 8-10, vs 29-19 for the rest.
+  - The league-wide test is mixed. Watch list, not a rule.
+- **Waitlist drops to date:** 8 picks, 4-4; dropping saved 0.62 units net (Dec 5 cost 0.64).
+  - At 7:10 the written market check would have kept Morant assists and Avdija (both won) and
+    blocked Morant points (lost).
+- **Star unders:** 11-3; 7-3 with a spread of 5.5 or less; 6-2 in the four Cup knockout games. No
+  sign they underperform in close games.
+  - Regulars played 1.036x their usual minutes in the knockout games (43 player-games). Non-star
+    unders there went 2-5.
+- **Market check, re-run under the approved rule (Pinnacle or 3+ books):**
+  - It blocks 45% of sides.
+  - Blocked model-edge sides 24-10 vs passed 32-32 (one per player: 13-6 vs 19-23), nearly all
+    unders.
+  - The 11 sides it unblocked on Dec 5 all failed other rules. The user decides at about 60 blocked
+    unders.
+- **Live:**
+  - 2 post-calibration games (78 lines): points 1.04, rebounds 1.01, assists 0.81, threes 0.89,
+    minutes 1.07. No re-fit until 300+ lines.
+  - Saved snapshots (262 sides at 10%+): role-player overs with `rule10 = False` 71-61, starters'
+    points overs 33-35, rebound overs needing 2+ 33-23 (in-sample).
+  - Logged live overs: starters 47-46 (-7.4), role players 38-29 (+6.5).
+- **Code (measurement only):**
+  - `review.market_test`: `blocked` needs a solid read; the old flag is kept as `blocked_any`.
+  - The audit records `line_vs_avg` and summarizes unders at 1.4x+.
+  - New `tests/test_review_dec6.py`, including "Paul Reed Jr" grading against ESPN's "Paul Reed".
+    33 tests pass.
+- Not changed: RULES.md, stakes, caps, bet-type switches, the market check (user decision).

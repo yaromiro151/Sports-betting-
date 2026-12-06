@@ -9,6 +9,8 @@ For every graded NBA pick it reconstructs what changed on the night from the box
 - **exit_team / exit_opp**: regulars who DID play but under half their usual minutes (an in-game injury,
   foul trouble or a benching). Dec 4: Dort left with a shoulder injury after 4 minutes, and the
   new-absence check could not see it because he had played.
+- **line_vs_avg**: the line divided by the player's season average of the stat before that night. At 1.4x+
+  the market is pricing a bigger role than his season shows (Kris Murray U7.5 on a 3.8 average, Dec 5).
 
 - **clv**: closing-line value. Each pick's logged price against a LATER DraftKings snapshot of the same
   player and stat (a history/consensus/ file or a priced board saved at the pre-tip check). Rows for
@@ -30,6 +32,7 @@ from .props import _norm, load_boxscores
 OUT = config.HISTORY_DIR / "reviews"
 REG_MIN, LOOKBACK = 24.0, 10
 EXIT_SHARE = 0.5                     # a regular who played under half his usual minutes left early
+HIGH_LINE = 1.4                      # a line this many times the season average: the market sees a bigger role
 CLV_LOG = OUT / "clv_log.csv"
 
 
@@ -64,8 +67,10 @@ def audit(picks: pd.DataFrame | None = None, box: pd.DataFrame | None = None) ->
         team = me.team
         opp_rows = tonight[(tonight.game_id == me.game_id) & (tonight.team != team)]
         opp = opp_rows.team.iloc[0] if len(opp_rows) else None
-        hist = box[(box._n == n) & (box.game_date < r.date)].sort_values("game_date").tail(LOOKBACK)
+        prior = box[(box._n == n) & (box.game_date < r.date)].sort_values("game_date")
+        hist = prior.tail(LOOKBACK)
         usual = hist["min"].mean() if len(hist) else np.nan
+        season_avg = prior[r.stat].mean() if len(prior) and r.stat in prior.columns else np.nan
         game_box = tonight[tonight.game_id == me.game_id]
         played_tonight = set(game_box._n)
         out, left = {}, {}
@@ -83,6 +88,7 @@ def audit(picks: pd.DataFrame | None = None, box: pd.DataFrame | None = None) ->
             (r.side == "over" and final == np.floor(line)) or (r.side == "under" and final == np.floor(line) + 1))
         rows.append(dict(date=r.date, kind=r.kind, game=r.game, player=r.player, stat=r.stat, side=r.side,
                          line=line, final=final, result=r.result, minutes=me["min"], usual_min=round(usual, 1),
+                         line_vs_avg=round(line / season_avg, 2) if season_avg and season_avg > 0 else np.nan,
                          exit=bool(usual >= 20 and me["min"] < 0.65 * usual),
                          near_miss=bool(lost_by_one),
                          new_absence_team="; ".join(out["team"]), new_absence_opp="; ".join(out["opp"]),
@@ -105,7 +111,14 @@ def summary(a: pd.DataFrame) -> dict:
         "none of these (model or role error)": int((~losses.near_miss & ~losses.exit & ~losses.late_team
                                                      & ~losses.late_opp & ~losses.left_team).sum()),
         "total losses": len(losses)})
-    return dict(by_teammate_absence=by(["side", "late_team"]), by_kind=by(["kind", "late_team"]), why=why)
+    # Dec 6 review: pregame unders whose line sat 1.4x+ above the player's season average (the market pricing a
+    # bigger role, e.g. Kris Murray U7.5 on a 3.8 average after he became a starter) went 8-10, the rest 29-19.
+    pre_u = a[(a.kind != "live") & (a.side == "under")]
+    lva = pre_u.get("line_vs_avg", pd.Series(np.nan, index=pre_u.index))
+    high_line = pre_u.assign(line_far_above_avg=lva >= HIGH_LINE).groupby("line_far_above_avg").agg(
+        n=("win", "size"), hit=("win", "mean")).round(3)
+    return dict(by_teammate_absence=by(["side", "late_team"]), by_kind=by(["kind", "late_team"]), why=why,
+                high_line_unders=high_line)
 
 
 def run() -> str:
@@ -115,7 +128,9 @@ def run() -> str:
     s = summary(a)
     return "\n\n".join([f"Graded NBA picks audited: {len(a)}", "Why the losses happened:\n" + s["why"].to_string(),
                         "Hit rate by side, with/without a teammate's new absence:\n" + s["by_teammate_absence"].to_string(),
-                        "By kind:\n" + s["by_kind"].to_string()])
+                        "By kind:\n" + s["by_kind"].to_string(),
+                        f"Pregame unders, line {HIGH_LINE}x+ the season average (True) vs not:\n"
+                        + s["high_line_unders"].to_string()])
 
 
 def _started(snap: pd.DataFrame, taken_at=None) -> pd.Series:
@@ -174,7 +189,11 @@ def market_test(paths, box: pd.DataFrame | None = None, block: float = -0.03) ->
     """Grade every side of saved priced boards (with cons_over / sharp_over) and the market check's verdict.
 
     mkt = the market's fair probability for the side (Pinnacle no-vig, else the other books' consensus)
-    minus DraftKings' implied probability; blocked = mkt < block (DK 3+ points worse than fair).
+    minus DraftKings' implied probability.
+    solid = Pinnacle prices the prop or 3+ other books do (the rule since Dec 5, `consensus.add_market`).
+    Boards saved without an n_books column count as solid only when Pinnacle priced the prop.
+    blocked = solid and mkt < block (the check as it now stands); blocked_any = mkt < block on any read
+    (the check before Dec 5), kept for comparison.
     nv_gap = fair minus DK's own no-vig probability, i.e. a real disagreement rather than DK's margin.
     challenge = the side would be a Challenge candidate (NBA reb/ast over rules, shrunk edge 1.5%+).
     The date comes from the file name; later boards for the same prop replace earlier ones.
@@ -198,6 +217,9 @@ def market_test(paths, box: pd.DataFrame | None = None, block: float = -0.03) ->
     B = pd.concat(frames, ignore_index=True).drop_duplicates(["date", "player", "stat", "line"], keep="last")
     sharp = B["sharp_over"] if "sharp_over" in B.columns else pd.Series(np.nan, index=B.index)
     B["fair_over"] = sharp.where(sharp.notna(), B.cons_over)
+    from .consensus import MIN_BOOKS
+    books = B["n_books"] if "n_books" in B.columns else pd.Series(np.nan, index=B.index)
+    B["solid"] = sharp.notna() | (books.fillna(0) >= MIN_BOOKS)
     finals = {(d, n): r for d, n, r in zip(box.game_date, box._n, box.to_dict("records"))}
     w = learned()["model_weight"]
     rows = []
@@ -220,7 +242,8 @@ def market_test(paths, box: pd.DataFrame | None = None, block: float = -0.03) ->
                         and shrunk(model_p, price, w, other) - p >= 0.015)
             rows.append(dict(date=r.date, game=r.matchup, player=r.player, stat=r.stat, side=side, line=r.line,
                              price=price, model_p=model_p, edge=edge, mkt=fair - p, nv_gap=fair - p / (p + q),
-                             blocked=bool(fair - p < block), challenge=chal, rule_ok=bool(r.rule_ok),
+                             solid=bool(r.solid), blocked=bool(r.solid and fair - p < block),
+                             blocked_any=bool(fair - p < block), challenge=chal, rule_ok=bool(r.rule_ok),
                              final=final, won=bool(won), units=(decimal(price) - 1) if won else -1.0))
     return pd.DataFrame(rows)
 
@@ -260,7 +283,8 @@ if __name__ == "__main__":
             return f"{int(d.won.sum())}-{int((~d.won).sum())}, {d.units.sum():+.2f} units (n={len(d)})"
         pool = t[(t.edge >= 0.04) & t.price.between(-200, 150) & ((t.side == "under") | t.rule_ok)]
         one = pool.sort_values("edge", ascending=False).drop_duplicates(["date", "player", "side"])
-        print(f"Sides with market data: {len(t)}; failing the check: {t.blocked.mean():.0%}")
+        print(f"Sides with market data: {len(t)}; failing the check: {t.blocked.mean():.0%} "
+              f"(solid read: Pinnacle or 3+ books); {t.blocked_any.mean():.0%} on any read (the pre-Dec 5 check)")
         for name, d in (("Challenge candidates", t[t.challenge]), ("Model-edge sides (4%+)", pool),
                         ("...one per player and side", one)):
             print(f"{name}: blocked {rec(d[d.blocked])} | passed {rec(d[~d.blocked])}")
