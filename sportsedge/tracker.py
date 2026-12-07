@@ -111,7 +111,7 @@ def _nfl_finals(date: str) -> dict:
     return out
 
 
-ESPN_FIX = {"WSH": "WAS", "LAR": "LA"}
+ESPN_FIX = {"WSH": "WAS", "LAR": "LA"}    # NFL only: nflverse names; NBA picks keep ESPN's (WSH @ NY)
 
 
 def final_games(sport: str, date: str) -> set:
@@ -126,7 +126,8 @@ def final_games(sport: str, date: str) -> set:
     for e in data.get("events", []):
         if not e.get("status", {}).get("type", {}).get("completed"):
             continue
-        t = {c["homeAway"]: ESPN_FIX.get(c["team"]["abbreviation"], c["team"]["abbreviation"])
+        fix = ESPN_FIX if sport == "nfl" else {}
+        t = {c["homeAway"]: fix.get(c["team"]["abbreviation"], c["team"]["abbreviation"])
              for c in e["competitions"][0]["competitors"]}
         out.add(f"{t['away']} @ {t['home']}")
     return out

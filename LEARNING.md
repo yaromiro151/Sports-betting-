@@ -153,3 +153,33 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 - 7 new tests.
 - New `MISTAKES.md` (9 entries plus a manual checklist) and a `pick-auditor` agent. The learning coach now logs process mistakes there.
 - First run caught Sensabaugh U15.5 (minutes 20 → 29 over the last 3 games). It was dropped before tip.
+
+## Learning coach review 2026-12-07 (night of Dec 6; full write-up: history/reviews/2026-12-07.md)
+- **Night:** placed 7-9 (-2.58 units): NBA 5-5, NFL 2-4.
+  - Both drops would have lost (Sensabaugh by preflight BLOCK, Brunson at the waitlist check).
+  - Challenge 1-2 (-$6.09), now $444.30.
+- **All time:** NBA 169-160 (-12.0 units), NFL 62-51 (+0.4).
+- **Losses:** 7 fair-price losses (3 by one), 1 news (Ingram; McDaniels ruled out after we placed), 2 process
+  (Olave #4, Gillespie #12).
+- **Under confidence:**
+  - 81 graded pregame unders went 41-40. The model said 73%; the price said 52% no-vig.
+  - The best weight on the model for unders is 0.0 (overs 0.8 on 55; live overs 0.05 on 148).
+  - Edge size doesn't predict wins: 10-15% went 11-14, 15-20% went 12-9, 20%+ went 18-16.
+  - Proposed (user decision): minimum stakes on unders.
+- **Late line moves (1,229 board props, 9 slates):**
+  - When the line rose 1+ by tip, the morning under won 41% vs 47% priced; at the new line it won 50% vs 53% fair.
+  - Proposed for the waitlist: drop a held under after a 1+ move against it. Medium-low; judge at 20.
+- **Opponent fresh absence:** no scoring lift league-wide (0.98x on 469 player-games). No blanket check; watch list.
+- **Proposals A and B:**
+  - A: in 148 QB-change games, receivers caught 0.90x the model mean vs 0.91x without; "held across 3+ QBs"
+    was 0.89x (10 cases).
+  - B: in 2025 rain games, first-half yards per pass predicted nothing after the break (r = 0.01, 28 team-games);
+    PIT's second half on Dec 6 came in at 0.5x.
+  - Recommended no on both.
+- **Code:**
+  - Tracker: NBA "WSH" was being renamed "WAS", which left Brunson ungraded.
+  - `nfllive.qb_change_live` marks QB-change rows stale (MISTAKES #11).
+  - Preflight: WARNs for a new starter's under and for a regular starter missing from the DK board (#12);
+    "ruled out" comments count as Out; past-date runs use earlier games only and write `-rerun.csv`.
+  - 57 tests pass.
+- **Not changed:** stakes, caps, bet-type switches, the weather rule. Monday's learn run (weight 0.40 → 0.30) is due.

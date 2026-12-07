@@ -109,9 +109,24 @@ def nfl_checks(picks: pd.DataFrame, priced: pd.DataFrame, w: pd.DataFrame, inj: 
     return res
 
 
+def ruled_out(inj: pd.DataFrame, now=None, hours: float = 36) -> pd.DataFrame:
+    """ESPN can keep a player "Day-To-Day" after he has been ruled out (Dec 6: McDaniels and Anunoby, both
+    "Day-To-Day" with "has been ruled out for Sunday's game" in the comment). Treat those as Out, but only when the
+    entry is recent (ESPN's `date`, last `hours`), so a comment about an earlier game doesn't block a player."""
+    if inj.empty or "comment" not in inj.columns:
+        return inj
+    hit = inj.comment.fillna("").str.contains(r"ruled out|will not play|won't play", case=False, regex=True)
+    if "date" in inj.columns:
+        now = pd.Timestamp.now(tz="UTC") if now is None else pd.Timestamp(now)
+        when = pd.to_datetime(inj.date, utc=True, errors="coerce")
+        hit &= (when >= now - pd.Timedelta(hours=hours)) | when.isna()
+    return inj.assign(status=inj.status.where(~hit, "Out"))
+
+
 def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj: pd.DataFrame,
                names: dict) -> list[list]:
     full2abbr = {v: k for k, v in names.items()}
+    inj = ruled_out(inj)
     inj = inj.assign(abbr=inj.team_name.map(full2abbr)) if not inj.empty else inj
     status = {_norm(p): s for p, s in zip(inj.player, inj.status)} if not inj.empty else {}
     box = box.assign(_n=box.player.map(_norm)).sort_values("game_date")
@@ -136,6 +151,24 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
         tb = box[box.team == team]
         dates = sorted(tb.game_date.unique())
         last2 = set(dates[-2:])
+        if p.side == "under" and len(g) >= 6 and "starter" in g.columns and dates:
+            # Dec 6, Gillespie: started the last game in place of an absent starter; his history is a bench role
+            if g.game_date.iloc[-1] == dates[-1] and g.starter.iloc[-1] == 1 and g.starter.iloc[:-1].mean() < 0.5:
+                out.append(("WARN", f"new starter: started the last game, {g.starter.iloc[:-1].mean():.0%} of his "
+                                    "games before; price him as a starter or skip the under (likely replacement starter)"))
+        if p.side == "under" and len(m) and "team" in priced.columns and (priced.team == team).sum() >= 3:
+            # Dec 6: DK posted no Jalen Green props (not on the injury list) and Gillespie started for him
+            # (listed Out is covered by the fresh-absence line below; questionable or unlisted is not)
+            # starters only: DK often skips bench players (Dec 6: Landry Shamet, 28 min off the bench, no props)
+            on_board = set(priced.player.map(_norm))
+            avg = tb.groupby("_n")["min"].mean()
+            starts = tb.groupby("_n")["starter"].mean() if "starter" in tb.columns else pd.Series(1.0, index=avg.index)
+            recent = set(tb[tb.game_date.isin(last2)]._n)
+            for n in avg[(avg >= 25) & (starts.reindex(avg.index).fillna(0) >= 0.5)].index:
+                if n != _norm(p.player) and n in recent and n not in on_board and status.get(n, "") not in OUT:
+                    who = tb[tb._n == n].player.iloc[-1]
+                    out.append(("WARN", f"teammate {who} ({avg[n]:.0f} min) has no DK props today and isn't "
+                                        "listed Out: likely out, check before betting the under"))
         if team != "?" and not inj.empty:
             for q in inj[(inj.abbr == team) & (inj.player.map(_norm) != _norm(p.player))].itertuples(index=False):
                 qg = tb[tb._n == _norm(q.player)]
@@ -173,6 +206,20 @@ def cross_checks(picks: pd.DataFrame) -> dict:
     return extra
 
 
+def _nfl_week(date: str, w: pd.DataFrame) -> int:
+    """The NFL week of `date` (from the schedule), so a re-run the next morning ignores that day's games.
+    Falls back to one past the last week in the data."""
+    try:
+        from . import store
+        g = store.load_games("nfl")
+        wk = g[g.game_date == date].game_id.str.split("_").str[1]
+        if len(wk):
+            return int(wk.iloc[0])
+    except Exception:
+        pass
+    return int(w.week.max()) + 1
+
+
 def load_picks(date: str, extra_csv: str | None = None) -> pd.DataFrame:
     rows = []
     pp = pd.read_csv(ROOT / "history/prop_picks.csv")
@@ -197,14 +244,16 @@ def run(date: str, wx_homes: set | None = None, extra_csv: str | None = None) ->
         f = ROOT / f"data/nfl_priced_{date}.csv"
         priced = pd.read_csv(f) if f.exists() else pd.DataFrame(columns=["player", "stat", "line"])
         season = int(date[:4]) if date[5:7] >= "08" else int(date[:4]) - 1
-        results += nfl_checks(nfl, priced, nflprops.weekly(season), nflprops.injuries(), wx_homes or set())
+        w = nflprops.weekly(season)
+        results += nfl_checks(nfl, priced, w[w.week < _nfl_week(date, w)], nflprops.injuries(), wx_homes or set())
     nba = picks[picks.sport == "nba"]
     if not nba.empty:
         from . import props as P, usage as U
         f = ROOT / f"data/priced_{date}.csv"
         priced = pd.read_csv(f) if f.exists() else pd.DataFrame(columns=["player", "stat", "line"])
         season = int(date[:4]) + 1 if date[5:7] >= "08" else int(date[:4])
-        results += nba_checks(nba, priced, P.load_boxscores(season), P.load_injuries(), U.NBA_TEAM_NAMES)
+        box = P.load_boxscores(season)
+        results += nba_checks(nba, priced, box[box.game_date < date], P.load_injuries(), U.NBA_TEAM_NAMES)
     extra = cross_checks(picks)
     rows = []
     for (p, team, out), idx in zip(results, list(nfl.index) + list(nba.index)):
@@ -216,6 +265,17 @@ def run(date: str, wx_homes: set | None = None, extra_csv: str | None = None) ->
     return pd.DataFrame(rows)
 
 
+def out_path(date: str, today: str | None = None) -> Path:
+    """history/preflight/<date>.csv on the day; <date>-rerun.csv afterwards, so the next morning's re-run doesn't
+    overwrite the pre-game record (Dec 7: the re-run had replaced Dec 6's file). "Today" is US Eastern time, so
+    a pre-tip check after midnight UTC still writes the day's file."""
+    if today is None:
+        from datetime import datetime
+        from zoneinfo import ZoneInfo
+        today = datetime.now(ZoneInfo("America/New_York")).strftime("%Y-%m-%d")
+    return ROOT / f"history/preflight/{date}{'-rerun' if date < today else ''}.csv"
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("date")
@@ -225,7 +285,7 @@ def main(argv=None):
     df = run(a.date, {t for t in a.wx.split(",") if t}, a.csv)
     pd.set_option("display.width", 250)
     pd.set_option("display.max_colwidth", 140)
-    out = ROOT / f"history/preflight/{a.date}.csv"
+    out = out_path(a.date)
     out.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(out, index=False)
     print(df.to_string(index=False))

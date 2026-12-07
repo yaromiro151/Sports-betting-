@@ -225,3 +225,8 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 - **QB change = new history (Dec 6).** If a team's most recent starting QB is out, skip every passing and receiving prop on that team (overs and unders) until the new QB has 2+ starts. The old numbers belong to the old QB. DK posting no props for a team's QB is a warning sign. This is now enforced in nflprops.price ("QB change" note).
 
 - **Preflight gate (Dec 6, user request).** No pick reaches the user until `python -m sportsedge.preflight <date> --wx <homes>` and the pick-auditor checklist (MISTAKES.md) have run. BLOCK = drop (only the user can override). WAIT = hold to pre-tip. WARN = one written reason or drop.
+  - **Added Dec 7 (learning review, MISTAKES #11-12):** WARN on an NBA under when the player is a new starter
+    (started the last game, under half his games before) or when a regular starter on his team has no DK props and
+    isn't listed Out. An ESPN "ruled out" comment counts as Out even when the status says Day-To-Day. A run for a
+    past date uses only earlier games and writes `<date>-rerun.csv`, so the pre-game record stays. The NFL live
+    model marks a team's passing and receiving rows `stale` when tonight's passer isn't its recent main passer.

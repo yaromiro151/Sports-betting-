@@ -90,7 +90,31 @@ def script_factor(team: str, game: dict, stat: str) -> float:
     return 1.0
 
 
+def qb_change_live(now: pd.DataFrame, season: pd.DataFrame, min_att: int = 3) -> dict:
+    """{team: (tonight's passer, main passer)} when the player with the most attempts tonight is not the team's
+    main passer (most attempts over its last 3 games in `season`).
+
+    MISTAKES.md #11 (Dec 6, HOU @ PIT): Mason Rudolph started for the injured Aaron Rodgers. The live model's
+    per-game rates for Rudolph came from relief snaps, and the receivers' from Rodgers' starts, so it said 100%
+    on Rudolph's yards over and 0% on an interception. Those rates describe another QB's game."""
+    if now.empty or "attempts" not in now.columns or season.empty:
+        return {}
+    out = {}
+    passers = now[now.attempts >= min_att]
+    for team, g in passers.groupby("team"):
+        tonight = g.sort_values("attempts").player.iloc[-1]
+        hist = season[(season.team == team) & (season.attempts > 0)]
+        if hist.empty:
+            continue
+        weeks = sorted(hist.week.unique())[-3:]
+        main = hist[hist.week.isin(weeks)].groupby("player").attempts.sum().idxmax()
+        if _norm(main) != _norm(tonight):
+            out[team] = (tonight, main)
+    return out
+
+
 def price(board: pd.DataFrame, now: pd.DataFrame, season: pd.DataFrame, game: dict) -> pd.DataFrame:
+    qbx = qb_change_live(now, season)
     season = season.assign(_n=season.player.map(_norm))
     now = now.assign(_n=now.player.map(_norm)).set_index("_n", drop=False)
     left = max(60.0 - game["played"], 0.0) / 60.0
@@ -121,11 +145,14 @@ def price(board: pd.DataFrame, now: pd.DataFrame, season: pd.DataFrame, game: di
         else:  # tds, pass_tds, ints
             p = float(poisson.sf(need - 1, exp_left))
         edge = p - implied_prob(r.over)
+        qb_change = team in qbx and stat in PASSING
         out.append(dict(
             player=r.player, team=team, stat=r.stat, line=line, over=r.over, under=r.under, now=cur,
             need=max(need, 0), exp_left=round(exp_left, 1), model_over=round(p, 3), edge_over=round(edge, 3),
             edge_under=round((1 - p) - implied_prob(r.under), 3) if pd.notna(r.under) else np.nan,
-            stale=bool(abs(edge) > 0.25 or need <= 0)))
+            # a QB change makes the season rates another QB's: not a bet either way (stale = don't use)
+            stale=bool(abs(edge) > 0.25 or need <= 0 or qb_change), qb_change=qb_change,
+            note=(f"QB change: {qbx[team][0]} for {qbx[team][1]}; season rates are the other QB's" if qb_change else "")))
     return pd.DataFrame(out)
 
 
