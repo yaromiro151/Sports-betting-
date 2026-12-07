@@ -1,18 +1,18 @@
 source,sport,game,team,player,stat,side,line,verdict,reasons
 mine,nfl,SF @ NYG,SF,Brock Purdy,pass_att,under,30.5,WARN,"WARN: raw edge 17%: too big, find the reason before betting"
-mine,nfl,DET @ ATL,ATL,Michael Penix Jr.,pass_tds,under,1.5,BLOCK,"BLOCK: player is Out | BLOCK: QB change: Michael Penix Jr. is out; history is with him | WARN: raw edge 16%: too big, find the reason before betting"
-mine,nfl,GB @ NO,NO,Chris Olave,rec,over,5.5,BLOCK,BLOCK: QB change: Tyler Shough is out; history is with him
-mine,nfl,PHI @ ARI,PHI,Joe Milton,pass_cmp,under,18.5,WARN,"WARN: only 3 games of history | WARN: raw edge 29%: too big, find the reason before betting"
+mine,nfl,DET @ ATL,ATL,Michael Penix Jr.,pass_tds,under,1.5,WAIT,"WAIT: player is questionable | WARN: raw edge 16%: too big, find the reason before betting"
+mine,nfl,GB @ NO,NO,Chris Olave,rec,over,5.5,BLOCK,"BLOCK: QB change: history is with Tyler Shough, who is not starting today"
+mine,nfl,PHI @ ARI,PHI,Joe Milton,pass_cmp,under,18.5,WARN,"WARN: only 4 games of history | WARN: raw edge 29%: too big, find the reason before betting"
 mine,nfl,MIA @ DEN,DEN,Bo Nix,pass_tds,under,1.5,PASS,
 mine,nfl,BUF @ NE,BUF,Josh Allen,pass_tds,under,1.5,PASS,
-challenge,nfl,PHI @ ARI,PHI,Joe Milton,pass_cmp,under,18.5,WARN,"WARN: only 3 games of history | WARN: raw edge 29%: too big, find the reason before betting"
+challenge,nfl,PHI @ ARI,PHI,Joe Milton,pass_cmp,under,18.5,WARN,"WARN: only 4 games of history | WARN: raw edge 29%: too big, find the reason before betting"
 challenge,nfl,SF @ NYG,SF,Christian McCaffrey,rush_att,under,14.5,WARN,"WARN: raw edge 24%: too big, find the reason before betting"
-challenge,nfl,GB @ NO,NO,Chris Olave,rec,over,5.5,BLOCK,BLOCK: QB change: Tyler Shough is out; history is with him
+challenge,nfl,GB @ NO,NO,Chris Olave,rec,over,5.5,BLOCK,"BLOCK: QB change: history is with Tyler Shough, who is not starting today"
 mine,nba,LAC @ MIN,LAC,Brandon Ingram,pts,under,17.5,WARN,"WARN: raw edge 26%: too big, find the reason before betting"
 mine,nba,ORL @ CLE,ORL,Jalen Suggs,pts,under,11.5,WARN,"WARN: line 11.5 vs season avg 8.7: check role | WARN: raw edge 24%: too big, find the reason before betting"
 mine,nba,SAC @ DEN,DEN,Aaron Gordon,pts,under,11.5,WARN,"WARN: raw edge 17%: too big, find the reason before betting"
 mine,nba,ORL @ CLE,ORL,Desmond Bane,reb,under,3.5,PASS,
 mine,nba,PHX @ HOU,PHX,Collin Gillespie,ast,under,3.5,PASS,
-mine,nba,MIL @ UTAH,UTAH,Brice Sensabaugh,pts,under,15.5,BLOCK,"BLOCK: role changed: 29 min last 3 vs 20 season (new role = new history) | BLOCK: line 15.5 vs season avg 11.0: role or news changed (new role = new history) | WARN: raw edge 26%: too big, find the reason before betting"
-mine,nba,WSH @ NY,NY,Jalen Brunson,3pm,under,2.5,WAIT,"WAIT: teammate OG Anunoby questionable (34 min, played last game)"
+mine,nba,MIL @ UTAH,UTAH,Brice Sensabaugh,pts,under,15.5,BLOCK,"BLOCK: role changed: 32 min last 3 vs 20 season (new role = new history) | BLOCK: line 15.5 vs season avg 11.0: role or news changed (new role = new history) | WARN: raw edge 26%: too big, find the reason before betting"
+mine,nba,WSH @ NY,NY,Jalen Brunson,3pm,under,2.5,PASS,
 mine,nba,PHX @ HOU,HOU,Alperen Sengun,pts,over,19.5,PASS,
