@@ -1,0 +1,69 @@
+player,team,stat,line,over,under,now,need,exp_left,model_over,edge_over,edge_under,stale
+Jaylen Warren,PIT,anytime_td,0.5,200,,0.0,1.0,0.1,0.076,-0.258,,True
+Nico Collins,HOU,anytime_td,0.5,380,,0.0,1.0,0.2,0.193,-0.016,,False
+David Montgomery,HOU,anytime_td,0.5,400,,0.0,1.0,0.1,0.073,-0.127,,False
+Woody Marks,HOU,anytime_td,0.5,550,,0.0,1.0,0.0,0.033,-0.121,,False
+DK Metcalf,PIT,anytime_td,0.5,600,,0.0,1.0,0.1,0.062,-0.081,,False
+Germie Bernard,PIT,anytime_td,0.5,650,,0.0,1.0,0.0,0.017,-0.117,,False
+Marvin Harrison Jr.,HOU,anytime_td,0.5,700,,0.0,1.0,0.1,0.074,-0.051,,False
+Pat Freiermuth,PIT,anytime_td,0.5,800,,0.0,1.0,0.2,0.146,0.035,,False
+Darnell Washington,PIT,anytime_td,0.5,800,,0.0,1.0,0.0,0.044,-0.067,,False
+Xavier Hutchinson,HOU,anytime_td,0.5,950,,0.0,1.0,0.1,0.106,0.011,,False
+Dalton Schultz,HOU,anytime_td,0.5,1000,,0.0,1.0,0.0,0.047,-0.043,,False
+Tank Dell,HOU,anytime_td,0.5,1200,,0.0,1.0,0.1,0.069,-0.008,,False
+Michael Pittman Jr.,PIT,anytime_td,0.5,1300,,0.0,1.0,0.0,0.0,-0.071,,False
+C.J. Stroud,HOU,anytime_td,0.5,1400,,0.0,1.0,0.0,0.015,-0.052,,False
+Lew Nichols,PIT,anytime_td,0.5,1900,,0.0,1.0,0.0,0.0,-0.05,,False
+Mason Rudolph,PIT,anytime_td,0.5,2000,,0.0,1.0,0.0,0.0,-0.048,,False
+Travis Homer,PIT,anytime_td,0.5,2000,,0.0,1.0,0.0,0.0,-0.048,,False
+Foster Moreau,HOU,anytime_td,0.5,2200,,0.0,1.0,0.1,0.124,0.08,,False
+Roman Wilson,PIT,anytime_td,0.5,3000,,0.0,1.0,0.1,0.08,0.048,,False
+Emari Demercado,HOU,anytime_td,0.5,4000,,0.0,1.0,0.0,0.0,-0.024,,False
+Cade Stover,HOU,anytime_td,0.5,5000,,0.0,1.0,0.0,0.0,-0.02,,False
+Riley Nowakowski,PIT,anytime_td,0.5,7000,,0.0,1.0,0.0,0.0,-0.014,,False
+Brevin Jordan,HOU,anytime_td,0.5,8000,,0.0,1.0,0.0,0.0,-0.012,,False
+C.J. Stroud,HOU,pass_att,42.5,-115,-115.0,25.0,18.0,21.2,0.643,0.108,-0.178,False
+Mason Rudolph,PIT,pass_att,32.5,-130,-105.0,19.0,14.0,9.9,0.196,-0.37,0.292,True
+C.J. Stroud,HOU,pass_cmp,25.5,-110,-125.0,15.0,11.0,13.0,0.643,0.119,-0.199,False
+Mason Rudolph,PIT,pass_cmp,20.5,-110,-125.0,12.0,9.0,6.1,0.208,-0.316,0.237,True
+C.J. Stroud,HOU,pass_int,1.5,155,-215.0,1.0,1.0,0.7,0.485,0.093,-0.168,False
+Mason Rudolph,PIT,pass_int,0.5,165,-225.0,0.0,1.0,0.0,0.0,-0.377,0.308,True
+C.J. Stroud,HOU,pass_tds,0.5,-115,-115.0,0.0,1.0,0.7,0.504,-0.031,-0.039,False
+Mason Rudolph,PIT,pass_tds,0.5,-110,-120.0,0.0,1.0,0.0,0.0,-0.524,0.455,True
+Mason Rudolph,PIT,pass_yds,291.5,-115,-120.0,208.0,84.0,104.9,1.0,0.465,-0.545,True
+C.J. Stroud,HOU,pass_yds,278.5,-115,-120.0,152.0,127.0,143.1,0.621,0.086,-0.166,False
+DK Metcalf,PIT,rec_yds,71.5,-120,-115.0,57.0,15.0,37.3,0.882,0.337,-0.417,True
+Marvin Harrison Jr.,HOU,rec_yds,67.5,-115,-120.0,48.0,20.0,29.3,0.861,0.326,-0.407,True
+Xavier Hutchinson,HOU,rec_yds,64.5,-115,-120.0,54.0,11.0,35.9,0.973,0.438,-0.518,True
+Darnell Washington,PIT,rec_yds,59.5,-110,-120.0,54.0,6.0,35.5,0.967,0.443,-0.512,True
+Nico Collins,HOU,rec_yds,44.5,-115,-120.0,15.0,30.0,24.6,0.42,-0.115,0.035,False
+Jaylen Warren,PIT,rec_yds,27.5,-120,-115.0,18.0,10.0,14.8,0.662,0.117,-0.197,False
+Michael Pittman Jr.,PIT,rec_yds,22.5,-120,-115.0,19.0,4.0,17.0,0.853,0.308,-0.388,True
+Tank Dell,HOU,rec_yds,22.5,-115,-115.0,15.0,8.0,20.1,0.721,0.186,-0.256,False
+David Montgomery,HOU,rec_yds,17.5,-110,-125.0,12.0,6.0,9.4,0.785,0.262,-0.341,True
+Woody Marks,HOU,rec_yds,13.5,-120,-110.0,8.0,6.0,7.1,0.602,0.057,-0.126,False
+Dalton Schultz,HOU,rec_yds,12.5,-110,-120.0,0.0,13.0,8.0,0.405,-0.118,0.049,False
+Pat Freiermuth,PIT,rec_yds,11.5,-120,-115.0,6.0,6.0,11.3,0.714,0.169,-0.249,False
+Germie Bernard,PIT,rec_yds,10.5,-115,-120.0,0.0,11.0,7.8,0.432,-0.102,0.022,False
+Nico Collins,HOU,rec,5.5,-120,-115.0,3.0,3.0,2.8,0.507,-0.038,-0.042,False
+Marvin Harrison Jr.,HOU,rec,5.5,-115,-120.0,4.0,2.0,2.5,0.669,0.134,-0.214,False
+DK Metcalf,PIT,rec,4.5,100,-135.0,3.0,2.0,2.2,0.614,0.114,-0.188,False
+David Montgomery,HOU,rec,3.5,-215,160.0,3.0,1.0,1.9,0.819,0.136,-0.203,False
+Jaylen Warren,PIT,rec,3.5,-155,115.0,2.0,2.0,1.8,0.506,-0.102,0.029,False
+Xavier Hutchinson,HOU,rec,3.5,130,-180.0,2.0,2.0,1.8,0.507,0.072,-0.15,False
+Tank Dell,HOU,rec,2.5,-185,135.0,2.0,1.0,1.8,0.802,0.153,-0.227,False
+Woody Marks,HOU,rec,1.5,-235,170.0,1.0,1.0,0.9,0.567,-0.135,0.063,False
+Pat Freiermuth,PIT,rec,1.5,-210,155.0,1.0,1.0,1.3,0.702,0.025,-0.095,False
+Darnell Washington,PIT,rec,1.5,-190,140.0,1.0,1.0,1.1,0.643,-0.012,-0.06,False
+Michael Pittman Jr.,PIT,rec,1.5,-175,130.0,1.0,1.0,1.1,0.645,0.008,-0.08,False
+Germie Bernard,PIT,rec,1.5,-105,-125.0,0.0,2.0,1.0,0.266,-0.246,0.178,False
+Dalton Schultz,HOU,rec,1.5,105,-145.0,0.0,2.0,0.7,0.157,-0.331,0.251,True
+Jaylen Warren,PIT,rush_att,14.5,-105,-130.0,5.0,10.0,5.7,0.106,-0.406,0.329,True
+David Montgomery,HOU,rush_att,10.5,-120,-115.0,4.0,7.0,5.4,0.308,-0.238,0.157,False
+Woody Marks,HOU,rush_att,9.5,-110,-120.0,5.0,5.0,6.0,0.647,0.124,-0.193,False
+C.J. Stroud,HOU,rush_att,2.5,-165,125.0,1.0,2.0,1.3,0.37,-0.253,0.186,True
+Woody Marks,HOU,rush_yds,40.5,-125,-110.0,28.0,13.0,26.9,0.818,0.263,-0.342,True
+Jaylen Warren,PIT,rush_yds,39.5,-115,-120.0,8.0,32.0,21.5,0.35,-0.185,0.104,False
+David Montgomery,HOU,rush_yds,15.5,-110,-120.0,1.0,15.0,11.4,0.436,-0.088,0.019,False
+C.J. Stroud,HOU,rush_yds,8.5,-120,-115.0,4.0,5.0,6.5,0.632,0.086,-0.167,False
+Mason Rudolph,PIT,rush_yds,3.5,-120,-115.0,3.0,1.0,2.3,0.731,0.186,-0.266,False
