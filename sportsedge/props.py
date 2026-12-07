@@ -112,7 +112,9 @@ def load_injuries() -> pd.DataFrame:
             a = i.get("athlete", {})
             rows.append(dict(team_name=t.get("displayName"), player=a.get("displayName"),
                              status=i.get("status"), comment=i.get("shortComment"), date=i.get("date")))
-    return pd.DataFrame(rows)
+    # ESPN can leave a ruled-out player "Day-To-Day" (Dec 6: McDaniels, Anunoby); pricing treats those as Out too
+    from .preflight import ruled_out
+    return ruled_out(pd.DataFrame(rows))
 
 
 def prob_at_least(mu: float, k: float, rung: int) -> float:

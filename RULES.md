@@ -230,3 +230,7 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
     isn't listed Out. An ESPN "ruled out" comment counts as Out even when the status says Day-To-Day. A run for a
     past date uses only earlier games and writes `<date>-rerun.csv`, so the pre-game record stays. The NFL live
     model marks a team's passing and receiving rows `stale` when tonight's passer isn't its recent main passer.
+
+- **Late line move on a held under (Dec 7, trial).** At the pre-tip check, drop a waitlisted (held) under if its line has moved 1+ point against us since the morning. Board-wide, those morning unders won 41% against 47% priced (1,229 props, 9 slates). Judge at 20 waitlisted cases. Placed bets are not affected.
+- **Live NFL (Dec 7).** Live NFL picks go through `preflight --csv`. Skip rows marked `stale` or `qb_change` (nfllive now flags a backup QB playing tonight).
+- **Ruled-out comments count as Out (Dec 7).** `props.load_injuries` marks a player Out when a recent ESPN comment says "ruled out / won't play", even if the status still says Day-To-Day.

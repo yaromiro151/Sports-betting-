@@ -183,3 +183,14 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
     "ruled out" comments count as Out; past-date runs use earlier games only and write `-rerun.csv`.
   - 57 tests pass.
 - **Not changed:** stakes, caps, bet-type switches, the weather rule. Monday's learn run (weight 0.40 → 0.30) is due.
+
+## Review 2026-12-07
+- Graded bets: 454; model weight 0.40 -> 0.30 (best fit 0.10 on 316 bets); bankroll $444 vs peak $500 (89%) -> stakes x1.0
+- model weight 0.40 -> 0.30 (best fit 0.10 on 316 bets)
+
+## 2026-12-07: Applied from the coach's Dec 6 review
+- Weekly `learn` run: model weight 0.40 → 0.30 (best fit 0.10 on 316 bets). Drawdown 89% of peak: stakes ×1.0.
+- New trial rule: drop a held under after a 1+ point line move against us (judge at 20).
+- `props.load_injuries` now applies `preflight.ruled_out`, so pricing and preflight agree on who is Out.
+- Live NFL: picks go through preflight --csv; stale and qb_change rows are skipped.
+- Waiting on the user: Proposal A (no), Proposal B (no), and minimum stakes on pregame unders.

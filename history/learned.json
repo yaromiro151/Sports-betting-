@@ -1,5 +1,5 @@
 {
- "model_weight": 0.4,
+ "model_weight": 0.3,
  "disabled": [
   [
    "nba",
@@ -13,5 +13,5 @@
   ]
  ],
  "stake_mult": 1.0,
- "updated": "2026-11-30"
+ "updated": "2026-12-07"
 }
