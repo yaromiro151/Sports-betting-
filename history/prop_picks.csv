@@ -474,3 +474,7 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-06,nba,pregame,MIL @ UTAH,Brice Sensabaugh,pts,under,15.5,-110.0,0.781,10.0,,,,False,2026-12-06T16:55Z
 2026-12-06,nba,pregame,WSH @ NY,Jalen Brunson,3pm,under,2.5,-117.0,0.642,6.0,,,,False,2026-12-06T16:55Z
 2026-12-06,nba,pregame,PHX @ HOU,Alperen Sengun,pts,over,19.5,-117.0,0.629,5.0,,,,True,2026-12-06T16:55Z
+2026-12-06,nba,live,SAC @ DEN,Domantas Sabonis,reb,over,10.5,-135.0,0.797,10.0,,,,True,2026-12-07T03:04Z
+2026-12-06,nba,live,SAC @ DEN,Cameron Johnson,reb,over,3.5,154.0,0.606,10.0,,,,True,2026-12-07T03:04Z
+2026-12-06,nba,live,SAC @ DEN,Nikola Jokic,pts,over,29.5,-115.0,0.713,10.0,,,,True,2026-12-07T03:04Z
+2026-12-06,nba,live,SAC @ DEN,Jamal Murray,pts,over,17.5,100.0,0.661,10.0,,,,True,2026-12-07T03:04Z

@@ -1,0 +1,35 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot
+False,"SAC @ DEN (Halftime, 38-58)",Nikola Jokic,DEN,ast,8.5,-105,-125,5.0,17.0,16.8,4.0,3.5,0.435,-0.077,0.009,False,False,1.81,True
+False,"SAC @ DEN (Halftime, 38-58)",Jamal Murray,DEN,ast,7.5,120,-154,5.0,16.0,17.8,3.0,3.1,0.539,0.084,-0.145,False,False,1.0,False
+False,"SAC @ DEN (Halftime, 38-58)",Darius Acuff Jr.,SAC,ast,4.5,-145,114,2.0,18.0,15.8,3.0,2.4,0.401,-0.191,0.132,False,False,0.9,False
+False,"SAC @ DEN (Halftime, 38-58)",Christian Braun,DEN,ast,2.5,-215,165,2.0,16.0,14.5,1.0,1.2,0.663,-0.019,-0.041,True,False,1.0,False
+False,"SAC @ DEN (Halftime, 38-58)",Aaron Gordon,DEN,ast,2.5,-175,135,2.0,16.0,10.9,1.0,0.9,0.556,-0.08,0.018,True,False,1.0,False
+False,"SAC @ DEN (Halftime, 38-58)",Domantas Sabonis,SAC,ast,2.5,-130,100,1.0,13.0,15.2,2.0,1.9,0.537,-0.029,-0.037,False,False,1.0,False
+False,"SAC @ DEN (Halftime, 38-58)",Nikola Jokic,DEN,pts,29.5,-115,-115,20.0,17.0,16.8,10.0,12.9,0.713,0.178,-0.247,False,False,1.81,True
+False,"SAC @ DEN (Halftime, 38-58)",Darius Acuff Jr.,SAC,pts,20.5,-115,-115,11.0,18.0,15.8,10.0,10.5,0.543,0.008,-0.078,False,False,0.9,False
+False,"SAC @ DEN (Halftime, 38-58)",Jamal Murray,DEN,pts,17.5,100,-130,8.0,16.0,17.8,10.0,12.1,0.661,0.161,-0.227,False,False,1.0,False
+False,"SAC @ DEN (Halftime, 38-58)",De'Andre Hunter,SAC,pts,16.5,100,-130,10.0,18.0,14.3,7.0,6.3,0.431,-0.069,0.003,False,False,1.36,False
+False,"SAC @ DEN (Halftime, 38-58)",DeMar DeRozan,DEN,pts,14.5,-130,100,9.0,14.0,11.2,6.0,5.3,0.431,-0.135,0.069,False,True,1.0,False
+False,"SAC @ DEN (Halftime, 38-58)",Keegan Murray,SAC,pts,14.5,-110,-120,9.0,19.0,12.9,6.0,4.9,0.363,-0.161,0.092,False,False,1.0,False
+False,"SAC @ DEN (Halftime, 38-58)",Christian Braun,DEN,pts,11.5,-130,100,7.0,16.0,14.5,5.0,6.0,0.655,0.089,-0.155,False,False,1.0,False
+False,"SAC @ DEN (Halftime, 38-58)",Precious Achiuwa,SAC,pts,10.5,110,-140,6.0,14.0,9.5,5.0,4.0,0.375,-0.101,0.041,False,True,1.0,False
+False,"SAC @ DEN (Halftime, 38-58)",Julian Strawther,DEN,pts,7.5,-115,-115,3.0,8.0,11.2,5.0,5.3,0.561,0.027,-0.096,False,True,1.0,False
+False,"SAC @ DEN (Halftime, 38-58)",Cameron Johnson,DEN,pts,4.5,-125,-105,0.0,10.0,17.4,5.0,6.5,0.701,0.146,-0.214,False,False,1.0,False
+True,"SAC @ DEN (Halftime, 38-58)",Aaron Gordon,DEN,pts,4.5,-120,-110,0.0,16.0,10.9,5.0,3.2,0.243,-0.302,0.233,False,False,1.0,False
+False,"SAC @ DEN (Halftime, 38-58)",Domantas Sabonis,SAC,pts,4.5,-115,-115,0.0,13.0,15.2,5.0,5.8,0.628,0.093,-0.163,False,False,1.0,False
+False,"SAC @ DEN (Halftime, 38-58)",Nikola Jokic,DEN,reb,13.5,-115,-115,9.0,17.0,16.8,5.0,5.9,0.632,0.097,-0.167,False,False,1.81,True
+False,"SAC @ DEN (Halftime, 38-58)",Domantas Sabonis,SAC,reb,10.5,-135,105,7.0,13.0,15.2,4.0,6.3,0.797,0.222,-0.285,False,False,1.0,False
+False,"SAC @ DEN (Halftime, 38-58)",Aaron Gordon,DEN,reb,5.5,-166,130,4.0,16.0,10.9,2.0,2.0,0.557,-0.067,0.008,True,False,1.0,False
+False,"SAC @ DEN (Halftime, 38-58)",Keegan Murray,SAC,reb,5.5,-154,120,4.0,19.0,12.9,2.0,2.0,0.573,-0.033,-0.028,False,False,1.0,False
+False,"SAC @ DEN (Halftime, 38-58)",De'Andre Hunter,SAC,reb,5.5,-130,100,4.0,18.0,14.3,2.0,2.1,0.598,0.033,-0.098,False,False,1.36,False
+False,"SAC @ DEN (Halftime, 38-58)",Precious Achiuwa,SAC,reb,5.5,110,-140,3.0,14.0,9.5,3.0,2.1,0.348,-0.128,0.068,False,True,1.0,False
+False,"SAC @ DEN (Halftime, 38-58)",Darius Acuff Jr.,SAC,reb,3.5,124,-160,2.0,18.0,15.8,2.0,1.5,0.427,-0.02,-0.042,False,False,0.9,False
+False,"SAC @ DEN (Halftime, 38-58)",Cameron Johnson,DEN,reb,3.5,154,-200,2.0,10.0,17.4,2.0,2.2,0.606,0.212,-0.273,True,False,1.0,False
+False,"SAC @ DEN (Halftime, 38-58)",Jamal Murray,DEN,reb,2.5,-105,-125,1.0,16.0,17.8,2.0,1.8,0.521,0.009,-0.077,True,False,1.0,False
+False,"SAC @ DEN (Halftime, 38-58)",Nikola Jokic,DEN,3pm,2.5,-115,-115,2.0,17.0,16.8,1.0,0.8,0.518,-0.017,-0.053,True,False,1.81,True
+False,"SAC @ DEN (Halftime, 38-58)",Darius Acuff Jr.,SAC,3pm,2.5,160,-210,1.0,18.0,15.8,2.0,1.1,0.286,-0.098,0.036,False,False,0.9,False
+False,"SAC @ DEN (Halftime, 38-58)",De'Andre Hunter,SAC,3pm,1.5,-160,124,1.0,18.0,14.3,1.0,0.7,0.481,-0.134,0.072,False,False,1.36,False
+False,"SAC @ DEN (Halftime, 38-58)",Christian Braun,DEN,3pm,1.5,-105,-125,1.0,16.0,14.5,1.0,0.7,0.471,-0.041,-0.027,True,False,1.0,False
+False,"SAC @ DEN (Halftime, 38-58)",Jamal Murray,DEN,3pm,0.5,-220,170,0.0,16.0,17.8,1.0,1.2,0.621,-0.066,0.008,True,False,1.0,False
+False,"SAC @ DEN (Halftime, 38-58)",Cameron Johnson,DEN,3pm,0.5,-145,114,0.0,10.0,17.4,1.0,1.0,0.562,-0.03,-0.029,True,False,1.0,False
+False,"SAC @ DEN (Halftime, 38-58)",Aaron Gordon,DEN,3pm,0.5,124,-160,0.0,16.0,10.9,1.0,0.3,0.222,-0.224,0.162,True,False,1.0,False
