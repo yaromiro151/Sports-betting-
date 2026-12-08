@@ -147,6 +147,29 @@ def cold_threes(g: pd.DataFrame) -> str | None:
     return None
 
 
+def cold_points(g: pd.DataFrame) -> str | None:
+    """Dec 8, Flemings U7.5 pts (lean): 2, 4, 2, 11, 4 over his last 5 (9 of 32 shooting) against 7.0 for the season,
+    on his usual 6.4 shots a game. The points base (0.6 season + 0.4 last 5) carries a cold run into the projection:
+    after a cold 5-game run (last 5 at most 0.7x the season, season 5+ pts) scoring came in 18% above the base
+    (169 player-games in 2026-27; 1.5% for all 2,723), with or without a drop in shots."""
+    if len(g) < 10 or "pts" not in g.columns:
+        return None
+    s, l5 = g.pts.mean(), g.pts.tail(5).mean()
+    if s >= 5 and l5 <= 0.7 * s:
+        return (f"cold run (points): {l5:.1f} a game last 5 vs {s:.1f} season; after cold runs scoring came in 18% "
+                "above the model's base (169 player-games), so the under edge is mostly the cold run")
+    return None
+
+
+def regular_minutes(qg: pd.DataFrame) -> float:
+    """How many minutes a teammate really plays, for the WAIT (20) and fresh-absence (25) checks. Dec 8: Dort (ATL)
+    left the team's last game after 4 minutes and his season average fell to 24.5, so the fresh-absence check skipped
+    him on Flemings' unders (28 a game in his 7 games before). RULES (Dec 5) measure a teammate over his last 10 games;
+    their median ignores one early exit. The larger of that and the season average, so it only adds flags."""
+    m = qg["min"]
+    return float(max(m.mean(), m.tail(10).median()))
+
+
 def roster_changes(box: pd.DataFrame, team: str, roster: list[str], dates: list) -> tuple[list, list]:
     """Dec 7: Jalen Green (PHX) was traded to NO and played 28 minutes off the bench in his first game; Fears went
     from 35 to 25 minutes and the audit said "no news". Box scores can't see a trade until the player plays.
@@ -219,6 +242,10 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
             cold = cold_threes(g)
             if cold:
                 out.append(("WARN", cold))
+        if p.side == "under" and p.stat == "pts":
+            cold = cold_points(g)
+            if cold:
+                out.append(("WARN", cold))
         if rosters and team in rosters and dates:
             arr, dep = roster_changes(box, team, rosters[team], dates)
             for who, old, mins in arr:
@@ -246,7 +273,7 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
                 qg = tb[tb._n == _norm(q.player)]
                 if qg.empty:
                     continue
-                avg_min, played_last = qg["min"].mean(), dates and qg.game_date.max() == dates[-1]
+                avg_min, played_last = regular_minutes(qg), dates and qg.game_date.max() == dates[-1]
                 if q.status in ("Questionable", "Day-To-Day") and avg_min >= 20 and played_last and p.side == "under":
                     out.append(("WAIT", f"teammate {q.player} questionable ({avg_min:.0f} min, played last game)"))
                 if q.status == "Out" and avg_min >= 25 and qg.game_date.max() in last2 and p.side == "under":

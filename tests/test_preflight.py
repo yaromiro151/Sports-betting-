@@ -95,3 +95,65 @@ def test_nba_questionable_teammate_waits():
 def test_nba_clean_under_passes():
     res = PF.nba_checks(_nba_pick(), _nba_priced(), _nba_box(), NO_INJ, NAMES)
     assert _verdict(res) == "PASS"
+
+
+# ---- Dec 8 audit (MISTAKES #17, #18)
+
+def _dec8_box(cold=True, early_exit=True):
+    """12 UTAH games. Cold Scorer: 10 pts a game, 4 over the last 5 when cold, same 9 shots throughout.
+    Hurt Wing: 20 min for 5 games, 28 for 6, then 4 in the last game when he got hurt (season average 22.7)."""
+    rows = []
+    dates = pd.date_range("2026-11-01", periods=12, freq="2D").strftime("%Y-%m-%d")
+    for i, d in enumerate(dates):
+        pts = 4 if (cold and i >= 7) else 10
+        rows.append(dict(game_date=d, team="UTAH", player="Cold Scorer", min=26, pts=pts, fga=9, reb=3, ast=2,
+                         starter=1))
+        wing = 20 if i < 5 else 28
+        if early_exit and i == len(dates) - 1:
+            wing = 4
+        rows.append(dict(game_date=d, team="UTAH", player="Hurt Wing", min=wing, pts=9, fga=7, reb=4, ast=1, starter=0))
+        rows.append(dict(game_date=d, team="UTAH", player="Big Starter", min=32, pts=20, fga=15, reb=8, ast=3,
+                         starter=1))
+    return pd.DataFrame(rows)
+
+
+def _dec8_pick(stat="pts", side="under", line=7.5):
+    return pd.DataFrame([dict(source="mine", sport="nba", game="MIL @ UTAH", player="Cold Scorer", stat=stat,
+                              side=side, line=line)])
+
+
+def _dec8_priced(stat="pts", line=7.5):
+    return pd.DataFrame([dict(player="Cold Scorer", stat=stat, line=line, over=-110, under=-110, mu=7.4, season=7.5,
+                              model_over=0.45, rule_ok=False, rule_note="role player", mkt_ok_o=True, mkt_ok_u=True)])
+
+
+def test_cold_points_under_warns():
+    """#17, Flemings U7.5 pts: 2, 4, 2, 11, 4 against 7.0 a game on steady shots. Cold runs regress (18%, 169 games)."""
+    msgs = [m for _, m in PF.nba_checks(_dec8_pick(), _dec8_priced(), _dec8_box(cold=True), NO_INJ, NAMES)[0][2]]
+    assert any("cold run (points)" in m for m in msgs)
+    msgs = [m for _, m in PF.nba_checks(_dec8_pick(), _dec8_priced(), _dec8_box(cold=False), NO_INJ, NAMES)[0][2]]
+    assert not any("cold run" in m for m in msgs)
+    # unders only, and only points
+    msgs = [m for _, m in PF.nba_checks(_dec8_pick(side="over"), _dec8_priced(), _dec8_box(), NO_INJ, NAMES)[0][2]]
+    assert not any("cold run (points)" in m for m in msgs)
+    assert PF.cold_points(_dec8_box(cold=True).query("player == 'Cold Scorer'")) is not None
+    assert PF.cold_points(_dec8_box(cold=True).query("player == 'Cold Scorer'").head(9)) is None   # < 10 games
+
+
+def test_fresh_absence_survives_an_early_exit():
+    """#18, Dort: hurt 4 minutes into ATL's last game, season average 24.5 (< 25), 28 a game before. The check must
+    still call him a fresh absence; the median of his last 10 games ignores the exit."""
+    inj = pd.DataFrame([dict(team_name="Utah Jazz", player="Hurt Wing", status="Out")])
+    box = _dec8_box(cold=False, early_exit=True)
+    wing = box[box.player == "Hurt Wing"]
+    assert wing["min"].mean() < 25 and PF.regular_minutes(wing) >= 25
+    msgs = [m for _, m in PF.nba_checks(_dec8_pick(), _dec8_priced(), box, inj, NAMES)[0][2]]
+    assert any("fresh absence: Hurt Wing" in m for m in msgs)
+    # questionable instead of out: WAIT (he played the last game, 20+ min by the same measure)
+    inj_q = inj.assign(status="Questionable")
+    res = PF.nba_checks(_dec8_pick(), _dec8_priced(), box, inj_q, NAMES)
+    assert _verdict(res) == "WAIT"
+    # a steady 22-minute bench player is still below the fresh-absence bar (the change only adds real cases)
+    steady = box.assign(min=box["min"].where(box.player != "Hurt Wing", 22))
+    msgs = [m for _, m in PF.nba_checks(_dec8_pick(), _dec8_priced(), steady, inj, NAMES)[0][2]]
+    assert not any("fresh absence" in m for m in msgs)

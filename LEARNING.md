@@ -222,3 +222,17 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
     Not worth building now.
 - **Not changed:** stakes, caps, model weight, bet-type switches, the weather rule, the QB-change block (#14:
   proposal for you).
+
+## 2026-12-08: Pick auditor, 11:47 run (MISTAKES #17, #18)
+- **Cold runs fool the points model too (#17).** The points base (0.6 season + 0.4 last 5) carries a cold run
+  into the projection. After a cold 5-game run (last 5 at most 0.7x the season, season 5+ pts), scoring came in
+  18% above the base (169 player-games in 2026-27), against 1.5% for all 2,723, with or without fewer shots.
+  Flemings U7.5 pts (2, 4, 2, 11, 4 on his usual 6.4 shots) was the case. Preflight now WARNs on it.
+- **An in-game injury hid a fresh absence (#18).** Dort left ATL's last game after 4 minutes, so his season
+  average fell to 24.5 and the 25-minute fresh-absence check skipped him. The teammate-minutes measure is now the
+  larger of the season average and the median of his last 10 games (Dort: 26), for the WAIT and fresh-absence checks.
+- **Threes model on 0.5 lines (evidence, no change).** Re-priced with `threes_base`, 72 past 0.5-threes props:
+  model 43.5% under, DK no-vig 44.1%, the under won 45.8%. With last-5 attempts at 0.8x the season or less
+  (12 props): model 51.4%, the under won 58.3%. The attempts model isn't overconfident on these unders; samples are small.
+- **Code (tests: 71 pass):** `preflight.cold_points`, `preflight.regular_minutes`; two tests in tests/test_preflight.py.
+- **Not changed:** stakes, caps, model weight, bet types, the market check, the morning preflight record.
