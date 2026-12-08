@@ -240,6 +240,17 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
     - WARN when a rotation player joined the team (last game for another team) or a regular left the roster
       (ESPN rosters, run on the day). Dec 7: Jalen Green's NO debut cut Fears from 35 to 25 minutes.
 
+- **User decisions, Dec 8 (after the learning review; user said OK to all seven):**
+  - #14 QB-change block: unchanged (not yet; revisit at 15 cleared cases). Proposal A: no. Proposal B: no.
+  - **Minimum stakes on pregame unders:** `staking.single(..., side="under")` caps a pregame under at 1% of the
+    bankroll ($5 on $500). Live unders are not affected. 83 graded unders went 42-41 against 73.5% claimed.
+  - **Threes from attempts:** `props.threes_base`: mu = (0.6 season + 0.4 last-5 attempts) x (makes + 0.364 x 60) /
+    (attempts + 60), then the usual defense, back-to-back and usage factors. Pregame threes overs stay off.
+  - **"Good defense" per 100 possessions (trial):** the star-points rule uses `pts100_rank` (>= 13 = below average).
+    When per-100 and per-game disagree, `rule_note` says so; judge at 50 disagreement cases each.
+  - **Game script in same-game parlays:** price NFL SGPs with `staking.parlay_script` (margin N(spread, 12.3); RB1
+    carries, QB attempts, WR/TE catches and yards scaled by final-margin multipliers from nflverse 2024-26). The
+    parlay audit writes the script each leg needs and flags `conflict` when legs need different teams to win big.
 - **Late line move on a held under (Dec 7, trial).** At the pre-tip check, drop a waitlisted (held) under if its line has moved 1+ point against us since the morning. Board-wide, those morning unders won 41% against 47% priced (1,229 props, 9 slates). Judge at 20 waitlisted cases. Placed bets are not affected.
 - **Live NFL (Dec 7).** Live NFL picks go through `preflight --csv`. Skip rows marked `stale` or `qb_change` (nfllive now flags a backup QB playing tonight).
 - **Ruled-out comments count as Out (Dec 7).** `props.load_injuries` marks a player Out when a recent ESPN comment says "ruled out / won't play", even if the status still says Day-To-Day.

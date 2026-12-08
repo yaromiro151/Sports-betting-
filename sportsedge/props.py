@@ -101,6 +101,10 @@ def team_defense(box: pd.DataFrame) -> pd.DataFrame:
     agg["pace"] = (agg.poss + agg.own_poss) / 2
     for s in STATS:
         agg[f"{s}_rank"] = agg[s].rank(ascending=True).astype(int)   # 1 = allows the fewest
+    # Dec 8 (user OK, trial): "good defense" is judged per 100 possessions, so slow teams don't look stingy
+    # (CHA: 10th per game, 22nd per 100). pts_rank stays per game for logging the disagreements.
+    agg["pts100"] = agg.pts / agg.poss * 100
+    agg["pts100_rank"] = agg.pts100.rank(ascending=True).astype(int)
     return agg.drop(columns=["tpm_sum", "tpa_sum", "opp_oreb", "own_miss", "own_made", "poss", "own_poss"])
 
 
@@ -115,6 +119,17 @@ def load_injuries() -> pd.DataFrame:
     # ESPN can leave a ruled-out player "Day-To-Day" (Dec 6: McDaniels, Anunoby); pricing treats those as Out too
     from .preflight import ruled_out
     return ruled_out(pd.DataFrame(rows))
+
+
+LEAGUE_3P, THREES_PRIOR = 0.364, 60   # Dec 8 (user OK): shrink a player's 3P% toward the league with 60 attempts
+
+
+def threes_base(g: pd.DataFrame) -> float:
+    """Threes from attempts x a shrunk 3-point %, not from recent makes (a cold run on steady attempts
+    is noise: cold shooters made 1.56 a game where the makes model said 1.22, 155 player-games)."""
+    att = 0.6 * g.tpa.mean() + 0.4 * g.tpa.tail(5).mean()
+    pct = (g["3pm"].sum() + LEAGUE_3P * THREES_PRIOR) / (g.tpa.sum() + THREES_PRIOR)
+    return float(att * pct)
 
 
 def prob_at_least(mu: float, k: float, rung: int) -> float:
@@ -158,7 +173,8 @@ def player_model(box: pd.DataFrame, defense: pd.DataFrame, team: str, opp: str, 
                     hit_l5=round((last5[s] >= rung).mean(), 2),
                     games=len(g), minutes=round(g["min"].tail(10).mean(), 1),
                     tpa=round(g.tpa.mean(), 1), starter_share=round(g.starter.mean(), 2),
-                    opp_rank=int(defense.loc[opp, f"{s}_rank"]), tag=tag,
+                    opp_rank=int(defense.loc[opp, "pts100_rank" if s == "pts" and "pts100_rank" in defense
+                                             else f"{s}_rank"]), tag=tag,
                     log=", ".join(str(int(x)) for x in g[s].tail(10)),
                 ))
     return pd.DataFrame(out)
@@ -235,7 +251,8 @@ def price_board(board: pd.DataFrame, box: pd.DataFrame, defense: pd.DataFrame,
         opp = r.away if team == r.home else r.home
         s = r.stat
         season, l5, l3 = g[s].mean(), g[s].tail(5).mean(), g[s].tail(3).mean()
-        mu = (0.6 * season + 0.4 * l5) * (defense.loc[opp, s] / league[s]) * (0.96 if team in b2b_teams else 1)
+        base = threes_base(g) if s == "3pm" else 0.6 * season + 0.4 * l5
+        mu = base * (defense.loc[opp, s] / league[s]) * (0.96 if team in b2b_teams else 1)
         usage = (usage_factors or {}).get((n, s), 1.0)        # injury & usage layer
         mu *= usage
         rung = int(np.floor(r.line)) + 1                       # over 5.5 == 6+
@@ -260,8 +277,11 @@ def price_board(board: pd.DataFrame, box: pd.DataFrame, defense: pd.DataFrame,
             elif not ok:
                 why = "not primary handler"
         elif s == "pts":
-            ok = season >= 20 and defense.loc[opp, "pts_rank"] >= 13
+            r100 = int(defense.loc[opp, "pts100_rank"]) if "pts100_rank" in defense else int(defense.loc[opp, "pts_rank"])
+            ok = season >= 20 and r100 >= 13
             why = "" if ok else ("not a star" if season < 20 else "good defense")
+            if season >= 20 and (r100 >= 13) != (defense.loc[opp, "pts_rank"] >= 13):
+                why = (why + "; " if why else "") + f"per-100 trial: {r100} per 100 vs {int(defense.loc[opp, 'pts_rank'])} per game"
         if ok and team in upset_favorites and season >= 18:
             ok, why = False, "upset check"
         imp_o = implied_prob(r.over)
