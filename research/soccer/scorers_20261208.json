@@ -1,0 +1,345 @@
+{
+ "401915289": {
+  "game": "AEK Athens v Galatasaray",
+  "out": {
+   "player_goal_scorer_anytime": [
+    [
+     "Luka Jovic",
+     0.2493454665970044
+    ],
+    [
+     "Barnabas Varga",
+     0.22473029739380712
+    ],
+    [
+     "Baris Alper Yilmaz",
+     0.19415565621906583
+    ],
+    [
+     "Leroy Sane",
+     0.16020623418701807
+    ],
+    [
+     "Yunus Akgun",
+     0.13803270634804388
+    ]
+   ],
+   "player_assists": [
+    [
+     "Charalambos Lykogiannis",
+     0.11959457225055137
+    ],
+    [
+     "Petros Mantalos",
+     0.11577613266586628
+    ],
+    [
+     "Lovro Majer",
+     0.10883210106559826
+    ],
+    [
+     "Mijat Gacinovic",
+     0.10566552830024434
+    ],
+    [
+     "Kaan Kairinen",
+     0.09225864469026757
+    ]
+   ]
+  }
+ },
+ "401915288": {
+  "game": "AS Roma v Sporting Lisbon",
+  "out": {
+   "player_goal_scorer_anytime": [
+    [
+     "Luis Javier Suarez Charris",
+     0.7075276714696848
+    ],
+    [
+     "Fotis Ioannidis",
+     0.5397182915682293
+    ],
+    [
+     "Geny Catamo",
+     0.36559095939617414
+    ],
+    [
+     "Joao Simoes",
+     0.2245354367690835
+    ],
+    [
+     "Maximiliano Araujo",
+     0.22129069170645566
+    ]
+   ],
+   "player_assists": [
+    [
+     "Geny Catamo",
+     0.42868439634419897
+    ],
+    [
+     "Luis Javier Suarez Charris",
+     0.34951435097718986
+    ],
+    [
+     "Georgios Vagiannidis",
+     0.34951435097718986
+    ],
+    [
+     "Ivan Fresneda",
+     0.3110001076776274
+    ],
+    [
+     "Joao Simoes",
+     0.294726180750034
+    ]
+   ]
+  }
+ },
+ "401915286": {
+  "game": "Aston Villa v Paris Saint Germain",
+  "out": {
+   "player_goal_scorer_anytime": [
+    [
+     "Ousmane Demb\u00e9l\u00e9",
+     0.2452492783266066
+    ],
+    [
+     "Nicolas Jackson",
+     0.23305727373731777
+    ],
+    [
+     "Ferran Torres Garcia",
+     0.22204356809808845
+    ],
+    [
+     "Tammy Abraham",
+     0.2029165949481041
+    ],
+    [
+     "Senny Mayulu",
+     0.18324610356745008
+    ]
+   ],
+   "player_assists": [
+    [
+     "Ousmane Demb\u00e9l\u00e9",
+     0.16933362708068234
+    ],
+    [
+     "Maghnes Akliouche",
+     0.15397655968311508
+    ],
+    [
+     "Ferran Torres Garcia",
+     0.1345078932116759
+    ],
+    [
+     "Achraf Hakimi",
+     0.12652273992174412
+    ],
+    [
+     "John McGinn",
+     0.12287780032533502
+    ]
+   ]
+  }
+ },
+ "401915285": {
+  "game": "Barcelona v Manchester City",
+  "out": {
+   "player_goal_scorer_anytime": [
+    [
+     "Raphinha",
+     0.2900507574084572
+    ],
+    [
+     "Erling Braut Haaland",
+     0.2800064447000956
+    ],
+    [
+     "Gabriel Jesus",
+     0.21402626219781307
+    ],
+    [
+     "Dani Olmo",
+     0.16783039623818463
+    ],
+    [
+     "Ferm\u00edn L\u00f3pez",
+     0.1615185339582127
+    ]
+   ],
+   "player_assists": [
+    [
+     "Anthony Gordon",
+     0.16674399536710738
+    ],
+    [
+     "Raphinha",
+     0.15512831901060964
+    ],
+    [
+     "Rayan Cherki",
+     0.14991249655367045
+    ],
+    [
+     "Jeremy Doku",
+     0.14047486494083472
+    ],
+    [
+     "Karim Adeyemi",
+     0.12139955852085582
+    ]
+   ]
+  }
+ },
+ "401915284": {
+  "game": "Bayern Munich v Slavia Praha",
+  "out": {
+   "player_goal_scorer_anytime": [
+    [
+     "Michael Olise",
+     0.39392096870573745
+    ],
+    [
+     "Luis Diaz",
+     0.37003377898165446
+    ],
+    [
+     "Lennart Karl",
+     0.2842166103819399
+    ],
+    [
+     "Alphonso Davies",
+     0.2350943759137294
+    ],
+    [
+     "Bara Sapoko Ndiaye",
+     0.21542858557201283
+    ]
+   ],
+   "player_assists": [
+    [
+     "Michael Olise",
+     0.36615267585374245
+    ],
+    [
+     "Luis Diaz",
+     0.268256300894804
+    ],
+    [
+     "Joshua Kimmich",
+     0.2555092948309351
+    ],
+    [
+     "Lennart Karl",
+     0.24393939717905977
+    ],
+    [
+     "Tom Bischof",
+     0.21065863354231162
+    ]
+   ]
+  }
+ },
+ "401915287": {
+  "game": "Napoli v Club Brugge",
+  "out": {
+   "player_goal_scorer_anytime": [
+    [
+     "Rasmus Hojlund",
+     0.2254582472967921
+    ],
+    [
+     "Nicolo Tresoldi",
+     0.2097009073422328
+    ],
+    [
+     "Lorenzo Lucca",
+     0.1747249371163212
+    ],
+    [
+     "Scott McTominay",
+     0.16908664580959465
+    ],
+    [
+     "David Neres",
+     0.15279341225169185
+    ]
+   ],
+   "player_assists": [
+    [
+     "Kevin De Bruyne",
+     0.14991474504966484
+    ],
+    [
+     "David Neres",
+     0.1267674309374739
+    ],
+    [
+     "Matteo Politano",
+     0.12404118023245436
+    ],
+    [
+     "Mamadou Diakhon",
+     0.10397678671518362
+    ],
+    [
+     "Jan Virgili",
+     0.10397678671518362
+    ]
+   ]
+  }
+ },
+ "401915371": {
+  "game": "Manchester United v RB Leipzig",
+  "out": {
+   "player_goal_scorer_anytime": [
+    [
+     "Bryan Mbeumo",
+     0.1742863581988674
+    ],
+    [
+     "Bruno Fernandes",
+     0.16365113491634864
+    ],
+    [
+     "Joshua Zirkzee",
+     0.15779216126534634
+    ],
+    [
+     "Matheus Cunha",
+     0.15107232195801013
+    ],
+    [
+     "Cardoso Romulo Jose",
+     0.1489917970928375
+    ]
+   ],
+   "player_assists": [
+    [
+     "Bruno Fernandes",
+     0.22775445517189363
+    ],
+    [
+     "Shea Lacey",
+     0.13039080247311763
+    ],
+    [
+     "Mason Mount",
+     0.12594369860668275
+    ],
+    [
+     "Patrick Dorgu",
+     0.11790884858287742
+    ],
+    [
+     "David Raum",
+     0.11790884858287742
+    ]
+   ]
+  }
+ }
+}
