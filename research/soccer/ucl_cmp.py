@@ -4,6 +4,7 @@ from ucl_ht import model_probs, imp, dec
 S=os.path.dirname(os.path.abspath(__file__))
 out=pickle.load(open(os.environ.get("UCL_OUT",f"{S}/ucl_ht_out.pkl"),"rb"))
 W=0.30
+STALE_GAP=0.10  # drop Pinnacle when it disagrees with the other books' median by >10 pts
 for gid,o in out.items():
     G=o['G']; mp=model_probs(o); books={}
     for b in o['odds'].get('bookmakers',[]):
@@ -13,7 +14,7 @@ for gid,o in out.items():
                 key=m['key'].replace('alternate_totals','totals')
                 books.setdefault(b['key'],{})[(key,side,x.get('point'))]=x['price']
     print(f"\n### {G['home']} {o['score']['home']}-{o['score']['away']} {G['away']}  ({o['clock']} {o['state']})  2H rates {o['rate']['home']:.2f}/{o['rate']['away']:.2f}  1H shots {o['stats']['home']['totalShots']:.0f}({o['stats']['home']['shotsOnTarget']:.0f})-{o['stats']['away']['totalShots']:.0f}({o['stats']['away']['shotsOnTarget']:.0f})")
-    rows=[]
+    rows=[]; flags=set()
     for (mk,side,L),p in mp.items():
         mkey='totals' if mk=='total' else mk
         def fair(bk):
@@ -26,6 +27,12 @@ for gid,o in out.items():
             if None in trio: return None
             t=sum(imp(v) for v in trio); return imp(B[(mkey,side,None)])/t
         pin=fair('pinnacle'); dk=books.get('draftkings',{})
+        # Stale/broken-feed guard (Dec 8: Pinnacle showed Bayern -153 while 1-3 down at HT).
+        others=[f for f in (fair(bk) for bk in books if bk not in ('pinnacle','draftkings')) if f is not None]
+        med=float(np.median(others)) if len(others)>=3 else None
+        if med is not None and (pin is None or abs(pin-med)>STALE_GAP):
+            if pin is not None: flags.add(f"{mk}: pinnacle {pin:.2f} vs books {med:.2f} -> using books")
+            pin=med
         for sd,pp in ([(side,p)] if mkey not in ('totals','totals_h2') else [('Over',p),('Under',1-p)]):
             price=dk.get((mkey,sd,L))
             mkt=pin if pin is not None else None
@@ -34,4 +41,5 @@ for gid,o in out.items():
             ref=mkt if mkt is not None else imp(price)/1.045
             ps=W*pp+(1-W)*ref; edge=ps-imp(price)
             rows.append((f"{mk} {sd} {L if L else ''}".strip(),price,round(pp,3),None if mkt is None else round(mkt,3),round(ps,3),round(edge,3)))
+    for f in sorted(flags): print("  STALE?", f)
     for r in sorted(rows,key=lambda r:-r[-1]): print("  %-22s DK %+5d  model %.3f  pinnacle %s  shrunk %.3f  edge %+.3f"%r)
