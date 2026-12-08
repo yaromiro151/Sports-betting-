@@ -236,3 +236,19 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   (12 props): model 51.4%, the under won 58.3%. The attempts model isn't overconfident on these unders; samples are small.
 - **Code (tests: 71 pass):** `preflight.cold_points`, `preflight.regular_minutes`; two tests in tests/test_preflight.py.
 - **Not changed:** stakes, caps, model weight, bet types, the market check, the morning preflight record.
+
+## 2026-12-08: Pick auditor, 5:30 PM re-price (MISTAKES #19)
+- **Tatum U2.5 threes (DK -103) dropped.** No market edge: Pinnacle's fair under (50.8%) equals the 50.7% break-even,
+  and 6 books have it at 48.1%. The model's 61.2% leans on two soft inputs: 40% weight on a 5-game dip in attempts
+  (6.6 vs 8.1, steady minutes) and ATL's 0.92 threes-defense factor, which comes mostly from opponents' 33% shooting
+  on league-average volume, nearly all with Dort, who is out. Take out either one and the shrunk edge is 0 or below.
+- **Quoted numbers must be the function's (#19).** The pick came in at +3.2% and $4 from a hand blend toward Pinnacle's
+  price; `staking.single` gives +0.9% and $2. Preflight now runs it on every priced pick and WARNs under a 1.5% shrunk
+  edge (`preflight.stake_check`, `MIN_SHRUNK_EDGE`). Checklist item 12 covers prices that have moved since the board.
+- **Code (tests: 73 pass):** two new tests in tests/test_preflight.py. The two "clean pick passes" fixtures priced a 58%
+  model at -110 (+0.0% shrunk), so they now use 65% (+2.1%) and pin the model weight.
+- **For the coach (proposals, no change):** (1) build the threes-defense factor from attempts allowed and a shrunk 3P%
+  allowed, like `threes_base`, since 3P% allowed is mostly noise. (2) The cold-run threes WARN missed Tatum by 0.03 makes a game
+  (0.61x vs the 0.60 bar; attempts 0.81x vs 0.80). Re-test the bars on the cold-shooter sample before moving them.
+- **Not changed:** stakes, caps, model weight, bet types, the market check, the 16:49 preflight record.
+

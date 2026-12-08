@@ -48,6 +48,24 @@ def _ratio_checks(r, out: list) -> None:
         out.append(("BLOCK", f"model {mu:.1f} vs line {line}: data error or news the model doesn't know (weather, QB, role)"))
 
 
+MIN_SHRUNK_EDGE = 0.015   # CHALLENGE.md's bar; the Dec 8 11:47 audit dropped White's under at +1.4% on it
+
+
+def stake_check(r, side: str) -> dict | None:
+    """The edge and stake `staking.single` gives this pick at the board's DK prices: the learned model weight
+    blended with DK's own no-vig price. Dec 8, Tatum U2.5 threes: the pick came in at +3.2% and $4 from a hand blend
+    toward Pinnacle's fair price; the function gives +0.9% and $2. These are the numbers to quote."""
+    if pd.isna(r.get("model_over")):
+        return None
+    col, other_col = _side_cols(side)
+    price, other = r.get(col), r.get(other_col)
+    if price is None or pd.isna(price):
+        return None
+    from .staking import single
+    mp = r["model_over"] if side == "over" else 1 - r["model_over"]
+    return single(mp, price, other=None if other is None or pd.isna(other) else other, side=side)
+
+
 def _market_edge(r, side: str, out: list) -> None:
     ok = r.get(f"mkt_ok_{side[0]}")
     if ok is not None and pd.notna(ok) and not bool(ok):
@@ -60,6 +78,11 @@ def _market_edge(r, side: str, out: list) -> None:
         if e >= 0.15:
             out.append(("BLOCK" if side == "over" else "WARN",
                         f"raw edge {e:.0%}: too big, find the reason before betting"))
+    s = stake_check(r, side)
+    if s is not None and s["edge"] < MIN_SHRUNK_EDGE:
+        out.append(("WARN", f"shrunk edge {s['edge']:+.1%} at DK {price:+.0f} is under the {MIN_SHRUNK_EDGE:.1%} bar "
+                            f"(staking.single: p {s['p_shrunk']:.3f}, stake ${s['stake']:.0f}); quote these, "
+                            "not a blend toward another book"))
 
 
 def nfl_checks(picks: pd.DataFrame, priced: pd.DataFrame, w: pd.DataFrame, inj: pd.DataFrame,

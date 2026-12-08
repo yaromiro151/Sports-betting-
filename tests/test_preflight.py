@@ -34,8 +34,17 @@ def test_nfl_qb_change_blocks():
     assert _verdict(res) == "BLOCK" and any("QB change" in m for _, m in res[0][2])
 
 
-def test_nfl_clean_pick_passes():
-    res = PF.nfl_checks(_pick(), _priced(), _nfl_weekly(), pd.DataFrame(columns=["player", "status"]), set())
+def _pin_weight(monkeypatch, w=0.3):
+    """The shrunk-edge check reads the learned model weight; pin it so a learn run can't flip these tests."""
+    monkeypatch.setattr("sportsedge.staking._ENV_WEIGHT", None)
+    monkeypatch.setattr("sportsedge.learn.load", lambda: {"model_weight": w, "disabled": [], "stake_mult": 1.0})
+
+
+def test_nfl_clean_pick_passes(monkeypatch):
+    _pin_weight(monkeypatch)
+    # clean = a real edge too: 65% at -110 shrinks to +2.1% (58% would be +0.0%, under the 1.5% bar)
+    res = PF.nfl_checks(_pick(), _priced(model_over=0.65), _nfl_weekly(), pd.DataFrame(columns=["player", "status"]),
+                        set())
     assert _verdict(res) == "PASS"
 
 
@@ -92,8 +101,9 @@ def test_nba_questionable_teammate_waits():
     assert _verdict(res) == "WAIT"
 
 
-def test_nba_clean_under_passes():
-    res = PF.nba_checks(_nba_pick(), _nba_priced(), _nba_box(), NO_INJ, NAMES)
+def test_nba_clean_under_passes(monkeypatch):
+    _pin_weight(monkeypatch)
+    res = PF.nba_checks(_nba_pick(), _nba_priced().assign(model_over=0.35), _nba_box(), NO_INJ, NAMES)
     assert _verdict(res) == "PASS"
 
 
@@ -157,3 +167,43 @@ def test_fresh_absence_survives_an_early_exit():
     steady = box.assign(min=box["min"].where(box.player != "Hurt Wing", 22))
     msgs = [m for _, m in PF.nba_checks(_dec8_pick(), _dec8_priced(), steady, inj, NAMES)[0][2]]
     assert not any("fresh absence" in m for m in msgs)
+
+
+# ---- Dec 8 5:30 PM re-price (MISTAKES #19): quote the staking function's edge and stake, not a hand blend
+
+def _threes_row(over, under, model_over):
+    return pd.DataFrame([dict(player="Bench Guy", stat="3pm", line=2.5, over=over, under=under, mu=2.3, season=2.6,
+                              model_over=model_over, rule_ok=True, rule_note="", mkt_ok_o=True, mkt_ok_u=True)])
+
+
+def _threes_pick(side="under"):
+    return pd.DataFrame([dict(source="extra", sport="nba", game="MIL @ UTAH", player="Bench Guy", stat="3pm",
+                              side=side, line=2.5)])
+
+
+def test_shrunk_edge_under_the_bar_warns_with_the_function_numbers(monkeypatch):
+    """Tatum U2.5 threes at DK -103 (over -127), model under 61.2%: proposed at +3.2% and $4 from a blend toward
+    Pinnacle's fair price. staking.single (blend with DK's own no-vig) gives p 0.517, +0.9%."""
+    _pin_weight(monkeypatch)
+    row = _threes_row(-127, -103, 0.388)
+    s = PF.stake_check(row.iloc[0].to_dict(), "under")
+    assert s["p_shrunk"] == 0.517 and s["edge"] == 0.009
+    res = PF.nba_checks(_threes_pick(), row, _nba_box(), NO_INJ, NAMES)
+    msgs = [m for lvl, m in res[0][2] if lvl == "WARN"]
+    assert _verdict(res) == "WARN" and any("shrunk edge +0.9%" in m and "1.5% bar" in m for m in msgs)
+    # White U2.5 threes at 11:47 (-168, over +127, model 76.5%): +1.4%, dropped by hand on the same bar
+    res = PF.nba_checks(_threes_pick(), _threes_row(127, -168, 0.235), _nba_box(), NO_INJ, NAMES)
+    assert any("shrunk edge +1.4%" in m for _, m in res[0][2])
+
+
+def test_shrunk_edge_at_or_over_the_bar_is_quiet(monkeypatch):
+    """Flemings U0.5 threes at +109 (over -143), model under 60.8%: +1.8%, placed at $4. No shrunk-edge line."""
+    _pin_weight(monkeypatch)
+    row = _threes_row(-143, 109, 0.392)
+    assert PF.stake_check(row.iloc[0].to_dict(), "under")["edge"] == 0.018
+    res = PF.nba_checks(_threes_pick(), row, _nba_box(), NO_INJ, NAMES)
+    assert not any("shrunk edge" in m for _, m in res[0][2])
+    # one-sided board (no under price): falls back to the typical margin instead of failing
+    one = _threes_row(-127, float("nan"), 0.70)
+    assert PF.stake_check(one.iloc[0].to_dict(), "over") is not None
+    assert PF.stake_check(one.iloc[0].to_dict(), "under") is None
