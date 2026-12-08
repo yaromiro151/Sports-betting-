@@ -1,0 +1,12 @@
+source,sport,game,team,player,stat,side,line,verdict,reasons
+extra,nba,BOS @ ATL,ATL,Nickeil Alexander-Walker,3pm,under,3.5,PASS,
+extra,nba,BOS @ ATL,ATL,Kingston Flemings,pts,under,7.5,WARN,"WARN: raw edge 26%: too big, find the reason before betting"
+extra,nba,BOS @ ATL,BOS,Jayson Tatum,pts,under,26.5,BLOCK,BLOCK: market check: DK 3+ pts worse than a solid read
+extra,nba,BOS @ ATL,ATL,Jalen Johnson,pts,over,20.5,BLOCK,BLOCK: rule: good defense
+extra,nba,BOS @ ATL,BOS,Neemias Queta,reb,over,6.5,BLOCK,BLOCK: rule: role player | BLOCK: market check: DK 3+ pts worse than a solid read
+extra,nba,SA @ MEM,SA,De'Aaron Fox,3pm,under,0.5,PASS,
+extra,nba,SA @ MEM,SA,Victor Wembanyama,3pm,under,2.5,BLOCK,BLOCK: market check: DK 3+ pts worse than a solid read | WARN: stacked on one player: counts as one bet
+extra,nba,SA @ MEM,SA,Dylan Harper,pts,over,18.5,BLOCK,BLOCK: rule: not a star
+extra,nba,SA @ MEM,SA,Stephon Castle,pts,over,16.5,BLOCK,BLOCK: rule: not a star
+extra,nba,SA @ MEM,SA,Victor Wembanyama,pts,over,30.5,BLOCK,BLOCK: rule: good defense | BLOCK: market check: DK 3+ pts worse than a solid read | WARN: stacked on one player: counts as one bet
+extra,nba,SA @ MEM,MEM,Kris Murray,pts,under,6.5,BLOCK,"BLOCK: role changed: 29 min last 3 vs 17 season (new role = new history) | BLOCK: line 6.5 vs season avg 4.0: role or news changed (new role = new history) | WAIT: teammate Cedric Coward questionable (29 min, played last game) | WAIT: teammate Ty Jerome questionable (29 min, played last game) | WARN: new starter: started the last game, 32% of his games before; price him as a starter or skip the under (likely replacement starter)"

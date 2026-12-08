@@ -478,6 +478,6 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-06,nba,live,SAC @ DEN,Cameron Johnson,reb,over,3.5,154.0,0.606,10.0,L,3.0,-1.0,True,2026-12-07T03:04Z
 2026-12-06,nba,live,SAC @ DEN,Nikola Jokic,pts,over,29.5,-115.0,0.713,5.0,W,30.0,0.8695652173913042,True,2026-12-07T03:04Z
 2026-12-06,nba,live,SAC @ DEN,Jamal Murray,pts,over,17.5,100.0,0.661,5.0,L,15.0,-1.0,True,2026-12-07T03:04Z
-2026-12-07,nba,pregame,GS @ NO,Jeremiah Fears,3pm,under,1.5,-150.0,0.835,10.0,,,,True,2026-12-07T16:56Z
-2026-12-07,nba,pregame,BKN @ CHI,Josh Giddey,pts,under,12.5,-101.0,0.645,6.0,,,,True,2026-12-07T16:56Z
-2026-12-07,nba,pregame,BKN @ CHI,Jalen Smith,reb,under,8.5,-128.0,0.72,6.0,,,,True,2026-12-07T16:56Z
+2026-12-07,nba,pregame,GS @ NO,Jeremiah Fears,3pm,under,1.5,-150.0,0.835,10.0,L,2.0,-1.0,True,2026-12-07T16:56Z
+2026-12-07,nba,pregame,BKN @ CHI,Josh Giddey,pts,under,12.5,-101.0,0.645,6.0,VOID,,0.0,True,2026-12-07T16:56Z
+2026-12-07,nba,pregame,BKN @ CHI,Jalen Smith,reb,under,8.5,-128.0,0.72,6.0,W,5.0,0.78125,True,2026-12-07T16:56Z
