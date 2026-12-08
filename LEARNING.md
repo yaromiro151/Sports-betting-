@@ -194,3 +194,31 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 - `props.load_injuries` now applies `preflight.ruled_out`, so pricing and preflight agree on who is Out.
 - Live NFL: picks go through preflight --csv; stale and qb_change rows are skipped.
 - Waiting on the user: Proposal A (no), Proposal B (no), and minimum stakes on pregame unders.
+
+## Learning coach review 2026-12-08 (night of Dec 7; full write-up: history/reviews/2026-12-08.md)
+- **Night:** placed NBA unders 1-1 with 1 void (-$5.31): Fears U1.5 threes L (2, lost by one), Jalen Smith U8.5 reb W
+  (5), Giddey U12.5 pts void (ruled out at 6:54 PM, after we placed). No Challenge bet ($444.30, 5-7). Your SGP D401
+  lost (-$80): 1 of 4 legs hit in SEA's 36-10 win on 14 Seattle passes.
+- **All time (every logged pick):** NBA 170-161 (-12.3 units), NFL 62-51 (+0.4).
+- **Pregame unders with a model probability, 83 bets:** 42-41. The model said 73.5%, the price 54.3%; they won 50.6%.
+- **Mistakes:** #15 (the Green trade wasn't seen; "no news" in the audit was wrong) and #16 (a cold run accepted as the
+  reason for a 23% threes-under edge). #13 now has an automatic check.
+- **Code (tests: 64 pass):**
+  - `nflprops.fill_zero_games` fills zero games from snap counts (522 rows; Horton's 1+ catch rate 83% → 45%).
+  - Preflight WARNs: team-game gaps when the snap fill can't run; a cold run on a threes under; roster arrivals
+    and departures (ESPN).
+  - A market-test unit test depended on the learned model weight and broke when Monday's learn run moved it.
+    The test now pins the weight.
+- **Evidence (no rule change):**
+  - Threes model: predicting from attempts x shrunk 3P% instead of makes fits better (Poisson deviance 1.33 vs 1.39
+    on 2,325 player-games; for cold shooters 1.50 vs 1.61). Proposed.
+  - Per-possession defense ranks separate star scoring better than per-game ranks: stars 0.93x vs 1.01x their
+    average against good/bad per-100 defenses, against 0.965x vs 0.985x by per-game rank (316 star-games). CHA:
+    10th per game, 22nd per 100 possessions, slowest pace. Proposal only: it would loosen the rule for slow teams.
+  - The NFL blowout script is real for volume: RBs on 6+ point underdogs carried 0.90x their average (194 games),
+    and 0.75x when their team lost by 17+. Proposed for SGP pricing.
+  - Close-game star minutes: the pregame spread doesn't predict them here. Star minutes ran 1.015x, 0.973x, 1.003x
+    and 0.984x of average across spread buckets; DK star points lines hit 41-46% over in every bucket (275).
+    Not worth building now.
+- **Not changed:** stakes, caps, model weight, bet-type switches, the weather rule, the QB-change block (#14:
+  proposal for you).

@@ -41,16 +41,68 @@ NFL_TEAMS = {
 ESPN_TO_NFLVERSE = {"WSH": "WAS", "LAR": "LA"}
 
 
-def weekly(season: int) -> pd.DataFrame:
+SKILL_POS = {"WR", "TE", "RB", "FB", "HB"}
+
+
+def weekly(season: int, fill_zeros: bool = True) -> pd.DataFrame:
     import nflreadpy as nfl
     s = nfl.load_player_stats([season]).to_pandas()
     s = s[s.season_type == "REG"]
-    return pd.DataFrame(dict(
+    w = pd.DataFrame(dict(
         player=s.player_display_name, pos=s.position, team=s.team, opp=s.opponent_team, week=s.week,
         attempts=s.attempts, pass_yds=s.passing_yards, carries=s.carries, rush_yds=s.rushing_yards,
         completions=s.completions, ints=s.passing_interceptions, pass_tds=s.passing_tds,
         targets=s.targets, rec=s.receptions, rec_yds=s.receiving_yards,
         tds=s.rushing_tds.fillna(0) + s.receiving_tds.fillna(0))).fillna(0)
+    filled = False
+    if fill_zeros:
+        try:
+            snaps = nfl.load_snap_counts([season]).to_pandas()
+            w = fill_zero_games(w, snaps[snaps.game_type == "REG"])
+            filled = True
+        except Exception:   # snap counts unavailable: keep the rows we have (preflight WARNs on the gaps)
+            pass
+    w.attrs["zero_filled"] = filled
+    return w
+
+
+def fill_zero_games(w: pd.DataFrame, snaps: pd.DataFrame) -> pd.DataFrame:
+    """MISTAKES #13: nflverse has no row for a game in which a player had no target, carry or pass, so a fringe
+    receiver's zero games vanish and his averages and hit rates run high (Dec 7: Horton's 0-target games).
+    Snap counts say who was on the field: a skill player with offensive snaps and no stat row gets a row of
+    zeros. A player with no snaps (inactive, injured) gets nothing, so an injury absence is not a zero."""
+    if snaps is None or snaps.empty or w.empty:
+        return w
+    s = snaps[snaps.position.isin(SKILL_POS) & (snaps.offense_snaps.fillna(0) > 0)]
+    have = set(zip(w.player.map(_norm), w.team, w.week))
+    known = w.assign(_n=w.player.map(_norm)).drop_duplicates("_n", keep="last").set_index("_n")
+    rows = []
+    for r in s.itertuples(index=False):
+        n = _norm(r.player)
+        if n not in known.index or (n, r.team, r.week) in have:
+            continue
+        row = {c: 0 for c in w.columns}
+        row.update(player=known.at[n, "player"], pos=known.at[n, "pos"], team=r.team, opp=r.opponent,
+                   week=r.week)
+        rows.append(row)
+        have.add((n, r.team, r.week))
+    if not rows:
+        return w
+    return pd.concat([w, pd.DataFrame(rows, columns=w.columns)], ignore_index=True)
+
+
+def missing_team_games(w: pd.DataFrame, player: str) -> tuple[int, int, str]:
+    """(games missing, team games in his span, team): team games since his first game for his current team in
+    which he has no row. After `fill_zero_games` these are mostly games he didn't play (inactive), or zero
+    games the snap data hasn't covered yet; either way his averages only count the games he shows up in."""
+    g = w[w.player.map(_norm) == _norm(player)].sort_values("week")
+    if g.empty:
+        return 0, 0, "?"
+    team = g.team.iloc[-1]
+    mine = set(g.loc[g.team == team, "week"])
+    weeks = sorted(w.loc[w.team == team, "week"].unique())
+    span = [wk for wk in weeks if wk >= min(mine)]
+    return sum(wk not in mine for wk in span), len(span), team
 
 
 def _espn_box(espn_id: str, week: int) -> list[dict]:

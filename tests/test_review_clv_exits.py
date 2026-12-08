@@ -74,7 +74,11 @@ def test_audit_flags_a_regular_teammate_who_left_early():
     assert why["none of these (model or role error)"] == 0
 
 
-def test_market_test_grades_sides_and_flags_the_check(tmp_path):
+def test_market_test_grades_sides_and_flags_the_check(tmp_path, monkeypatch):
+    # pin the model weight: the Challenge flag depends on it, and the weekly learn run moves it (0.40 -> 0.30 on
+    # Dec 7 turned Castle's shrunk edge from 1.9% into 1.45% and broke this test). The test is about the market check.
+    from sportsedge import learn
+    monkeypatch.setattr(learn, "load", lambda: {"model_weight": 0.4, "disabled": [], "stake_mult": 1.0})
     board = pd.DataFrame([
         # DK -146 on an over the market makes 55%: 4 points worse than fair -> blocked (Castle, Dec 4)
         dict(matchup="SA @ DAL", player="Castle", stat="ast", line=5.5, over=-146, under=111, model_over=0.73,

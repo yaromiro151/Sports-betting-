@@ -24,6 +24,7 @@ from .props import _norm
 ROOT = Path(__file__).resolve().parent.parent
 PASS_REC = {"pass_yds", "pass_cmp", "pass_att", "pass_tds", "pass_int", "rec", "rec_yds"}
 LOW_COUNT = {"pass_tds", "pass_int", "anytime_td", "3pm"}   # too small for ratio checks
+NON_QB = {"rec", "rec_yds", "rush_att", "rush_yds", "anytime_td"}
 OUT = {"Out", "Doubtful", "Injured Reserve", "Suspension"}
 RANK = {"BLOCK": 3, "WAIT": 2, "WARN": 1, "PASS": 0}
 
@@ -62,7 +63,7 @@ def _market_edge(r, side: str, out: list) -> None:
 
 
 def nfl_checks(picks: pd.DataFrame, priced: pd.DataFrame, w: pd.DataFrame, inj: pd.DataFrame,
-               wx_homes: set) -> list[list]:
+               wx_homes: set, zero_filled: bool = False) -> list[list]:
     status = {_norm(p): s for p, s in zip(inj.player, inj.status)} if not inj.empty else {}
     from .nflprops import qb_changes
     qb_out = qb_changes(w, inj, priced if "stat" in priced.columns else None)
@@ -97,6 +98,15 @@ def nfl_checks(picks: pd.DataFrame, priced: pd.DataFrame, w: pd.DataFrame, inj: 
             out.append(("BLOCK", f"only {len(g)} games of history"))
         elif len(g) < 5:
             out.append(("WARN", f"only {len(g)} games of history"))
+        if p.stat in NON_QB and len(g) and not zero_filled:
+            # MISTAKES #13: count team games, not player rows. `nflprops.weekly` fills zero games from snap counts;
+            # when that couldn't run, a fringe player's zero games are invisible (after the fill, the gaps left are
+            # games he didn't play, which is 39% of receiving/rushing props on Dec 6: too common to WARN on)
+            from .nflprops import missing_team_games
+            k, n, _ = missing_team_games(w, p.player)
+            if k:
+                out.append(("WARN", f"no row for {k} of {team}'s {n} games since his first and no snap counts to tell "
+                                    "zero games from missed ones: his average and hit rate may run high"))
         if len(m):
             r = m.iloc[0].to_dict()
             if p.side == "over" and not bool(r.get("rule_ok", True)):
@@ -123,8 +133,57 @@ def ruled_out(inj: pd.DataFrame, now=None, hours: float = 36) -> pd.DataFrame:
     return inj.assign(status=inj.status.where(~hit, "Out"))
 
 
+def cold_threes(g: pd.DataFrame) -> str | None:
+    """Dec 7, Fears U1.5 threes: 0.2 makes a game over his last 5 against 1.0 for the season, on steady attempts
+    (3.8 vs 4.2). Makes regress, attempts are the role. For cold shooters (155 player-games) the makes-based
+    model put 2+ threes at 33%; it happened 43% of the time."""
+    if len(g) < 10 or not {"3pm", "tpa"} <= set(g.columns):
+        return None
+    m_s, m_5 = g["3pm"].mean(), g["3pm"].tail(5).mean()
+    a_s, a_5 = g["tpa"].mean(), g["tpa"].tail(5).mean()
+    if m_s >= 1 and m_5 <= 0.6 * m_s and a_5 >= 0.8 * a_s:
+        return (f"cold run: {m_5:.1f} threes a game last 5 vs {m_s:.1f} on steady attempts ({a_5:.1f} vs {a_s:.1f}); "
+                "the misses regress, so the model's under edge is mostly noise")
+    return None
+
+
+def roster_changes(box: pd.DataFrame, team: str, roster: list[str], dates: list) -> tuple[list, list]:
+    """Dec 7: Jalen Green (PHX) was traded to NO and played 28 minutes off the bench in his first game; Fears went
+    from 35 to 25 minutes and the audit said "no news". Box scores can't see a trade until the player plays.
+    arrivals = rostered players whose last game was for another team (rotation players, 15+ min);
+    departures = regulars (20+ min) in the team's last 2 games who are no longer on the roster."""
+    on = {_norm(x) for x in roster}
+    arrivals, departures = [], []
+    last = box.sort_values("game_date").groupby("_n").tail(1).set_index("_n")
+    avg = box.groupby("_n")["min"].mean()
+    for n in on:
+        if n in last.index and last.at[n, "team"] != team and avg.get(n, 0) >= 15:
+            arrivals.append((last.at[n, "player"], last.at[n, "team"], float(avg[n])))
+    tb = box[(box.team == team) & box.game_date.isin(dates[-2:])]
+    for n, gg in tb.groupby("_n"):
+        if n not in on and gg["min"].mean() >= 20 and last.at[n, "team"] == team:
+            departures.append((gg.player.iloc[-1], float(avg[n])))
+    return arrivals, departures
+
+
+def nba_rosters(teams) -> dict:
+    """ESPN rosters {abbr: [names]} for the teams in today's picks (empty on any error: the check is skipped)."""
+    from .sources.espn import get_json
+    base = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams"
+    out = {}
+    try:
+        lst = get_json(base)["sports"][0]["leagues"][0]["teams"]
+        ids = {t["team"]["abbreviation"]: t["team"]["id"] for t in lst}
+        for t in teams:
+            if t in ids:
+                out[t] = [a["displayName"] for a in get_json(f"{base}/{ids[t]}/roster").get("athletes", [])]
+    except Exception:
+        return {}
+    return out
+
+
 def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj: pd.DataFrame,
-               names: dict) -> list[list]:
+               names: dict, rosters: dict | None = None) -> list[list]:
     full2abbr = {v: k for k, v in names.items()}
     inj = ruled_out(inj)
     inj = inj.assign(abbr=inj.team_name.map(full2abbr)) if not inj.empty else inj
@@ -156,6 +215,19 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
             if g.game_date.iloc[-1] == dates[-1] and g.starter.iloc[-1] == 1 and g.starter.iloc[:-1].mean() < 0.5:
                 out.append(("WARN", f"new starter: started the last game, {g.starter.iloc[:-1].mean():.0%} of his "
                                     "games before; price him as a starter or skip the under (likely replacement starter)"))
+        if p.side == "under" and p.stat == "3pm":
+            cold = cold_threes(g)
+            if cold:
+                out.append(("WARN", cold))
+        if rosters and team in rosters and dates:
+            arr, dep = roster_changes(box, team, rosters[team], dates)
+            for who, old, mins in arr:
+                out.append(("WARN", f"new teammate: {who} joined from {old} ({mins:.0f} min there) and isn't in anyone's "
+                                    "history here: minutes and touches may shift"))
+            for who, mins in dep:
+                if _norm(who) != _norm(p.player):
+                    out.append(("WARN", f"{who} ({mins:.0f} min) is no longer on the roster (trade/release): "
+                                        "treat it as a fresh absence"))
         if p.side == "under" and len(m) and "team" in priced.columns and (priced.team == team).sum() >= 3:
             # Dec 6: DK posted no Jalen Green props (not on the injury list) and Gillespie started for him
             # (listed Out is covered by the fresh-absence line below; questionable or unlisted is not)
@@ -245,7 +317,8 @@ def run(date: str, wx_homes: set | None = None, extra_csv: str | None = None) ->
         priced = pd.read_csv(f) if f.exists() else pd.DataFrame(columns=["player", "stat", "line"])
         season = int(date[:4]) if date[5:7] >= "08" else int(date[:4]) - 1
         w = nflprops.weekly(season)
-        results += nfl_checks(nfl, priced, w[w.week < _nfl_week(date, w)], nflprops.injuries(), wx_homes or set())
+        results += nfl_checks(nfl, priced, w[w.week < _nfl_week(date, w)], nflprops.injuries(), wx_homes or set(),
+                              zero_filled=w.attrs.get("zero_filled", False))
     nba = picks[picks.sport == "nba"]
     if not nba.empty:
         from . import props as P, usage as U
@@ -253,7 +326,11 @@ def run(date: str, wx_homes: set | None = None, extra_csv: str | None = None) ->
         priced = pd.read_csv(f) if f.exists() else pd.DataFrame(columns=["player", "stat", "line"])
         season = int(date[:4]) + 1 if date[5:7] >= "08" else int(date[:4])
         box = P.load_boxscores(season)
-        results += nba_checks(nba, priced, box[box.game_date < date], P.load_injuries(), U.NBA_TEAM_NAMES)
+        box = box[box.game_date < date]
+        teams = {t for g in nba.game for t in g.split(" @ ")}
+        # rosters are today's: only meaningful on the day (a re-run can't see the roster as it was)
+        rosters = nba_rosters(teams) if not out_path(date).name.endswith("-rerun.csv") else {}
+        results += nba_checks(nba, priced, box, P.load_injuries(), U.NBA_TEAM_NAMES, rosters)
     extra = cross_checks(picks)
     rows = []
     for (p, team, out), idx in zip(results, list(nfl.index) + list(nba.index)):
