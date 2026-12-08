@@ -25,15 +25,17 @@ def run(refresh_odds=True):
     out={}
     for gid,G in GAMES.items():
         d=get_json("https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary",{"event":gid})
-        comp=d['header']['competitions'][0]; clock=comp['status']['displayClock']; state=comp['status']['type']['description']
+        comp=d['header']['competitions'][0]; clock=comp['status'].get('displayClock',"0'"); state=comp['status']['type']['description']
         sc={c['homeAway']:int(c.get('score') or 0) for c in comp['competitors']}
         st={}
         for t in d['boxscore']['teams']:
             s={x['name']:x.get('displayValue') for x in t['statistics']}
-            side='home' if t['team']['displayName'].startswith(G['home'].split()[0]) else 'away'
+            side=t.get('homeAway') or ('home' if t['team']['displayName'].startswith(G['home'].split()[0]) else 'away')
             st[side]={k:float(s.get(k) or 0) for k in ['totalShots','shotsOnTarget','wonCorners','yellowCards','redCards']}
-        p=G['pre']; po=imp(p['o'])/(imp(p['o'])+imp(p['u'])); mu=mu_from_over(p['line'],po)
-        if p['h'] is not None:
+        p=G['pre']
+        if 'ph' in p:                                   # captured pre-match file (no-vig 1X2 + total)
+            mu=mu_from_over(p['line'],p['po']); lh,la=fit(p['ph'],p['pd'],p['pa'],mu)
+        elif (po:=imp(p['o'])/(imp(p['o'])+imp(p['u']))) and (mu:=mu_from_over(p['line'],po)) and p['h'] is not None:
             tot=imp(p['h'])+imp(p['d'])+imp(p['a']); lh,la=fit(imp(p['h'])/tot,imp(p['d'])/tot,imp(p['a'])/tot,mu)
         else:   # only draw + total known: fit draw prob and total, favourite = home
             pdr=imp(p['d'])/1.05
@@ -68,9 +70,15 @@ def model_probs(o):
     res[('h2h','home',None)]=P[fh>fa].sum(); res[('h2h','draw',None)]=P[fh==fa].sum(); res[('h2h','away',None)]=P[fh<fa].sum()
     res[('h2h_h2','home',None)]=np.tril(P,-1).sum(); res[('h2h_h2','draw',None)]=np.trace(P); res[('h2h_h2','away',None)]=np.triu(P,1).sum()
     return res
+def load_games(day):
+    import json as _j
+    pg=_j.load(open(os.path.join(S,f"pregame_{day}.json")))
+    return {gid:dict(oid=v['oid'],home=v['home'],away=v['away'],pre=v) for gid,v in pg.items()}
 if __name__=='__main__':
+    if '--date' in sys.argv:
+        GAMES.clear(); GAMES.update(load_games(sys.argv[sys.argv.index('--date')+1]))
     out=run(refresh_odds='--no-odds' not in sys.argv)
-    import pickle; pickle.dump(out,open(f"{S}/ucl_ht_out.pkl","wb"))
+    import pickle; pickle.dump(out,open(os.environ.get("UCL_OUT",f"{S}/ucl_ht_out.pkl"),"wb"))
     for gid,o in out.items():
         print(gid,o['G']['home'],o['score'],o['clock'],o['state'],'pre',o['pre'],'xg',{k:round(v,2) for k,v in o['xg'].items()},'rate2H',{k:round(v,2) for k,v in o['rate'].items()},'credits',o.get('credits'))
         print('  ',{k:round(v,3) for k,v in model_probs(o).items()})

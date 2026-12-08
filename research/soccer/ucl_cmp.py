@@ -2,7 +2,7 @@ import pickle, os, sys, numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ucl_ht import model_probs, imp, dec
 S=os.path.dirname(os.path.abspath(__file__))
-out=pickle.load(open(f"{S}/ucl_ht_out.pkl","rb"))
+out=pickle.load(open(os.environ.get("UCL_OUT",f"{S}/ucl_ht_out.pkl"),"rb"))
 W=0.30
 for gid,o in out.items():
     G=o['G']; mp=model_probs(o); books={}
