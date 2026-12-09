@@ -170,6 +170,10 @@ def injuries() -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+QB_STATS = ("attempts", "completions", "pass_yds", "pass_tds", "ints")
+RELIEF_MAX_ATT = 10  # fewer attempts than this = a relief cameo, not a start
+
+
 def price(board: pd.DataFrame, w: pd.DataFrame, dfac: pd.DataFrame, inj: pd.DataFrame,
           upset_favorites: set[str], windy_homes: set[str] = frozenset()) -> pd.DataFrame:
     from .pricing import implied_prob
@@ -194,6 +198,13 @@ def price(board: pd.DataFrame, w: pd.DataFrame, dfac: pd.DataFrame, inj: pd.Data
                 "pass_int": "ints", "rush_att": "carries"}.get(r.stat, r.stat)
         if stat not in g.columns:
             continue
+        # MISTAKES #21 (Dec 9): a backup turned starter carries his relief cameos (3-7 attempts) in his
+        # history, so DeVito priced at 17 attempts against 22-25 in his starts. Passing stats use only
+        # games with 10+ attempts once he has two of them.
+        if stat in QB_STATS:
+            starts = g[g.attempts >= RELIEF_MAX_ATT]
+            if 2 <= len(starts) < len(g):
+                g = starts
         season, l3 = g[stat].mean(), g[stat].tail(3).mean()
         fac_key = {"pass_yds": "pass_yds", "rush_yds": "rush_yds", "rec_yds": "rec_yds", "rec": "rec", "tds": "tds",
                    "attempts": "attempts", "completions": "completions", "ints": "ints", "pass_tds": "pass_tds",
