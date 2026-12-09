@@ -252,3 +252,28 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   (0.61x vs the 0.60 bar; attempts 0.81x vs 0.80). Re-test the bars on the cold-shooter sample before moving them.
 - **Not changed:** stakes, caps, model weight, bet types, the market check, the 16:49 preflight record.
 
+## Learning coach review 2026-12-09 (night of Dec 8; full write-up: history/reviews/2026-12-09.md)
+- **Night:** placed 0-1 (-$4): Flemings U0.5 threes lost (1 of 4). Luck, not a model error: he took 4 threes (3+ in
+  2 of 18 games before) and made the first, in the 1st quarter. CLV was strongly positive (+109, closed -115).
+  Leans 2-1 (Flemings U7.5 pts W, White U2.5 threes W, Spencer U14.5 pts L after Jerome was ruled out). The dropped
+  Tatum U2.5 threes would have lost (7 of 11). No Challenge bet ($444.30). No live bets.
+- **All time (every logged pick):** NBA 172-163 (-12.7 units), placed 167-158; NFL 62-51 (+0.4). Pregame unders with
+  a model probability: 87, 44-43; the model said 73.3%, the price 54.3%, they won 50.6%.
+- **Dort's absence:** Flemings' attempts rose (4) but not his usage (25 min, 5 shots vs 6.4). Wiggins took the
+  minutes (34, 12 threes attempted).
+- **Live calibration since Dec 3 (5 halftime snapshots, 196 lines):** output 0.99x of the calibrated projection,
+  minutes 1.10x, assists 0.79x (31 lines). Dec 8: 0.94x; the model's side was right on 42 of 83 lines. Against
+  DK's live price the live model adds nothing: Brier 0.264 vs 0.241 (161 lines), best weight 0.0; 0.1 on the 2,174
+  earlier lines. Live edges of 10%+ won 20 of 46 since Dec 3.
+- **Foul trouble (270 games of play-by-play, minutes rebuilt to within 1.5 of the box for 99.8% of player-games):**
+  starters with 3+ first-half fouls (10+ first-half minutes) played 0.92x the live model's second-half minutes, against
+  1.03x with 0-2 (182 vs 2,248). Four fouls entering the 4th made no difference (167); five did (0.83x of a usual 4th,
+  18). The live model's old 5-foul cut has never run: the box parser had no fouls column. Proposed (user decision).
+- **Threes model:** after a dip in attempts (last 5 at most 0.8x the season), attempts came back to 0.98-0.99x the
+  season and 1.10-1.15x the model's base (164 player-games). Best weight on last-5 attempts 0.2, not 0.4 (1,937).
+  Proposed. The opponent threes factor barely matters (Poisson deviance 1.343 now, 1.342 with none, 1.339 from
+  attempts allowed; 2,556): no change.
+- **Mistake #20** (live picks gated on pregame prices) coded: `preflight --live`, foul-trouble WARN, fouls and the
+  period in the live box and snapshot. Cold-run threes WARN bar 0.6x → 0.7x. Tests: 79 pass.
+- **Not changed:** stakes, caps, model weight, bet-type switches, the weather rule, the injury re-check, the live
+  minutes model (the foul cut is a proposal).

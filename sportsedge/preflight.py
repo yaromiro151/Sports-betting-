@@ -10,6 +10,8 @@ Verdicts:
   PASS   nothing found
 
 Usage: python -m sportsedge.preflight 2026-12-06 [--wx TEN,CHI] [--csv extra_picks.csv]
+       python -m sportsedge.preflight 2026-12-08 --csv live_picks.csv --live data/nba_live_2026-12-08_samem_half.csv
+       (live picks: priced from the live snapshot, written to <date>-live-<snapshot>.csv)
 """
 from __future__ import annotations
 
@@ -66,10 +68,14 @@ def stake_check(r, side: str) -> dict | None:
     return single(mp, price, other=None if other is None or pd.isna(other) else other, side=side)
 
 
-def _market_edge(r, side: str, out: list) -> None:
+def _market_edge(r, side: str, out: list, live: bool = False) -> None:
     ok = r.get(f"mkt_ok_{side[0]}")
     if ok is not None and pd.notna(ok) and not bool(ok):
-        out.append(("BLOCK", "market check: DK 3+ pts worse than a solid read"))
+        out.append(("BLOCK", "pregame market check: DK was 3+ pts worse than a solid read before tip (no live market "
+                             "read; kept until the user decides)" if live else
+                             "market check: DK 3+ pts worse than a solid read"))
+    if live:
+        return          # the edge lines below use the pregame price and model: live picks get live_checks instead
     from .pricing import implied_prob
     mp = r["model_over"] if side == "over" else 1 - r["model_over"]
     price = r[_side_cols(side)[0]]
@@ -156,15 +162,21 @@ def ruled_out(inj: pd.DataFrame, now=None, hours: float = 36) -> pd.DataFrame:
     return inj.assign(status=inj.status.where(~hit, "Out"))
 
 
+COLD_THREES = 0.7   # Dec 9 review: was 0.6. Tatum (Dec 8) missed it at 0.61x and made 7 of 11
+
+
 def cold_threes(g: pd.DataFrame) -> str | None:
     """Dec 7, Fears U1.5 threes: 0.2 makes a game over his last 5 against 1.0 for the season, on steady attempts
     (3.8 vs 4.2). Makes regress, attempts are the role. For cold shooters (155 player-games) the makes-based
-    model put 2+ threes at 33%; it happened 43% of the time."""
+    model put 2+ threes at 33%; it happened 43% of the time.
+    Dec 9 review (the attempts model, 20+ min, 2+ attempts, steady attempts): makes over the last 5 at 0.6-0.7x the
+    season came in at 1.13x the model's threes (70 player-games), 1.06x at or below 0.6x (58), 1.00x at 0.7-0.8x
+    (147). The bar moves to 0.7x; it only adds WARNs."""
     if len(g) < 10 or not {"3pm", "tpa"} <= set(g.columns):
         return None
     m_s, m_5 = g["3pm"].mean(), g["3pm"].tail(5).mean()
     a_s, a_5 = g["tpa"].mean(), g["tpa"].tail(5).mean()
-    if m_s >= 1 and m_5 <= 0.6 * m_s and a_5 >= 0.8 * a_s:
+    if m_s >= 1 and m_5 <= COLD_THREES * m_s and a_5 >= 0.8 * a_s:
         return (f"cold run: {m_5:.1f} threes a game last 5 vs {m_s:.1f} on steady attempts ({a_5:.1f} vs {a_s:.1f}); "
                 "the misses regress, so the model's under edge is mostly noise")
     return None
@@ -228,8 +240,64 @@ def nba_rosters(teams) -> dict:
     return out
 
 
+# ---- Live picks (Dec 9 review, MISTAKES #20). Dec 8, SA @ MEM halftime: `preflight --csv` checked Wells O11.5 pts,
+# Coward U11.5 pts and Edey O6.5 reb against the pregame board, so the edge lines quoted DK -126 / -114 / +100 and the
+# pregame model, not the live -105 / -105 / -115 and the live model. Edey had 3 fouls in 6 minutes and nothing said so.
+
+def live_row(snap: pd.DataFrame, player: str, stat: str, line: float) -> dict | None:
+    """The live snapshot row (from `sportsedge live`) for this player and stat, nearest line first."""
+    if snap is None or snap.empty:
+        return None
+    m = snap[(snap.player.map(_norm) == _norm(player)) & (snap.stat == stat)]
+    if m.empty:
+        return None
+    return m.iloc[(m.line - line).abs().argsort()].iloc[0].to_dict()
+
+
+def foul_trouble(pf, period) -> bool:
+    """3+ fouls by the half, or 5+ after it. Dec 9 review, 270 games of play-by-play: starters with 3+ first-half fouls
+    (10+ first-half minutes) played 0.92x the live model's second-half minutes, against 1.03x with 0-2 (182 vs 2,248
+    player-games); 4 fouls entering the 4th made no difference (1.03x, 167), 5 did (0.83x of a usual 4th, 18)."""
+    if pf is None or period is None or pd.isna(pf) or pd.isna(period) or period < 1:
+        return False
+    return (period <= 2 and pf >= 3) or (period >= 3 and pf >= 5)
+
+
+def live_checks(p, lr: dict | None) -> list:
+    """A live pick judged on the live board: the live DK price and the calibrated live model from the snapshot.
+    BLOCK under the live minimum edge (RULES Dec 3), on a stale row, or when the live line isn't the pick's."""
+    from .live import LIVE_MIN_EDGE
+    from .pricing import implied_prob
+    if lr is None:
+        return [("BLOCK", "not in the live snapshot: no live price or live projection to check (re-run the live check)")]
+    out = []
+    if float(lr["line"]) != float(p.line):
+        out.append(("BLOCK", f"live line is {lr['line']:g}, not {p.line:g}: re-run the live check before pricing it"))
+    if bool(lr.get("stale", False)):
+        out.append(("BLOCK", "live row is stale (edge over 25% or already decided): the price or the projection is off"))
+    col = "over" if p.side == "over" else "under"
+    price = lr.get(col)
+    if price is None or pd.isna(price) or pd.isna(lr.get("model_over")):
+        out.append(("BLOCK", f"no live DK {col} price or live model for this line"))
+        return out
+    mp = float(lr["model_over"]) if p.side == "over" else 1 - float(lr["model_over"])
+    e = mp - implied_prob(price)
+    if e < LIVE_MIN_EDGE:
+        out.append(("BLOCK", f"live edge {e:+.1%} at live DK {price:+.0f} (live model {mp:.1%}) is under the "
+                             f"{LIVE_MIN_EDGE:.0%} live minimum"))
+    else:   # PASS-level line: doesn't change the verdict, but the live price is always the one quoted
+        out.append(("PASS", f"live edge {e:+.1%} at live DK {price:+.0f} (live model {mp:.1%}; minimum "
+                            f"{LIVE_MIN_EDGE:.0%}). Live edges of 10%+ won 43% at halftime since Dec 3 (46 sides)"))
+    if p.side == "over" and foul_trouble(lr.get("pf"), lr.get("period")):
+        out.append(("WARN", f"foul trouble: {lr['pf']:.0f} fouls by period {int(lr['period'])}; the live model's "
+                            f"{lr.get('mins_left', float('nan')):.1f} minutes left ignore it (starters with 3+ first-half "
+                            "fouls played 0.92x the projected second half, 182 games)"))
+    return out
+
+
 def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj: pd.DataFrame,
-               names: dict, rosters: dict | None = None) -> list[list]:
+               names: dict, rosters: dict | None = None, live: pd.DataFrame | None = None) -> list[list]:
+    """`live`: a live snapshot. Extra picks ("extra" source) are then live picks, priced from it (MISTAKES #20)."""
     full2abbr = {v: k for k, v in names.items()}
     inj = ruled_out(inj)
     inj = inj.assign(abbr=inj.team_name.map(full2abbr)) if not inj.empty else inj
@@ -301,14 +369,19 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
                     out.append(("WAIT", f"teammate {q.player} questionable ({avg_min:.0f} min, played last game)"))
                 if q.status == "Out" and avg_min >= 25 and qg.game_date.max() in last2 and p.side == "under":
                     out.append(("WARN", f"fresh absence: {q.player} ({avg_min:.0f} min) just went out; usage may rise"))
+        is_live = live is not None and getattr(p, "source", "") == "extra"
         if len(m):
             r = m.iloc[0].to_dict()
             if p.side == "over" and not bool(r.get("rule_ok", True)):
-                out.append(("BLOCK", f"rule: {r.get('rule_note') or 'not rule-ok'}"))
+                out.append(("BLOCK", f"pregame rule: {r.get('rule_note') or 'not rule-ok'} (live rules differ; kept "
+                                     "until the user decides)" if is_live else
+                                     f"rule: {r.get('rule_note') or 'not rule-ok'}"))
             _ratio_checks(r, out)
-            _market_edge(r, p.side, out)
+            _market_edge(r, p.side, out, live=is_live)
         else:
             out.append(("WARN", "not on today's priced board: can't re-check model or market"))
+        if is_live:
+            out += live_checks(p, live_row(live, p.player, p.stat, p.line))
         res.append([p, team, out])
     return res
 
@@ -357,8 +430,10 @@ def load_picks(date: str, extra_csv: str | None = None) -> pd.DataFrame:
     return pd.concat(rows, ignore_index=True)
 
 
-def run(date: str, wx_homes: set | None = None, extra_csv: str | None = None) -> pd.DataFrame:
+def run(date: str, wx_homes: set | None = None, extra_csv: str | None = None,
+        live_csv: str | None = None) -> pd.DataFrame:
     picks = load_picks(date, extra_csv)
+    live = pd.read_csv(live_csv) if live_csv else None
     results = []
     nfl = picks[picks.sport == "nfl"]
     if not nfl.empty:
@@ -380,7 +455,7 @@ def run(date: str, wx_homes: set | None = None, extra_csv: str | None = None) ->
         teams = {t for g in nba.game for t in g.split(" @ ")}
         # rosters are today's: only meaningful on the day (a re-run can't see the roster as it was)
         rosters = nba_rosters(teams) if not out_path(date).name.endswith("-rerun.csv") else {}
-        results += nba_checks(nba, priced, box, P.load_injuries(), U.NBA_TEAM_NAMES, rosters)
+        results += nba_checks(nba, priced, box, P.load_injuries(), U.NBA_TEAM_NAMES, rosters, live)
     extra = cross_checks(picks)
     rows = []
     for (p, team, out), idx in zip(results, list(nfl.index) + list(nba.index)):
@@ -408,11 +483,13 @@ def main(argv=None):
     ap.add_argument("date")
     ap.add_argument("--wx", default="", help="home teams with bad weather, comma separated")
     ap.add_argument("--csv", default=None, help="extra picks to check (sport,game,player,stat,side,line)")
+    ap.add_argument("--live", default=None, help="live snapshot CSV: the --csv picks are live picks priced from it")
     a = ap.parse_args(argv)
-    df = run(a.date, {t for t in a.wx.split(",") if t}, a.csv)
+    df = run(a.date, {t for t in a.wx.split(",") if t}, a.csv, a.live)
     pd.set_option("display.width", 250)
     pd.set_option("display.max_colwidth", 140)
-    out = out_path(a.date)
+    # a live run never overwrites the day's pre-game record
+    out = ROOT / f"history/preflight/{a.date}-live-{Path(a.live).stem}.csv" if a.live else out_path(a.date)
     out.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(out, index=False)
     print(df.to_string(index=False))

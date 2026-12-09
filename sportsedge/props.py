@@ -31,7 +31,10 @@ def _split(s: str) -> tuple[int, int]:
         return 0, 0
 
 
-def _parse_box(game: dict, data: dict) -> list[dict]:
+def _parse_box(game: dict, data: dict, fouls: bool = False) -> list[dict]:
+    """ESPN summary -> player rows. `fouls=True` (the live box) adds personal fouls as `fouls`. The season cache
+    stays as it was, and live minutes don't change: the old foul line in `live.project` reads `pf`, which no
+    parser sets."""
     rows = []
     teams = [t["team"]["abbreviation"] for t in data["boxscore"]["players"]]
     for side in data["boxscore"]["players"]:
@@ -54,6 +57,7 @@ def _parse_box(game: dict, data: dict) -> list[dict]:
                 min=num("minutes"), pts=num("points"), reb=num("rebounds"), ast=num("assists"),
                 **{"3pm": tpm}, tpa=tpa, fgm=fgm, fga=fga, ftm=ftm, fta=fta,
                 oreb=num("offensiveRebounds"), tov=num("turnovers"),
+                **({"fouls": num("fouls")} if fouls else {}),
             ))
     return rows
 

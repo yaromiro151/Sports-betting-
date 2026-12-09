@@ -60,7 +60,7 @@ def worth_betting(g: dict) -> bool:
 def live_box(espn_id: str, game: dict) -> pd.DataFrame:
     data = get_json(P.SUMMARY, {"event": espn_id})
     g = dict(game_id=espn_id, game_date="", home=game["home"])
-    return pd.DataFrame(P._parse_box(g, data))
+    return pd.DataFrame(P._parse_box(g, data, fouls=True))
 
 
 HOT = 1.5          # scoring at 1.5x his usual per-minute rate (with real volume) = on a heater
@@ -110,6 +110,10 @@ def project(row: pd.Series, season: pd.DataFrame, game: dict, stat: str) -> tupl
             mins_left *= 0.5 if game["played"] >= 40 else 0.8                      # starters sit late
         else:
             mins_left = min(mins_left * 1.4 + 2.0, left_game)                      # bench plays more
+    # Inert: the box has never carried `pf` (live fouls arrive as `fouls`, shown in the snapshot and checked by
+    # preflight's foul WARN). Dec 9 review: starters with 3+ first-half fouls played 0.92x this rule's second-half
+    # minutes vs 1.03x (182 vs 2,248 player-games); 5 fouls entering the 4th, 0.83x of a usual 4th (18). Turning a
+    # minutes cut on is a model change for the user to approve.
     if row.get("pf", 0) >= 5:
         mins_left *= 0.6                                  # foul trouble
     return rate * LIVE_CAL.get(stat, 1.0) * mins_left, mins_left
@@ -158,6 +162,9 @@ def price_live(board: pd.DataFrame, box_now: pd.DataFrame, season_box: pd.DataFr
             rule10=bool(lead_team and game["lead"] >= 10 and need <= max(2, 0.6 * exp_left)),
             role=is_role,
             heat=round(heat, 2), hot=bool(heat >= HOT),
+            # for preflight --live (MISTAKES #20): fouls so far and the period, so foul trouble is visible
+            pf=float(b["fouls"]) if "fouls" in b.index and pd.notna(b["fouls"]) else np.nan,
+            period=int(game.get("period", 0) or 0),
         ))
     return pd.DataFrame(rows)
 

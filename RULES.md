@@ -239,6 +239,16 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
       player-games). A cold run is not a reason for the under.
     - WARN when a rotation player joined the team (last game for another team) or a regular left the roster
       (ESPN rosters, run on the day). Dec 7: Jalen Green's NO debut cut Fears from 35 to 25 minutes.
+  - **Added Dec 9 (learning review, MISTAKES #20; both only tighten):**
+    - **Live picks are checked live:** `preflight --live <snapshot> --csv <picks>` prices them from the live snapshot
+      (live DK price, calibrated live model). BLOCK under the 10% live minimum, on a stale row, or when the live line
+      isn't the pick's. The pregame market and rule BLOCKs stay, labelled "pregame", until the user decides on a live
+      market read. WARN on a live over when the player is in foul trouble (3+ fouls by the half, 5+ after): starters
+      with 3 first-half fouls played 0.92x the live model's second-half minutes, against 1.03x with 0-2 (182 vs 2,248
+      player-games, 270 games of play-by-play).
+    - The cold-run WARN on threes unders fires at makes over the last 5 of at most **0.7x** the season (was 0.6x),
+      attempts still at least 0.8x. Under the attempts model, the 0.6-0.7x band came in 13% above the model (70
+      player-games). Dec 8: Tatum (0.61x) missed the old bar and made 7 of 11.
 
 - **User decisions, Dec 8 (after the learning review; user said OK to all seven):**
   - #14 QB-change block: unchanged (not yet; revisit at 15 cleared cases). Proposal A: no. Proposal B: no.

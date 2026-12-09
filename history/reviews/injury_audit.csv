@@ -330,3 +330,7 @@ date,kind,game,player,stat,side,line,final,result,minutes,usual_min,line_vs_avg,
 2026-12-06,live,SAC @ DEN,Jamal Murray,pts,over,17.5,15.0,L,31.0,36.5,0.66,False,False,,,,
 2026-12-07,pregame,GS @ NO,Jeremiah Fears,3pm,under,1.5,2.0,L,25.0,34.1,1.44,False,True,,,,
 2026-12-07,pregame,BKN @ CHI,Jalen Smith,reb,under,8.5,5.0,W,18.0,28.7,1.12,True,False,Josh Giddey,,,
+2026-12-08,pregame,BOS @ ATL,Kingston Flemings,3pm,under,0.5,1.0,L,25.0,25.2,0.9,False,True,Luguentz Dort,,,
+2026-12-08,pregame,BOS @ ATL,Kingston Flemings,pts,under,7.5,5.0,W,25.0,25.2,1.07,False,False,Luguentz Dort,,,
+2026-12-08,pregame,BOS @ ATL,Derrick White,3pm,under,2.5,2.0,W,32.0,30.0,1.31,False,False,,Luguentz Dort,,
+2026-12-08,pregame,SA @ MEM,Cam Spencer,pts,under,14.5,15.0,L,37.0,27.2,1.14,False,True,Ty Jerome,,,Dylan Harper
