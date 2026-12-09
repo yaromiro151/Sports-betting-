@@ -481,7 +481,7 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-07,nba,pregame,GS @ NO,Jeremiah Fears,3pm,under,1.5,-150.0,0.835,10.0,L,2.0,-1.0,True,2026-12-07T16:56Z
 2026-12-07,nba,pregame,BKN @ CHI,Josh Giddey,pts,under,12.5,-101.0,0.645,6.0,VOID,,0.0,True,2026-12-07T16:56Z
 2026-12-07,nba,pregame,BKN @ CHI,Jalen Smith,reb,under,8.5,-128.0,0.72,6.0,W,5.0,0.78125,True,2026-12-07T16:56Z
-2026-12-08,nba,pregame,BOS @ ATL,Kingston Flemings,3pm,under,0.5,109.0,0.608,4.0,,,,True,2026-12-08T16:49Z
-2026-12-08,nba,pregame,BOS @ ATL,Kingston Flemings,pts,under,7.5,100.0,0.759,0.0,,,,False,2026-12-08T16:49Z
-2026-12-08,nba,pregame,BOS @ ATL,Derrick White,3pm,under,2.5,-168.0,0.765,0.0,,,,False,2026-12-08T16:49Z
-2026-12-08,nba,pregame,SA @ MEM,Cam Spencer,pts,under,14.5,-119.0,0.641,0.0,,,,False,2026-12-08T16:49Z
+2026-12-08,nba,pregame,BOS @ ATL,Kingston Flemings,3pm,under,0.5,109.0,0.608,4.0,L,1.0,-1.0,True,2026-12-08T16:49Z
+2026-12-08,nba,pregame,BOS @ ATL,Kingston Flemings,pts,under,7.5,100.0,0.759,0.0,W,5.0,1.0,False,2026-12-08T16:49Z
+2026-12-08,nba,pregame,BOS @ ATL,Derrick White,3pm,under,2.5,-168.0,0.765,0.0,W,2.0,0.5952380952380953,False,2026-12-08T16:49Z
+2026-12-08,nba,pregame,SA @ MEM,Cam Spencer,pts,under,14.5,-119.0,0.641,0.0,L,15.0,-1.0,False,2026-12-08T16:49Z
