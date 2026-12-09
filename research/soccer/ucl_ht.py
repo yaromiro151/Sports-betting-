@@ -26,6 +26,8 @@ def run(refresh_odds=True):
     for gid,G in GAMES.items():
         d=get_json("https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary",{"event":gid})
         comp=d['header']['competitions'][0]; clock=comp['status'].get('displayClock',"0'"); state=comp['status']['type']['description']
+        # Dec 9: a not-started (or finished) match was priced as "0-0 at halftime" and showed fake 7-10% edges.
+        if comp['status']['type'].get('state')!='in': continue
         sc={c['homeAway']:int(c.get('score') or 0) for c in comp['competitors']}
         st={}
         for t in d['boxscore']['teams']:
