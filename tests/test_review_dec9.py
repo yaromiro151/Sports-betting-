@@ -142,6 +142,6 @@ def test_live_box_carries_fouls_and_the_snapshot_shows_them():
              detail="Halftime", period=2)
     out = L.price_live(board, pd.DataFrame([row]), season, g)
     assert out.pf.iloc[0] == 3.0 and out.period.iloc[0] == 2
-    # the minutes projection doesn't change with fouls (a cut is the user's call): same as with 0 fouls
+    # user OK Dec 9: 3 first-half fouls on a starter cut his minutes left to 0.89x
     out0 = L.price_live(board, pd.DataFrame([{**row, "fouls": 0.0}]), season, g)
-    assert out.mins_left.iloc[0] == out0.mins_left.iloc[0]
+    assert abs(out.mins_left.iloc[0] - round(L.FOUL_HALF_CUT * out0.mins_left.iloc[0], 1)) <= 0.11

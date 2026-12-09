@@ -11,12 +11,12 @@ def test_pregame_under_stake_is_capped_at_minimum():
     over = staking.single(0.80, -110, bankroll=500, side="over")
     live_under = staking.single(0.80, -110, bankroll=500, side="under", live=True)
     assert under["stake"] <= 5 < over["stake"]
-    assert live_under["stake"] == over["stake"]
+    assert live_under["stake"] <= 5                # Dec 9 (user OK): every live bet is capped at 1%
 
 
 def test_threes_from_attempts_ignores_a_cold_run():
     g = pd.DataFrame({"tpa": [7] * 20, "3pm": [3] * 15 + [0] * 5})
-    old = 0.6 * g["3pm"].mean() + 0.4 * g["3pm"].tail(5).mean()
+    old = 0.6 * g["3pm"].mean() + 0.4 * g["3pm"].tail(5).mean()   # the pre-Dec 8 makes model
     new = props.threes_base(g)
     assert new > old + 0.5                       # steady attempts: the cold run barely moves it
     assert abs(new - 7 * (45 + 0.364 * 60) / (140 + 60)) < 1e-9

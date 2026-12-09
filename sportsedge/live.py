@@ -88,6 +88,10 @@ def heat_ratio(row: pd.Series, season: pd.DataFrame) -> float:
     return float(row["pts"] / row["min"] / base) if base > 0 else 1.0
 
 
+FOUL_HALF_CUT = 0.89   # 3+ fouls by halftime (starters)
+FOUL_FIVE_CUT = 0.83   # 5 fouls
+
+
 def project(row: pd.Series, season: pd.DataFrame, game: dict, stat: str) -> tuple[float, float]:
     """(expected remaining output, expected remaining minutes) for one player."""
     hist = season[season._n == row._n]
@@ -110,12 +114,15 @@ def project(row: pd.Series, season: pd.DataFrame, game: dict, stat: str) -> tupl
             mins_left *= 0.5 if game["played"] >= 40 else 0.8                      # starters sit late
         else:
             mins_left = min(mins_left * 1.4 + 2.0, left_game)                      # bench plays more
-    # Inert: the box has never carried `pf` (live fouls arrive as `fouls`, shown in the snapshot and checked by
-    # preflight's foul WARN). Dec 9 review: starters with 3+ first-half fouls played 0.92x this rule's second-half
-    # minutes vs 1.03x (182 vs 2,248 player-games); 5 fouls entering the 4th, 0.83x of a usual 4th (18). Turning a
-    # minutes cut on is a model change for the user to approve.
-    if row.get("pf", 0) >= 5:
-        mins_left *= 0.6                                  # foul trouble
+    # Foul trouble (Dec 9 review, user OK Dec 9): starters with 3+ first-half fouls played 0.92x the second-half
+    # minutes this function projects vs 1.03x for 0-2 fouls (182 vs 2,248 player-games) -> 0.89x; 5 fouls entering
+    # the 4th played 0.83x of a usual 4th (18 games). 4 fouls entering the 4th made no difference (167).
+    fouls = row.get("fouls", row.get("pf", 0))
+    fouls = 0.0 if fouls is None or pd.isna(fouls) else float(fouls)
+    if row.get("starter", 0) == 1 and game["played"] <= 26 and fouls >= 3:
+        mins_left *= FOUL_HALF_CUT
+    elif fouls >= 5:
+        mins_left *= FOUL_FIVE_CUT
     return rate * LIVE_CAL.get(stat, 1.0) * mins_left, mins_left
 
 

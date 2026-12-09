@@ -128,10 +128,15 @@ def load_injuries() -> pd.DataFrame:
 LEAGUE_3P, THREES_PRIOR = 0.364, 60   # Dec 8 (user OK): shrink a player's 3P% toward the league with 60 attempts
 
 
+THREES_RECENT_W = 0.2
+
+
 def threes_base(g: pd.DataFrame) -> float:
     """Threes from attempts x a shrunk 3-point %, not from recent makes (a cold run on steady attempts
     is noise: cold shooters made 1.56 a game where the makes model said 1.22, 155 player-games)."""
-    att = 0.6 * g.tpa.mean() + 0.4 * g.tpa.tail(5).mean()
+    # Dec 9 (user OK): recent attempts weighted 0.2, was 0.4 -- a 5-game dip in attempts bounces back
+    # (Tatum U2.5 at 1.6 makes on 6.6 attempts, then 7 of 11; 154 player-games)
+    att = (1 - THREES_RECENT_W) * g.tpa.mean() + THREES_RECENT_W * g.tpa.tail(5).mean()
     pct = (g["3pm"].sum() + LEAGUE_3P * THREES_PRIOR) / (g.tpa.sum() + THREES_PRIOR)
     return float(att * pct)
 

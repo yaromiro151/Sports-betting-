@@ -170,6 +170,29 @@ def injuries() -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+RECV_STATS = ("rec", "rec_yds")
+MIN_QB_GAMES = 3
+SD_FLOOR = {"attempts": 6.0, "completions": 4.5}   # Dec 9 (user OK): three tight starts can't make a sure thing
+
+
+def _starting_qbs(w: pd.DataFrame, board: pd.DataFrame | None) -> tuple[pd.DataFrame, dict]:
+    """(each team-week's main passer, {team: today's starting QB}). Today's QB is the one with a pass_att prop
+    on the board, else the team's main passer in its latest game."""
+    recent = w[w.attempts > 0]
+    if recent.empty:
+        return pd.DataFrame(columns=["team", "week", "player", "_n"]), {}
+    main = recent.loc[recent.groupby(["team", "week"]).attempts.idxmax(), ["team", "week", "player"]]
+    main = main.assign(_n=main.player.map(_norm))
+    cur = {t: gg.sort_values("week").player.iloc[-1] for t, gg in main.groupby("team")}
+    if board is not None and not board.empty and "stat" in board:
+        team_of = w.sort_values("week").assign(_n=w.player.map(_norm)).groupby("_n").team.last()
+        for pl in board.loc[board.stat == "pass_att", "player"].unique():
+            t = team_of.get(_norm(pl))
+            if t is not None:
+                cur[t] = pl
+    return main, cur
+
+
 QB_STATS = ("attempts", "completions", "pass_yds", "pass_tds", "ints")
 RELIEF_MAX_ATT = 10  # fewer attempts than this = a relief cameo, not a start
 
@@ -182,6 +205,7 @@ def price(board: pd.DataFrame, w: pd.DataFrame, dfac: pd.DataFrame, inj: pd.Data
     # QB change: when the team's main passer is out (or today's board prices a different QB),
     # its passing and receiving history no longer applies
     qb_out = set(qb_changes(w, inj, board))
+    main_qb, cur_qb = _starting_qbs(w, board)
     out = []
     for r in board.dropna(subset=["over"]).itertuples(index=False):
         n = _norm(r.player)
@@ -205,6 +229,13 @@ def price(board: pd.DataFrame, w: pd.DataFrame, dfac: pd.DataFrame, inj: pd.Data
             starts = g[g.attempts >= RELIEF_MAX_ATT]
             if 2 <= len(starts) < len(g):
                 g = starts
+        # Dec 9 (user OK): receiving numbers come only from games with today's starting QB once there are 3+
+        # (Jefferson: 5.9 catches a game over the season, 9.2 in Cousins' four starts)
+        if stat in RECV_STATS and team in cur_qb:
+            weeks = main_qb[(main_qb.team == team) & (main_qb._n == _norm(cur_qb[team]))].week
+            with_qb = g[g.week.isin(weeks)]
+            if MIN_QB_GAMES <= len(with_qb) < len(g):
+                g = with_qb
         season, l3 = g[stat].mean(), g[stat].tail(3).mean()
         fac_key = {"pass_yds": "pass_yds", "rush_yds": "rush_yds", "rec_yds": "rec_yds", "rec": "rec", "tds": "tds",
                    "attempts": "attempts", "completions": "completions", "ints": "ints", "pass_tds": "pass_tds",
@@ -223,7 +254,7 @@ def price(board: pd.DataFrame, w: pd.DataFrame, dfac: pd.DataFrame, inj: pd.Data
             p_over = float(poisson.sf(np.floor(r.line), mu))
             line, hit = r.line, g[stat] > r.line
         elif stat in ("attempts", "completions", "carries"):
-            sd = max(0.5 * g[stat].std(ddof=0) + 0.5 * 0.18 * mu, 1.5)
+            sd = max(0.5 * g[stat].std(ddof=0) + 0.5 * 0.18 * mu, SD_FLOOR.get(stat, 1.5))
             p_over = float(1 - norm.cdf((r.line - mu) / sd))
             line, hit = r.line, g[stat] > r.line
         elif stat == "rec":

@@ -22,6 +22,7 @@ _ENV_WEIGHT = os.environ.get("MODEL_WEIGHT")      # set it to override the learn
 OVERROUND = 1.045                                  # typical two-way margin on a prop when the other side is unknown
 KELLY = float(os.environ.get("KELLY_FRACTION", "0.25"))
 CAP_SINGLE, CAP_PARLAY = 0.02, 0.01
+CAP_LIVE = 0.01           # Dec 9 (user OK): live bets at 1% of the bankroll (live model gets 0% weight vs DK live, 161 lines)
 CAP_PREGAME_UNDER = 0.01   # Dec 8 (user OK, Proposal C): pregame unders get the minimum stake (83 went 42-41 vs 73.5% claimed)
 
 
@@ -58,7 +59,7 @@ def single(model_p: float, price: float, bankroll: float = BANKROLL, other: floa
            side: str | None = None, live: bool = False) -> dict:
     """side="under" on a pregame bet caps the stake at the minimum (1% of bankroll)."""
     p = shrunk(model_p, price, other=other)
-    cap = CAP_PREGAME_UNDER if (side == "under" and not live) else CAP_SINGLE
+    cap = CAP_LIVE if live else (CAP_PREGAME_UNDER if side == "under" else CAP_SINGLE)
     f = min(KELLY * kelly_fraction(p, price), cap)
     return dict(p_shrunk=round(p, 3), edge=round(p - implied_prob(price), 3), stake=round(f * bankroll))
 
