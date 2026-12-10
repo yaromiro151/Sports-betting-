@@ -301,6 +301,19 @@ def foul_trouble(pf, period) -> bool:
     return (period <= 2 and pf >= 3) or (period >= 3 and pf >= 5)
 
 
+# Halftime playbook vs the pregame rules (Dec 10 review). Of 204 halftime playbook overs (Nov 25 - Dec 8), the pregame
+# rules (role player, not a star, low-volume threes ...) would have blocked 166, and those went +10.6% (Nov -0.7%,
+# Dec +15.7%); 73 were "role player" (+14.4%). Waiving the pregame rule for playbook overs loosens the gate, so it
+# stays off until the user says OK.
+HT_PREGAME_RULE_WAIVED = False
+
+
+def _halftime_pass(lr: dict) -> bool:
+    from .live import halftime_why
+    per = lr.get("period")
+    return per is not None and pd.notna(per) and 1 <= int(per) <= 2 and not halftime_why(lr, min_edge=None)
+
+
 def live_checks(p, lr: dict | None) -> list:
     """A live pick judged on the live board: the live DK price and the calibrated live model from the snapshot.
     BLOCK under the live minimum edge (RULES Dec 3), on a stale row, or when the live line isn't the pick's."""
@@ -430,9 +443,14 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
         if len(m):
             r = m.iloc[0].to_dict()
             if p.side == "over" and not bool(r.get("rule_ok", True)):
-                out.append(("BLOCK", f"pregame rule: {r.get('rule_note') or 'not rule-ok'} (live rules differ; kept "
-                                     "until the user decides)" if is_live else
-                                     f"rule: {r.get('rule_note') or 'not rule-ok'}"))
+                lr = live_row(live, p.player, p.stat, p.line) if is_live else None
+                if lr is not None and HT_PREGAME_RULE_WAIVED and _halftime_pass(lr):
+                    out.append(("WARN", f"pregame rule: {r.get('rule_note') or 'not rule-ok'} (waived for halftime "
+                                        "playbook overs: 166 such lines went +10.6%)"))
+                else:
+                    out.append(("BLOCK", f"pregame rule: {r.get('rule_note') or 'not rule-ok'} (live rules differ; "
+                                         "kept until the user decides)" if is_live else
+                                         f"rule: {r.get('rule_note') or 'not rule-ok'}"))
             _ratio_checks(r, out)
             _market_edge(r, p.side, out, live=is_live)
         else:

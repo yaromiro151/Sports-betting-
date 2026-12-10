@@ -62,3 +62,50 @@ def test_preflight_blocks_halftime_unders_and_playbook_misses():
     # second half: the playbook doesn't apply (it was measured on first-half snapshots only)
     res = PF.live_checks(_pick(), _row(game="NY @ CHA (End of 3rd, 90-75)", period=3, model_over=0.735))
     assert not any("halftime playbook" in m for _, m in res)
+
+
+NAMES = {"NY": "New York Knicks", "CHA": "Charlotte Hornets"}
+NO_INJ = pd.DataFrame(columns=["team_name", "player", "status"])
+
+
+def _box():
+    dates = pd.date_range("2026-11-01", periods=12, freq="2D").strftime("%Y-%m-%d")
+    return pd.DataFrame([dict(game_date=d, team="NY", player="Bench Shooter", min=24, pts=9, reb=2, ast=1, starter=0,
+                              **{"3pm": 1.6}) for d in dates])
+
+
+def _pregame():
+    return pd.DataFrame([dict(player="Bench Shooter", stat="3pm", line=1.5, over=-120, under=-105, mu=1.6, season=1.6,
+                              model_over=0.55, rule_ok=False, rule_note="role player", mkt_ok_o=True, mkt_ok_u=True)])
+
+
+def _live_pick():
+    return pd.DataFrame([dict(source="extra", sport="nba", game="NY @ CHA", player="Bench Shooter", stat="3pm",
+                              side="over", line=1.5)])
+
+
+def test_pregame_rule_blocks_halftime_playbook_overs_until_the_user_says_ok(monkeypatch):
+    snap = pd.DataFrame([_row()])
+    res = PF.nba_checks(_live_pick(), _pregame(), _box(), NO_INJ, NAMES, live=snap)
+    assert any(lvl == "BLOCK" and "pregame rule: role player" in m for lvl, m in res[0][2])
+    monkeypatch.setattr(PF, "HT_PREGAME_RULE_WAIVED", True)
+    res = PF.nba_checks(_live_pick(), _pregame(), _box(), NO_INJ, NAMES, live=snap)
+    assert any(lvl == "WARN" and "waived for halftime" in m for lvl, m in res[0][2])
+    assert not any(lvl == "BLOCK" for lvl, _ in res[0][2])
+    # a line that misses the playbook keeps the pregame BLOCK even with the waiver
+    snap = pd.DataFrame([_row(game="NY @ CHA (Halftime, 66-50)")])
+    res = PF.nba_checks(_live_pick(), _pregame(), _box(), NO_INJ, NAMES, live=snap)
+    assert any(lvl == "BLOCK" and "pregame rule: role player" in m for lvl, m in res[0][2])
+
+
+def test_halftime_run_filters_teams_and_first_half(tmp_path, monkeypatch):
+    from sportsedge import halftime as HT
+    monkeypatch.setattr(HT, "ROOT", tmp_path)
+    (tmp_path / "data").mkdir()
+    priced = pd.DataFrame([_row(), _row(player="Other Game", team="LAL", game="UTAH @ LAL (Halftime, 50-50)"),
+                           _row(player="Second Half", period=3)])
+    res = HT.run(["NY", "CHA"], "t", date="2026-12-10", min_edge=0.99, priced=priced)
+    assert list(res["board"].player) == ["Bench Shooter"]
+    assert res["picks"].empty and res["snapshot"].exists()
+    staked = HT.stakes(pd.DataFrame([_row(model_over=0.72, over=-130, under=100)]))
+    assert staked.stake.iloc[0] == 5
