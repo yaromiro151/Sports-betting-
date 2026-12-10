@@ -277,3 +277,7 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
   - Passing lines: 204, +11.8% (Nov +4.8%, Dec +14.6%), positive in 12 of 17 games. Only 17 games: small stakes.
     The 10% live minimum and `staking.single(live=True)` stay; inside the playbook the model edge did not help
     in November (proposal to the user: a lower bar for playbook bets).
+  - **User OK, Dec 10 ("Ok bench player"):** halftime playbook overs skip the pregame rule BLOCK (role player, not a
+    star, low-volume threes ...); it shows as a WARN instead (`preflight.HT_PREGAME_RULE_WAIVED`). Only for
+    first-half / halftime overs that pass the whole playbook and the pick-auditor. Unchanged: the 10% live minimum,
+    the pregame market BLOCK, live stakes from `staking.single(live=True)` ($5 max).

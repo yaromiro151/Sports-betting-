@@ -84,8 +84,10 @@ def _live_pick():
                               side="over", line=1.5)])
 
 
-def test_pregame_rule_blocks_halftime_playbook_overs_until_the_user_says_ok(monkeypatch):
+def test_pregame_rule_waived_for_halftime_playbook_overs_after_the_user_ok(monkeypatch):
+    assert PF.HT_PREGAME_RULE_WAIVED is True                                  # user OK, Dec 10
     snap = pd.DataFrame([_row()])
+    monkeypatch.setattr(PF, "HT_PREGAME_RULE_WAIVED", False)
     res = PF.nba_checks(_live_pick(), _pregame(), _box(), NO_INJ, NAMES, live=snap)
     assert any(lvl == "BLOCK" and "pregame rule: role player" in m for lvl, m in res[0][2])
     monkeypatch.setattr(PF, "HT_PREGAME_RULE_WAIVED", True)

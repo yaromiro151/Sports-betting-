@@ -303,9 +303,9 @@ def foul_trouble(pf, period) -> bool:
 
 # Halftime playbook vs the pregame rules (Dec 10 review). Of 204 halftime playbook overs (Nov 25 - Dec 8), the pregame
 # rules (role player, not a star, low-volume threes ...) would have blocked 166, and those went +10.6% (Nov -0.7%,
-# Dec +15.7%); 73 were "role player" (+14.4%). Waiving the pregame rule for playbook overs loosens the gate, so it
-# stays off until the user says OK.
-HT_PREGAME_RULE_WAIVED = False
+# Dec +15.7%); 73 were "role player" (+14.4%). Waiving it loosens the gate: the user said OK on Dec 10 ("Ok bench
+# player"). Only first-half / halftime overs that pass the whole playbook; the pregame market BLOCK still applies.
+HT_PREGAME_RULE_WAIVED = True
 
 
 def _halftime_pass(lr: dict) -> bool:
