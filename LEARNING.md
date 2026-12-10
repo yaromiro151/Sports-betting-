@@ -300,3 +300,21 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   for low-count props (Robinson: 2.5 vs 1.7).
 - **Code (tests: 102 pass):** `preflight` #24 WARN; `card.upset_favorites` follows rules 9 / NFL 3 as written.
 - **Not changed:** stakes, caps, model weight, bet types, the market check, the waitlist rule.
+
+## 2026-12-10: Pick auditor, Jefferson O7.5 catches (MISTAKES #25 checked; #26, #27 new)
+- **Verdict: DROP** (Challenge 2026-12-10-1, $9, and the user single, $6). The 62.4% came from his 4 games with Cousins
+  (13, 9, 13, 19 targets), and Jordan Addison (WR2, 5.1 targets a game) missed 3 of them and played 41% of the snaps
+  in the 4th. He was a full participant this week. The bet needs about 13 targets to clear the 1.5% bar, and every
+  market read (Pinnacle 46.6%, DK no-vig 45.2%, 4 books 44.0%) prices about 11.
+- **#25 was incomplete.** The filter sat in `load` only, while preflight and grading use `weekly`, live used a Nov 26
+  CSV, ESPN-week rows took positions by name, and the current-QB window matched week numbers across teams. All five
+  paths are fixed and tested. Tonight's board: only Jefferson moved; Cody White (2 Raiders games had counted as
+  Cousins games) and Cousins's rushing changed, all low volume.
+- **#26:** live NFL now reads current data by default (`nflprops.load`), not the stale CSV.
+- **#27:** preflight WARNs when a regular target-mate missed half or more of a receiver's current-QB window and is
+  back today. The receiver room is checked now, as #23 checks the backfield.
+- **Recounts:** Jefferson's season is 6.2 catches (68 in 11), over 7.5 in 4 of 11. "Hit 75% this season" in the
+  Challenge note is 3 of his 4 Cousins games. Cousins's weeks 8-9 were for LV, not MIN.
+- **Code (tests: 110 pass):** `nflprops.offense_only`, ESPN row filter, team-scoped QB/backfield windows,
+  `nfllive.check` default, `preflight.receiver_room_change`.
+- **Not changed:** stakes, caps, model weight, bet types, the market check, rule 4's 15% bar, the Challenge ledger.

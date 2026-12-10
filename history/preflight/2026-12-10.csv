@@ -1,6 +1,6 @@
 source,sport,game,team,player,stat,side,line,verdict,reasons
-mine,nfl,MIN @ NE,MIN,Justin Jefferson,rec,over,7.5,PASS,
-challenge,nfl,MIN @ NE,MIN,Justin Jefferson,rec,over,7.5,PASS,
+mine,nfl,MIN @ NE,MIN,Justin Jefferson,rec,over,7.5,WARN,WARN: receiver room: Jordan Addison (5.1 targets a game) missed 3 of the 4 games in his Kirk Cousins history and is back today: his targets there may run high
+challenge,nfl,MIN @ NE,MIN,Justin Jefferson,rec,over,7.5,WARN,WARN: receiver room: Jordan Addison (5.1 targets a game) missed 3 of the 4 games in his Kirk Cousins history and is back today: his targets there may run high
 mine,nba,NO @ BKN,NO,Zion Williamson,pts,over,21.5,WARN,WARN: stacked on one player: counts as one bet
 mine,nba,HOU @ LAC,HOU,Alperen Sengun,pts,over,20.5,WARN,WARN: stacked on one player: counts as one bet
 mine,nba,DET @ PHI,DET,Duncan Robinson,reb,under,2.5,WARN,"WARN: fresh absence: Paul Reed (25 min) just went out; usage may rise | WARN: raw edge 16%: too big, find the reason before betting"

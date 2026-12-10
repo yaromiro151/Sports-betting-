@@ -91,6 +91,42 @@ def _market_edge(r, side: str, out: list, live: bool = False) -> None:
                             "not a blend toward another book"))
 
 
+RECV_MATE_TGT = 4.0   # a regular target-mate: 4+ targets a game in the games he played for the team
+
+
+def receiver_room_change(w: pd.DataFrame, priced: pd.DataFrame, status: dict, team: str, player: str) -> list[str]:
+    """MISTAKES #27 (Dec 10): Jefferson O7.5 catches was priced from his 4 games with Cousins (13.5 targets), and
+    Jordan Addison (5 targets a game) missed 3 of them, then returned on a 41% snap count; he was a full participant
+    for tonight. A receiver priced from a short current-QB window whose regular target-mate missed half or more of
+    it, and is back today (played the team's last game or has a prop on today's board, not Out), is priced from a
+    room that won't be on the field. Mirrors MISTAKES #23 (backfield) for receivers."""
+    from .nflprops import _starting_qbs, MIN_QB_GAMES
+    board = priced if "stat" in priced.columns else None
+    main, cur = _starting_qbs(w, board)
+    if team not in cur:
+        return []
+    weeks = set(main[(main.team == team) & (main._n == _norm(cur[team]))].week)
+    tw = w[w.team == team].assign(_n=w.player.map(_norm))
+    n = _norm(player)
+    window = set(tw[(tw._n == n) & tw.week.isin(weeks)].week)
+    if len(window) < MIN_QB_GAMES:          # `nflprops.price` didn't use a current-QB window for him
+        return []
+    last = tw.week.max()
+    on_board = set(priced.player.map(_norm)) if "player" in priced.columns else set()
+    out = []
+    for m, g in tw[tw._n != n].groupby("_n"):
+        if g.targets.mean() < RECV_MATE_TGT or status.get(m, "") in OUT:
+            continue
+        if not (last in set(g.week) or m in on_board):
+            continue
+        missed = len(window - set(g.week))
+        if 2 * missed >= len(window):
+            out.append(f"receiver room: {g.player.iloc[-1]} ({g.targets.mean():.1f} targets a game) missed {missed} of "
+                       f"the {len(window)} games in his {cur[team]} history and is back today: his targets there may "
+                       "run high")
+    return out
+
+
 def nfl_checks(picks: pd.DataFrame, priced: pd.DataFrame, w: pd.DataFrame, inj: pd.DataFrame,
                wx_homes: set, zero_filled: bool = False) -> list[list]:
     status = {_norm(p): s for p, s in zip(inj.player, inj.status)} if not inj.empty else {}
@@ -123,6 +159,8 @@ def nfl_checks(picks: pd.DataFrame, priced: pd.DataFrame, w: pd.DataFrame, inj: 
                 out.append(("BLOCK", f"weather at {home}: no rushing unders"))
         if team in team_last.index and team_last[team] < complete - 1:
             out.append(("WARN", f"{team}'s last game in data is week {team_last[team]}: data may be stale"))
+        if p.side == "over" and p.stat in ("rec", "rec_yds") and team != "?":
+            out += [("WARN", msg) for msg in receiver_room_change(w, priced, status, team, p.player)]
         if len(g) < 3:
             out.append(("BLOCK", f"only {len(g)} games of history"))
         elif len(g) < 5:
@@ -450,7 +488,7 @@ def run(date: str, wx_homes: set | None = None, extra_csv: str | None = None,
         f = ROOT / f"data/nfl_priced_{date}.csv"
         priced = pd.read_csv(f) if f.exists() else pd.DataFrame(columns=["player", "stat", "line"])
         season = int(date[:4]) if date[5:7] >= "08" else int(date[:4]) - 1
-        w = nflprops.weekly(season)
+        w = nflprops.offense_only(nflprops.weekly(season))   # MISTAKES #25: one player per name
         results += nfl_checks(nfl, priced, w[w.week < _nfl_week(date, w)], nflprops.injuries(), wx_homes or set(),
                               zero_filled=w.attrs.get("zero_filled", False))
     nba = picks[picks.sport == "nba"]

@@ -239,3 +239,51 @@ def test_main_on_a_day_with_no_picks(capsys):
     from sportsedge import preflight as PF
     PF.main(["1999-01-01"])
     assert "No picks to check" in capsys.readouterr().out
+
+
+def test_run_sees_one_player_per_name(monkeypatch):
+    """MISTAKES #25 (audit): `run` read `nflprops.weekly` directly, so a defensive namesake whose last row came after
+    the WR's made preflight call Justin Jefferson a Brown (BLOCK, wrong team) and count the LB's zero games."""
+    from sportsedge import nflprops
+    z = dict(opp="ATL", attempts=0, pass_yds=0, carries=0, rush_yds=0, completions=0, ints=0, pass_tds=0, tds=0)
+    w = pd.DataFrame([dict(z, player="Justin Jefferson", pos="WR", team="MIN", week=wk, targets=10, rec=8, rec_yds=90)
+                      for wk in range(1, 6)]
+                     + [dict(z, player="Justin Jefferson", pos="LB", team="CLE", week=wk, targets=0, rec=0, rec_yds=0)
+                        for wk in (5, 6)])
+    w.attrs["zero_filled"] = True
+    monkeypatch.setattr(nflprops, "weekly", lambda season: w)
+    monkeypatch.setattr(nflprops, "injuries", lambda: pd.DataFrame(columns=["team", "player", "status", "comment"]))
+    monkeypatch.setattr(PF, "load_picks", lambda date, extra=None: pd.DataFrame([dict(
+        source="mine", sport="nfl", game="MIN @ NE", player="Justin Jefferson", stat="rec", side="over", line=7.5)]))
+    out = PF.run("2026-07-01").iloc[0]
+    assert out.team == "MIN"
+    assert "plays for CLE" not in out.reasons and "games of history" not in out.reasons
+
+
+def _room_weekly(mate_weeks=(1, 2, 6)):
+    """NO: QB Old weeks 1-2, QB New weeks 3-6; Wide Out every week; Other Guy (6 targets) only in `mate_weeks`."""
+    rows = []
+    for wk in range(1, 7):
+        z = dict(opp="CIN", week=wk, pass_yds=0, carries=0, rush_yds=0, completions=0, ints=0, pass_tds=0,
+                 targets=0, rec=0, rec_yds=0, tds=0, attempts=0, team="NO")
+        rows.append({**z, "player": "QB Old" if wk <= 2 else "QB New", "pos": "QB", "attempts": 34})
+        rows.append({**z, "player": "Wide Out", "pos": "WR", "targets": 12, "rec": 8, "rec_yds": 95})
+        if wk in mate_weeks:
+            rows.append({**z, "player": "Other Guy", "pos": "WR", "targets": 6, "rec": 4, "rec_yds": 50})
+    return pd.DataFrame(rows)
+
+
+def test_receiver_room_change_warns_on_overs(monkeypatch):
+    """MISTAKES #27: the WR2 missed 3 of the 4 games with today's QB and played the last game: WARN on the over."""
+    _pin_weight(monkeypatch)
+    none = pd.DataFrame(columns=["player", "status"])
+    res = PF.nfl_checks(_pick(), _priced(model_over=0.65), _room_weekly(), none, set())
+    msgs = [m for _, m in res[0][2]]
+    assert any("receiver room: Other Guy" in m and "3 of the 4" in m and "QB New" in m for m in msgs)
+    # quiet when the mate is still out, when he played the window, and on an under
+    out = pd.DataFrame([dict(player="Other Guy", status="Out")])
+    assert not any("receiver room" in m for _, m in PF.nfl_checks(_pick(), _priced(), _room_weekly(), out, set())[0][2])
+    full = _room_weekly(mate_weeks=range(1, 7))
+    assert not any("receiver room" in m for _, m in PF.nfl_checks(_pick(), _priced(), full, none, set())[0][2])
+    under = PF.nfl_checks(_pick(side="under"), _priced(), _room_weekly(), none, set())
+    assert not any("receiver room" in m for _, m in under[0][2])

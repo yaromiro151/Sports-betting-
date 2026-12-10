@@ -42,6 +42,20 @@ ESPN_TO_NFLVERSE = {"WSH": "WAS", "LAR": "LA"}
 
 
 SKILL_POS = {"WR", "TE", "RB", "FB", "HB"}
+NON_OFFENSE = {"LB", "ILB", "OLB", "MLB", "CB", "SAF", "S", "FS", "SS", "DB", "DT", "DE", "DL", "NT", "EDGE",
+               "K", "P", "LS"}
+
+
+def offense_only(w: pd.DataFrame) -> pd.DataFrame:
+    """MISTAKES #25 (Dec 10): a Browns LB named Justin Jefferson put zero rows into the Vikings WR's history (lookups
+    go by name). Props are offensive only, so defensive and special-teams rows are dropped. Applied in `weekly`
+    (before the zero-game fill, so filled rows take the offensive player's position), so preflight, grading and
+    `load` all see one player; `load` and `nfllive.check` apply it again for other sources."""
+    if "pos" not in w.columns:
+        return w
+    out = w[~w.pos.isin(NON_OFFENSE)].reset_index(drop=True)
+    out.attrs = dict(w.attrs)
+    return out
 
 
 def weekly(season: int, fill_zeros: bool = True) -> pd.DataFrame:
@@ -54,6 +68,7 @@ def weekly(season: int, fill_zeros: bool = True) -> pd.DataFrame:
         completions=s.completions, ints=s.passing_interceptions, pass_tds=s.passing_tds,
         targets=s.targets, rec=s.receptions, rec_yds=s.receiving_yards,
         tds=s.rushing_tds.fillna(0) + s.receiving_tds.fillna(0))).fillna(0)
+    w = offense_only(w)
     filled = False
     if fill_zeros:
         try:
@@ -134,16 +149,9 @@ def _espn_box(espn_id: str, week: int) -> list[dict]:
     return list(rows.values())
 
 
-NON_OFFENSE = {"LB", "ILB", "OLB", "MLB", "CB", "SAF", "S", "FS", "SS", "DB", "DT", "DE", "DL", "NT", "EDGE",
-               "K", "P", "LS"}
-
-
 def load(season: int = 2026) -> pd.DataFrame:
     """nflverse weeks plus any completed later weeks from ESPN box scores."""
-    w = weekly(season)
-    # MISTAKES #25 (Dec 10): a Browns LB named Justin Jefferson put zero rows into the Vikings WR's history
-    # (lookups go by name). Props are offensive only, so defensive and special-teams rows are dropped.
-    w = w[~w.pos.isin(NON_OFFENSE)].reset_index(drop=True)
+    w = offense_only(weekly(season))   # MISTAKES #25 (again here in case `weekly` is swapped out)
     games = store.load_games("nfl")
     games = games[(games.season == season) & (games.status == "final") & games.espn_id.notna()]
     games = games.assign(week=games.game_id.str.split("_").str[1].astype(int))
@@ -152,6 +160,12 @@ def load(season: int = 2026) -> pd.DataFrame:
         extra = [r for rows in pool.map(lambda g: _espn_box(g.espn_id, g.week), todo.itertuples()) for r in rows]
     if extra:
         e = pd.DataFrame(extra)
+        # MISTAKES #25 (audit): ESPN box scores list every athlete (tackles, returns, kicks) with no position, and
+        # the position below is mapped by name, so a defensive namesake came back as "WR". Keep a row only if it
+        # has an offensive stat or belongs to a known offensive player on that team.
+        known = set(zip(w.player.map(_norm), w.team))
+        has_stat = e[["attempts", "carries", "targets", "rec"]].fillna(0).sum(axis=1) > 0
+        e = e[has_stat | pd.Series([(n, t) in known for n, t in zip(e.player.map(_norm), e.team)], index=e.index)]
         pos = w.drop_duplicates("player", keep="last").set_index("player").pos
         e["pos"] = e.player.map(pos).fillna("")
         w = pd.concat([w, e], ignore_index=True)
@@ -257,7 +271,9 @@ def price(board: pd.DataFrame, w: pd.DataFrame, dfac: pd.DataFrame, inj: pd.Data
         # (Jefferson: 5.9 catches a game over the season, 9.2 in Cousins' four starts)
         if stat in RECV_STATS and team in cur_qb:
             weeks = main_qb[(main_qb.team == team) & (main_qb._n == _norm(cur_qb[team]))].week
-            with_qb = g[g.week.isin(weeks)]
+            # MISTAKES #25 (audit): `weeks` are this team's weeks, so the rows must be this team's too (a namesake
+            # or a traded receiver's old-team games in those week numbers aren't games with today's QB)
+            with_qb = g[g.week.isin(weeks) & (g.team == team)]
             if MIN_QB_GAMES <= len(with_qb) < len(g):
                 g = with_qb
         # MISTAKES #23 (Dec 10): Aaron Jones priced at 48.5 rush yds (66%) from a season that included four
@@ -266,7 +282,7 @@ def price(board: pd.DataFrame, w: pd.DataFrame, dfac: pd.DataFrame, inj: pd.Data
         if stat in RUSH_STATS and rbs.get(team, set()) - {n}:
             mates = rbs[team] - {n}
             mate_weeks = w[w._n.isin(mates) & (w.team == team) & (w.carries > 0)].week
-            shared = g[g.week.isin(mate_weeks)]
+            shared = g[g.week.isin(mate_weeks) & (g.team == team)]
             if MIN_SHARED_GAMES <= len(shared) < len(g):
                 g = shared
         season, l3 = g[stat].mean(), g[stat].tail(3).mean()

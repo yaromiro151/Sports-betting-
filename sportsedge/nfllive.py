@@ -156,11 +156,16 @@ def price(board: pd.DataFrame, now: pd.DataFrame, season: pd.DataFrame, game: di
     return pd.DataFrame(out)
 
 
-def check(espn_id: str, odds_event_id: str, season_csv: str = "data/nfl_weekly_2026.csv"):
-    """One live check of one NFL game: (game state, priced props, credits left)."""
+def check(espn_id: str, odds_event_id: str, season_csv: str | None = None, season_year: int = 2026):
+    """One live check of one NFL game: (game state, priced props, credits left).
+
+    Season rates come from `nflprops.load` (current weeks, offensive players only). The old default, a local
+    `data/nfl_weekly_2026.csv` saved on Nov 26, stopped at week 11 and still held defensive namesakes (MISTAKES
+    #25, #26). A CSV can still be passed; it goes through the same offensive-only filter."""
     from .sources import oddsapi_nfl
+    from . import nflprops
     game, now = live_state(espn_id)
     board, credits = oddsapi_nfl.props([odds_event_id])
-    season = pd.read_csv(season_csv)
+    season = nflprops.offense_only(pd.read_csv(season_csv) if season_csv else nflprops.load(season_year))
     priced = price(board, now, season, game) if not board.empty else pd.DataFrame()
     return game, now, priced, credits
