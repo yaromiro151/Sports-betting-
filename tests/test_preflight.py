@@ -209,6 +209,32 @@ def test_shrunk_edge_at_or_over_the_bar_is_quiet(monkeypatch):
     assert PF.stake_check(one.iloc[0].to_dict(), "under") is None
 
 
+# ---- Dec 10 audit (MISTAKES #24): a questionable star who sat only the last game
+
+def test_questionable_teammate_who_sat_only_the_last_game_warns():
+    """Giannis (MIA, 32 min) sat MIA's last game and was questionable for Bam U9.5 reb. The WAIT needs 'played the
+    last game', so nothing fired for him and the pick note named only Klay."""
+    box = _dec8_box(cold=False, early_exit=False)
+    last = box.game_date.max()
+    sat_last = box[~((box.player == "Big Starter") & (box.game_date == last))]
+    inj = pd.DataFrame([dict(team_name="Utah Jazz", player="Big Starter", status="Day-To-Day")])
+    res = PF.nba_checks(_dec8_pick(), _dec8_priced(), sat_last, inj, NAMES)
+    msgs = [m for lvl, m in res[0][2] if lvl == "WARN"]
+    assert any("Big Starter questionable (32 min) sat the last game" in m for m in msgs)
+    assert not any(lvl == "WAIT" for lvl, _ in res[0][2])          # the waitlist rule itself is unchanged
+    # played the last game: the usual WAIT, not this line
+    res = PF.nba_checks(_dec8_pick(), _dec8_priced(), box, inj, NAMES)
+    assert _verdict(res) == "WAIT" and not any("sat the last game" in m for _, m in res[0][2])
+    # sat the last two: an older absence, already in the recent games
+    prev = sorted(box.game_date.unique())[-2]
+    sat_two = sat_last[~((sat_last.player == "Big Starter") & (sat_last.game_date == prev))]
+    assert not any("sat the last game" in m for _, m in PF.nba_checks(_dec8_pick(), _dec8_priced(), sat_two, inj,
+                                                                       NAMES)[0][2])
+    # overs are not held for a teammate's status
+    assert not any("sat the last game" in m for _, m in PF.nba_checks(_dec8_pick(side="over"), _dec8_priced(),
+                                                                       sat_last, inj, NAMES)[0][2])
+
+
 def test_main_on_a_day_with_no_picks(capsys):
     from sportsedge import preflight as PF
     PF.main(["1999-01-01"])

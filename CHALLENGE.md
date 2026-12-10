@@ -12,11 +12,13 @@ code `sportsedge/challenge.py`, dashboard https://claude.ai/artifact/79ftw532kd7
 3. Grade: `challenge.grade()` (yesterday's pending bets from box scores; a DNP is a void).
 4. Price today's boards:
    - NBA: `oddsapi.props()` -> `props.price_board(board, box, defense, out, b2b, upset_favs,
-     usage.league_factors(...))` (b2b = teams that played yesterday; upset favorites from
-     `card.build("nba", 1)` as in RULES.md).
+     usage.league_factors(...))` (b2b = teams that played yesterday; upset favorites =
+     `card.upset_favorites(card.build("nba", 1)[0])`, rule 9; it raises rather than return an empty set
+     by accident, MISTAKES #22).
    - NFL (game days): `oddsapi_nfl.props(ids)` for today's games -> `nflprops.price(..., windy_homes)`
-     with ESPN weather (wind 20+ mph outdoors) and the upset check (override where a QB change
-     explains the gap).
+     with ESPN weather (wind 20+ mph outdoors) and the upset check, upset favorites =
+     `card.upset_favorites(card.build("nfl", 1)[0])` (override where a QB change explains the gap; write
+     the override down in the day's notes).
 5. `challenge.select(today, nba_priced, nfl_priced, windy_homes)`. It applies the rules below and logs the bets.
    Other American sports (NHL, college) have no model yet: no bets there until one is built and
    backtested.

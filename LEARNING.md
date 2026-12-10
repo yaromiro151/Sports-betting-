@@ -277,3 +277,26 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   period in the live box and snapshot. Cold-run threes WARN bar 0.6x → 0.7x. Tests: 79 pass.
 - **Not changed:** stakes, caps, model weight, bet-type switches, the weather rule, the injury re-check, the live
   minutes model (the foul cut is a proposal).
+
+## 2026-12-10: Pick auditor, 11:56 run (MISTAKES #24; #22 and #23 checked)
+- **Verdicts:** KEEP Zion O21.5 pts, Sengun O20.5 pts and their 2-leg card. HOLD Bam U9.5 reb (Giannis and Klay
+  both questionable). DROP Robinson U2.5 reb and P.J. Washington U1.5 ast (no concrete reason for the raw-edge WARN).
+- **A questionable star who sat only the last game (#24).** Giannis (MIA, 32 min) sat Dec 7 and is questionable.
+  The WAIT needs "played the last game", so it named only Klay. The market had priced Giannis in: Bam's 9.5 under
+  was -138 with him on Dec 3, the line was 10.5 once he was ruled out on Dec 7, and the under is -107 today.
+  Preflight now WARNs on unders for this case. The waitlist rule is unchanged (WAIT = proposal).
+- **#22 tightened to the rule as written.** `card.upset_favorites` had also required a 4+ favorite and missed DAL
+  (DK -1.5, model POR by 3.6). It now raises when no game has both spreads. The NFL board was priced without MIN
+  (DK -4.5, model NE by 0.8) in the set; no pick was affected. CHALLENGE.md now names the function.
+- **#23 holds on real data:** Jones 34.6 yds on 8.6 carries in the 8 games with Mason (53.9 over all 12); the
+  board now prices him at 37.1 with "low volume".
+- **Evidence, no change: a late market move against the model is not a reason to drop on its own.** On the
+  Nov 27-Dec 8 boards, props priced again at the same line after the no-vig moved 8+ points against the model's side
+  (the model not following): that side won 37 of 67 (55%) against 44% priced. A check on it was considered and not
+  built. Robinson's under (-184 on Dec 5, -120 today) was dropped on other grounds.
+- **Proposals:** (a) make the #24 line a WAIT. (b) `staking.parlay` blends each leg with a guessed margin, not
+  DK's two-way no-vig as `staking.single` does; on today's card that's p 0.311 and $4 vs 0.306 and $3. (c) The
+  coded line-vs-average check skips averages under 3, so RULES' "line 1.4x+ the season average" trigger is manual
+  for low-count props (Robinson: 2.5 vs 1.7).
+- **Code (tests: 102 pass):** `preflight` #24 WARN; `card.upset_favorites` follows rules 9 / NFL 3 as written.
+- **Not changed:** stakes, caps, model weight, bet types, the market check, the waitlist rule.

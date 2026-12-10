@@ -367,6 +367,15 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
                 avg_min, played_last = regular_minutes(qg), dates and qg.game_date.max() == dates[-1]
                 if q.status in ("Questionable", "Day-To-Day") and avg_min >= 20 and played_last and p.side == "under":
                     out.append(("WAIT", f"teammate {q.player} questionable ({avg_min:.0f} min, played last game)"))
+                # MISTAKES #24 (Dec 10): Giannis (MIA, 32 min, 12.8 reb) sat MIA's last game and was questionable for
+                # Bam's rebound under. The WAIT needs "played the last game" and the fresh-absence line needs "Out", so
+                # both were silent and the pick note named only Klay. One missed game is barely in the history (Bam had
+                # 2 games of 22 without him). WARN only: the waitlist rule itself (RULES Dec 5) is unchanged.
+                if (q.status in ("Questionable", "Day-To-Day") and avg_min >= 20 and not played_last
+                        and qg.game_date.max() in last2 and p.side == "under"):
+                    out.append(("WARN", f"teammate {q.player} questionable ({avg_min:.0f} min) sat the last game but "
+                                        "played the one before: if he sits again his absence is barely in the history; "
+                                        "check his status and re-price at the pre-tip check"))
                 if q.status == "Out" and avg_min >= 25 and qg.game_date.max() in last2 and p.side == "under":
                     out.append(("WARN", f"fresh absence: {q.player} ({avg_min:.0f} min) just went out; usage may rise"))
         is_live = live is not None and getattr(p, "source", "") == "extra"
