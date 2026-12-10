@@ -486,6 +486,9 @@ def main(argv=None):
     ap.add_argument("--live", default=None, help="live snapshot CSV: the --csv picks are live picks priced from it")
     a = ap.parse_args(argv)
     df = run(a.date, {t for t in a.wx.split(",") if t}, a.csv, a.live)
+    if df.empty or "verdict" not in df.columns:      # a day with no picks (Dec 9: crashed on the summary line)
+        print(f"No picks to check for {a.date}.")
+        return
     pd.set_option("display.width", 250)
     pd.set_option("display.max_colwidth", 140)
     # a live run never overwrites the day's pre-game record

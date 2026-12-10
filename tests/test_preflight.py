@@ -207,3 +207,9 @@ def test_shrunk_edge_at_or_over_the_bar_is_quiet(monkeypatch):
     one = _threes_row(-127, float("nan"), 0.70)
     assert PF.stake_check(one.iloc[0].to_dict(), "over") is not None
     assert PF.stake_check(one.iloc[0].to_dict(), "under") is None
+
+
+def test_main_on_a_day_with_no_picks(capsys):
+    from sportsedge import preflight as PF
+    PF.main(["1999-01-01"])
+    assert "No picks to check" in capsys.readouterr().out
