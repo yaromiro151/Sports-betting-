@@ -11,4 +11,3 @@ id,date,sport,game,player,stat,side,line,price,stake,model_p,why,status,final,pr
 2026-12-06-1,2026-12-06,nfl,PHI @ ARI,Joe Milton,pass_cmp,under,18.5,-110.0,23.0,0.8109999999999999,Under: model 81%; over in only 33% of games,won,15.0,20.91
 2026-12-06-2,2026-12-06,nfl,SF @ NYG,Christian McCaffrey,rush_att,under,14.5,-103.0,18.0,0.748,Under: model 75%; over in only 36% of games,lost,15.0,-18.0
 2026-12-06-3,2026-12-06,nfl,GB @ NO,Chris Olave,rec,over,5.5,-105.0,9.0,0.624,Model 62% vs DK 51%; hit 73% this season,lost,1.0,-9.0
-2026-12-10-1,2026-12-10,nfl,MIN @ NE,Justin Jefferson,rec,over,7.5,109.0,9.0,0.624,Model 62% vs DK 48%; hit 75% this season,pending,,
