@@ -264,3 +264,16 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 - **Late line move on a held under (Dec 7, trial).** At the pre-tip check, drop a waitlisted (held) under if its line has moved 1+ point against us since the morning. Board-wide, those morning unders won 41% against 47% priced (1,229 props, 9 slates). Judge at 20 waitlisted cases. Placed bets are not affected.
 - **Live NFL (Dec 7).** Live NFL picks go through `preflight --csv`. Skip rows marked `stale` or `qb_change` (nfllive now flags a backup QB playing tonight).
 - **Ruled-out comments count as Out (Dec 7).** `props.load_injuries` marks a player Out when a recent ESPN comment says "ruled out / won't play", even if the status still says Day-To-Day.
+- **Halftime playbook (Dec 10; the user asked for halftime props built on every past halftime).** 1,505 halftime and
+  late-2nd-quarter lines from 7 nights (Nov 25 - Dec 8) graded at DK's live price
+  (history/analysis/halftime-2026-12-10/). DK's live price was well calibrated; the live model was overconfident
+  (said 75%, 61% happened). Coded in `live.halftime_playbook` / `live.halftime_why`; `preflight --live` BLOCKs
+  first-half and halftime picks that miss it (tightens only):
+  - overs only: live unders lost in every stat in both months (-9.0%)
+  - the player's team within 5 either way. Up 6+: -8 to -10% (rule 10 at halftime: -17%, 105 lines). Down 6+: 0%.
+  - need no more than the projected rest of the game; points, threes, rebounds (no assists: -10.7%)
+  - skip points or rebounds needing 3-4, and prices +111 to +150
+  - order: bench threes, other bench, starter threes, starter points needing 8+
+  - Passing lines: 204, +11.8% (Nov +4.8%, Dec +14.6%), positive in 12 of 17 games. Only 17 games: small stakes.
+    The 10% live minimum and `staking.single(live=True)` stay; inside the playbook the model edge did not help
+    in November (proposal to the user: a lower bar for playbook bets).

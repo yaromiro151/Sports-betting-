@@ -326,6 +326,16 @@ def live_checks(p, lr: dict | None) -> list:
     else:   # PASS-level line: doesn't change the verdict, but the live price is always the one quoted
         out.append(("PASS", f"live edge {e:+.1%} at live DK {price:+.0f} (live model {mp:.1%}; minimum "
                             f"{LIVE_MIN_EDGE:.0%}). Live edges of 10%+ won 43% at halftime since Dec 3 (46 sides)"))
+    # Halftime playbook (Dec 10 review, sportsedge/live.py): first-half and halftime live picks only
+    per = lr.get("period")
+    if per is not None and pd.notna(per) and 1 <= int(per) <= 2:
+        from .live import halftime_why
+        if p.side == "under":
+            out.append(("BLOCK", "halftime playbook: live unders lost in every stat in both months (-9.0%, "
+                                 "threes unders -14.9%; 1,505 halftime lines)"))
+        else:
+            for w in halftime_why(lr, min_edge=None):
+                out.append(("BLOCK", f"halftime playbook: {w}"))
     if p.side == "over" and foul_trouble(lr.get("pf"), lr.get("period")):
         out.append(("WARN", f"foul trouble: {lr['pf']:.0f} fouls by period {int(lr['period'])}; the live model's "
                             f"{lr.get('mins_left', float('nan')):.1f} minutes left ignore it (starters with 3+ first-half "

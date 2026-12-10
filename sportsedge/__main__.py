@@ -82,6 +82,11 @@ def main(argv=None):
         for g in games:
             flag = "BET LIVE" if live.worth_betting(g) else "wait"
             print(f"{g['away']} {g['away_score']:.0f} @ {g['home']} {g['home_score']:.0f} | {g['detail']} | lead {g['lead']:.0f} | {flag}")
+        if not priced.empty and "period" in priced and (priced.period <= 2).any():
+            ht = live.halftime_playbook(priced[priced.period <= 2], min_edge=args.min_edge)
+            print("\nHalftime playbook overs (close game, need <= projection, no assists; best tier first):")
+            print(ht[ht.ht_ok][["game", "player", "stat", "line", "over", "now", "need", "exp_left", "team_lead",
+                                "ht_tier", "model_over", "edge_over"]].to_string(index=False))
         if not priced.empty:
             good = priced[(priced.edge_over >= args.min_edge) & priced.rule10].sort_values("edge_over", ascending=False)
             print("\nLive overs (team in control, low rungs):")

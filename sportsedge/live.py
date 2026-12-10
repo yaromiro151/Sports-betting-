@@ -12,6 +12,7 @@ Flow (one call = one check):
 """
 from __future__ import annotations
 
+import re
 from datetime import datetime, timezone
 
 import numpy as np
@@ -172,8 +173,100 @@ def price_live(board: pd.DataFrame, box_now: pd.DataFrame, season_box: pd.DataFr
             # for preflight --live (MISTAKES #20): fouls so far and the period, so foul trouble is visible
             pf=float(b["fouls"]) if "fouls" in b.index and pd.notna(b["fouls"]) else np.nan,
             period=int(game.get("period", 0) or 0),
+            # the player's team's margin (+ leading, - trailing), for the halftime playbook
+            team_lead=float(game["lead"] if lead_team else -game["lead"]),
         ))
     return pd.DataFrame(rows)
+
+
+# ---- Halftime playbook (Dec 10 review; the user asked for halftime props built on what past halftimes taught) ----
+# 1,505 halftime and late-2nd-quarter lines from 7 nights (Nov 25 - Dec 8) graded against the final box scores at
+# DK's live price. DK's live price was well calibrated; this model was not (it said 75%, 61% happened; it said
+# 25%, 42% happened), so the filters below come from the game situation, not the model edge. What held up in
+# both November and December:
+#   - overs only: live unders lost in every stat in both months (-9.0%; threes unders -14.9%)
+#   - the player's team within 5 either way (+10.6%, 214 lines). Leading 6-14: -10% (starters rest, the pace
+#     slows; rule 10 overs at halftime lost 17%, 105 lines). Trailing 6+: flat (+0.4%, 76).
+#   - needs no more than the projection of what's left (need <= exp_left); needing more lost about 8%
+#   - points, threes, rebounds. No assists: -10.7% even inside every other filter (38 lines)
+#   - skip points needing 3-4 (-21%) and rebounds needing 3-4 (-14%, 180): DK prices those rungs high
+#   - skip +111 to +150 (-13%; December -22%)
+#   - order: bench players first (+12.5% in both months, 126 lines), then threes (+10%), then points needing 8+
+# Inside these filters the model edge did not help in November, so the 10% live minimum stays as it is.
+HT_MAX_LEAD = 5
+HT_STATS = ("pts", "3pm", "reb")
+HT_SKIP_NEED = {"pts": (3, 4), "reb": (3, 4)}
+HT_PLUS = (111, 150)
+_GAME_RE = re.compile(r"^(\S+) @ (\S+) \(.*?(\d+)-(\d+)\)$")
+
+
+def team_lead_of(row) -> float:
+    """The player's team's margin (+ leading). From the snapshot column, or from the game text for older snapshots
+    ("A @ H (Halftime, a-h)": away score first)."""
+    v = row.get("team_lead", np.nan)
+    if v is not None and pd.notna(v):
+        return float(v)
+    m = _GAME_RE.match(str(row.get("game", "")))
+    if not m:
+        return np.nan
+    away, home, a, h = m.group(1), m.group(2), float(m.group(3)), float(m.group(4))
+    if row.get("team") == away:
+        return a - h
+    if row.get("team") == home:
+        return h - a
+    return np.nan
+
+
+def halftime_why(row, min_edge: float | None = LIVE_MIN_EDGE) -> list[str]:
+    """Why a live OVER fails the halftime playbook (empty list = it passes). min_edge=None skips the edge check
+    (preflight checks the edge on its own)."""
+    why = []
+    stat, need, exp_left = row["stat"], float(row["need"]), float(row["exp_left"])
+    lead = team_lead_of(row)
+    if bool(row.get("stale", False)):
+        why.append("stale row")
+    if stat not in HT_STATS:
+        why.append(f"{stat} over: halftime assist overs lost 10.7% even inside the playbook")
+    if pd.isna(lead):
+        why.append("score unknown")
+    elif lead > HT_MAX_LEAD:
+        why.append(f"team up {lead:.0f}: halftime overs on teams up 6+ lost 8-10% (starters rest, the pace slows)")
+    elif lead < -HT_MAX_LEAD:
+        why.append(f"team down {-lead:.0f}: halftime overs on teams down 6+ broke even (0%)")
+    if need > exp_left:
+        why.append(f"needs {need:.0f}, projected {exp_left:.1f} more: needing more than the projection lost about 8%")
+    rng = HT_SKIP_NEED.get(stat)
+    if rng and rng[0] <= need <= rng[1]:
+        why.append(f"{stat} over needing {need:.0f}: DK prices that rung high ({'-21%' if stat == 'pts' else '-14%'})")
+    price = row.get("over", np.nan)
+    if pd.notna(price) and HT_PLUS[0] <= float(price) <= HT_PLUS[1]:
+        why.append(f"price {float(price):+.0f}: halftime overs at +111 to +150 lost 13%")
+    if min_edge is not None and float(row.get("edge_over", -1)) < min_edge:
+        why.append(f"edge {float(row.get('edge_over', 0)):+.1%} is under the {min_edge:.0%} live minimum")
+    return why
+
+
+def ht_tier(row) -> int:
+    """1 bench threes, 2 other bench, 3 starter threes, 4 starter points needing 8+, 5 the rest."""
+    bench = bool(row.get("role", False))
+    if bench:
+        return 1 if row["stat"] == "3pm" else 2
+    if row["stat"] == "3pm":
+        return 3
+    return 4 if row["stat"] == "pts" and float(row["need"]) >= 8 else 5
+
+
+def halftime_playbook(priced: pd.DataFrame, min_edge: float = LIVE_MIN_EDGE) -> pd.DataFrame:
+    """The priced live board plus team_lead, ht_ok, ht_why and ht_tier; playbook overs first, best tier first."""
+    if priced.empty:
+        return priced.assign(team_lead=[], ht_ok=[], ht_why=[], ht_tier=[])
+    df = priced.copy()
+    df["team_lead"] = [team_lead_of(r) for _, r in df.iterrows()]
+    whys = [halftime_why(r, min_edge) for _, r in df.iterrows()]
+    df["ht_ok"] = [not w for w in whys]
+    df["ht_why"] = ["; ".join(w) for w in whys]
+    df["ht_tier"] = [ht_tier(r) for _, r in df.iterrows()]
+    return df.sort_values(["ht_ok", "ht_tier", "edge_over"], ascending=[False, True, False]).reset_index(drop=True)
 
 
 def check(event_map: dict[str, str] | None = None, force: list[str] | None = None,
