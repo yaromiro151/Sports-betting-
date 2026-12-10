@@ -492,3 +492,4 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-10,nba,pregame,POR @ DAL,P.J. Washington,ast,under,1.5,-140.0,0.738,5.0,,,,False,2026-12-10T16:56Z
 2026-12-10,nba,card,NO @ BKN,Zion Williamson,pts,over,21.5,-115.0,0.66,4.0,,,,True,2026-12-10T16:56Z
 2026-12-10,nba,card,HOU @ LAC,Alperen Sengun,pts,over,20.5,-116.0,0.667,4.0,,,,True,2026-12-10T16:56Z
+2026-12-10,nfl,pregame,MIN @ NE,Justin Jefferson,rec,over,7.5,109.0,0.624,6.0,,,,False,2026-12-10T18:46Z

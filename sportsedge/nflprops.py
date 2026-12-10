@@ -134,9 +134,16 @@ def _espn_box(espn_id: str, week: int) -> list[dict]:
     return list(rows.values())
 
 
+NON_OFFENSE = {"LB", "ILB", "OLB", "MLB", "CB", "SAF", "S", "FS", "SS", "DB", "DT", "DE", "DL", "NT", "EDGE",
+               "K", "P", "LS"}
+
+
 def load(season: int = 2026) -> pd.DataFrame:
     """nflverse weeks plus any completed later weeks from ESPN box scores."""
     w = weekly(season)
+    # MISTAKES #25 (Dec 10): a Browns LB named Justin Jefferson put zero rows into the Vikings WR's history
+    # (lookups go by name). Props are offensive only, so defensive and special-teams rows are dropped.
+    w = w[~w.pos.isin(NON_OFFENSE)].reset_index(drop=True)
     games = store.load_games("nfl")
     games = games[(games.season == season) & (games.status == "final") & games.espn_id.notna()]
     games = games.assign(week=games.game_id.str.split("_").str[1].astype(int))
