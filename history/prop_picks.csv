@@ -487,7 +487,7 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-08,nba,pregame,SA @ MEM,Cam Spencer,pts,under,14.5,-119.0,0.641,0.0,L,15.0,-1.0,False,2026-12-08T16:49Z
 2026-12-10,nba,pregame,NO @ BKN,Zion Williamson,pts,over,21.5,-115.0,0.66,5.0,,,,True,2026-12-10T16:56Z
 2026-12-10,nba,pregame,HOU @ LAC,Alperen Sengun,pts,over,20.5,-116.0,0.667,5.0,,,,True,2026-12-10T16:56Z
-2026-12-10,nba,pregame,DET @ PHI,Duncan Robinson,reb,under,2.5,-120.0,0.705,5.0,,,,True,2026-12-10T16:56Z
+2026-12-10,nba,pregame,DET @ PHI,Duncan Robinson,reb,under,2.5,-120.0,0.705,5.0,,,,False,2026-12-10T16:56Z
 2026-12-10,nba,pregame,CLE @ MIA,Bam Adebayo,reb,under,9.5,-107.0,0.67,5.0,,,,False,2026-12-10T16:56Z
 2026-12-10,nba,pregame,POR @ DAL,P.J. Washington,ast,under,1.5,-140.0,0.738,5.0,,,,False,2026-12-10T16:56Z
 2026-12-10,nba,card,NO @ BKN,Zion Williamson,pts,over,21.5,-115.0,0.66,4.0,,,,True,2026-12-10T16:56Z
