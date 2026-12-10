@@ -57,6 +57,30 @@ def build(league: str, days_ahead: int) -> tuple[pd.DataFrame, pd.DataFrame, Rat
     return pd.DataFrame(rows), pd.DataFrame(bets), model
 
 
+UPSET_GAP = 4.0
+
+
+def upset_favorites(rows: pd.DataFrame, gap: float = UPSET_GAP) -> set[str]:
+    """Rule 9: the DK favorite (by `gap`+) when the model has the dog `gap`+ points closer.
+
+    `rows` is card.build()'s first frame (home spreads: negative = home favored).
+    Raises if the spread columns are missing, so the check can never come back empty by accident
+    (MISTAKES #22: a wrong column name gave an empty set on Dec 10)."""
+    for c in ("matchup", "model_spread", "dk_spread"):
+        if c not in rows.columns:
+            raise KeyError(f"upset_favorites needs column {c!r}")
+    out = set()
+    for r in rows.itertuples():
+        if pd.isna(r.dk_spread) or pd.isna(r.model_spread):
+            continue
+        away, home = r.matchup.split(" @ ")
+        if r.dk_spread <= -gap and r.model_spread - r.dk_spread >= gap:
+            out.add(home)
+        if r.dk_spread >= gap and r.dk_spread - r.model_spread >= gap:
+            out.add(away)
+    return out
+
+
 # ---------------------------------------------------------------- picks log
 
 def load_picks() -> pd.DataFrame:

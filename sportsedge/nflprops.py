@@ -195,6 +195,22 @@ def _starting_qbs(w: pd.DataFrame, board: pd.DataFrame | None) -> tuple[pd.DataF
 
 QB_STATS = ("attempts", "completions", "pass_yds", "pass_tds", "ints")
 RELIEF_MAX_ATT = 10  # fewer attempts than this = a relief cameo, not a start
+RUSH_STATS = ("rush_yds", "carries")
+MIN_SHARED_GAMES = 3
+
+
+def _board_rbs(w: pd.DataFrame, board: pd.DataFrame | None) -> dict:
+    """{team: {normalized RB names with a rushing prop on today's board}}."""
+    if board is None or board.empty or "stat" not in board:
+        return {}
+    ww = w.sort_values("week").assign(_n=w.player.map(_norm))
+    team_of, pos_of = ww.groupby("_n").team.last(), ww.groupby("_n").pos.last() if "pos" in ww else {}
+    out = {}
+    for pl in board.loc[board.stat.isin(["rush_yds", "rush_att"]), "player"].unique():
+        n = _norm(pl)
+        if team_of.get(n) is not None and (not len(pos_of) or pos_of.get(n) == "RB"):
+            out.setdefault(team_of[n], set()).add(n)
+    return out
 
 
 def price(board: pd.DataFrame, w: pd.DataFrame, dfac: pd.DataFrame, inj: pd.DataFrame,
@@ -206,6 +222,7 @@ def price(board: pd.DataFrame, w: pd.DataFrame, dfac: pd.DataFrame, inj: pd.Data
     # its passing and receiving history no longer applies
     qb_out = set(qb_changes(w, inj, board))
     main_qb, cur_qb = _starting_qbs(w, board)
+    rbs = _board_rbs(w, board)
     out = []
     for r in board.dropna(subset=["over"]).itertuples(index=False):
         n = _norm(r.player)
@@ -236,6 +253,15 @@ def price(board: pd.DataFrame, w: pd.DataFrame, dfac: pd.DataFrame, inj: pd.Data
             with_qb = g[g.week.isin(weeks)]
             if MIN_QB_GAMES <= len(with_qb) < len(g):
                 g = with_qb
+        # MISTAKES #23 (Dec 10): Aaron Jones priced at 48.5 rush yds (66%) from a season that included four
+        # games without Jordan Mason (94-113 yds). With Mason he averages 35 on 8 carries. Rushing stats use
+        # only games where today's other board RB also played, once there are 3+.
+        if stat in RUSH_STATS and rbs.get(team, set()) - {n}:
+            mates = rbs[team] - {n}
+            mate_weeks = w[w._n.isin(mates) & (w.team == team) & (w.carries > 0)].week
+            shared = g[g.week.isin(mate_weeks)]
+            if MIN_SHARED_GAMES <= len(shared) < len(g):
+                g = shared
         season, l3 = g[stat].mean(), g[stat].tail(3).mean()
         fac_key = {"pass_yds": "pass_yds", "rush_yds": "rush_yds", "rec_yds": "rec_yds", "rec": "rec", "tds": "tds",
                    "attempts": "attempts", "completions": "completions", "ints": "ints", "pass_tds": "pass_tds",
