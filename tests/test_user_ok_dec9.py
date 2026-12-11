@@ -82,3 +82,13 @@ def test_qb_attempts_sd_floor():
     b = _board([dict(player="New Qb", stat="pass_att", line=28.5, over=-110, under=-110)])
     p = nflprops.price(b, w, pd.DataFrame(), _inj(), set()).iloc[0]
     assert 0.05 < p.model_over < 0.40        # was ~0.000 with a 2.5-attempt SD
+
+
+import pytest as _pytest
+
+
+@_pytest.fixture(autouse=True)
+def _pre_blend_minutes(monkeypatch):
+    """These tests cover the minutes rules from before the Dec 11 halftime blend (user OK Dec 11)."""
+    from sportsedge import live as _live
+    monkeypatch.setattr(_live, "HT_MINUTES_BLEND", False)

@@ -153,3 +153,13 @@ def test_extra_and_live_runs_never_write_the_days_record():
     assert PF.out_path("2026-12-10", today="2026-12-10", extra_csv="a.csv",
                        live_csv="data/nfl_live_2026-12-10_tnfHalf.csv").name == \
         "2026-12-10-live-nfl_live_2026-12-10_tnfHalf.csv"
+
+
+import pytest as _pytest
+
+
+@_pytest.fixture(autouse=True)
+def _pre_blend_minutes(monkeypatch):
+    """These tests cover the minutes rules from before the Dec 11 halftime blend (user OK Dec 11)."""
+    from sportsedge import live as _live
+    monkeypatch.setattr(_live, "HT_MINUTES_BLEND", False)

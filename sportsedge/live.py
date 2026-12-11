@@ -90,6 +90,14 @@ def heat_ratio(row: pd.Series, season: pd.DataFrame) -> float:
 
 
 FOUL_HALF_CUT = 0.89   # 3+ fouls by halftime (starters)
+
+# Live minutes blend (Dec 11 review, user OK Dec 11). Total game minutes = w x usual + (1 - w) x tonight's pace x k,
+# from late in the 2nd quarter through halftime. Fit Oct 20 - Nov 24 (3,103 player-games), tested Nov 25 - Dec 10
+# (1,626): bench error 3.92 -> 3.17 min, starters 3.28 -> 2.79. Under the blend the first-half foul effect is gone
+# (starters 0.99x, bench 18+ 0.98x), so FOUL_HALF_CUT doesn't apply in this window. Trial: re-judge at 100 playbook lines.
+HT_MINUTES_BLEND = True
+HT_BLEND = {"bench": (0.20, 0.975), "starter": (0.30, 1.025)}
+HT_BLEND_WINDOW = (18.0, 26.0)     # minutes played in the game
 FOUL_FIVE_CUT = 0.83   # 5 fouls
 
 
@@ -105,9 +113,19 @@ def project(row: pd.Series, season: pd.DataFrame, game: dict, stat: str) -> tupl
     w = row["min"] / (row["min"] + (60.0 if stat in ("pts", "3pm") else 40.0))
     rate = w * tonight_rate + (1 - w) * season_rate
     left_game = max(GAME_MIN - game["played"], 0.0)
-    # tonight's minutes pace counts when a player is clearly in a bigger role than usual
-    pace_min = row["min"] / max(game["played"], 1.0) * GAME_MIN * 0.9 if game["played"] >= 12 else 0.0
-    mins_left = min(max(max(season_min, pace_min) - row["min"], 0.0), left_game)
+    starter = row.get("starter", 0) == 1
+    blend = HT_MINUTES_BLEND and HT_BLEND_WINDOW[0] <= game["played"] <= HT_BLEND_WINDOW[1]
+    if blend:
+        # user OK Dec 11 (proposal 1 of the Dec 11 review): late 2nd quarter / halftime, the game total is a blend of
+        # the usual minutes and tonight's first-half pace. First-half minutes carry forward: players under 0.9x of
+        # their usual pace by the half got 0.53-0.83x of the old projection (1,150 player-games).
+        w, k = HT_BLEND["starter" if starter else "bench"]
+        pace = row["min"] / max(game["played"], 1.0) * GAME_MIN
+        mins_left = min(max(w * season_min + (1 - w) * pace * k - row["min"], 0.0), left_game)
+    else:
+        # tonight's minutes pace counts when a player is clearly in a bigger role than usual
+        pace_min = row["min"] / max(game["played"], 1.0) * GAME_MIN * 0.9 if game["played"] >= 12 else 0.0
+        mins_left = min(max(max(season_min, pace_min) - row["min"], 0.0), left_game)
     if 24 <= game["played"] < 36 and game["lead"] >= 20 and row.get("starter", 0) == 1:
         mins_left *= 0.85                                 # big halftime lead: starters' 4th is at risk
     if game["played"] >= 36 and game["lead"] >= 20:      # garbage time is coming
@@ -120,8 +138,8 @@ def project(row: pd.Series, season: pd.DataFrame, game: dict, stat: str) -> tupl
     # the 4th played 0.83x of a usual 4th (18 games). 4 fouls entering the 4th made no difference (167).
     fouls = row.get("fouls", row.get("pf", 0))
     fouls = 0.0 if fouls is None or pd.isna(fouls) else float(fouls)
-    if row.get("starter", 0) == 1 and game["played"] <= 26 and fouls >= 3:
-        mins_left *= FOUL_HALF_CUT
+    if row.get("starter", 0) == 1 and game["played"] <= 26 and fouls >= 3 and not blend:
+        mins_left *= FOUL_HALF_CUT                        # the blend already reads the fouls (Dec 11 review)
     elif fouls >= 5:
         mins_left *= FOUL_FIVE_CUT
     return rate * LIVE_CAL.get(stat, 1.0) * mins_left, mins_left

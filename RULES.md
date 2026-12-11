@@ -295,3 +295,11 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
     playbook overs (`preflight.HT_PREGAME_MARKET_WAIVED`). It had been "kept until the user decides" because there
     is no live market read. Other BLOCKs stay (data error / model far off the line, stale or moved live line, the
     10% live minimum), and the pick-auditor still runs on every halftime pick.
+- **User OK, Dec 11 (learning review proposals 1 and 2):**
+  - **Halftime minutes blend (trial):** from 18 to 26 game minutes played, `live.project` projects the game total as
+    0.2 x usual + 0.8 x tonight's pace x 0.975 (bench) or 0.3 x usual + 0.7 x pace x 1.025 (starters); no
+    first-half foul cut on top (the blend reads it). Out of sample: minutes error down 15-19% (1,626 player-games);
+    playbook 50 lines at +33% vs 76 at +13%. Re-judge at 100 playbook lines. Switch: `live.HT_MINUTES_BLEND`.
+  - **No minutes re-count drops on live overs:** the pick-auditor no longer drops a live over on a hand re-count of
+    minutes (MISTAKES 31: five such drops all won). News, a role change tonight and unseen foul trouble still count.
+  - Proposal 3 (bench foul cut) not needed: the blend absorbs it.

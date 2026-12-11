@@ -27,6 +27,9 @@ wrong information costs money and trust.
      likes it" is not a reason. A huge under edge usually means the model is overconfident, not that
      the market is wrong.
    - **PASS → still run the manual checklist.**
+   - **Live overs (user OK Dec 11):** never DROP on a hand re-count of minutes (last-10 median, last 3
+     games). The live minutes (halftime blend since Dec 11) stand; drop only for news, a role change tonight,
+     or foul trouble the snapshot doesn't show (MISTAKES 31).
 4. Work through the manual checklist in MISTAKES.md for every pick that survives. Look things up; don't
    assume. Take teams from the preflight `team` column, and injury/starter news from
    `nflprops.injuries()` / `props.load_injuries()` comments.

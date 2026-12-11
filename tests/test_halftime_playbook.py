@@ -126,3 +126,33 @@ def test_pregame_market_block_is_a_warn_for_halftime_playbook_overs(monkeypatch)
     monkeypatch.setattr(PF, "HT_PREGAME_MARKET_WAIVED", True)
     res = PF.nba_checks(_live_pick(), pre, _box(), NO_INJ, NAMES, live=pd.DataFrame([_row(game="NY @ CHA (Halftime, 66-50)")]))
     assert any(lvl == "BLOCK" and "pregame market check" in m for lvl, m in res[0][2])
+
+
+def _season_min(mins=30.0):
+    return pd.DataFrame([dict(player="A", _n="a", game_date=f"2026-11-{d:02d}", min=mins, pts=15.0, reb=5.0, ast=3.0,
+                              **{"3pm": 2.0}) for d in range(1, 11)])
+
+
+def _r(m, starter, fouls=0.0):
+    return pd.Series({"player": "A", "_n": "a", "team": "X", "min": m, "pts": 6.0, "reb": 2.0, "ast": 1.0,
+                      "3pm": 1.0, "starter": starter, "fouls": fouls})
+
+
+def test_halftime_minutes_blend_user_ok_dec11():
+    g = {"played": 24.0, "lead": 3}
+    season = _season_min(30.0)
+    # bench player at half his usual pace (7.5 of a usual 15 per half): 0.2 x 30 + 0.8 x 15 x 0.975 = 17.7 total
+    _, ml = L.project(_r(7.5, 0), season, g, "pts")
+    assert abs(ml - (0.2 * 30 + 0.8 * 15 * 0.975 - 7.5)) < 1e-9
+    # starter on pace: 0.3 x 30 + 0.7 x 30 x 1.025 = 30.5 total
+    _, ml = L.project(_r(15.0, 1), season, g, "pts")
+    assert abs(ml - (0.3 * 30 + 0.7 * 30 * 1.025 - 15.0)) < 1e-9
+    # no extra foul cut inside the blend window
+    _, m0 = L.project(_r(12.0, 1, 0), season, g, "pts")
+    _, m3 = L.project(_r(12.0, 1, 3), season, g, "pts")
+    assert m0 == m3
+    # outside the window (3rd quarter) the old rules apply
+    _, mq3 = L.project(_r(20.0, 1), season, {"played": 30.0, "lead": 3}, "pts")
+    assert abs(mq3 - (30.0 - 20.0)) < 1e-9
+    note = PF.foul_note(dict(pf=3.0, period=2, mins_left=12.0, starter=1))
+    assert "halftime minutes blend" in note and "don't cut them again" in note

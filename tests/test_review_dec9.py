@@ -145,3 +145,13 @@ def test_live_box_carries_fouls_and_the_snapshot_shows_them():
     # user OK Dec 9: 3 first-half fouls on a starter cut his minutes left to 0.89x
     out0 = L.price_live(board, pd.DataFrame([{**row, "fouls": 0.0}]), season, g)
     assert abs(out.mins_left.iloc[0] - round(L.FOUL_HALF_CUT * out0.mins_left.iloc[0], 1)) <= 0.11
+
+
+import pytest as _pytest
+
+
+@_pytest.fixture(autouse=True)
+def _pre_blend_minutes(monkeypatch):
+    """These tests cover the minutes rules from before the Dec 11 halftime blend (user OK Dec 11)."""
+    from sportsedge import live as _live
+    monkeypatch.setattr(_live, "HT_MINUTES_BLEND", False)

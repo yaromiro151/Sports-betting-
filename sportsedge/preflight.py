@@ -396,11 +396,15 @@ def foul_note(lr: dict) -> str:
     The old text said the minutes "ignore it" for everyone. Since Dec 9 `live.project` cuts a starter's minutes left
     to 0.89x at 3+ first-half fouls, and anyone's to 0.83x at 5 fouls. LaRavia (started, 3 fouls) was read as a
     bench player with no cut, and the audit cut his 14.5 minutes a second time; he played 15 more."""
+    from . import live as _L
     from .live import FOUL_FIVE_CUT, FOUL_HALF_CUT
     pf, per = float(lr["pf"]), int(lr["period"])
     ml = lr.get("mins_left", float("nan"))
     head = f"foul trouble: {pf:.0f} fouls by period {per}; the live model's {ml:.1f} minutes left"
     st = lr.get("starter")
+    if _L.HT_MINUTES_BLEND and per <= 2 and pf < 5:
+        return (f"{head} come from the halftime minutes blend (user OK Dec 11), which reads his first-half minutes; "
+                "under it the foul effect was gone (starters 0.99x, bench 18+ 0.98x): don't cut them again")
     if pf >= 5 and not (per <= 2 and st is not None and pd.notna(st) and int(st) == 1):
         return (f"{head} already include the {FOUL_FIVE_CUT}x five-foul cut (5 fouls entering the 4th: 0.83x of a "
                 "usual 4th, 18 games): don't cut them again")
