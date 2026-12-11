@@ -268,6 +268,21 @@ def cold_points(g: pd.DataFrame) -> str | None:
     return None
 
 
+def cold_rebounds(g: pd.DataFrame) -> str | None:
+    """Dec 11 audit (MISTAKES #32), Pritchard U2.5 reb: 2, 1, 3, 1, 2 over his last 5 against 2.9 for the season, on
+    more minutes (30 vs 28). The rebounds base (0.6 season + 0.4 last 5) carries a cold run into the projection, as
+    #17 found for points: with the last 5 at most 0.7x the season (season 2+ reb, 10+ games) the next game came in
+    17% above the base (212 player-games in 2026-27; 26% on steady minutes, 117), back at the season level (0.99x),
+    against 0.99x the base for all 2,992. Monotone: 0.6-0.7x +12%, at or below 0.6x +23%."""
+    if len(g) < 10 or "reb" not in g.columns:
+        return None
+    s, l5 = g.reb.mean(), g.reb.tail(5).mean()
+    if s >= 2 and l5 <= 0.7 * s:
+        return (f"cold run (rebounds): {l5:.1f} a game last 5 vs {s:.1f} season; after cold runs rebounds came in 17% "
+                "above the model's base (212 player-games), so the under edge is mostly the cold run")
+    return None
+
+
 def regular_minutes(qg: pd.DataFrame) -> float:
     """How many minutes a teammate really plays, for the WAIT (20) and fresh-absence (25) checks. Dec 8: Dort (ATL)
     left the team's last game after 4 minutes and his season average fell to 24.5, so the fresh-absence check skipped
@@ -458,6 +473,10 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
                 out.append(("WARN", cold))
         if p.side == "under" and p.stat == "pts":
             cold = cold_points(g)
+            if cold:
+                out.append(("WARN", cold))
+        if p.side == "under" and p.stat == "reb":
+            cold = cold_rebounds(g)
             if cold:
                 out.append(("WARN", cold))
         if rosters and team in rosters and dates:

@@ -351,3 +351,20 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   - Tests: 124 pass (7 new in tests/test_review_dec11.py).
 - **Not changed:** stakes, caps, model weight, bet types, the market check, LIVE_MIN_EDGE, the live minutes model,
   the foul cut, the wind rule, the injury re-check.
+
+## 2026-12-11: Pick auditor, 11:49 run, SA vs BOS NBA Cup final (MISTAKES #32)
+- **Cold runs fool the rebounds model too (#32).** The rebounds base (0.6 season + 0.4 last 5) carries a cold run into
+  the projection, as #17 found for points. With the last 5 at most 0.7x the season (season 2+ reb, 10+ games), the
+  next game came in 1.17x the base (212 player-games in 2026-27; 1.26x on steady minutes, 117), back at the season
+  level, against 0.99x for all 2,992. Monotone: 0.6-0.7x +12%, at or below 0.6x +23%. Pritchard U2.5 reb (1.8 last 5
+  vs 2.9) was the case. Preflight now WARNs on it.
+- **Team points defense vs bigs (evidence, proposal for the coach).** The model scales every player's points by the
+  opponent's team points allowed. SA is 5th (factor 0.95), but bigs (10+ reb per 36) scored 1.125x their own
+  per-minute rate against SA, 28th of 30 (bench bigs 1.155x, 14 games; even with Wembanyama playing, 1.10x on 23).
+  Robinson U5.5 pts (+1.6%) rested on that 0.95. Proposal: test a position-level opponent factor (bigs, wings,
+  guards) out of sample before using it. Not changed.
+- **Opponent questionable star (judgment, no rule change).** The waitlist covers teammates only. An opponent's
+  questionable rim protector bears on bigs' points and on both teams' rebounds. Hold such an under to his status when
+  its edge leans on the opponent's defense; tonight both picks were dropped on other grounds.
+- **Code (tests: 126 pass):** `preflight.cold_rebounds`; one test in tests/test_preflight.py.
+- **Not changed:** stakes, caps, model weight, bet types, the market check, the waitlist rule.

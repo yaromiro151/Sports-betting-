@@ -150,6 +150,35 @@ def test_cold_points_under_warns():
     assert PF.cold_points(_dec8_box(cold=True).query("player == 'Cold Scorer'").head(9)) is None   # < 10 games
 
 
+def test_cold_rebounds_under_warns():
+    """#32 (Dec 11), Pritchard U2.5 reb: 2, 1, 3, 1, 2 over his last 5 against 2.9 a game. After cold rebound runs
+    the next game came in 17% above the model's base (212 player-games), so the cold run is not a reason."""
+    box = _dec8_box(cold=False, early_exit=False)
+    cold = box.copy()
+    m = cold.player == "Cold Scorer"
+    cold.loc[m, "reb"] = 4
+    cold.loc[cold[m].index[-5:], "reb"] = 1                     # season 2.75, last 5 1.0 (0.36x)
+    pick, priced = _dec8_pick(stat="reb", line=2.5), _dec8_priced(stat="reb", line=2.5)
+    msgs = [m for _, m in PF.nba_checks(pick, priced, cold, NO_INJ, NAMES)[0][2]]
+    assert any("cold run (rebounds)" in m for m in msgs)
+    # steady rebounder (3 a game throughout): no WARN
+    msgs = [m for _, m in PF.nba_checks(pick, priced, box, NO_INJ, NAMES)[0][2]]
+    assert not any("cold run" in m for m in msgs)
+    # overs, and other stats, are not flagged by this check
+    msgs = [m for _, m in PF.nba_checks(_dec8_pick(stat="reb", side="over", line=2.5), priced, cold, NO_INJ,
+                                        NAMES)[0][2]]
+    assert not any("cold run (rebounds)" in m for m in msgs)
+    msgs = [m for _, m in PF.nba_checks(_dec8_pick(), _dec8_priced(), cold, NO_INJ, NAMES)[0][2]]
+    assert not any("cold run (rebounds)" in m for m in msgs)
+    # the real Pritchard log (24 games) fires; fewer than 10 games or a season under 2 rebounds doesn't
+    real = pd.DataFrame({"reb": [4, 1, 1, 2, 3, 7, 3, 1, 6, 5, 6, 1, 1, 4, 1, 6, 1, 4, 3, 2, 1, 3, 1, 2]})
+    assert PF.cold_rebounds(real) is not None
+    assert PF.cold_rebounds(cold[m].head(9)) is None
+    assert PF.cold_rebounds(pd.DataFrame({"reb": [2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0]})) is None   # season 1.2
+    # a moderate dip (0.8x) is not a cold run
+    assert PF.cold_rebounds(pd.DataFrame({"reb": [5] * 10 + [4] * 5})) is None
+
+
 def test_fresh_absence_survives_an_early_exit():
     """#18, Dort: hurt 4 minutes into ATL's last game, season average 24.5 (< 25), 28 a game before. The check must
     still call him a fresh absence; the median of his last 10 games ignores the exit."""
