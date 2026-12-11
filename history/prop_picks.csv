@@ -494,3 +494,4 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-10,nba,card,HOU @ LAC,Alperen Sengun,pts,over,20.5,-116.0,0.667,4.0,,,,True,2026-12-10T16:56Z
 2026-12-10,nfl,pregame,MIN @ NE,Justin Jefferson,rec,over,7.5,109.0,0.624,6.0,,,,False,2026-12-10T18:46Z
 2026-12-10,nba,live,CHI @ ORL,Anthony Black,reb,over,3.5,-145.0,0.73,5.0,,,,False,2026-12-11T01:11Z
+2026-12-10,nba,live,NO @ BKN,Saddiq Bey,reb,over,2.5,-154.0,0.718,3.0,,,,False,2026-12-11T01:36Z
