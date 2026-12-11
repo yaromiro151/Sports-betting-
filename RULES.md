@@ -249,6 +249,12 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
     - The cold-run WARN on threes unders fires at makes over the last 5 of at most **0.7x** the season (was 0.6x),
       attempts still at least 0.8x. Under the attempts model, the 0.6-0.7x band came in 13% above the model (70
       player-games). Dec 8: Tatum (0.61x) missed the old bar and made 7 of 11.
+  - **Added Dec 11 (learning review, MISTAKES #28-#30; tighten or clarify only):**
+    - Live snapshots carry tonight's `starter`. The foul-trouble WARN says whether the live minutes already include the
+      foul cut (a starter with 3+ first-half fouls: 0.89x; 5 fouls: 0.83x) or have none (bench), so nothing is cut twice.
+    - The live NFL model reads each player's history in week order. The Dec 10 TNF board had Cody White on LV and
+      read Tai Felton's "last 3" as weeks 1, 8 and 9.
+    - NFL live picks are checked on the live board (below, Live NFL).
 
 - **User decisions, Dec 8 (after the learning review; user said OK to all seven):**
   - #14 QB-change block: unchanged (not yet; revisit at 15 cleared cases). Proposal A: no. Proposal B: no.
@@ -263,6 +269,10 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
     parlay audit writes the script each leg needs and flags `conflict` when legs need different teams to win big.
 - **Late line move on a held under (Dec 7, trial).** At the pre-tip check, drop a waitlisted (held) under if its line has moved 1+ point against us since the morning. Board-wide, those morning unders won 41% against 47% priced (1,229 props, 9 slates). Judge at 20 waitlisted cases. Placed bets are not affected.
 - **Live NFL (Dec 7).** Live NFL picks go through `preflight --csv`. Skip rows marked `stale` or `qb_change` (nfllive now flags a backup QB playing tonight).
+  - **Updated Dec 11 (learning review, MISTAKES #30; only tightens):** run `preflight --live data/nfl_live_<...>.csv --csv <picks>`.
+    The live row is checked (BLOCK when missing, on another line, stale or a QB change), the live DK price and model are
+    quoted, and the pregame reads stay, labelled "pregame". A run with `--csv` writes `<date>-extra-<csv>.csv`, never
+    the day's pre-game record.
 - **Ruled-out comments count as Out (Dec 7).** `props.load_injuries` marks a player Out when a recent ESPN comment says "ruled out / won't play", even if the status still says Day-To-Day.
 - **Halftime playbook (Dec 10; the user asked for halftime props built on every past halftime).** 1,505 halftime and
   late-2nd-quarter lines from 7 nights (Nov 25 - Dec 8) graded at DK's live price

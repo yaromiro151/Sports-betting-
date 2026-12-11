@@ -318,3 +318,36 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 - **Code (tests: 110 pass):** `nflprops.offense_only`, ESPN row filter, team-scoped QB/backfield windows,
   `nfllive.check` default, `preflight.receiver_room_change`.
 - **Not changed:** stakes, caps, model weight, bet types, the market check, rule 4's 15% bar, the Challenge ledger.
+
+## Learning coach review 2026-12-11 (night of Dec 10; full write-up: history/reviews/2026-12-11.md)
+- **Night:** placed bets went 3-0 (Zion O21.5, Sengun O20.5, their card), +$18.58 on $14.
+  - Pregame drops split 2-2: Bam and Jefferson lost (saved $20); Robinson and P.J. Washington won (cost $7.74).
+  - No Challenge bet ($444.30, 5-7).
+- **All time (every logged pick):** NBA 181-164 (-6.6 units), placed 171-158 (-8.3); NFL 62-52 (-0.6).
+- **Halftime playbook, first night out of sample:**
+  - 18 lines passed it (10% edge): 12-6, +21% at DK's live price. Inside the playbook at any edge: 64 lines, +9.7%.
+  - Cumulative at 10%: 75 lines, 62.7% hit, +14.6%.
+  - Kept 3-0 (Black, Bey, Keegan Murray rebounds). Dropped or blocked 15, which went 9-6 (+$0.77).
+- **Calibration:** Dec 10 was the first of 8 graded nights on which the live model beat DK's live price (Brier 0.2453 vs
+  0.2466, 517 lines). DK still leads over all 2,070 first-half lines. Threes came in at 1.19x, bench minutes at 0.91x.
+- **"Team up 6+" (playbook):** overs on leading teams won 26% on 110 lines on Dec 10 (35 inside the other filters,
+  +29%). Cumulative inside the filters: +6% on 145. Watch list.
+- **Live minutes (evidence, no change):** 4,729 league player-games (play-by-play) and 622 snapshot player-games.
+  - The auditor's re-count (last-10 median, last 3 for bench) was no closer than the model and didn't remove the bench
+    bias. Bench bias: -1.7 min league-wide, -0.6 on prop players.
+  - Its five Dec 10 drops all won. Applied to every saved line, the overs it removed went 14-7.
+  - The real error: second-half minutes follow tonight's first-half minutes. Under 0.9x of usual pace by the half
+    gave 0.53-0.83x of the projection (1,150).
+  - A blend (bench 0.2 usual + 0.8 pace; starters 0.3 + 0.7) cut the error 15-19% out of sample (1,626). Proposed.
+- **Bench foul trouble (evidence, no change):** bench players averaging 18+ minutes with 3+ first-half fouls played
+  0.90x (69 games), about the starters' 0.89x (189). The blend absorbs it. Proposed only if the blend is declined.
+- **Mistakes:**
+  - #28: the foul WARN said the live minutes ignore fouls; LaRavia, a starter, was cut twice.
+  - #29: NFL live history was read in row order (Cody White on LV).
+  - #30: NFL live picks went through the pregame gate and replaced the day's record.
+  - #31: five halftime overs were dropped on an untested minutes re-count; all won.
+  - #28-#30 are coded: tonight's `starter` in snapshots, `preflight.foul_note`, `nfllive.price` sorted by week,
+    `preflight --live` for NFL, `--csv` runs in their own file. #31 awaits the user.
+  - Tests: 124 pass (7 new in tests/test_review_dec11.py).
+- **Not changed:** stakes, caps, model weight, bet types, the market check, LIVE_MIN_EDGE, the live minutes model,
+  the foul cut, the wind rule, the injury re-check.
