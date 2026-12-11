@@ -115,7 +115,10 @@ def qb_change_live(now: pd.DataFrame, season: pd.DataFrame, min_att: int = 3) ->
 
 def price(board: pd.DataFrame, now: pd.DataFrame, season: pd.DataFrame, game: dict) -> pd.DataFrame:
     qbx = qb_change_live(now, season)
-    season = season.assign(_n=season.player.map(_norm))
+    # MISTAKES #29 (Dec 11 review): `nflprops.load` appends zero-filled weeks (snap counts) and ESPN weeks after the
+    # nflverse rows, so row order is not week order. `team.iloc[-1]` and `tail(3)` below read the last ROWS: TNF Dec 10
+    # put Cody White (LV -> MIN in week 13) on LV, and Tai Felton's "last 3" were weeks 1, 8, 9 (18 yds a game -> 8).
+    season = season.assign(_n=season.player.map(_norm)).sort_values("week", kind="stable")
     now = now.assign(_n=now.player.map(_norm)).set_index("_n", drop=False)
     left = max(60.0 - game["played"], 0.0) / 60.0
     w_tonight = game["played"] / (game["played"] + 30.0)

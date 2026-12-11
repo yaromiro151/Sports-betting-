@@ -173,6 +173,9 @@ def price_live(board: pd.DataFrame, box_now: pd.DataFrame, season_box: pd.DataFr
             # for preflight --live (MISTAKES #20): fouls so far and the period, so foul trouble is visible
             pf=float(b["fouls"]) if "fouls" in b.index and pd.notna(b["fouls"]) else np.nan,
             period=int(game.get("period", 0) or 0),
+            # MISTAKES #28 (Dec 11 review): tonight's starter flag, the one `project` uses for the foul cut. `role` is
+            # the season read (under 80% starts), so LaRavia (started tonight, role=True) was taken for a bench player
+            starter=int(b["starter"]) if "starter" in b.index and pd.notna(b["starter"]) else np.nan,
             # the player's team's margin (+ leading, - trailing), for the halftime playbook
             team_lead=float(game["lead"] if lead_team else -game["lead"]),
         ))

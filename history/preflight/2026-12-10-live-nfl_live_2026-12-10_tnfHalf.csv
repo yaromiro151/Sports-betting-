@@ -1,0 +1,13 @@
+source,sport,game,team,player,stat,side,line,verdict,reasons
+mine,nfl,MIN @ NE,MIN,Justin Jefferson,rec,over,7.5,WARN,WARN: receiver room: Jordan Addison (5.1 targets a game) missed 3 of the 4 games in his Kirk Cousins history and is back today: his targets there may run high
+extra,nfl,MIN @ NE,MIN,Jordan Addison,rec_yds,over,55.5,BLOCK,"BLOCK: pregame rule: low volume | PASS: live edge +14.3% at live DK -115 (live model 67.8%, 36 so far, needs 20)"
+extra,nfl,MIN @ NE,NE,Romeo Doubs,rec,over,4.5,BLOCK,"BLOCK: pregame rule: low volume | BLOCK: pregame model 1.4 vs line 2.5: data error or news the model doesn't know (weather, QB, role) | PASS: live edge +14.2% at live DK +145 (live model 55.0%, 3 so far, needs 2)"
+extra,nfl,MIN @ NE,NE,Hunter Henry,rec_yds,over,18.5,BLOCK,"BLOCK: pregame rule: low volume | WARN: pregame line 22.5 vs season avg 31.0: check role | PASS: live edge +16.7% at live DK -115 (live model 70.2%, 11 so far, needs 8)"
+extra,nfl,MIN @ NE,NE,DeMario Douglas,rec_yds,over,35.5,BLOCK,"BLOCK: pregame rule: low volume | WARN: pregame line 25.5 vs season avg 32.7: check role | PASS: live edge +24.5% at live DK -115 (live model 78.0%, 27 so far, needs 9)"
+mine,nba,NO @ BKN,NO,Zion Williamson,pts,over,21.5,WARN,"WARN: shrunk edge +1.0% at DK -124 is under the 1.5% bar (staking.single: p 0.563, stake $3); quote these, not a blend toward another book | WARN: stacked on one player: counts as one bet"
+mine,nba,HOU @ LAC,HOU,Alperen Sengun,pts,over,20.5,WARN,WARN: stacked on one player: counts as one bet
+mine,nba,DET @ PHI,DET,Duncan Robinson,reb,under,2.5,WARN,"WARN: fresh absence: Paul Reed (25 min) just went out; usage may rise | WARN: raw edge 17%: too big, find the reason before betting"
+mine,nba,CLE @ MIA,MIA,Bam Adebayo,reb,under,9.5,WARN,"WARN: shrunk edge +1.1% at DK -123 is under the 1.5% bar (staking.single: p 0.562, stake $3); quote these, not a blend toward another book"
+mine,nba,POR @ DAL,DAL,P.J. Washington,ast,under,1.5,WARN,"WARN: raw edge 16%: too big, find the reason before betting"
+mine,nba,NO @ BKN,NO,Zion Williamson,pts,over,21.5,WARN,"WARN: shrunk edge +1.0% at DK -124 is under the 1.5% bar (staking.single: p 0.563, stake $3); quote these, not a blend toward another book | WARN: stacked on one player: counts as one bet"
+mine,nba,HOU @ LAC,HOU,Alperen Sengun,pts,over,20.5,WARN,WARN: stacked on one player: counts as one bet

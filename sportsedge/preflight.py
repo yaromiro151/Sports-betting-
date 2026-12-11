@@ -35,19 +35,22 @@ def _side_cols(side: str) -> tuple[str, str]:
     return ("over", "under") if side == "over" else ("under", "over")
 
 
-def _ratio_checks(r, out: list) -> None:
-    """Line far from his history means a role or news change. Model far from line means a data error."""
+def _ratio_checks(r, out: list, live: bool = False) -> None:
+    """Line far from his history means a role or news change. Model far from line means a data error.
+    `live`: the pick is a live pick and `r` is the PREGAME board row, so the messages say "pregame" (MISTAKES #30:
+    the TNF halftime run quoted "model 1.4 vs line 2.5" for Doubs O4.5 catches; 2.5 was the pregame line)."""
     if r["stat"] in LOW_COUNT:
         return
+    pre = "pregame " if live else ""
     season, line, mu = r.get("season"), r["line"], r.get("mu")
     if pd.notna(season) and season >= 3 and line > 0:
         q = line / season
         if q > 1.35 or q < 0.7:
-            out.append(("BLOCK", f"line {line} vs season avg {season:.1f}: role or news changed (new role = new history)"))
+            out.append(("BLOCK", f"{pre}line {line} vs season avg {season:.1f}: role or news changed (new role = new history)"))
         elif q > 1.2 or q < 0.8:
-            out.append(("WARN", f"line {line} vs season avg {season:.1f}: check role"))
+            out.append(("WARN", f"{pre}line {line} vs season avg {season:.1f}: check role"))
     if pd.notna(mu) and line > 0 and abs(mu / line - 1) > 0.35:
-        out.append(("BLOCK", f"model {mu:.1f} vs line {line}: data error or news the model doesn't know (weather, QB, role)"))
+        out.append(("BLOCK", f"{pre}model {mu:.1f} vs line {line}: data error or news the model doesn't know (weather, QB, role)"))
 
 
 MIN_SHRUNK_EDGE = 0.015   # CHALLENGE.md's bar; the Dec 8 11:47 audit dropped White's under at +1.4% on it
@@ -128,7 +131,10 @@ def receiver_room_change(w: pd.DataFrame, priced: pd.DataFrame, status: dict, te
 
 
 def nfl_checks(picks: pd.DataFrame, priced: pd.DataFrame, w: pd.DataFrame, inj: pd.DataFrame,
-               wx_homes: set, zero_filled: bool = False) -> list[list]:
+               wx_homes: set, zero_filled: bool = False, live: pd.DataFrame | None = None) -> list[list]:
+    """`live`: an NFL live snapshot (`nfllive.check`). Extra picks are then live picks: judged on the live row
+    (line, stale, QB change, the live price and model) with the pregame board's reads labelled "pregame"
+    (MISTAKES #30, the NFL side of #20)."""
     status = {_norm(p): s for p, s in zip(inj.player, inj.status)} if not inj.empty else {}
     from .nflprops import qb_changes
     qb_out = qb_changes(w, inj, priced if "stat" in priced.columns else None)
@@ -174,16 +180,44 @@ def nfl_checks(picks: pd.DataFrame, priced: pd.DataFrame, w: pd.DataFrame, inj: 
             if k:
                 out.append(("WARN", f"no row for {k} of {team}'s {n} games since his first and no snap counts to tell "
                                     "zero games from missed ones: his average and hit rate may run high"))
+        is_live = live is not None and getattr(p, "source", "") == "extra"
         if len(m):
             r = m.iloc[0].to_dict()
             if p.side == "over" and not bool(r.get("rule_ok", True)):
-                out.append(("BLOCK", f"rule: {r.get('note') or 'not rule-ok'}"))
-            _ratio_checks(r, out)
-            _market_edge(r, p.side, out)
+                out.append(("BLOCK", f"{'pregame ' if is_live else ''}rule: {r.get('note') or 'not rule-ok'}"))
+            _ratio_checks(r, out, live=is_live)
+            _market_edge(r, p.side, out, live=is_live)
         else:
             out.append(("WARN", "not on today's priced board: can't re-check model or market"))
+        if is_live:
+            out += nfl_live_checks(p, live_row(live, p.player, p.stat, p.line))
         res.append([p, team, out])
     return res
+
+
+def nfl_live_checks(p, lr: dict | None) -> list:
+    """An NFL live pick judged on the live board (MISTAKES #30). BLOCK when it isn't in the snapshot, the live line
+    isn't the pick's, or the row is stale or a QB change; otherwise quote the live DK price and live model. No live
+    minimum edge is coded for the NFL (RULES: none set), so the edge is shown, not judged."""
+    from .pricing import implied_prob
+    if lr is None:
+        return [("BLOCK", "not in the live snapshot: no live price or live projection to check (re-run the live check)")]
+    out = []
+    if float(lr["line"]) != float(p.line):
+        out.append(("BLOCK", f"live line is {lr['line']:g}, not {p.line:g}: re-run the live check before pricing it"))
+    if bool(lr.get("qb_change", False)):
+        out.append(("BLOCK", f"live row is a QB change: {lr.get('note') or 'season rates are another QB'}"))
+    elif bool(lr.get("stale", False)):
+        out.append(("BLOCK", "live row is stale (edge over 25% or already decided): the price or the projection is off"))
+    col = "over" if p.side == "over" else "under"
+    price = lr.get(col)
+    if price is None or pd.isna(price) or pd.isna(lr.get("model_over")):
+        out.append(("BLOCK", f"no live DK {col} price or live model for this line"))
+        return out
+    mp = float(lr["model_over"]) if p.side == "over" else 1 - float(lr["model_over"])
+    out.append(("PASS", f"live edge {mp - implied_prob(price):+.1%} at live DK {price:+.0f} (live model {mp:.1%}, "
+                        f"{lr.get('now', float('nan')):g} so far, needs {lr.get('need', float('nan')):g})"))
+    return out
 
 
 def ruled_out(inj: pd.DataFrame, now=None, hours: float = 36) -> pd.DataFrame:
@@ -353,10 +387,31 @@ def live_checks(p, lr: dict | None) -> list:
             for w in halftime_why(lr, min_edge=None):
                 out.append(("BLOCK", f"halftime playbook: {w}"))
     if p.side == "over" and foul_trouble(lr.get("pf"), lr.get("period")):
-        out.append(("WARN", f"foul trouble: {lr['pf']:.0f} fouls by period {int(lr['period'])}; the live model's "
-                            f"{lr.get('mins_left', float('nan')):.1f} minutes left ignore it (starters with 3+ first-half "
-                            "fouls played 0.92x the projected second half, 182 games)"))
+        out.append(("WARN", foul_note(lr)))
     return out
+
+
+def foul_note(lr: dict) -> str:
+    """The foul-trouble WARN, saying whether the live minutes already carry a foul cut (MISTAKES #28, Dec 10).
+    The old text said the minutes "ignore it" for everyone. Since Dec 9 `live.project` cuts a starter's minutes left
+    to 0.89x at 3+ first-half fouls, and anyone's to 0.83x at 5 fouls. LaRavia (started, 3 fouls) was read as a
+    bench player with no cut, and the audit cut his 14.5 minutes a second time; he played 15 more."""
+    from .live import FOUL_FIVE_CUT, FOUL_HALF_CUT
+    pf, per = float(lr["pf"]), int(lr["period"])
+    ml = lr.get("mins_left", float("nan"))
+    head = f"foul trouble: {pf:.0f} fouls by period {per}; the live model's {ml:.1f} minutes left"
+    st = lr.get("starter")
+    if pf >= 5 and not (per <= 2 and st is not None and pd.notna(st) and int(st) == 1):
+        return (f"{head} already include the {FOUL_FIVE_CUT}x five-foul cut (5 fouls entering the 4th: 0.83x of a "
+                "usual 4th, 18 games): don't cut them again")
+    if st is None or pd.isna(st):
+        return (f"{head} include the {FOUL_HALF_CUT}x foul cut only if he started tonight (this snapshot has no "
+                "starter column: check the live box). Bench players get no cut")
+    if int(st) == 1:
+        return (f"{head} already include the {FOUL_HALF_CUT}x first-half foul cut for starters (182 games): "
+                "don't cut them again")
+    return (f"{head} have no foul cut (bench tonight). League-wide, bench players who average 18+ minutes played "
+            "0.90x the second half of other bench players after 3+ first-half fouls (69 games, Dec 11 review)")
 
 
 def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj: pd.DataFrame,
@@ -454,7 +509,7 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
                     out.append(("BLOCK", f"pregame rule: {r.get('rule_note') or 'not rule-ok'} (live rules differ; "
                                          "kept until the user decides)" if is_live else
                                          f"rule: {r.get('rule_note') or 'not rule-ok'}"))
-            _ratio_checks(r, out)
+            _ratio_checks(r, out, live=is_live)
             _market_edge(r, p.side, out, live=is_live)
         else:
             out.append(("WARN", "not on today's priced board: can't re-check model or market"))
@@ -527,7 +582,7 @@ def run(date: str, wx_homes: set | None = None, extra_csv: str | None = None,
         season = int(date[:4]) if date[5:7] >= "08" else int(date[:4]) - 1
         w = nflprops.offense_only(nflprops.weekly(season))   # MISTAKES #25: one player per name
         results += nfl_checks(nfl, priced, w[w.week < _nfl_week(date, w)], nflprops.injuries(), wx_homes or set(),
-                              zero_filled=w.attrs.get("zero_filled", False))
+                              zero_filled=w.attrs.get("zero_filled", False), live=live)
     nba = picks[picks.sport == "nba"]
     if not nba.empty:
         from . import props as P, usage as U
@@ -551,15 +606,23 @@ def run(date: str, wx_homes: set | None = None, extra_csv: str | None = None,
     return pd.DataFrame(rows)
 
 
-def out_path(date: str, today: str | None = None) -> Path:
+def out_path(date: str, today: str | None = None, extra_csv: str | None = None, live_csv: str | None = None) -> Path:
     """history/preflight/<date>.csv on the day; <date>-rerun.csv afterwards, so the next morning's re-run doesn't
     overwrite the pre-game record (Dec 7: the re-run had replaced Dec 6's file). "Today" is US Eastern time, so
-    a pre-tip check after midnight UTC still writes the day's file."""
+    a pre-tip check after midnight UTC still writes the day's file.
+    A live run writes <date>-live-<snapshot>.csv (MISTAKES #20), and a run with extra picks (--csv) writes
+    <date>-extra-<csv>.csv: on Dec 10 the TNF halftime run (--csv) replaced the day's record, dropping the pre-tip
+    Giddey BLOCK and Bam's Giannis WARN and adding four live rows judged on pregame lines (MISTAKES #30)."""
+    if live_csv:
+        return ROOT / f"history/preflight/{date}-live-{Path(live_csv).stem}.csv"
     if today is None:
         from datetime import datetime
         from zoneinfo import ZoneInfo
         today = datetime.now(ZoneInfo("America/New_York")).strftime("%Y-%m-%d")
-    return ROOT / f"history/preflight/{date}{'-rerun' if date < today else ''}.csv"
+    rerun = "-rerun" if date < today else ""
+    if extra_csv:
+        return ROOT / f"history/preflight/{date}{rerun}-extra-{Path(extra_csv).stem}.csv"
+    return ROOT / f"history/preflight/{date}{rerun}.csv"
 
 
 def main(argv=None):
@@ -575,8 +638,8 @@ def main(argv=None):
         return
     pd.set_option("display.width", 250)
     pd.set_option("display.max_colwidth", 140)
-    # a live run never overwrites the day's pre-game record
-    out = ROOT / f"history/preflight/{a.date}-live-{Path(a.live).stem}.csv" if a.live else out_path(a.date)
+    # neither a live run nor a run with extra picks overwrites the day's pre-game record (MISTAKES #20, #30)
+    out = out_path(a.date, extra_csv=a.csv, live_csv=a.live)
     out.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(out, index=False)
     print(df.to_string(index=False))

@@ -1,0 +1,5 @@
+source,sport,game,team,player,stat,side,line,verdict,reasons
+extra,nfl,MIN @ NE,MIN,Jordan Addison,rec_yds,over,55.5,BLOCK,"BLOCK: rule: low volume | WARN: shrunk edge -2.2% at DK -113 is under the 1.5% bar (staking.single: p 0.508, stake $0); quote these, not a blend toward another book"
+extra,nfl,MIN @ NE,NE,Romeo Doubs,rec,over,4.5,BLOCK,"BLOCK: rule: low volume | BLOCK: model 1.4 vs line 2.5: data error or news the model doesn't know (weather, QB, role) | WARN: shrunk edge -8.0% at DK +150 is under the 1.5% bar (staking.single: p 0.320, stake $0); quote these, not a blend toward another book"
+extra,nfl,MIN @ NE,NE,Hunter Henry,rec_yds,over,18.5,BLOCK,BLOCK: rule: low volume | WARN: line 22.5 vs season avg 31.0: check role
+extra,nfl,MIN @ NE,NE,DeMario Douglas,rec_yds,over,35.5,BLOCK,"BLOCK: rule: low volume | WARN: line 25.5 vs season avg 32.7: check role | WARN: shrunk edge -1.7% at DK -115 is under the 1.5% bar (staking.single: p 0.518, stake $0); quote these, not a blend toward another book"
