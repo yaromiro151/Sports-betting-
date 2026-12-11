@@ -306,6 +306,9 @@ def foul_trouble(pf, period) -> bool:
 # Dec +15.7%); 73 were "role player" (+14.4%). Waiving it loosens the gate: the user said OK on Dec 10 ("Ok bench
 # player"). Only first-half / halftime overs that pass the whole playbook; the pregame market BLOCK still applies.
 HT_PREGAME_RULE_WAIVED = True
+# User, Dec 10 at halftime of the 7 PM games ("Take the blocks off"): the pregame market BLOCK is a WARN for halftime
+# playbook overs. There is no live market read; the pregame one was kept "until the user decides".
+HT_PREGAME_MARKET_WAIVED = True
 
 
 def _halftime_pass(lr: dict) -> bool:
@@ -456,7 +459,13 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
         else:
             out.append(("WARN", "not on today's priced board: can't re-check model or market"))
         if is_live:
-            out += live_checks(p, live_row(live, p.player, p.stat, p.line))
+            lr = live_row(live, p.player, p.stat, p.line)
+            if lr is not None and HT_PREGAME_MARKET_WAIVED and p.side == "over" and _halftime_pass(lr):
+                # user, Dec 10 ("Take the blocks off"): the pregame market read doesn't block halftime playbook overs
+                out = [("WARN", m.replace("(no live market read; kept until the user decides)",
+                                          "(waived for halftime playbook overs, user Dec 10)"))
+                       if lvl == "BLOCK" and m.startswith("pregame market check") else (lvl, m) for lvl, m in out]
+            out += live_checks(p, lr)
         res.append([p, team, out])
     return res
 

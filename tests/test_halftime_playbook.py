@@ -111,3 +111,18 @@ def test_halftime_run_filters_teams_and_first_half(tmp_path, monkeypatch):
     assert res["picks"].empty and res["snapshot"].exists()
     staked = HT.stakes(pd.DataFrame([_row(model_over=0.72, over=-130, under=100)]))
     assert staked.stake.iloc[0] == 5
+
+
+def test_pregame_market_block_is_a_warn_for_halftime_playbook_overs(monkeypatch):
+    pre = _pregame().assign(rule_ok=True, mkt_ok_o=False)
+    snap = pd.DataFrame([_row()])
+    res = PF.nba_checks(_live_pick(), pre, _box(), NO_INJ, NAMES, live=snap)
+    assert any(lvl == "WARN" and "pregame market check" in m and "user Dec 10" in m for lvl, m in res[0][2])
+    assert not any(lvl == "BLOCK" for lvl, _ in res[0][2])
+    monkeypatch.setattr(PF, "HT_PREGAME_MARKET_WAIVED", False)
+    res = PF.nba_checks(_live_pick(), pre, _box(), NO_INJ, NAMES, live=snap)
+    assert any(lvl == "BLOCK" and "pregame market check" in m for lvl, m in res[0][2])
+    # a line that misses the playbook keeps the block
+    monkeypatch.setattr(PF, "HT_PREGAME_MARKET_WAIVED", True)
+    res = PF.nba_checks(_live_pick(), pre, _box(), NO_INJ, NAMES, live=pd.DataFrame([_row(game="NY @ CHA (Halftime, 66-50)")]))
+    assert any(lvl == "BLOCK" and "pregame market check" in m for lvl, m in res[0][2])

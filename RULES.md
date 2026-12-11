@@ -281,3 +281,7 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
     star, low-volume threes ...); it shows as a WARN instead (`preflight.HT_PREGAME_RULE_WAIVED`). Only for
     first-half / halftime overs that pass the whole playbook and the pick-auditor. Unchanged: the 10% live minimum,
     the pregame market BLOCK, live stakes from `staking.single(live=True)` ($5 max).
+  - **User, Dec 10 at the 7 PM halftimes ("Take the blocks off"):** the pregame market BLOCK is a WARN for halftime
+    playbook overs (`preflight.HT_PREGAME_MARKET_WAIVED`). It had been "kept until the user decides" because there
+    is no live market read. Other BLOCKs stay (data error / model far off the line, stale or moved live line, the
+    10% live minimum), and the pick-auditor still runs on every halftime pick.
