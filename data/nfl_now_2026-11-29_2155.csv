@@ -1,0 +1,519 @@
+player,team,attempts,completions,pass_yds,pass_tds,ints,carries,rush_yds,rec,rec_yds,targets,tds,_n
+Michael Penix Jr.,ATL,21.0,14.0,175.0,0.0,3.0,6.0,17.0,0.0,0.0,0.0,1.0,michael penix
+Bijan Robinson,ATL,0.0,0.0,0.0,0.0,0.0,27.0,151.0,2.0,32.0,2.0,1.0,bijan robinson
+Jam Miller,ATL,0.0,0.0,0.0,0.0,0.0,4.0,18.0,0.0,0.0,0.0,0.0,jam miller
+Charlie Woerner,ATL,0.0,0.0,0.0,0.0,0.0,1.0,11.0,2.0,10.0,2.0,0.0,charlie woerner
+Drake London,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6.0,108.0,10.0,0.0,drake london
+Kyle Pitts Sr.,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,19.0,5.0,0.0,kyle pitts
+Beaux Collins,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,6.0,1.0,0.0,beaux collins
+Olamide Zaccheaus,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,olamide zaccheaus
+Jammie Robinson,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jammie robinson
+Kendal Daniels,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,kendal daniels
+A.J. Terrell Jr.,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,aj terrell
+Charles Snowden,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,charles snowden
+Xavier Watts,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,xavier watts
+Mike Hughes,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,mike hughes
+Divine Deablo,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,divine deablo
+Maason Smith,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,maason smith
+Cameron Thomas,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,cameron thomas
+LaCale London,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,lacale london
+Brandon Dorlus,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,brandon dorlus
+Harold Perkins Jr.,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,harold perkins
+Corey Levin,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,corey levin
+Josh Woods,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,josh woods
+Sydney Brown,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,sydney brown
+Zach Harrison,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,zach harrison
+Gervon Dexter Sr.,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,gervon dexter
+Kyle Hinton,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,kyle hinton
+C.J. Henderson,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,cj henderson
+Yasir Abdullah,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,yasir abdullah
+Za'Darius Smith,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,zadarius smith
+Jake Moody,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jake moody
+Jake Bailey,ATL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jake bailey
+Kirk Cousins,MIN,29.0,19.0,186.0,1.0,1.0,5.0,-2.0,0.0,0.0,0.0,0.0,kirk cousins
+Jordan Mason,MIN,0.0,0.0,0.0,0.0,0.0,12.0,58.0,1.0,7.0,1.0,1.0,jordan mason
+Aaron Jones Sr.,MIN,0.0,0.0,0.0,0.0,0.0,9.0,40.0,3.0,10.0,3.0,1.0,aaron jones
+Tai Felton,MIN,0.0,0.0,0.0,0.0,0.0,1.0,11.0,0.0,0.0,1.0,0.0,tai felton
+Justin Jefferson,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,8.0,74.0,13.0,0.0,justin jefferson
+T.J. Hockenson,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.0,73.0,6.0,1.0,tj hockenson
+Ben Yurosek,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,12.0,1.0,0.0,ben yurosek
+Jauan Jennings,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,10.0,1.0,0.0,jauan jennings
+Myles Price,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,myles price
+Tyrion Ingram-Dawkins,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,tyrion ingram-dawkins
+Ivan Pace Jr.,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,ivan pace
+Eric Wilson,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,eric wilson
+Joshua Metellus,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,joshua metellus
+James Pierre,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,james pierre
+Jalen Redmond,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jalen redmond
+Jacob Thomas,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jacob thomas
+Byron Murphy Jr.,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,byron murphy
+Levi Drake Rodriguez,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,levi drake rodriguez
+Andrew Van Ginkel,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,andrew van ginkel
+Dallas Turner,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,dallas turner
+Harrison Smith,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,harrison smith
+Elijah Williams,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,elijah williams
+Kyle Van Noy,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,kyle van noy
+DeeJay Dallas,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,deejay dallas
+Chaz Chambliss,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chaz chambliss
+Kenny Dyson Jr.,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,kenny dyson
+Zemaiah Vaughn,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,zemaiah vaughn
+Jake Golday,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jake golday
+Domonique Orange,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,domonique orange
+Charles Demmings,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,charles demmings
+Will Reichard,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,will reichard
+Brett Thorson,MIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,brett thorson
+Jacoby Brissett,BAL,27.0,13.0,251.0,1.0,0.0,4.0,4.0,0.0,0.0,0.0,0.0,jacoby brissett
+Derrick Henry,BAL,0.0,0.0,0.0,0.0,0.0,20.0,83.0,1.0,3.0,3.0,0.0,derrick henry
+Justice Hill,BAL,0.0,0.0,0.0,0.0,0.0,8.0,41.0,2.0,24.0,3.0,1.0,justice hill
+Zay Flowers,BAL,0.0,0.0,0.0,0.0,0.0,2.0,0.0,5.0,110.0,7.0,1.0,zay flowers
+Devontez Walker,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,57.0,1.0,0.0,devontez walker
+Matt Hibner,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,37.0,3.0,0.0,matt hibner
+Mark Andrews,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,20.0,3.0,0.0,mark andrews
+Rashod Bateman,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,rashod bateman
+Teddye Buchanan,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,teddye buchanan
+T.J. Tampa,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,tj tampa
+Malaki Starks,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,malaki starks
+Roquan Smith,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,roquan smith
+Mike Green,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,mike green
+Kyle Hamilton,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,kyle hamilton
+Keyon Martin,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,keyon martin
+Trenton Simpson,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,trenton simpson
+Ethan Burke,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,ethan burke
+Travis Jones,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,travis jones
+Zion Young,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,zion young
+Rayshawn Jenkins,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,rayshawn jenkins
+K'Von Wallace,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,kvon wallace
+Broderick Washington Jr.,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,broderick washington
+Trey Hendrickson,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,trey hendrickson
+Rasheen Ali,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,rasheen ali
+Jay Higgins IV,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jay higgins
+Ryan Eckley,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,ryan eckley
+Chidobe Awuzie,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chidobe awuzie
+Marlon Humphrey,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,marlon humphrey
+Keondre Jackson,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,keondre jackson
+David Olajiga,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,david olajiga
+Calais Campbell,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,calais campbell
+Nate Wiggins,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,nate wiggins
+Gage Larvadain,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,gage larvadain
+Riley Patterson,BAL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,riley patterson
+C.J. Stroud,HOU,42.0,26.0,346.0,2.0,0.0,5.0,27.0,0.0,0.0,0.0,0.0,cj stroud
+David Montgomery,HOU,0.0,0.0,0.0,0.0,0.0,13.0,35.0,2.0,14.0,3.0,0.0,david montgomery
+Woody Marks,HOU,0.0,0.0,0.0,0.0,0.0,7.0,13.0,4.0,35.0,7.0,0.0,woody marks
+Tank Dell,HOU,0.0,0.0,0.0,0.0,0.0,1.0,0.0,4.0,64.0,6.0,0.0,tank dell
+Nico Collins,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6.0,102.0,8.0,0.0,nico collins
+Marvin Harrison Jr.,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,63.0,4.0,1.0,marvin harrison
+Marlin Klein,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,29.0,1.0,0.0,marlin klein
+Dalton Schultz,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,26.0,5.0,1.0,dalton schultz
+Xavier Hutchinson,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,11.0,3.0,0.0,xavier hutchinson
+Nikko Remigio,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,1.0,0.0,nikko remigio
+Braden Smith,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,braden smith
+Reed Blankenship,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,reed blankenship
+Calen Bullock,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,calen bullock
+Kamari Lassiter,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,kamari lassiter
+Jalen Pitre,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jalen pitre
+Jake Hummel,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jake hummel
+Derek Stingley Jr.,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,derek stingley
+Tommy Togiai,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,tommy togiai
+Henry To'oTo'o,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,henry tootoo
+Sheldon Rankins,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,sheldon rankins
+Jadeveon Clowney,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jadeveon clowney
+Kayden McDonald,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,kayden mcdonald
+Dominique Robinson,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,dominique robinson
+Logan Hall,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,logan hall
+Caleb Johnson,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,caleb johnson
+M.J. Stewart,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,mj stewart
+Emari Demercado,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,emari demercado
+Jake Hansen,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jake hansen
+Naquan Jones,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,naquan jones
+Cade Stover,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,cade stover
+Jaylin Smith,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jaylin smith
+Austin Brinkman,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,austin brinkman
+Tremon Smith,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,tremon smith
+Ka'imi Fairbairn,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,kaimi fairbairn
+Kai Kroeger,HOU,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,kai kroeger
+Tyler Shough,NO,38.0,20.0,238.0,1.0,1.0,4.0,17.0,0.0,0.0,0.0,0.0,tyler shough
+Spencer Rattler,NO,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,spencer rattler
+Travis Etienne Jr.,NO,0.0,0.0,0.0,0.0,0.0,15.0,47.0,5.0,22.0,5.0,0.0,travis etienne
+Audric Estime,NO,0.0,0.0,0.0,0.0,0.0,6.0,21.0,0.0,0.0,0.0,0.0,audric estime
+Barion Brown,NO,0.0,0.0,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,barion brown
+Chris Olave,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.0,129.0,11.0,0.0,chris olave
+Jordyn Tyson,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,38.0,7.0,0.0,jordyn tyson
+Devaughn Vele,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,27.0,8.0,1.0,devaughn vele
+Alvin Kamara,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,13.0,2.0,0.0,alvin kamara
+Noah Fant,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,9.0,4.0,0.0,noah fant
+Oscar Delp,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,oscar delp
+Kaden Elliss,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,kaden elliss
+Jordan Howden,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jordan howden
+Vernon Broughton,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,vernon broughton
+Pete Werner,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,pete werner
+Colby Wooden,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,colby wooden
+Anfernee Jennings,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,anfernee jennings
+Khristian Boyd,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,khristian boyd
+Danny Stutsman,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,danny stutsman
+Jonas Sanker,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jonas sanker
+Kool-Aid McKinstry,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,kool-aid mckinstry
+Cameron Jordan,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,cameron jordan
+Martin Emerson Jr.,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,martin emerson
+Carl Granderson,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,carl granderson
+Julian Blackmon,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,julian blackmon
+Chase Young,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chase young
+Decamerion Richardson,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,decamerion richardson
+Quincy Riley,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,quincy riley
+Chris Rumph II,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chris rumph
+Isaiah Stalbird,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,isaiah stalbird
+Tyree Wilson,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,tyree wilson
+Charlie Smyth,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,charlie smyth
+Ryan Wright,NO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,ryan wright
+Joe Burrow,CIN,19.0,11.0,141.0,1.0,0.0,8.0,35.0,0.0,0.0,0.0,1.0,joe burrow
+Samaje Perine,CIN,0.0,0.0,0.0,0.0,0.0,14.0,64.0,0.0,0.0,0.0,0.0,samaje perine
+Chase Brown,CIN,0.0,0.0,0.0,0.0,0.0,12.0,27.0,1.0,3.0,2.0,0.0,chase brown
+Andrei Iosivas,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,51.0,3.0,0.0,andrei iosivas
+Jack Endries,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,45.0,3.0,0.0,jack endries
+Ja'Marr Chase,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,15.0,5.0,0.0,jamarr chase
+Dohnte Meyers,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,13.0,1.0,0.0,dohnte meyers
+Mike Gesicki,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,11.0,2.0,0.0,mike gesicki
+Drew Sample,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,1.0,0.0,drew sample
+Colbie Young,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,colbie young
+DJ Turner II,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,dj turner
+Dax Hill,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,dax hill
+Demetrius Knight Jr.,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,demetrius knight
+Myles Murphy,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,myles murphy
+Bryan Cook,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,bryan cook
+Josh Newton,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,josh newton
+Barrett Carter,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,barrett carter
+Jordan Battle,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jordan battle
+B.J. Hill,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,bj hill
+Boye Mafe,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,boye mafe
+Swayze Bozeman,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,swayze bozeman
+Tacario Davis,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,tacario davis
+Joe Giles-Harris,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,joe giles-harris
+PJ Jules,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,pj jules
+Jonathan Allen,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jonathan allen
+Dexter Lawrence II,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,dexter lawrence
+DJ Ivey,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,dj ivey
+Jack Kiser,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jack kiser
+Tahj Brooks,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,tahj brooks
+Cedric Johnson,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,cedric johnson
+Evan McPherson,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,evan mcpherson
+Ryan Rehkow,CIN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,ryan rehkow
+J.J. McCarthy,NYG,22.0,13.0,268.0,1.0,1.0,3.0,-1.0,0.0,0.0,0.0,0.0,jj mccarthy
+Jameis Winston,NYG,0.0,0.0,0.0,0.0,0.0,2.0,2.0,0.0,0.0,0.0,1.0,jameis winston
+Cam Skattebo,NYG,0.0,0.0,0.0,0.0,0.0,13.0,53.0,1.0,10.0,1.0,0.0,cam skattebo
+Xavier Gipson,NYG,0.0,0.0,0.0,0.0,0.0,1.0,49.0,0.0,0.0,0.0,1.0,xavier gipson
+Devin Singletary,NYG,0.0,0.0,0.0,0.0,0.0,8.0,29.0,0.0,0.0,1.0,0.0,devin singletary
+Darnell Mooney,NYG,0.0,0.0,0.0,0.0,0.0,1.0,4.0,1.0,-2.0,1.0,0.0,darnell mooney
+Malachi Fields,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,140.0,8.0,1.0,malachi fields
+Malik Nabers,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,77.0,6.0,0.0,malik nabers
+Isaiah Likely,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,30.0,2.0,0.0,isaiah likely
+Thomas Fidone II,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,8.0,2.0,0.0,thomas fidone
+Patrick Ricard,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,5.0,1.0,0.0,patrick ricard
+Micah McFadden,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,micah mcfadden
+Ar'Darius Washington,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,ardarius washington
+Arvell Reese,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,arvell reese
+Paulson Adebo,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,paulson adebo
+DJ Reader,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,dj reader
+Jevon Holland,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jevon holland
+Kayvon Thibodeaux,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,kayvon thibodeaux
+Abdul Carter,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,abdul carter
+Malik Harrison,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,malik harrison
+Bobby Jamison-Travis,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,bobby jamison-travis
+Deonte Banks,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,deonte banks
+Dawuane Smoot,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,dawuane smoot
+Tyler Nubin,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,tyler nubin
+Dean Lowry,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,dean lowry
+Jalin Hyatt,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jalin hyatt
+Jack Kelly,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jack kelly
+Colton Hood,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,colton hood
+Dominic Zvada,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,dominic zvada
+Darius Alexander,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,darius alexander
+Trace Ford,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,trace ford
+CJ Okoye,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,cj okoye
+Nic Jones,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,nic jones
+Greg Desrosiers Jr.,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,greg desrosiers
+Jordan Stout,NYG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jordan stout
+Anthony Richardson Sr.,IND,25.0,14.0,198.0,0.0,1.0,13.0,53.0,1.0,-8.0,1.0,1.0,anthony richardson
+Jonathan Taylor,IND,0.0,0.0,0.0,0.0,0.0,21.0,133.0,3.0,46.0,4.0,2.0,jonathan taylor
+DJ Giddens,IND,0.0,0.0,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,dj giddens
+Tyler Warren,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6.0,63.0,9.0,0.0,tyler warren
+Anthony Gould,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,61.0,2.0,0.0,anthony gould
+Deion Burks,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,17.0,1.0,0.0,deion burks
+Laquon Treadwell,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,12.0,3.0,0.0,laquon treadwell
+Davon Booth,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,7.0,1.0,0.0,davon booth
+Nick Westbrook-Ikhine,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,nick westbrook-ikhine
+Quez Watkins,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,quez watkins
+Ashton Dulin,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,ashton dulin
+Drew Ogletree,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,drew ogletree
+Bryce Boettcher,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,bryce boettcher
+CJ Allen,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,cj allen
+Grover Stewart,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,grover stewart
+Adetomiwa Adebawore,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,adetomiwa adebawore
+A.J. Haulcy,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,aj haulcy
+Laiatu Latu,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,laiatu latu
+Cam Taylor-Britt,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,cam taylor-britt
+Sauce Gardner,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,sauce gardner
+Justin Walley,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,justin walley
+Hunter Wohler,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,hunter wohler
+Tim Smith,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,tim smith
+Arden Key,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,arden key
+Cam Bynum,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,cam bynum
+Kevin Givens,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,kevin givens
+Johnathan Edwards,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,johnathan edwards
+Jonathan Owens,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jonathan owens
+Jaylahn Tuimoloau,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jaylahn tuimoloau
+George Gumbs Jr.,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,george gumbs
+Austin Ajiake,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,austin ajiake
+Spencer Shrader,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,spencer shrader
+Rigoberto Sanchez,IND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,rigoberto sanchez
+Geno Smith,NYJ,22.0,14.0,243.0,1.0,0.0,2.0,-2.0,0.0,0.0,0.0,0.0,geno smith
+Braelon Allen,NYJ,0.0,0.0,0.0,0.0,0.0,13.0,54.0,1.0,20.0,2.0,0.0,braelon allen
+Breece Hall,NYJ,0.0,0.0,0.0,0.0,0.0,11.0,23.0,0.0,0.0,2.0,0.0,breece hall
+Andrew Beck,NYJ,0.0,0.0,0.0,0.0,0.0,2.0,3.0,0.0,0.0,0.0,1.0,andrew beck
+Isaiah Williams,NYJ,0.0,0.0,0.0,0.0,0.0,1.0,-3.0,1.0,5.0,2.0,0.0,isaiah williams
+Garrett Wilson,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,94.0,5.0,0.0,garrett wilson
+Adonai Mitchell,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,65.0,4.0,1.0,adonai mitchell
+Mason Taylor,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,50.0,3.0,0.0,mason taylor
+Kenyon Sadiq,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,9.0,2.0,0.0,kenyon sadiq
+Minkah Fitzpatrick,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,minkah fitzpatrick
+Dane Belton,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,dane belton
+Brandon Stephens,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,brandon stephens
+Demario Davis,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,demario davis
+Azareye'h Thomas,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,azareyeh thomas
+Jamien Sherwood,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jamien sherwood
+David Bailey,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,david bailey
+Darrell Jackson Jr.,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,darrell jackson
+D'Angelo Ponds,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,dangelo ponds
+Jaden Keller,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jaden keller
+Will McDonald IV,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,will mcdonald
+Isaiah Davis,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,isaiah davis
+Kingsley Enagbare,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,kingsley enagbare
+Troy Reeder,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,troy reeder
+Jack Heflin,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jack heflin
+Joseph Ossai,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,joseph ossai
+Jowon Briggs,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jowon briggs
+T'Vondre Sweat,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,tvondre sweat
+Qwan'tez Stiggers,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,qwantez stiggers
+Malik McClain,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,malik mcclain
+Jason Sanders,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jason sanders
+Austin McNamara,NYJ,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,austin mcnamara
+Kyle McCord,MIA,40.0,27.0,218.0,1.0,2.0,1.0,11.0,0.0,0.0,0.0,0.0,kyle mccord
+Ollie Gordon II,MIA,0.0,0.0,0.0,0.0,0.0,16.0,65.0,7.0,48.0,7.0,0.0,ollie gordon
+Kevin Coleman Jr.,MIA,0.0,0.0,0.0,0.0,0.0,2.0,1.0,1.0,0.0,4.0,0.0,kevin coleman
+Jaylen Wright,MIA,0.0,0.0,0.0,0.0,0.0,2.0,0.0,1.0,1.0,1.0,0.0,jaylen wright
+Caleb Douglas,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,49.0,9.0,0.0,caleb douglas
+Greg Dulcich,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.0,48.0,8.0,1.0,greg dulcich
+Chris Bell,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,24.0,5.0,0.0,chris bell
+DJ Herman,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,18.0,2.0,0.0,dj herman
+Will Kacmarek,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,17.0,1.0,0.0,will kacmarek
+Malik Washington,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,13.0,2.0,0.0,malik washington
+Jalen Tolbert,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,jalen tolbert
+Dante Trader Jr.,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,dante trader
+Jacob Rodriguez,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jacob rodriguez
+Jordyn Brooks,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jordyn brooks
+Michael Taaffe,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,michael taaffe
+Chris Johnson,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chris johnson
+Chop Robinson,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chop robinson
+Josh Uche,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,josh uche
+Keith Cooper Jr.,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,keith cooper
+Darrell Baker Jr.,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,darrell baker
+Eric Watts,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,eric watts
+Willie Gay Jr.,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,willie gay
+Jason Marshall Jr.,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jason marshall
+Rodney McGraw,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,rodney mcgraw
+Kaytron Allen,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,kaytron allen
+Jackson Woodard,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jackson woodard
+Julius Wood,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,julius wood
+Ronnie Harrison Jr.,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,ronnie harrison
+Zayne Anderson,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,zayne anderson
+Malik Herring,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,malik herring
+Seydou Traore,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,seydou traore
+Marcellas Dial Jr.,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,marcellas dial
+Kenneth Grant,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,kenneth grant
+Daniel Carlson,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,daniel carlson
+Jack Browning,MIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jack browning
+Cam Ward,TEN,36.0,27.0,253.0,1.0,0.0,7.0,43.0,0.0,0.0,0.0,1.0,cam ward
+Chimere Dike,TEN,0.0,0.0,0.0,0.0,0.0,1.0,2.0,6.0,27.0,8.0,0.0,chimere dike
+Tony Pollard,TEN,0.0,0.0,0.0,0.0,0.0,20.0,75.0,5.0,17.0,5.0,0.0,tony pollard
+Nicholas Singleton,TEN,0.0,0.0,0.0,0.0,0.0,1.0,3.0,0.0,0.0,0.0,0.0,nicholas singleton
+Carnell Tate,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,8.0,141.0,9.0,0.0,carnell tate
+Elic Ayomanor,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,28.0,4.0,1.0,elic ayomanor
+Gunnar Helm,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,25.0,4.0,0.0,gunnar helm
+Calvin Ridley,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,9.0,1.0,0.0,calvin ridley
+Xavier Restrepo,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,7.0,2.0,0.0,xavier restrepo
+Daniel Bellinger,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-1.0,2.0,0.0,daniel bellinger
+Anthony Hill Jr.,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,anthony hill
+Cedric Gray,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,cedric gray
+Tony Adams,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,tony adams
+Kevin Winston Jr.,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,kevin winston
+Marcus Harris,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,marcus harris
+Alontae Taylor,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,alontae taylor
+Jonah Laulu,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jonah laulu
+Oluwafemi Oladejo,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,oluwafemi oladejo
+Joshua Williams,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,joshua williams
+Isaiah Oliver,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,isaiah oliver
+Micah Robinson,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,micah robinson
+John Franklin-Myers,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,john franklin-myers
+Jermaine Johnson II,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jermaine johnson
+Jackie Marshall,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jackie marshall
+Jacob Martin,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jacob martin
+Timmy Horne,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,timmy horne
+Dorian Mausi,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,dorian mausi
+Keldric Faulk,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,keldric faulk
+Solomon Thomas,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,solomon thomas
+Cody Barton,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,cody barton
+Julius Chestnut,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,julius chestnut
+Joey Slye,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,joey slye
+Thomas Morstead,TEN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,thomas morstead
+Trevor Lawrence,JAX,31.0,25.0,258.0,0.0,0.0,2.0,1.0,0.0,0.0,0.0,1.0,trevor lawrence
+Ameer Abdullah,JAX,0.0,0.0,0.0,0.0,0.0,8.0,43.0,2.0,22.0,2.0,0.0,ameer abdullah
+Chris Rodriguez Jr.,JAX,0.0,0.0,0.0,0.0,0.0,12.0,38.0,0.0,0.0,1.0,3.0,chris rodriguez
+Travis Hunter,JAX,0.0,0.0,0.0,0.0,0.0,1.0,9.0,2.0,29.0,2.0,0.0,travis hunter
+LeQuint Allen Jr.,JAX,0.0,0.0,0.0,0.0,0.0,1.0,1.0,2.0,10.0,2.0,0.0,lequint allen
+Jakobi Meyers,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6.0,60.0,8.0,0.0,jakobi meyers
+Brenton Strange,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.0,58.0,5.0,0.0,brenton strange
+Josh Cameron,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.0,58.0,6.0,0.0,josh cameron
+CJ Williams,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,11.0,1.0,0.0,cj williams
+Brian Thomas Jr.,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,7.0,2.0,0.0,brian thomas
+Nate Boerkircher,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3.0,1.0,0.0,nate boerkircher
+Antonio Johnson,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,antonio johnson
+Jessie Bates III,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jessie bates
+Foyesade Oluokun,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,foyesade oluokun
+Ventrell Miller,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,ventrell miller
+Josh Hines-Allen,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,josh hines-allen
+Travon Walker,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,travon walker
+Montaric Brown,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,montaric brown
+Jourdan Lewis,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jourdan lewis
+Wesley Williams,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,wesley williams
+Jalen McLeod,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jalen mcleod
+Jahlani Tavai,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jahlani tavai
+Ruke Orhorhoro,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,ruke orhorhoro
+Arik Armstead,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,arik armstead
+Quintin Morris,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,quintin morris
+Jarrian Jones,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jarrian jones
+Davon Godchaux,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,davon godchaux
+Dennis Gardeck,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,dennis gardeck
+Kaevon Merriweather,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,kaevon merriweather
+Branson Combs,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,branson combs
+Jordan Davis,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jordan davis
+Austin Trammell,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,austin trammell
+Cam Little,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,cam little
+Logan Cooke,JAX,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,logan cooke
+Tommy DeVito,NE,10.0,6.0,45.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,tommy devito
+Rhamondre Stevenson,NE,0.0,0.0,0.0,0.0,0.0,5.0,22.0,3.0,28.0,4.0,2.0,rhamondre stevenson
+Hunter Henry,NE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,17.0,3.0,0.0,hunter henry
+DeMario Douglas,NE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,demario douglas
+Corey Kiner,NE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,corey kiner
+Kyle Williams,NE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,kyle williams
+Dre'Mont Jones,NE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,dremont jones
+Marcus Jones,NE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,marcus jones
+Kevin Byard,NE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,kevin byard
+Christian Elliss,NE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,christian elliss
+Darius Muasau,NE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,darius muasau
+Christian Gonzalez,NE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,christian gonzalez
+Elijah Ponder,NE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,elijah ponder
+Jaylen Reed,NE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jaylen reed
+Milton Williams,NE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,milton williams
+Cory Durden,NE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,cory durden
+Andy Borregales,NE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,andy borregales
+Mitch Wishnowsky,NE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,mitch wishnowsky
+DJ Uiagalelei,LAC,7.0,4.0,44.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,dj uiagalelei
+Omarion Hampton,LAC,0.0,0.0,0.0,0.0,0.0,7.0,52.0,0.0,0.0,0.0,1.0,omarion hampton
+Kimani Vidal,LAC,0.0,0.0,0.0,0.0,0.0,3.0,11.0,1.0,6.0,2.0,0.0,kimani vidal
+Derius Davis,LAC,0.0,0.0,0.0,0.0,0.0,1.0,-3.0,0.0,0.0,0.0,0.0,derius davis
+Tre' Harris,LAC,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,22.0,2.0,0.0,tre harris
+Ladd McConkey,LAC,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,16.0,2.0,0.0,ladd mcconkey
+David Njoku,LAC,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,david njoku
+Tony Jefferson,LAC,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,tony jefferson
+Bud Dupree,LAC,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,bud dupree
+Marlowe Wax,LAC,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,marlowe wax
+Denzel Perryman,LAC,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,denzel perryman
+Troy Dye,LAC,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,troy dye
+Trey Pipkins III,LAC,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,trey pipkins
+RJ Mickens,LAC,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,rj mickens
+Del'Shawn Phillips,LAC,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,delshawn phillips
+Elijah Molden,LAC,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,elijah molden
+Kendall Williamson,LAC,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,kendall williamson
+Jamaree Caldwell,LAC,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jamaree caldwell
+Khalil Mack,LAC,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,khalil mack
+Cam Hart,LAC,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,cam hart
+Genesis Smith,LAC,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,genesis smith
+KeAndre Lambert-Smith,LAC,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,keandre lambert-smith
+Cameron Dicker,LAC,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,cameron dicker
+JK Scott,LAC,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jk scott
+Sam Darnold,SEA,3.0,3.0,28.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,sam darnold
+Zach Charbonnet,SEA,0.0,0.0,0.0,0.0,0.0,2.0,7.0,0.0,0.0,0.0,0.0,zach charbonnet
+Jadarian Price,SEA,0.0,0.0,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,jadarian price
+Jaxon Smith-Njigba,SEA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,17.0,1.0,0.0,jaxon smith-njigba
+Cooper Kupp,SEA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,9.0,1.0,0.0,cooper kupp
+AJ Barner,SEA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,1.0,0.0,aj barner
+Ernest Jones IV,SEA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,ernest jones
+Drake Thomas,SEA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,drake thomas
+Byron Murphy II,SEA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,byron murphy
+Julian Love,SEA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,julian love
+Josh Jobe,SEA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,josh jobe
+DeMarcus Lawrence,SEA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,demarcus lawrence
+Leonard Williams,SEA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,leonard williams
+Ty Okada,SEA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,ty okada
+Rylie Mills,SEA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,rylie mills
+Derick Hall,SEA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,derick hall
+Rashid Shaheed,SEA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,rashid shaheed
+Michael Dickson,SEA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,michael dickson
+Mac Jones,SF,6.0,3.0,23.0,0.0,0.0,2.0,14.0,0.0,0.0,0.0,0.0,mac jones
+Christian McCaffrey,SF,0.0,0.0,0.0,0.0,0.0,4.0,29.0,1.0,7.0,1.0,0.0,christian mccaffrey
+Deebo Samuel Sr.,SF,0.0,0.0,0.0,0.0,0.0,2.0,11.0,1.0,7.0,1.0,0.0,deebo samuel
+Kaelon Black,SF,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,kaelon black
+Keenan Allen,SF,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,9.0,1.0,0.0,keenan allen
+Mike Evans,SF,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,mike evans
+George Kittle,SF,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,george kittle
+Ji'Ayir Brown,SF,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jiayir brown
+Fred Warner,SF,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,fred warner
+DeForest Buckner,SF,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,deforest buckner
+Dre Greenlaw,SF,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,dre greenlaw
+Renardo Green,SF,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,renardo green
+Nick Bosa,SF,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,nick bosa
+Brayden Willis,SF,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,brayden willis
+Mykel Williams,SF,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,mykel williams
+Eddy Pineiro,SF,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,eddy pineiro
+Corliss Waitman,SF,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,corliss waitman
+Jayden Daniels,WAS,8.0,5.0,43.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,jayden daniels
+Jacory Croskey-Merritt,WAS,0.0,0.0,0.0,0.0,0.0,3.0,10.0,0.0,0.0,1.0,0.0,jacory croskey-merritt
+Austin Ekeler,WAS,0.0,0.0,0.0,0.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,austin ekeler
+Stefon Diggs,WAS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,27.0,3.0,0.0,stefon diggs
+Antonio Williams,WAS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,15.0,1.0,0.0,antonio williams
+Chig Okonkwo,WAS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,2.0,0.0,chig okonkwo
+Treylon Burks,WAS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,treylon burks
+Jer'Zhan Newton,WAS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jerzhan newton
+Quan Martin,WAS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,quan martin
+Trey Amos,WAS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,trey amos
+Lucas Patrick,WAS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,lucas patrick
+Jeremy Reaves,WAS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,jeremy reaves
+Tim Settle,WAS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,tim settle
+Colson Yankoff,WAS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,colson yankoff
+Sonny Styles,WAS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,sonny styles
+Frankie Luvu,WAS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,frankie luvu
+Shy Tuttle,WAS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,shy tuttle
+Dorance Armstrong,WAS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,dorance armstrong
+Charles Omenihu,WAS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,charles omenihu
+Odafe Oweh,WAS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,odafe oweh
+Nick Cross,WAS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,nick cross
+Joshua Josephs,WAS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,joshua josephs
+Tress Way,WAS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,tress way
+Josh Johnson,ARI,7.0,3.0,33.0,0.0,2.0,1.0,2.0,0.0,0.0,0.0,0.0,josh johnson
+Tyler Allgeier,ARI,0.0,0.0,0.0,0.0,0.0,8.0,45.0,0.0,0.0,0.0,0.0,tyler allgeier
+Bam Knight,ARI,0.0,0.0,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,bam knight
+Simi Fehoko,ARI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,22.0,1.0,0.0,simi fehoko
+Trey McBride,ARI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,9.0,3.0,0.0,trey mcbride
+Harrison Wallace III,ARI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,3.0,0.0,harrison wallace
+Budda Baker,ARI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,budda baker
+Wydett Williams Jr.,ARI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,wydett williams
+Mack Wilson Sr.,ARI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,mack wilson
+Hjalte Froholdt,ARI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,hjalte froholdt
+Baron Browning,ARI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,baron browning
+Josh Fryar,ARI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,josh fryar
+L.J. Collier,ARI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,lj collier
+Josh Sweat,ARI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,josh sweat
+Zaven Collins,ARI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,zaven collins
+Denzel Burke,ARI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,denzel burke
+Walter Nolen III,ARI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,walter nolen
+Eku Leota,ARI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,eku leota
+Max Melton,ARI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,max melton
+Blake Gillikin,ARI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,blake gillikin

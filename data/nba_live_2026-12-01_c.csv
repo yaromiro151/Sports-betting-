@@ -1,0 +1,80 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role
+False,"NY @ CHI (Halftime, 68-62)",Josh Giddey,CHI,ast,9.5,-154,120,6.0,14.0,15.1,4.0,5.3,0.674,0.068,-0.129,False,False
+False,"NY @ CHI (Halftime, 68-62)",Karl-Anthony Towns,NY,ast,8.5,-125,-105,6.0,16.0,16.5,3.0,3.3,0.576,0.02,-0.088,False,False
+False,"NY @ CHI (Halftime, 68-62)",Jalen Brunson,NY,ast,5.5,-145,114,3.0,16.0,18.7,3.0,3.3,0.576,-0.016,-0.043,False,False
+False,"NY @ CHI (Halftime, 68-62)",Tre Jones,CHI,ast,4.5,-180,140,3.0,11.0,11.1,2.0,2.6,0.665,0.022,-0.081,False,True
+False,"NY @ CHI (Halftime, 68-62)",Mikal Bridges,NY,ast,4.5,135,-175,3.0,17.0,13.6,2.0,1.5,0.426,0.001,-0.063,False,False
+False,"NY @ CHI (Halftime, 68-62)",Landry Shamet,NY,ast,3.5,-154,120,3.0,14.0,16.2,1.0,1.7,0.77,0.164,-0.225,False,True
+False,"NY @ CHI (Halftime, 68-62)",Jalen Smith,CHI,ast,2.5,-188,145,2.0,16.0,12.8,1.0,1.3,0.679,0.026,-0.087,False,False
+False,"NY @ CHI (Halftime, 68-62)",Matas Buzelis,CHI,ast,2.5,-175,135,2.0,16.0,14.2,1.0,1.1,0.634,-0.002,-0.06,False,False
+False,"NY @ CHI (Halftime, 68-62)",Jalen Brunson,NY,pts,28.5,-105,-125,15.0,16.0,18.7,14.0,14.8,0.543,0.031,-0.098,False,False
+False,"NY @ CHI (Halftime, 68-62)",Karl-Anthony Towns,NY,pts,26.5,-125,-105,16.0,16.0,16.5,11.0,12.0,0.578,0.022,-0.09,False,False
+False,"NY @ CHI (Halftime, 68-62)",Jalen Smith,CHI,pts,24.5,-120,-110,18.0,16.0,12.8,7.0,8.5,0.66,0.114,-0.183,False,False
+False,"NY @ CHI (Halftime, 68-62)",Matas Buzelis,CHI,pts,21.5,-115,-115,13.0,16.0,14.2,9.0,8.7,0.472,-0.063,-0.006,False,False
+False,"NY @ CHI (Halftime, 68-62)",OG Anunoby,NY,pts,20.5,-110,-120,13.0,16.0,19.0,8.0,10.3,0.707,0.183,-0.253,False,False
+False,"NY @ CHI (Halftime, 68-62)",Tre Jones,CHI,pts,15.5,-110,-120,10.0,11.0,11.1,6.0,6.9,0.622,0.098,-0.167,False,True
+False,"NY @ CHI (Halftime, 68-62)",Mikal Bridges,NY,pts,11.5,-115,-115,6.0,17.0,13.6,6.0,4.4,0.298,-0.237,0.168,False,False
+False,"NY @ CHI (Halftime, 68-62)",Josh Giddey,CHI,pts,9.5,-120,-110,4.0,14.0,15.1,6.0,5.3,0.422,-0.123,0.054,False,False
+False,"NY @ CHI (Halftime, 68-62)",Isaac Okoro,CHI,pts,6.5,-105,-125,2.0,15.0,12.7,5.0,3.5,0.288,-0.225,0.157,False,True
+False,"NY @ CHI (Halftime, 68-62)",Landry Shamet,NY,pts,5.5,-130,100,1.0,14.0,16.2,5.0,5.6,0.604,0.039,-0.104,False,True
+False,"NY @ CHI (Halftime, 68-62)",Miles McBride,NY,pts,5.5,-130,100,3.0,8.0,6.9,3.0,2.8,0.512,-0.053,-0.012,False,True
+False,"NY @ CHI (Halftime, 68-62)",Buddy Hield,CHI,pts,4.5,-125,-105,0.0,9.0,15.8,5.0,7.5,0.787,0.232,-0.299,False,True
+False,"NY @ CHI (Halftime, 68-62)",Karl-Anthony Towns,NY,reb,11.5,-140,110,5.0,16.0,16.5,7.0,6.3,0.425,-0.159,0.099,False,False
+False,"NY @ CHI (Halftime, 68-62)",Isaac Okoro,CHI,reb,5.5,135,-175,4.0,15.0,12.7,2.0,1.9,0.542,0.116,-0.178,False,True
+False,"NY @ CHI (Halftime, 68-62)",Jalen Smith,CHI,reb,4.5,-145,114,1.0,16.0,12.8,4.0,3.0,0.355,-0.236,0.177,False,False
+False,"NY @ CHI (Halftime, 68-62)",Matas Buzelis,CHI,reb,4.5,-120,-110,2.0,16.0,14.2,3.0,2.3,0.384,-0.161,0.092,False,False
+False,"NY @ CHI (Halftime, 68-62)",Landry Shamet,NY,reb,3.5,-200,154,3.0,14.0,16.2,1.0,1.7,0.788,0.122,-0.182,False,True
+False,"NY @ CHI (Halftime, 68-62)",OG Anunoby,NY,reb,3.5,-110,-120,1.0,16.0,19.0,3.0,2.5,0.439,-0.085,0.016,False,False
+False,"NY @ CHI (Halftime, 68-62)",Jalen Brunson,NY,reb,3.5,100,-130,2.0,16.0,18.7,2.0,1.9,0.528,0.028,-0.093,False,False
+False,"NY @ CHI (Halftime, 68-62)",Tre Jones,CHI,reb,3.5,145,-188,2.0,11.0,11.1,2.0,1.4,0.401,-0.007,-0.054,False,True
+False,"NY @ CHI (Halftime, 68-62)",Josh Giddey,CHI,reb,2.5,-145,114,0.0,14.0,15.1,3.0,2.5,0.439,-0.153,0.094,False,False
+False,"NY @ CHI (Halftime, 68-62)",Mikal Bridges,NY,reb,2.5,-140,110,1.0,17.0,13.6,2.0,1.5,0.436,-0.148,0.088,False,False
+False,"NY @ CHI (Halftime, 68-62)",Jalen Smith,CHI,3pm,4.5,-175,135,4.0,16.0,12.8,1.0,1.5,0.696,0.06,-0.122,False,False
+False,"NY @ CHI (Halftime, 68-62)",Jalen Brunson,NY,3pm,2.5,160,-210,1.0,16.0,18.7,2.0,1.4,0.391,0.007,-0.069,False,False
+False,"NY @ CHI (Halftime, 68-62)",Matas Buzelis,CHI,3pm,2.5,165,-215,1.0,16.0,14.2,2.0,1.0,0.265,-0.112,0.052,False,False
+False,"NY @ CHI (Halftime, 68-62)",Karl-Anthony Towns,NY,3pm,1.5,-175,135,1.0,16.0,16.5,1.0,1.0,0.579,-0.057,-0.005,False,False
+False,"NY @ CHI (Halftime, 68-62)",OG Anunoby,NY,3pm,1.5,-166,130,1.0,16.0,19.0,1.0,1.1,0.599,-0.025,-0.034,False,False
+False,"NY @ CHI (Halftime, 68-62)",Miles McBride,NY,3pm,1.5,-110,-120,1.0,8.0,6.9,1.0,0.8,0.493,-0.031,-0.038,False,True
+False,"NY @ CHI (Halftime, 68-62)",Landry Shamet,NY,3pm,0.5,-215,165,0.0,14.0,16.2,1.0,1.1,0.616,-0.067,0.007,False,True
+False,"NY @ CHI (Halftime, 68-62)",Buddy Hield,CHI,3pm,0.5,-210,160,0.0,9.0,15.8,1.0,1.7,0.737,0.06,-0.122,False,True
+False,"NY @ CHI (Halftime, 68-62)",Mikal Bridges,NY,3pm,0.5,-135,105,0.0,17.0,13.6,1.0,0.4,0.326,-0.248,0.186,False,False
+False,"NY @ CHI (Halftime, 68-62)",Isaac Okoro,CHI,3pm,0.5,-105,-125,0.0,15.0,12.7,1.0,0.4,0.318,-0.195,0.127,False,True
+False,"NY @ CHI (Halftime, 68-62)",Josh Giddey,CHI,3pm,0.5,-105,-125,0.0,14.0,15.1,1.0,0.5,0.342,-0.17,0.102,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Immanuel Quickley,TOR,ast,10.5,-105,-125,6.0,12.0,21.2,5.0,5.9,0.612,0.1,-0.168,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Marcus Smart,HOU,ast,5.5,145,-188,3.0,15.0,20.8,3.0,3.1,0.54,0.132,-0.192,False,True
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Kevin Durant,HOU,ast,4.5,110,-140,2.0,12.0,20.3,3.0,2.4,0.421,-0.055,-0.004,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Jamal Shead,TOR,ast,4.5,124,-160,1.0,7.0,14.8,4.0,3.8,0.48,0.034,-0.096,False,True
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Amen Thompson,HOU,ast,3.5,100,-130,1.0,15.0,20.8,3.0,1.9,0.3,-0.2,0.135,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Scottie Barnes,TOR,pts,28.5,-125,-105,13.0,13.0,22.7,16.0,18.3,0.618,0.063,-0.13,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Kevin Durant,HOU,pts,24.5,-105,-125,10.0,12.0,20.3,15.0,13.6,0.393,-0.12,0.052,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Amen Thompson,HOU,pts,19.5,-105,-125,9.0,15.0,20.8,11.0,11.1,0.507,-0.005,-0.063,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Alperen Sengun,HOU,pts,16.5,-105,-125,3.0,14.0,19.4,14.0,11.4,0.304,-0.208,0.141,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Ja'Kobe Walter,TOR,pts,14.5,-110,-120,7.0,12.0,20.5,8.0,8.4,0.544,0.02,-0.09,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Marcus Smart,HOU,pts,14.5,100,-130,9.0,15.0,20.8,6.0,7.6,0.687,0.187,-0.252,False,True
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Jakob Poeltl,TOR,pts,13.5,114,-145,7.0,11.0,16.6,7.0,6.7,0.475,0.008,-0.067,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Jamal Shead,TOR,pts,12.5,100,-130,8.0,7.0,14.8,5.0,6.1,0.66,0.16,-0.226,False,True
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Immanuel Quickley,TOR,pts,11.5,-105,-125,0.0,12.0,21.2,12.0,9.7,0.31,-0.202,0.134,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Jabari Smith Jr,HOU,pts,10.5,-125,-105,3.0,12.0,19.9,8.0,8.7,0.577,0.021,-0.089,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Reed Sheppard,HOU,pts,9.5,-110,-120,3.0,6.0,11.9,7.0,5.5,0.324,-0.2,0.13,False,True
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Collin Murray-Boyles,TOR,pts,7.5,-130,100,2.0,9.0,14.3,6.0,5.7,0.482,-0.083,0.018,False,True
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Jamison Battle,TOR,pts,4.5,-130,100,0.0,10.0,13.9,5.0,5.6,0.608,0.043,-0.108,False,True
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Alperen Sengun,HOU,reb,8.5,-125,-105,3.0,14.0,19.4,6.0,4.9,0.373,-0.182,0.115,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Jakob Poeltl,TOR,reb,6.5,-135,105,2.0,11.0,16.6,5.0,4.4,0.425,-0.15,0.087,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Amen Thompson,HOU,reb,6.5,-110,-120,2.0,15.0,20.8,5.0,4.0,0.362,-0.162,0.093,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Jabari Smith Jr,HOU,reb,6.5,-110,-120,3.0,12.0,19.9,4.0,4.1,0.545,0.021,-0.091,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Kevin Durant,HOU,reb,5.5,-120,-110,2.0,12.0,20.3,4.0,3.3,0.413,-0.133,0.064,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Scottie Barnes,TOR,reb,5.5,110,-140,1.0,13.0,22.7,5.0,3.8,0.332,-0.145,0.085,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Allen Graves,TOR,reb,4.5,-140,110,3.0,10.0,14.1,2.0,3.0,0.756,0.173,-0.232,False,True
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Collin Murray-Boyles,TOR,reb,4.5,124,-160,1.0,9.0,14.3,4.0,2.8,0.313,-0.134,0.072,False,True
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Ja'Kobe Walter,TOR,reb,3.5,-110,-120,1.0,12.0,20.5,3.0,2.4,0.414,-0.109,0.04,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Immanuel Quickley,TOR,reb,3.5,140,-180,1.0,12.0,21.2,3.0,2.3,0.387,-0.029,-0.03,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Kevin Durant,HOU,3pm,3.5,150,-195,2.0,12.0,20.3,2.0,1.4,0.377,-0.023,-0.038,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Ja'Kobe Walter,TOR,3pm,2.5,105,-135,1.0,12.0,20.5,2.0,1.6,0.422,-0.066,0.004,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Jamal Shead,TOR,3pm,2.5,110,-140,2.0,7.0,14.8,1.0,1.0,0.57,0.094,-0.154,False,True
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Reed Sheppard,HOU,3pm,2.5,114,-145,1.0,6.0,11.9,2.0,1.3,0.364,-0.104,0.044,False,True
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Jabari Smith Jr,HOU,3pm,2.5,154,-200,1.0,12.0,19.9,2.0,1.5,0.4,0.006,-0.067,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Allen Graves,TOR,3pm,1.5,-160,124,1.0,10.0,14.1,1.0,0.8,0.506,-0.11,0.048,False,True
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Immanuel Quickley,TOR,3pm,1.5,-120,-110,0.0,12.0,21.2,2.0,1.5,0.398,-0.147,0.078,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Scottie Barnes,TOR,3pm,1.5,120,-154,1.0,13.0,22.7,1.0,0.9,0.536,0.082,-0.143,False,False
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Marcus Smart,HOU,3pm,0.5,-145,114,0.0,15.0,20.8,1.0,1.0,0.585,-0.007,-0.052,False,True
+False,"TOR @ HOU (5:54 - 2nd, 47-46)",Alperen Sengun,HOU,3pm,0.5,180,-238,0.0,14.0,19.4,1.0,0.5,0.371,0.013,-0.075,False,False
