@@ -1,0 +1,48 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,period,team_lead
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Scottie Barnes,TOR,ast,9.5,-130,100,6.0,15.0,21.5,4.0,4.2,0.548,-0.017,-0.048,False,False,1.0,False,0.0,2,2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Immanuel Quickley,TOR,ast,7.5,-145,114,4.0,13.0,20.0,4.0,4.4,0.568,-0.023,-0.036,False,False,1.0,False,0.0,2,2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Tyler Herro,MIL,ast,4.5,-125,-105,2.0,13.0,19.7,3.0,2.6,0.459,-0.097,0.029,False,False,1.12,False,0.0,2,-2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Ryan Rollins,MIL,ast,3.5,-120,-110,1.0,13.0,16.2,3.0,2.1,0.351,-0.194,0.125,False,True,1.0,False,0.0,2,-2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Jaime Jaquez Jr,MIL,ast,2.5,-130,100,1.0,14.0,15.2,2.0,1.2,0.329,-0.236,0.171,False,True,1.52,True,0.0,2,-2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",R.J. Barrett,TOR,ast,2.5,-120,-110,1.0,9.0,26.0,2.0,2.9,0.716,0.171,-0.24,False,False,1.0,False,1.0,2,2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Brayden Burries,MIL,ast,2.5,124,-160,1.0,7.0,16.7,2.0,1.8,0.495,0.049,-0.111,False,True,1.0,False,2.0,2,-2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Kyle Kuzma,MIL,ast,2.5,140,-180,1.0,12.0,15.0,2.0,1.1,0.31,-0.107,0.047,False,False,1.0,False,1.0,2,-2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Tyler Herro,MIL,pts,23.5,-125,-105,10.0,13.0,19.7,14.0,13.9,0.481,-0.075,0.007,False,False,1.12,False,0.0,2,-2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Scottie Barnes,TOR,pts,22.5,100,-130,4.0,15.0,21.5,19.0,15.4,0.28,-0.22,0.155,False,False,1.0,False,0.0,2,2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Jaime Jaquez Jr,MIL,pts,17.5,-130,100,11.0,14.0,15.2,7.0,8.7,0.676,0.111,-0.176,False,True,1.52,True,0.0,2,-2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Immanuel Quickley,TOR,pts,14.5,-120,-110,5.0,13.0,20.0,10.0,10.1,0.509,-0.037,-0.033,False,False,1.0,False,0.0,2,2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Jakob Poeltl,TOR,pts,14.5,110,-140,8.0,12.0,16.3,7.0,7.0,0.514,0.038,-0.098,False,False,1.0,False,2.0,2,2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Kyle Kuzma,MIL,pts,13.5,-120,-110,7.0,12.0,15.0,7.0,7.3,0.548,0.003,-0.072,False,False,1.0,False,1.0,2,-2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Brayden Burries,MIL,pts,9.5,-125,-105,4.0,7.0,16.7,6.0,8.4,0.756,0.201,-0.268,False,True,1.0,False,2.0,2,-2.0
+True,"TOR @ MIL (3:18 - 2nd, 49-47)",R.J. Barrett,TOR,pts,8.5,-105,-125,0.0,9.0,26.0,9.0,13.9,0.825,0.313,-0.381,False,False,1.0,False,1.0,2,2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Ousmane Dieng,MIL,pts,7.5,-110,-120,3.0,7.0,12.6,5.0,4.7,0.48,-0.044,-0.025,False,True,1.0,False,0.0,2,-2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Collin Murray-Boyles,TOR,pts,7.5,-105,-125,3.0,11.0,12.2,5.0,4.8,0.496,-0.016,-0.052,False,True,1.0,False,0.0,2,2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Ryan Rollins,MIL,pts,7.5,100,-130,0.0,13.0,16.2,8.0,6.0,0.283,-0.217,0.152,False,True,1.0,False,0.0,2,-2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Kel'el Ware,MIL,pts,6.5,-130,100,0.0,12.0,13.0,7.0,5.4,0.317,-0.248,0.183,False,True,1.0,False,1.0,2,-2.0
+True,"TOR @ MIL (3:18 - 2nd, 49-47)",Allen Graves,TOR,pts,4.5,-140,110,2.0,6.0,16.0,3.0,5.5,0.859,0.275,-0.335,False,True,1.0,False,3.0,2,2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Ja'Kobe Walter,TOR,pts,4.5,-140,110,0.0,13.0,16.9,5.0,5.1,0.535,-0.049,-0.011,False,False,1.0,False,0.0,2,2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Kel'el Ware,MIL,reb,10.5,-115,-115,5.0,12.0,13.0,6.0,4.6,0.324,-0.211,0.141,False,True,1.0,False,1.0,2,-2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Jakob Poeltl,TOR,reb,8.5,-115,-115,4.0,12.0,16.3,5.0,4.6,0.466,-0.069,-0.001,False,False,1.0,False,2.0,2,2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Jaime Jaquez Jr,MIL,reb,8.5,114,-145,6.0,14.0,15.2,3.0,3.6,0.649,0.181,-0.24,False,True,1.52,True,0.0,2,-2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Scottie Barnes,TOR,reb,7.5,110,-140,3.0,15.0,21.5,5.0,3.9,0.354,-0.122,0.063,False,False,1.0,False,0.0,2,2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Collin Murray-Boyles,TOR,reb,5.5,105,-135,3.0,11.0,12.2,3.0,2.6,0.471,-0.017,-0.045,False,True,1.0,False,0.0,2,2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Tyler Herro,MIL,reb,5.5,130,-166,3.0,13.0,19.7,3.0,3.0,0.537,0.102,-0.161,False,False,1.12,False,0.0,2,-2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Immanuel Quickley,TOR,reb,4.5,-166,130,3.0,13.0,20.0,2.0,2.7,0.708,0.084,-0.143,False,False,1.0,False,0.0,2,2.0
+True,"TOR @ MIL (3:18 - 2nd, 49-47)",Allen Graves,TOR,reb,4.5,-120,-110,3.0,6.0,16.0,2.0,3.6,0.824,0.279,-0.348,False,True,1.0,False,3.0,2,2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Kyle Kuzma,MIL,reb,4.5,120,-154,2.0,12.0,15.0,3.0,2.6,0.458,0.003,-0.064,False,False,1.0,False,1.0,2,-2.0
+True,"TOR @ MIL (3:18 - 2nd, 49-47)",R.J. Barrett,TOR,reb,4.5,120,-154,2.0,9.0,26.0,3.0,4.8,0.793,0.339,-0.399,False,False,1.0,False,1.0,2,2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Brayden Burries,MIL,reb,3.5,-105,-125,1.0,7.0,16.7,3.0,3.6,0.651,0.139,-0.207,False,True,1.0,False,2.0,2,-2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Ryan Rollins,MIL,reb,2.5,-180,140,1.0,13.0,16.2,2.0,2.3,0.635,-0.008,-0.051,False,True,1.0,False,0.0,2,-2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Ja'Kobe Walter,TOR,reb,2.5,-145,114,1.0,13.0,16.9,2.0,1.8,0.513,-0.079,0.02,False,False,1.0,False,0.0,2,2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Tyler Herro,MIL,3pm,3.5,-110,-120,2.0,13.0,19.7,2.0,1.9,0.497,-0.027,-0.043,False,False,1.12,False,0.0,2,-2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Immanuel Quickley,TOR,3pm,2.5,-110,-120,1.0,13.0,20.0,2.0,1.5,0.404,-0.12,0.05,False,False,1.0,False,0.0,2,2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Ousmane Dieng,MIL,3pm,1.5,-105,-125,1.0,7.0,12.6,1.0,0.9,0.525,0.013,-0.08,False,True,1.0,False,0.0,2,-2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Ja'Kobe Walter,TOR,3pm,0.5,-220,170,0.0,13.0,16.9,1.0,0.9,0.545,-0.143,0.085,False,False,1.0,False,0.0,2,2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Ryan Rollins,MIL,3pm,0.5,-220,170,0.0,13.0,16.2,1.0,0.9,0.542,-0.146,0.088,False,True,1.0,False,0.0,2,-2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Kyle Kuzma,MIL,3pm,0.5,-145,114,0.0,12.0,15.0,1.0,0.8,0.494,-0.098,0.039,False,False,1.0,False,1.0,2,-2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",R.J. Barrett,TOR,3pm,0.5,-130,100,0.0,9.0,26.0,1.0,0.9,0.551,-0.015,-0.051,False,False,1.0,False,1.0,2,2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Jaime Jaquez Jr,MIL,3pm,0.5,-120,-110,0.0,14.0,15.2,1.0,0.7,0.45,-0.095,0.026,False,True,1.52,True,0.0,2,-2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Scottie Barnes,TOR,3pm,0.5,105,-135,0.0,15.0,21.5,1.0,0.5,0.375,-0.113,0.051,False,False,1.0,False,0.0,2,2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Kel'el Ware,MIL,3pm,0.5,110,-140,0.0,12.0,13.0,1.0,0.4,0.299,-0.177,0.118,False,True,1.0,False,1.0,2,-2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Allen Graves,TOR,3pm,0.5,114,-145,0.0,6.0,16.0,1.0,0.7,0.461,-0.006,-0.053,False,True,1.0,False,3.0,2,2.0
+False,"TOR @ MIL (3:18 - 2nd, 49-47)",Brayden Burries,MIL,3pm,0.5,124,-160,0.0,7.0,16.7,1.0,0.6,0.442,-0.004,-0.057,False,True,1.0,False,2.0,2,-2.0
