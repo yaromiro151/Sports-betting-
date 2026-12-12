@@ -316,3 +316,102 @@ def test_receiver_room_change_warns_on_overs(monkeypatch):
     assert not any("receiver room" in m for _, m in PF.nfl_checks(_pick(), _priced(), full, none, set())[0][2])
     under = PF.nfl_checks(_pick(side="under"), _priced(), _room_weekly(), none, set())
     assert not any("receiver room" in m for _, m in under[0][2])
+
+
+# ---- Dec 12 audit (MISTAKES #34, #35)
+
+MILLER_PTS = [18, 6, 34, 39, 31, 19, 24, 17, 10, 8, 5, 28, 19, 20, 35, 4, 24, 12, 18, 11]      # last 5 at 0.72x
+DOSUNMU_AST = [3, 10, 3, 0, 4, 2, 3, 8, 6, 4, 1, 1, 0, 2, 5, 4, 2, 5, 4, 8, 6, 0, 2, 3, 2]     # last 5 at 0.74x
+FLEMINGS_PTS = [0, 5, 2, 6, 23, 2, 12, 14, 11, 10, 8, 0, 10, 2, 4, 2, 11, 4, 5]               # last 5 at 0.75x
+
+
+def test_season_base_edge_warns_when_the_cold_window_is_the_edge(monkeypatch):
+    """#34: Miller U19.5 pts (-116, over -110) passed clean at +1.6% with his last 5 at 0.72x (the cold-points bar is
+    0.7x); at his season base the shrunk edge is -2.7%. Dosunmu U4.5 ast (-161, over +122): +2.2% on the board, +0.4%
+    at his season base, and assists had no cold check at all."""
+    _pin_weight(monkeypatch)
+    miller = dict(stat="pts", mu=17.5, line=19.5, under=-116, over=-110)
+    msg = PF.season_base_edge(pd.DataFrame({"pts": MILLER_PTS}), miller)
+    assert msg and "edge from the last 5 only" in msg and "-2.7%" in msg and "0.72x" in msg
+    assert PF.cold_points(pd.DataFrame({"pts": MILLER_PTS})) is None          # the 0.7x bar missed him
+    dos = dict(stat="ast", mu=3.1, line=4.5, under=-161, over=122)
+    msg = PF.season_base_edge(pd.DataFrame({"ast": DOSUNMU_AST}), dos)
+    assert msg and "+0.4%" in msg
+    # Flemings U8.5 (-130, over +102), last 5 at 0.75x: the edge survives at the season base (+2.2%), so no WARN
+    fl = dict(stat="pts", mu=6.3, line=8.5, under=-130, over=102)
+    assert PF.season_base_edge(pd.DataFrame({"pts": FLEMINGS_PTS}), fl) is None
+    # not cold (last 5 above 0.8x), threes, fewer than 10 games, or a missing price: quiet
+    steady = pd.DataFrame({"pts": [19] * 15 + [17] * 5})
+    assert PF.season_base_edge(steady, miller) is None
+    assert PF.season_base_edge(pd.DataFrame({"3pm": [2] * 10 + [0] * 5}), dict(miller, stat="3pm", line=1.5)) is None
+    assert PF.season_base_edge(pd.DataFrame({"pts": MILLER_PTS[-9:]}), miller) is None
+    assert PF.season_base_edge(pd.DataFrame({"pts": MILLER_PTS}), dict(miller, under=float("nan"))) is None
+
+
+def test_season_base_edge_runs_in_nba_checks_for_unders_only(monkeypatch):
+    _pin_weight(monkeypatch)
+    dates = pd.date_range("2026-11-01", periods=len(MILLER_PTS), freq="2D").strftime("%Y-%m-%d")
+    box = pd.DataFrame(dict(game_date=dates, team="UTAH", player="Cold Scorer", min=32, pts=MILLER_PTS, reb=4, ast=3,
+                            starter=1))
+    priced = pd.DataFrame([dict(player="Cold Scorer", stat="pts", line=19.5, over=-110, under=-116, mu=17.5,
+                                season=19.1, model_over=0.336, rule_ok=False, rule_note="not a star",
+                                mkt_ok_o=True, mkt_ok_u=True)])
+    res = PF.nba_checks(_dec8_pick(line=19.5), priced, box, NO_INJ, NAMES)
+    assert _verdict(res) == "WARN" and any("edge from the last 5 only" in m for _, m in res[0][2])
+    res = PF.nba_checks(_dec8_pick(side="over", line=19.5), priced, box, NO_INJ, NAMES)
+    assert not any("edge from the last 5 only" in m for _, m in res[0][2])
+
+
+def _dec12_box(bench_starts_when_out=True, out_fresh=True):
+    """MIL-like: Kuz Starter (30 min, starts) misses games 4 and 8 of 12; Bench Forward (18 min) starts both of them.
+    `out_fresh`: Kuz played the last game (he goes out tonight) or has sat the last two."""
+    rows = []
+    dates = pd.date_range("2026-11-01", periods=12, freq="2D").strftime("%Y-%m-%d")
+    for i, d in enumerate(dates):
+        kuz_out = i in (4, 8) or (not out_fresh and i >= 10)
+        if not kuz_out:
+            rows.append(dict(game_date=d, team="UTAH", player="Kuz Starter", min=30, pts=14, reb=6, ast=2, starter=1))
+        start = kuz_out and bench_starts_when_out and i in (4, 8)
+        rows.append(dict(game_date=d, team="UTAH", player="Bench Forward", min=30 if start else 18, pts=7, reb=3,
+                         ast=1, starter=int(start)))
+        rows.append(dict(game_date=d, team="UTAH", player="Big Starter", min=32, pts=20, reb=8, ast=3, starter=1))
+    return pd.DataFrame(rows)
+
+
+def _dec12_pick(side="under"):
+    return pd.DataFrame([dict(source="mine", sport="nba", game="MIL @ UTAH", player="Bench Forward", stat="pts",
+                              side=side, line=8.5)])
+
+
+def _dec12_priced():
+    return pd.DataFrame([dict(player="Bench Forward", stat="pts", line=8.5, over=-101, under=-126, mu=7.0, season=7.0,
+                              model_over=0.30, rule_ok=False, rule_note="role player", mkt_ok_o=True, mkt_ok_u=True)])
+
+
+def test_likely_replacement_starter_warns():
+    """#35, Ament U8.5 pts: Kuzma (MIL starter, 26 min on Dec 10) ruled out; Ament (4 starts in 23) started both MIL
+    games Kuzma had missed (35 and 20 min). Preflight said only 'fresh absence: usage may rise'."""
+    inj = pd.DataFrame([dict(team_name="Utah Jazz", player="Kuz Starter", status="Out")])
+    msgs = [m for _, m in PF.nba_checks(_dec12_pick(), _dec12_priced(), _dec12_box(), inj, NAMES)[0][2]]
+    assert any("fresh absence: Kuz Starter" in m for m in msgs)
+    assert any("likely replacement starter: he started 2 of the 2 UTAH games Kuz Starter missed (30 min" in m
+               for m in msgs)
+    # he came off the bench when Kuz sat: only the fresh-absence line
+    msgs = [m for _, m in PF.nba_checks(_dec12_pick(), _dec12_priced(), _dec12_box(bench_starts_when_out=False), inj,
+                                        NAMES)[0][2]]
+    assert any("fresh absence" in m for m in msgs) and not any("replacement starter" in m for m in msgs)
+    # an old absence (sat the last two) is in the recent games already: no fresh line, no replacement line
+    msgs = [m for _, m in PF.nba_checks(_dec12_pick(), _dec12_priced(), _dec12_box(out_fresh=False), inj,
+                                        NAMES)[0][2]]
+    assert not any("replacement starter" in m for m in msgs)
+    # overs and a teammate who isn't Out: quiet
+    msgs = [m for _, m in PF.nba_checks(_dec12_pick(side="over"), _dec12_priced(), _dec12_box(), inj, NAMES)[0][2]]
+    assert not any("replacement starter" in m for m in msgs)
+    msgs = [m for _, m in PF.nba_checks(_dec12_pick(), _dec12_priced(), _dec12_box(), NO_INJ, NAMES)[0][2]]
+    assert not any("replacement starter" in m for m in msgs)
+    # a regular starter is not a "replacement"; a teammate who is a bench player can't be replaced as a starter
+    box = _dec12_box()
+    g, qg = box[box.player == "Big Starter"], box[box.player == "Kuz Starter"]
+    assert PF.replacement_starter(g, qg, sorted(box.game_date.unique())) is None
+    g = box[box.player == "Bench Forward"]
+    assert PF.replacement_starter(g, qg.assign(starter=0), sorted(box.game_date.unique())) is None

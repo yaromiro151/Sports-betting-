@@ -409,3 +409,26 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   "won 43%"); tests in `tests/test_review_dec12.py`.
 - **Not changed:** stakes, caps, model weight, bet types, the market check, LIVE_MIN_EDGE, the playbook filters, the
   minutes blend trial, the wind rule, the injury re-check.
+
+## 2026-12-12: Pick auditor, 11:50 run, 8-game NBA slate (MISTAKES #34, #35)
+- **Mild cold runs fool the base too (#34).** The cold checks fired at 0.7x and below, for threes, points and
+  rebounds only. Miller U19.5 pts (last 5 at 0.72x) passed clean at +1.6%; Dosunmu U4.5 ast (0.74x) had no check.
+  At their season bases `staking.single` gives -2.7% and +0.4%.
+  - Oct-Dec, last 5 at 0.7-0.8x: the next game came in 1.07x / 1.08x the base for points (2025-26, 426 / 2026-27, 204)
+    and 1.09x / 1.11x for assists (273 / 156), 0.96-1.00x the season.
+  - Over the whole 2025-26 season the bands sit near 1.00x, so this is an early-season effect (a young season average).
+  - Preflight now re-prices a points, rebounds or assists under at the season base when the last 5 are at or under
+    0.8x, and WARNs when the edge falls under the 1.5% bar (`season_base_edge`).
+- **The start that hasn't happened yet (#35).** Ament U8.5: Kuzma (starter) was ruled out after playing Dec 10, and
+  Ament had started both games Kuzma missed. #12's "new starter" WARN only sees a start in the last game. Preflight
+  now WARNs "likely replacement starter" (`replacement_starter`). It's a WARN like #12; making it a BLOCK, since RULES
+  Dec 2 says no such unders, is a proposal for the user.
+- **Fresh by the code, old in the games.** Dort played 4 minutes of ATL's Dec 4 game and sat Dec 8, so the
+  fresh-absence WARN fires, but Flemings' and Daniels' last two games were already without him (4 and 5 pts; 3 and 4
+  ast). Read the teammate's minutes in the last 2 games before calling an absence new.
+- **A line held above a player for weeks is reputation, not a role.** Morant's assist line was 6.5 in each of his
+  last 4 games, and he went under all 4 (3, 4, 1, 0), with Holiday and Lillard already out in the last 2 and Avdija
+  handling. Line history (`data/priced_*.csv`) tells a new role from a sticky price.
+- **Code (tests: 136 pass):** `preflight.season_base_edge`, `preflight.replacement_starter`; 3 tests in
+  tests/test_preflight.py. The day's preflight record was re-run, and the only change is the 3 new WARNs.
+- **Not changed:** stakes, caps, model weight, bet types, the market check, the waitlist rule, the 0.7x cold bars.

@@ -283,6 +283,62 @@ def cold_rebounds(g: pd.DataFrame) -> str | None:
     return None
 
 
+COLD_BASE_BAND = 0.8                       # last 5 at or below 0.8x the season
+COLD_BASE_FLOOR = {"pts": 5, "reb": 2, "ast": 2}
+
+
+def season_base_edge(g: pd.DataFrame, r: dict) -> str | None:
+    """MISTAKES #34 (Dec 12 audit). Brandon Miller U19.5 pts (-116) passed preflight clean at +1.6%: his last 5 were
+    0.72x his season (4, 24, 12, 18, 11 vs 19.1), just above the 0.7 cold-points bar, and at his season base the edge
+    is -2.7%. Ayo Dosunmu U4.5 ast (-161), last 5 at 0.74x (assists have no cold check): +2.2% on the board, +0.4%
+    at his season base. The 0.6 season + 0.4 last-5 base carries a mild cold run too. Oct-Dec, last 5 at 0.7-0.8x
+    the season: the next game came in 1.07x the base for points in 2025-26 (426 player-games) and 1.08x in 2026-27
+    (204), 1.09x and 1.11x for assists (273, 156), 0.96-1.00x the season; at or under 0.7x assists came in 1.09x and
+    1.13x (285, 111). So re-price the under at the season base (same defense and usage factors) and WARN when
+    `staking.single` then gives less than the 1.5% bar: the under edge is the cold run (checklist 11).
+    Threes use the attempts base and have their own check (`cold_threes`)."""
+    s = r.get("stat")
+    if s not in COLD_BASE_FLOOR or s not in g.columns or len(g) < 10:
+        return None
+    season, l5 = g[s].mean(), g[s].tail(5).mean()
+    if season < COLD_BASE_FLOOR[s] or l5 > COLD_BASE_BAND * season:
+        return None
+    mu, line, under, over = r.get("mu"), r.get("line"), r.get("under"), r.get("over")
+    if any(v is None or pd.isna(v) for v in (mu, line, under)) or line <= 0:
+        return None
+    from .props import DISPERSION, prob_at_least
+    from .staking import single
+    mu_s = mu * season / (0.6 * season + 0.4 * l5)
+    p_under = 1 - prob_at_least(mu_s, DISPERSION[s], int(np.floor(line)) + 1)
+    st = single(p_under, under, other=None if over is None or pd.isna(over) else over, side="under")
+    if st["edge"] >= MIN_SHRUNK_EDGE:
+        return None
+    return (f"edge from the last 5 only: {l5:.1f} {s} a game last 5 vs {season:.1f} season ({l5 / season:.2f}x); at "
+            f"the season base (mu {mu_s:.1f}) the shrunk edge is {st['edge']:+.1%} at DK {under:+.0f}, under the "
+            f"{MIN_SHRUNK_EDGE:.1%} bar. After mild cold runs (0.7-0.8x) the next game came in 7-11% above the "
+            "model's base (Oct-Dec, two seasons), so the under edge is the cold run")
+
+
+def replacement_starter(g: pd.DataFrame, qg: pd.DataFrame, team_dates: list) -> tuple[int, int, float] | None:
+    """MISTAKES #35 (Dec 12 audit). Nate Ament U8.5 pts: Kyle Kuzma (MIL starter, 26 min on Dec 10) was ruled out,
+    and Ament, a bench player (4 starts in 23 games), had started both MIL games Kuzma missed (35 and 20 min). The
+    #12 "new starter" WARN only sees a start that already happened (the last game), so preflight said only "fresh
+    absence: usage may rise", and the DK line (8.5 vs his 6.7) was pricing the start. RULES Dec 2: no unders on a
+    likely replacement starter. Returns (starts, games, minutes) in the team's games the absent starter missed, when
+    the player started 2+ of them and at least 2 in 3, and isn't a regular starter himself."""
+    if "starter" not in g.columns or "starter" not in qg.columns or qg.empty or g.empty:
+        return None
+    if qg.starter.mean() < 0.5 or g.starter.mean() >= 0.5:
+        return None
+    first = qg.game_date.min()
+    missed = {d for d in team_dates if d >= first} - set(qg.game_date)
+    gm = g[g.game_date.isin(missed)]
+    k = int(gm.starter.sum())
+    if k >= 2 and k >= 2 / 3 * len(gm):
+        return k, len(gm), float(gm["min"].mean())
+    return None
+
+
 def regular_minutes(qg: pd.DataFrame) -> float:
     """How many minutes a teammate really plays, for the WAIT (20) and fresh-absence (25) checks. Dec 8: Dort (ATL)
     left the team's last game after 4 minutes and his season average fell to 24.5, so the fresh-absence check skipped
@@ -523,6 +579,11 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
                                         "check his status and re-price at the pre-tip check"))
                 if q.status == "Out" and avg_min >= 25 and qg.game_date.max() in last2 and p.side == "under":
                     out.append(("WARN", f"fresh absence: {q.player} ({avg_min:.0f} min) just went out; usage may rise"))
+                    rs = replacement_starter(g, qg, dates)
+                    if rs:     # MISTAKES #35: the start that hasn't happened yet
+                        out.append(("WARN", f"likely replacement starter: he started {rs[0]} of the {rs[1]} {team} games "
+                                            f"{q.player} missed ({rs[2]:.0f} min a game there); price him as a starter "
+                                            "or skip the under (RULES Dec 2)"))
         is_live = live is not None and getattr(p, "source", "") == "extra"
         if len(m):
             r = m.iloc[0].to_dict()
@@ -537,6 +598,10 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
                                          f"rule: {r.get('rule_note') or 'not rule-ok'}"))
             _ratio_checks(r, out, live=is_live)
             _market_edge(r, p.side, out, live=is_live)
+            if p.side == "under" and not is_live and len(g):
+                sb = season_base_edge(g, r)       # MISTAKES #34
+                if sb:
+                    out.append(("WARN", sb))
         else:
             out.append(("WARN", "not on today's priced board: can't re-check model or market"))
         if is_live:
