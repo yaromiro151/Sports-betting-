@@ -74,3 +74,5 @@ date,player,stat,side,line,price,result,move,line_move,snapshot
 2026-12-10,P.J. Washington,ast,under,1.5,-140.0,W,-0.35,0.0,nba_2026-12-10T2341
 2026-12-10,Zion Williamson,pts,over,21.5,-115.0,W,1.87,0.0,nba_2026-12-10T2341
 2026-12-10,Alperen Sengun,pts,over,20.5,-116.0,W,0.21,0.0,nba_2026-12-10T2341
+2026-12-11,Payton Pritchard,reb,under,2.5,128.0,W,,-1.0,nba_2026-12-11T2340
+2026-12-11,Mitchell Robinson,pts,under,5.5,-119.0,L,,1.0,nba_2026-12-11T2340

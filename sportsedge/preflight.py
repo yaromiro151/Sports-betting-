@@ -389,8 +389,11 @@ def live_checks(p, lr: dict | None) -> list:
         out.append(("BLOCK", f"live edge {e:+.1%} at live DK {price:+.0f} (live model {mp:.1%}) is under the "
                              f"{LIVE_MIN_EDGE:.0%} live minimum"))
     else:   # PASS-level line: doesn't change the verdict, but the live price is always the one quoted
+        # Dec 12 review: the old text ("won 43% at halftime since Dec 3, 46 sides") was a Dec 9 figure. Graded first-half
+        # and halftime overs at 10%+ live edge, Nov 25 - Dec 11, one row per line: 324, +1.1% at DK's price.
         out.append(("PASS", f"live edge {e:+.1%} at live DK {price:+.0f} (live model {mp:.1%}; minimum "
-                            f"{LIVE_MIN_EDGE:.0%}). Live edges of 10%+ won 43% at halftime since Dec 3 (46 sides)"))
+                            f"{LIVE_MIN_EDGE:.0%}). The edge alone isn't enough at halftime: 10%+ live overs outside "
+                            "the playbook lost 3% (249 lines), inside it they won 14.6% (75), Nov 25-Dec 11"))
     # Halftime playbook (Dec 10 review, sportsedge/live.py): first-half and halftime live picks only
     per = lr.get("period")
     if per is not None and pd.notna(per) and 1 <= int(per) <= 2:

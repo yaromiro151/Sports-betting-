@@ -255,6 +255,12 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
     - The live NFL model reads each player's history in week order. The Dec 10 TNF board had Cody White on LV and
       read Tai Felton's "last 3" as weeks 1, 8 and 9.
     - NFL live picks are checked on the live board (below, Live NFL).
+  - **Added Dec 12 (learning review; MISTAKES #32, added by the pick-auditor Dec 11; only tightens):** WARN on an NBA
+    rebound under after a cold run: last 5 at most 0.7x the season (season 2+ reb, 10+ games). The model's base
+    (0.6 season + 0.4 last 5) carries the cold run forward, and the next game comes in above it. 2026-27: 1.16x (214
+    player-games). Out of sample, 2025-26 regular season: 1.10x (1,944), and 1.165x in the same Oct-Dec window (388).
+    In those spots the model put the under at the nearest half-rung at 55%; it happened 46% (Oct-Dec, both seasons)
+    and 51% (all of 2025-26). A cold run is not a reason for the under, for points, threes or rebounds.
 
 - **User decisions, Dec 8 (after the learning review; user said OK to all seven):**
   - #14 QB-change block: unchanged (not yet; revisit at 15 cleared cases). Proposal A: no. Proposal B: no.

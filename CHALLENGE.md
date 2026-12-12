@@ -27,6 +27,9 @@ code `sportsedge/challenge.py`, dashboard https://claude.ai/artifact/79ftw532kd7
    in one batch.
 7. Commit and push `history/`. Push-notify the user: "Challenge: N bets today, $X at risk:
    <pick price stake> ...".
+   `data/` is ignored on purpose. Force-add a board or snapshot by name (`git add -f data/priced_<date>.csv`),
+   never the folder (`git add -f data/`, MISTAKES #33), and read `git status --short` before committing.
+   `tests/test_repo_hygiene.py` fails when anything else under `data/` is tracked.
 
 ## Weekly learning review (Mondays)
 `python -m sportsedge learn` grades everything, then `sportsedge/learn.py` turns bet types on/off

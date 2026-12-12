@@ -368,3 +368,44 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   its edge leans on the opponent's defense; tonight both picks were dropped on other grounds.
 - **Code (tests: 126 pass):** `preflight.cold_rebounds`; one test in tests/test_preflight.py.
 - **Not changed:** stakes, caps, model weight, bet types, the market check, the waitlist rule.
+
+## Learning coach review 2026-12-12 (night of Dec 11, the Cup final; full write-up: history/reviews/2026-12-12.md)
+- **Night:** nothing placed.
+  - The auditor's pregame drops split: Pritchard U2.5 reb won (1, cost $5.12), and Robinson U5.5 pts lost by one
+    (saved $4).
+  - The halftime "props anyway" overrides ($3, logged) went 1-1: Scheierman O13.5 won (14), Robinson O8.5 lost (6).
+  - Bank $444.30, no Challenge bet.
+- **All time (every logged pick):** NBA 183-166 (-6.6 units), placed 171-158 (-8.3, unchanged); NFL 62-52.
+- **#32 holds out of sample.** After a cold rebounding run (last 5 at most 0.7x the season), the next game came in
+  above the model's base:
+  - 2025-26 regular season: 1.10x (1,944 player-games).
+  - The same Oct-Dec window: 1.165x (388). There the model's unders at the nearest half-rung hit 46% against 55%
+    claimed.
+  - The Pritchard drop was right; the 1 rebound was variance. The closing line also moved to 3.5.
+  - Written into RULES.md (Dec 12).
+- **A "vs bigs" opponent factor is partly real.** Split-half reliability beyond the team factor is 0.44 (2025-26,
+  about 47 games per opponent-half). SA's 1.125x would shrink to about 1.05x, so Robinson's under had no edge. To be
+  built and tested before any use (proposal 2).
+- **Halftime lines (both snapshots, 89):** no line passed the playbook, and none would have without the lead filters
+  at the 10% edge.
+  - Cumulative, inside the other filters: team up 6+ is +8% on 149 lines (4 of 8 nights positive), so it's still a
+    watch item.
+  - Team down 6+ at the 10% bar: +13% on 30 (9 of 17 games). A new watch item.
+- **"Props anyway":** 10%+ edge overs outside the playbook lost 3% (249 lines). By filter failed:
+  - lead only: +7.5% (76);
+  - pts/reb needing 3-4: -37% (21);
+  - rung + plus price: 1-9.
+  - Proposal 1: offer only lead-only fails at the 10% edge.
+- **Halftime minutes blend, first night:** minutes error 1.8 vs 3.2 at the half (13 players). The old method shorted
+  starters 3.4 min in a final.
+  - Pricing wasn't better (Brier 0.2475 vs 0.2448 old, DK 0.2423) because points (0.75x) and assists (0.67x) came in
+    low.
+  - One game; 0 of 100 trial playbook lines.
+- **In-game exit:** Fox (hamstring) 3:33 into the 3rd. No pick touched. No DK bets, so no Early Exit.
+- **Mistake #33 (repo, not a pick):** `git add -f data/` committed and pushed 103 ignored data files. No secrets were
+  in them, and they were untracked in the next commit.
+  - Guard: `tests/test_repo_hygiene.py`, plus CHALLENGE.md routine step 7.
+- **Code (tests: 133 pass):** the live PASS text in `preflight.live_checks` was refreshed (it quoted a Dec 9 figure,
+  "won 43%"); tests in `tests/test_review_dec12.py`.
+- **Not changed:** stakes, caps, model weight, bet types, the market check, LIVE_MIN_EDGE, the playbook filters, the
+  minutes blend trial, the wind rule, the injury re-check.
