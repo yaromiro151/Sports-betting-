@@ -498,3 +498,5 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-10,nba,live,MIN @ SAC,Keegan Murray,reb,over,4.5,-140.0,0.717,5.0,W,9.0,0.7142857142857144,False,2026-12-11T04:01Z
 2026-12-11,nba,pregame,SA @ BOS,Payton Pritchard,reb,under,2.5,128.0,0.563,4.0,,,,False,2026-12-11T16:49Z
 2026-12-11,nba,pregame,SA @ BOS,Mitchell Robinson,pts,under,5.5,-119.0,0.67,4.0,,,,False,2026-12-11T16:49Z
+2026-12-11,nba,live,SA @ BOS,Baylor Scheierman,pts,over,13.5,-145.0,0.802,3.0,,,,False,2026-12-12T02:18Z
+2026-12-11,nba,live,SA @ BOS,Mitchell Robinson,pts,over,8.5,135.0,0.622,3.0,,,,False,2026-12-12T02:18Z
