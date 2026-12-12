@@ -496,7 +496,7 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-10,nba,live,CHI @ ORL,Anthony Black,reb,over,3.5,-145.0,0.73,5.0,W,4.0,0.6896551724137931,False,2026-12-11T01:11Z
 2026-12-10,nba,live,NO @ BKN,Saddiq Bey,reb,over,2.5,-154.0,0.718,3.0,W,5.0,0.6493506493506493,False,2026-12-11T01:36Z
 2026-12-10,nba,live,MIN @ SAC,Keegan Murray,reb,over,4.5,-140.0,0.717,5.0,W,9.0,0.7142857142857144,False,2026-12-11T04:01Z
-2026-12-11,nba,pregame,SA @ BOS,Payton Pritchard,reb,under,2.5,128.0,0.563,4.0,,,,False,2026-12-11T16:49Z
-2026-12-11,nba,pregame,SA @ BOS,Mitchell Robinson,pts,under,5.5,-119.0,0.67,4.0,,,,False,2026-12-11T16:49Z
-2026-12-11,nba,live,SA @ BOS,Baylor Scheierman,pts,over,13.5,-145.0,0.802,3.0,,,,False,2026-12-12T02:18Z
-2026-12-11,nba,live,SA @ BOS,Mitchell Robinson,pts,over,8.5,135.0,0.622,3.0,,,,False,2026-12-12T02:18Z
+2026-12-11,nba,pregame,SA @ BOS,Payton Pritchard,reb,under,2.5,128.0,0.563,4.0,W,1.0,1.2800000000000002,False,2026-12-11T16:49Z
+2026-12-11,nba,pregame,SA @ BOS,Mitchell Robinson,pts,under,5.5,-119.0,0.67,4.0,L,6.0,-1.0,False,2026-12-11T16:49Z
+2026-12-11,nba,live,SA @ BOS,Baylor Scheierman,pts,over,13.5,-145.0,0.802,3.0,W,14.0,0.6896551724137931,False,2026-12-12T02:18Z
+2026-12-11,nba,live,SA @ BOS,Mitchell Robinson,pts,over,8.5,135.0,0.622,3.0,L,6.0,-1.0,False,2026-12-12T02:18Z
