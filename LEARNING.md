@@ -432,3 +432,8 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 - **Code (tests: 136 pass):** `preflight.season_base_edge`, `preflight.replacement_starter`; 3 tests in
   tests/test_preflight.py. The day's preflight record was re-run, and the only change is the 3 new WARNs.
 - **Not changed:** stakes, caps, model weight, bet types, the market check, the waitlist rule, the 0.7x cold bars.
+
+## Dec 12 override audit (user's "heating up" points overs, $3 rule-block overrides)
+- Hot runs regress: Oct-Dec, last 5 at 1.2-1.35x the season, the next game came in 0.96-0.97x the model's 0.6/0.4 base (549 and 347 player-games, two seasons). Diabate O9.5 dropped at +1.2% corrected (MISTAKES #36). To code: the over mirror of `season_base_edge`.
+- Overs need the waitlist too: Shamet's over lives only in games without Anunoby (6 of 6 vs 7 of 18). Held on his status (MISTAKES #37). To code: an over WAIT.
+- Podziemski O11.5 alt: the raw-edge BLOCK held. At the market's own mean (5 books, about 15.2) P(12+) is 0.74-0.76 against DK's -282 (0.738), so the alt rung was fair; the 15% was the model's 18.5 against the market, not a tail effect.
