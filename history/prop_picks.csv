@@ -500,3 +500,13 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-11,nba,pregame,SA @ BOS,Mitchell Robinson,pts,under,5.5,-119.0,0.67,4.0,L,6.0,-1.0,False,2026-12-11T16:49Z
 2026-12-11,nba,live,SA @ BOS,Baylor Scheierman,pts,over,13.5,-145.0,0.802,3.0,W,14.0,0.6896551724137931,False,2026-12-12T02:18Z
 2026-12-11,nba,live,SA @ BOS,Mitchell Robinson,pts,over,8.5,135.0,0.622,3.0,L,6.0,-1.0,False,2026-12-12T02:18Z
+2026-12-12,nba,pregame,MIL @ MEM,Nate Ament,pts,under,8.5,-126.0,0.846,5.0,,,,True,2026-12-12T16:49Z
+2026-12-12,nba,pregame,ATL @ POR,Kingston Flemings,pts,under,8.5,-130.0,0.794,5.0,,,,True,2026-12-12T16:49Z
+2026-12-12,nba,pregame,ATL @ POR,Ja Morant,ast,under,5.5,112.0,0.69,5.0,,,,True,2026-12-12T16:49Z
+2026-12-12,nba,pregame,ORL @ PHI,Joel Embiid,pts,under,22.5,-124.0,0.76,5.0,,,,True,2026-12-12T16:49Z
+2026-12-12,nba,pregame,CHA @ WSH,Will Riley,pts,under,5.5,-104.0,0.704,5.0,,,,False,2026-12-12T16:49Z
+2026-12-12,nba,pregame,ATL @ POR,Dyson Daniels,ast,under,5.5,105.0,0.657,5.0,,,,True,2026-12-12T16:49Z
+2026-12-12,nba,pregame,MIN @ PHX,Devin Booker,pts,under,25.5,-107.0,0.676,5.0,,,,True,2026-12-12T16:49Z
+2026-12-12,nba,pregame,MIN @ PHX,Ayo Dosunmu,ast,under,4.5,-161.0,0.777,5.0,,,,True,2026-12-12T16:49Z
+2026-12-12,nba,pregame,CHA @ WSH,Coby White,reb,under,3.5,-101.0,0.64,5.0,,,,False,2026-12-12T16:49Z
+2026-12-12,nba,pregame,CHA @ WSH,Brandon Miller,pts,under,19.5,-116.0,0.664,4.0,,,,True,2026-12-12T16:49Z
