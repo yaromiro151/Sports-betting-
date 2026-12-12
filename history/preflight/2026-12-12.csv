@@ -1,0 +1,11 @@
+source,sport,game,team,player,stat,side,line,verdict,reasons
+mine,nba,MIL @ MEM,MIL,Nate Ament,pts,under,8.5,WARN,"WARN: cold run (points): 4.6 a game last 5 vs 6.7 season; after cold runs scoring came in 18% above the model's base (169 player-games), so the under edge is mostly the cold run | WARN: fresh absence: Kyle Kuzma (30 min) just went out; usage may rise | WARN: line 8.5 vs season avg 6.7: check role | WARN: raw edge 29%: too big, find the reason before betting"
+mine,nba,ATL @ POR,ATL,Kingston Flemings,pts,under,8.5,WARN,"WARN: fresh absence: Luguentz Dort (26 min) just went out; usage may rise | WARN: line 8.5 vs season avg 6.9: check role | WARN: raw edge 23%: too big, find the reason before betting"
+mine,nba,ATL @ POR,POR,Ja Morant,ast,under,5.5,WARN,"WARN: line 5.5 vs season avg 4.4: check role | WARN: raw edge 22%: too big, find the reason before betting"
+mine,nba,ORL @ PHI,PHI,Joel Embiid,pts,under,22.5,WARN,"WARN: raw edge 21%: too big, find the reason before betting"
+mine,nba,CHA @ WSH,WSH,Will Riley,pts,under,5.5,BLOCK,"BLOCK: role changed: 19 min last 3 vs 10 season (new role = new history) | BLOCK: line 5.5 vs season avg 3.5: role or news changed (new role = new history) | WARN: raw edge 19%: too big, find the reason before betting"
+mine,nba,ATL @ POR,ATL,Dyson Daniels,ast,under,5.5,WARN,"WARN: fresh absence: Luguentz Dort (26 min) just went out; usage may rise | WARN: raw edge 17%: too big, find the reason before betting"
+mine,nba,MIN @ PHX,PHX,Devin Booker,pts,under,25.5,WARN,"WARN: raw edge 16%: too big, find the reason before betting"
+mine,nba,MIN @ PHX,MIN,Ayo Dosunmu,ast,under,4.5,WARN,"WARN: line 4.5 vs season avg 3.5: check role | WARN: raw edge 16%: too big, find the reason before betting"
+mine,nba,CHA @ WSH,CHA,Coby White,reb,under,3.5,BLOCK,BLOCK: role changed: 31 min last 3 vs 25 season (new role = new history)
+mine,nba,CHA @ WSH,CHA,Brandon Miller,pts,under,19.5,PASS,
