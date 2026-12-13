@@ -523,7 +523,7 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-13,nfl,pregame,IND @ PHI,Joe Milton,pass_cmp,under,17.5,103.0,0.796,4.0,,,,False,2026-12-13T14:56Z
 2026-12-13,nba,pregame,LAC @ SA,Brandon Ingram,pts,under,20.5,-118.0,0.723,5.0,,,,False,2026-12-13T16:49Z
 2026-12-13,nba,pregame,NO @ SAC,Yves Missi,pts,under,5.5,-123.0,0.741,5.0,,,,False,2026-12-13T16:49Z
-2026-12-13,nba,pregame,HOU @ CHI,Nic Claxton,reb,under,4.5,-115.0,0.694,5.0,,,,False,2026-12-13T16:49Z
+2026-12-13,nba,pregame,HOU @ CHI,Nic Claxton,reb,under,4.5,-115.0,0.694,4.0,,,,False,2026-12-13T16:49Z
 2026-12-13,nba,pregame,TOR @ OKC,Isaiah Hartenstein,pts,under,7.5,113.0,0.617,5.0,,,,False,2026-12-13T16:49Z
 2026-12-13,nba,pregame,LAC @ SA,Luke Kornet,ast,under,1.5,112.0,0.615,5.0,,,,False,2026-12-13T16:49Z
 2026-12-13,nba,pregame,HOU @ CHI,Buddy Hield,3pm,under,2.5,-101.0,0.634,4.0,,,,False,2026-12-13T16:49Z

@@ -11,9 +11,4 @@ id,date,sport,game,player,stat,side,line,price,stake,model_p,why,status,final,pr
 2026-12-06-1,2026-12-06,nfl,PHI @ ARI,Joe Milton,pass_cmp,under,18.5,-110.0,23.0,0.8109999999999999,Under: model 81%; over in only 33% of games,won,15.0,20.91
 2026-12-06-2,2026-12-06,nfl,SF @ NYG,Christian McCaffrey,rush_att,under,14.5,-103.0,18.0,0.748,Under: model 75%; over in only 36% of games,lost,15.0,-18.0
 2026-12-06-3,2026-12-06,nfl,GB @ NO,Chris Olave,rec,over,5.5,-105.0,9.0,0.624,Model 62% vs DK 51%; hit 73% this season,lost,1.0,-9.0
-2026-12-13-1,2026-12-13,nfl,CHI @ MIA,Kyle Monangai,rush_att,under,18.5,-122.0,20.0,0.887,Under: model 89%; over in only 14% of games,pending,,
-2026-12-13-2,2026-12-13,nfl,LAC @ LV,Fernando Mendoza,pass_cmp,under,18.5,104.0,16.0,0.7989999999999999,Under: model 80%; over in only 0% of games,pending,,
-2026-12-13-3,2026-12-13,nfl,NYG @ SEA,Malik Nabers,rec_yds,under,61.5,-111.0,13.0,0.77,Under: model 77%; over in only 33% of games,pending,,
-2026-12-13-4,2026-12-13,nba,TOR @ OKC,Immanuel Quickley,ast,over,6.5,-116.0,9.0,0.703,Model 70% vs DK 54%; hit 70% of last 10,pending,,
 2026-12-13-5,2026-12-13,nfl,NO @ CAR,Bryce Young,pass_yds,over,249.5,-112.0,9.0,0.675,Model 68% vs DK 53%; hit 75% this season,pending,,
-2026-12-13-6,2026-12-13,nfl,LA @ SF,Kyren Williams,rush_yds,over,23.5,-115.0,9.0,0.676,Model 68% vs DK 53%; hit 83% this season,pending,,

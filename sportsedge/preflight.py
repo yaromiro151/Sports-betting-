@@ -331,6 +331,23 @@ def season_base_edge(g: pd.DataFrame, r: dict) -> str | None:
 HOT_BASE_BAND = 1.2                         # last 5 at or above 1.2x the season
 HOT_BASE_SHRINK = 0.96                      # next game after a hot run, as a share of the model's base
 
+# MISTAKES #41 (Dec 13): Sengun O21.5 pts passed preflight with 5 of his last 10 over. RULES Nov 29 / Dec 3: pregame
+# points overs only when the last 10 clear the line 60%+ of the time (pregame points overs were 19 of 48, -26%).
+# The board's rule_ok checks star and defense, not this bar.
+PTS_OVER_L10 = 0.6
+
+
+def points_over_l10(g: pd.DataFrame, line: float) -> str | None:
+    """BLOCK text when a pregame points over clears `line` in under 60% of the player's last 10 games."""
+    if g is None or len(g) < 5 or "pts" not in g.columns:
+        return None
+    last = g.sort_values("game_date").pts.tail(10)
+    rate = float((last > line).mean())
+    if rate >= PTS_OVER_L10:
+        return None
+    return (f"pregame points over: {int((last > line).sum())} of his last {len(last)} over {line} ({rate:.0%}); "
+            "RULES Nov 29 / Dec 3 need 60%+ of the last 10")
+
 
 def hot_base_edge(g: pd.DataFrame, r: dict) -> str | None:
     """MISTAKES #36 (Dec 12 override audit): the over-side mirror of #34. Moussa Diabate O9.5 pts (-112) reached the
@@ -713,6 +730,10 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
                 sb = season_base_edge(g, r)       # MISTAKES #34
                 if sb:
                     out.append(("WARN", sb))
+            if p.side == "over" and p.stat == "pts" and not is_live:
+                l10 = points_over_l10(g, p.line)  # MISTAKES #41
+                if l10:
+                    out.append(("BLOCK", l10))
             if p.side == "over" and not is_live and len(g):
                 hb = hot_base_edge(g, r)          # MISTAKES #36
                 if hb:

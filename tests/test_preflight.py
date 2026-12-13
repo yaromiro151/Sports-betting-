@@ -465,3 +465,23 @@ def test_questionable_teammate_who_sat_last_game_waits_an_over():
     out = inj.assign(status="Out")
     msgs = [m for _, m in PF.nba_checks(_dec12_pick(side="over"), _dec12_priced(), box, out, NAMES)[0][2]]
     assert not any("if he returns" in m for m in msgs)
+
+
+def test_points_over_needs_60pct_of_last_10():
+    """#41, Sengun O21.5 pts (Dec 13): 5 of his last 10 over passed preflight. RULES Nov 29 / Dec 3 need 60%+."""
+    box = _dec8_box(cold=False)                       # Cold Scorer: 10 pts in all 12 games
+    pick, priced = _dec8_pick(side="over", line=9.5), _dec8_priced(line=9.5).assign(rule_ok=True, rule_note="")
+    res = PF.nba_checks(pick, priced, box, NO_INJ, NAMES)
+    assert not any("pregame points over" in m for _, m in res[0][2])           # 10 of 10
+    half = box.copy()
+    idx = half[half.player == "Cold Scorer"].index[-10:][::2]                 # 5 of the last 10 drop to 8
+    half.loc[idx, "pts"] = 8
+    res = PF.nba_checks(pick, priced, half, NO_INJ, NAMES)
+    assert any(lvl == "BLOCK" and "5 of his last 10" in m for lvl, m in res[0][2])
+    # unders and other stats are untouched
+    assert PF.points_over_l10(half.query("player == 'Cold Scorer'"), 9.5) is not None
+    res = PF.nba_checks(_dec8_pick(side="under", line=9.5), _dec8_priced(line=9.5), half, NO_INJ, NAMES)
+    assert not any("pregame points over" in m for _, m in res[0][2])
+    res = PF.nba_checks(_dec8_pick(stat="reb", side="over", line=2.5), _dec8_priced(stat="reb", line=2.5), half,
+                        NO_INJ, NAMES)
+    assert not any("pregame points over" in m for _, m in res[0][2])

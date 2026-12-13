@@ -471,3 +471,9 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   Dec 12. Watch item.
 - **Not changed:** stakes, caps, model weight, bet types, the market check, LIVE_MIN_EDGE, the playbook filters, the
   minutes blend, the wind rule, the injury re-check.
+- **Dec 13 (pick-auditor, midday):** MISTAKES #41-43. #41: Sengun O21.5 pts passed preflight at 5 of his last 10; preflight
+  now BLOCKs pregame NBA points overs under 60% of the last 10 (`preflight.points_over_l10`, RULES Nov 29 / Dec 3).
+  #42: Challenge unders were staked at 2.9-4.5% of the bank against the Dec 8 1% cap (`challenge._stake` has a 2% floor and
+  no side), had no N4 15% cap, and Mendoza was re-picked after the audit dropped it. These are proposals for the user,
+  checklist 19 for now. #43: Kornet's under went out of preflight as a WAIT, but he was a likely replacement starter for a
+  questionable Wembanyama who had no DK props. Checklist 9 now covers it. Not changed: stakes, caps, the Challenge ledger.
