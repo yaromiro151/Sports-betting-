@@ -103,3 +103,7 @@ N18. (Dec 13) Usage props first: carries, receptions, QB designed runs, pass vol
 N19. (Dec 13) Game lines go through `staking.single` at DK's price like props, and DK's number must be at least as good
      as the best other book. Weather forecast days ahead is already in the line: don't add a wind delta to a total that
      has already dropped for it, and use the forecast-wind effect, not recorded wind (17+ mph is -0.85, about 1.3 SE).
+- 11:33am ET inactives check: Hurts IR and Goedert out (confirmed on the final report); Milton starts. Milton U17.5
+  completions now +102 (attempts line 29.5 -> 30.5). Kept at $4; take +100 or better. McCord starts for MIA; Swift on
+  track to be inactive; Miami wind still 16-18 mph E (no bet there). Daniel Jones is on ATL's roster (Dalton's backup),
+  not IND's.
