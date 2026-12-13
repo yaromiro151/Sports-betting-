@@ -85,3 +85,21 @@ N18. (Dec 13) Usage props first: carries, receptions, QB designed runs, pass vol
 ## Cards
 
 <!-- New cards are appended below, newest last. -->
+
+### Dec 13, Week 14 Sunday card (built 10am ET)
+
+| Bet | Price | Units | Tag |
+|---|---|---|---|
+| Joe Milton (PHI) U17.5 completions | +103 | 0.5u ($4) | SMALL BET (auditor KEEP; backup QB, Hurts on IR) |
+
+- Dropped in audit: CHI@MIA U39.5 and MIA +16.5 (sim EV was quoted raw, not through `staking.single`; the 18 mph
+  wind was already in a total that fell 46.5 to 39.5; DK's +16.5 was the worst number, others had +17; MISTAKES #38),
+  Mendoza U18.5 completions (no QB downgrade: starter since week 10; LAC pass D 30th in completion %; Bowers back).
+- Blocked in preflight: Cook O20.5 carries (raw edge 22%), Herbert O4.5 rush att (low volume), Godwin O2.5 rec (questionable).
+- Under the bar: Mayfield O29.5 att (+0.8%), Walker O18.5 carries (+0.1%), Love O35.5 att (-1.4%).
+- SGPs: none qualified (every candidate had a blocked or sub-bar leg).
+- Sides and totals: DK within half a point of Pinnacle on every game; no edge at DK.
+
+N19. (Dec 13) Game lines go through `staking.single` at DK's price like props, and DK's number must be at least as good
+     as the best other book. Weather forecast days ahead is already in the line: don't add a wind delta to a total that
+     has already dropped for it, and use the forecast-wind effect, not recorded wind (17+ mph is -0.85, about 1.3 SE).

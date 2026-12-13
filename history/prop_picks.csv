@@ -520,3 +520,4 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-12,nba,live,DEN @ UTAH,Ace Bailey,reb,over,3.5,-340.0,0.937,5.0,,,,False,2026-12-13T03:38Z
 2026-12-12,nba,live,ATL @ POR,Scoot Henderson,pts,over,19.5,-135.0,0.81,5.0,,,,False,2026-12-13T04:09Z
 2026-12-12,nba,live,ATL @ POR,Donovan Clingan,pts,over,11.5,-110.0,0.685,5.0,,,,False,2026-12-13T04:09Z
+2026-12-13,nfl,pregame,IND @ PHI,Joe Milton,pass_cmp,under,17.5,103.0,0.796,4.0,,,,False,2026-12-13T14:56Z
