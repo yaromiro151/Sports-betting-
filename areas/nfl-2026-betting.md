@@ -14,6 +14,7 @@ and the numbered rules bank.
 | Through | Placed bets | Units (flat 1u a bet) | All logged model picks |
 |---|---|---|---|
 | Dec 10 (TNF) | 2-4 | -2.18u | 62-52, -0.57u |
+| Dec 13 (1pm window) | 2-4 (no Dec 13 placements confirmed) | -2.18u | 70-54, +4.42u |
 
 Placed means Yaron confirmed the bet. Model picks include every logged lean (Nov 25 - Dec 10).
 
@@ -108,3 +109,27 @@ N19. (Dec 13) Game lines go through `staking.single` at DK's price like props, a
   track to be inactive; Miami wind still 16-18 mph E (no bet there). Daniel Jones is on ATL's roster (Dalton's backup),
   not IND's.
 - Card page: https://claude.ai/artifact/UcKoj8sywYZTPFwLE7oUko
+
+### Dec 13 grades, 1pm window (none confirmed placed yet)
+
+| Pick | Price | Final | Result | Read right? |
+|---|---|---|---|---|
+| Milton U17.5 completions (card bet) | +103 | 10 | W | Yes: backup QB, IND led 27-0, PHI ran |
+| Bryce Young O249.5 pass yds (Challenge, $9) | -112 | 312 | W +$8.04 | Yes: Rattler-led NO gave up yards (52-35) |
+| HT: Bijan U11.5 carries | -110 | 8 | W | Yes: ATL trailed, threw |
+| HT: Waddle O52.5 rec yds | -115 | 57 | W | Yes |
+| HT: Stroud O25.5 completions | -105 | 32 | W | Yes: OT helped |
+| HT: Saquon O58.5 rush yds | -115 | 43 | L | No: PHI shut out 27-0, run game died with Milton |
+| HT: Chase Brown O4.5 catches | +100 | 4 | L | Near miss |
+| HT: Hubbard O29.5 carries | -105 | 31 | W | Yes: CAR led all half 2 |
+| HT: Otton O5.5 catches | -135 | 9 | W | Yes |
+| HT: St. Brown O8.5 catches | -160 | 10 | W | Yes |
+| HT: Caleb Williams O15.5 rush yds | -110 | 20 | W | Yes |
+
+- Halftime overrides ("no blocks", user Dec 13) went 7-2, +3.96u flat. Card + halftime model picks 8-2, +4.99u.
+- Lesson (N20 candidate, needs more games): a halftime rush-yards over for a trailing team's back (Saquon, down 17)
+  lost; the volume picks that matched the score (leader's carries, trailer's catches) went 7-1.
+- Challenge balance after Young: $452.34.
+- 4pm: 7 bold pregame alt-line overs logged (Bowers 80+, Evans 70+, CMC 50+ rec, Deebo 20+ rush, Darnold 15+ rush,
+  Skattebo 40+ rush, Charbonnet 90+), and 5 halftime overrides (CMC O69.5 rush yds, Deebo O4.5 rec, Bech O19.5 rec yds,
+  Likely O63.5 rec yds, Darnold O1.5 rush yds). Grade in the Dec 14 review.
