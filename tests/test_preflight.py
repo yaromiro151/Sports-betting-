@@ -485,3 +485,23 @@ def test_points_over_needs_60pct_of_last_10():
     res = PF.nba_checks(_dec8_pick(stat="reb", side="over", line=2.5), _dec8_priced(stat="reb", line=2.5), half,
                         NO_INJ, NAMES)
     assert not any("pregame points over" in m for _, m in res[0][2])
+
+
+def test_nfl_alt_line_off_the_board_warns(monkeypatch):
+    """MISTAKES #44: Love 250+ pass yds (alt, -171) was checked against the 268.5 main line at -112 with no word
+    that the line differed. A pick on a line the board doesn't have gets a WARN naming the board line."""
+    _pin_weight(monkeypatch)
+    res = PF.nfl_checks(_pick(line=4.5), _priced(model_over=0.65), _nfl_weekly(),
+                        pd.DataFrame(columns=["player", "status"]), set())
+    msgs = [m for lvl, m in res[0][2] if lvl == "WARN"]
+    assert _verdict(res) == "WARN" and any("isn't on the DK board" in m and "6.5" in m for m in msgs)
+    # the board's own line: no such WARN (the clean pick still passes)
+    res = PF.nfl_checks(_pick(), _priced(model_over=0.65), _nfl_weekly(), pd.DataFrame(columns=["player", "status"]),
+                        set())
+    assert _verdict(res) == "PASS" and not any("isn't on the DK board" in m for _, m in res[0][2])
+
+
+def test_off_board_line_helper():
+    assert PF.off_board_line({"line": 268.5}, 249.5)[0][0] == "WARN"
+    assert PF.off_board_line({"line": 268.5}, 268.5) == []
+    assert PF.off_board_line({"line": float("nan")}, 249.5) == []

@@ -477,3 +477,11 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   no side), had no N4 15% cap, and Mendoza was re-picked after the audit dropped it. These are proposals for the user,
   checklist 19 for now. #43: Kornet's under went out of preflight as a WAIT, but he was a likely replacement starter for a
   questionable Wembanyama who had no DK props. Checklist 9 now covers it. Not changed: stakes, caps, the Challenge ledger.
+- **Dec 13 (pick-auditor, SNF BUF @ GB):** all 4 picks dropped. Mistakes #44-46. #44: preflight checked SGP alt rungs
+  (Love 250+, Golden 5+, Watson 4+) against the main line without saying so. It now WARNs "isn't on the DK board"
+  (`preflight.off_board_line`, NFL and NBA pregame, 2 tests). #45: the SGPs carried an under leg (N5) and a BLOCKed leg,
+  and SGP2 was priced by a hand sim at fair +239; `parlay_script` gives +315 and a conflict flag. Checklist 20; a
+  preflight `--sgp` path is proposed. #46: the Allen U225.5 edge was his last-3 dip (an 81-yd game); at his season base
+  it is -0.5%. Checklist 11 now covers NFL unders, and an NFL season-base check is proposed. Cook O20.5 att: the 24%
+  rests on GB's last 2 games of carries faced (27.5 a game through week 10, league 27.0); corrected it is +1-3%, so no
+  override was recommended. Not changed: stakes, caps, rules, the Challenge ledger.

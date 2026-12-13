@@ -77,6 +77,18 @@ def stake_check(r, side: str) -> dict | None:
 RAW_UNDER_BLOCK = 0.20
 
 
+def off_board_line(r: dict, line: float) -> list:
+    """MISTAKES #44 (Dec 13, SNF): a pregame pick on a line the board doesn't have (an alt rung) is matched to the
+    nearest board row, so the edge, price and model checks below are the board line's, not the pick's. Love 250+ pass
+    yds (DK alt -171) came out as "shrunk edge -1.9% at DK -112 (p 0.510)": the 268.5 main line. Say so, so nobody
+    quotes it as the pick's (the live path BLOCKs a line mismatch already, #30)."""
+    bl = r.get("line")
+    if bl is None or pd.isna(bl) or float(bl) == float(line):
+        return []
+    return [("WARN", f"line {line:g} isn't on the DK board: the model, edge and market checks here are for DK's "
+                     f"{float(bl):g} line; price the {line:g} rung with staking.single at its own DK price")]
+
+
 def _market_edge(r, side: str, out: list, live: bool = False, block_under_at: float | None = None) -> None:
     ok = r.get(f"mkt_ok_{side[0]}")
     if ok is not None and pd.notna(ok) and not bool(ok):
@@ -192,6 +204,8 @@ def nfl_checks(picks: pd.DataFrame, priced: pd.DataFrame, w: pd.DataFrame, inj: 
         is_live = live is not None and getattr(p, "source", "") == "extra"
         if len(m):
             r = m.iloc[0].to_dict()
+            if not is_live:
+                out += off_board_line(r, p.line)
             if p.side == "over" and not bool(r.get("rule_ok", True)):
                 out.append(("BLOCK", f"{'pregame ' if is_live else ''}rule: {r.get('note') or 'not rule-ok'}"))
             _ratio_checks(r, out, live=is_live)
@@ -715,6 +729,8 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
         is_live = live is not None and getattr(p, "source", "") == "extra"
         if len(m):
             r = m.iloc[0].to_dict()
+            if not is_live:
+                out += off_board_line(r, p.line)
             if p.side == "over" and not bool(r.get("rule_ok", True)):
                 lr = live_row(live, p.player, p.stat, p.line) if is_live else None
                 if lr is not None and HT_PREGAME_RULE_WAIVED and _halftime_pass(lr):

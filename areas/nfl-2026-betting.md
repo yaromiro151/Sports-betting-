@@ -133,3 +133,16 @@ N19. (Dec 13) Game lines go through `staking.single` at DK's price like props, a
 - 4pm: 7 bold pregame alt-line overs logged (Bowers 80+, Evans 70+, CMC 50+ rec, Deebo 20+ rush, Darnold 15+ rush,
   Skattebo 40+ rush, Charbonnet 90+), and 5 halftime overrides (CMC O69.5 rush yds, Deebo O4.5 rec, Bech O19.5 rec yds,
   Likely O63.5 rec yds, Darnold O1.5 rush yds). Grade in the Dec 14 review.
+
+### Dec 13 SNF, BUF @ GB deep dive (user asked for "the deepest analysis"): no pregame bets
+- Page: https://claude.ai/artifact/VajxYSzsDQayq5Pj5PnHGZ
+- Market: BUF -2.5 everywhere (opened GB -1.5), total 51.5 (opened 49.5); model BUF by 3.4, total 49. Lambeau 28-33F,
+  about 6 mph, dry. Rousseau OUT (BUF's top edge rusher); Jacobs active; GB OL Banks/Rhyan/Monk questionable.
+- Profile: BUF lowest pass rate (48%), #1 in carries; GB highest pass rate (62%), 3.1 ypc; GB pass D 3rd in YPA allowed.
+- Script split (similar lines, scaled to market 58% BUF): BUF 8+ 28%, BUF 1-7 30%, GB 1-7 22%, GB 8+ 20%.
+- Audit dropped all four: Allen U225.5 (edge only from his last 3; season base -0.5%), Cook O20.5 carries (GB's
+  30.3 carries faced is a 2-game script blip; 27.5 through week 10; corrected +1-3%), SGP1 (under leg in a parlay
+  breaks N5; Cook leg blocked), SGP2 (fair +315 via `parlay_script`, not the +239 from my hand sim; legs conflict).
+- N20. (Dec 13) A defense's carries or attempts faced over its last 2 games is script, not identity: check the
+  season number before using it (Cook carries). Price SGPs with `staking.parlay_script`, never a hand sim, and keep
+  unders out of them (N5).
