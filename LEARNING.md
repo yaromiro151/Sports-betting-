@@ -441,3 +441,33 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 ## Dec 13 NFL card audit (4 picks: 1 KEEP, 3 DROP)
 - Game lines go through `staking.single` too (MISTAKES #38). The CHI @ MIA total and the MIA spread were quoted at the sim's raw EV (+4.3%, +4.7%). The shrunk edge was -0.9% and -0.8%, stake $0. A wind delta fitted on recorded game-day wind against the close isn't an edge over a close set on the forecast. In the 17+ mph bucket the residual is -0.85 (n=112, about 1.3 SE). DK's +16.5 was half a point worse than the market's +17. To code: a preflight path for spread and total picks.
 - A huge QB-completions under edge came from an opponent factor built on attempts (IND opponents throw 28.8 a game, league 32.6), not from an elite pass defense (IND is 31st in yards per attempt). Re-price at the season base before deciding. Milton kept at +2.1%. Mendoza dropped: he is the incumbent starter, LAC's pass defense is soft, and Bowers returns to a receiver room his history doesn't have.
+
+## Learning coach review 2026-12-13 (night of Dec 12; full write-up: history/reviews/2026-12-13.md)
+- **Night:** placed unders 2-2, -$1.29 (Embiid and Booker won).
+  - Flemings lost to a teammate's in-game exit: Jalen Johnson left 9 minutes in, and Flemings played 39 minutes.
+  - Morant lost on 39 minutes against a 28 average, partly covering Scoot's fouls.
+  - Halftime 0-4 by ticket (logged, not marked placed).
+  - Pregame drops 3-3 (-$0.17 if bet). Heating-up overrides 2-3 (-$5.26 if bet); the auditor saved $5.26 net.
+  - Your D403 won $1,140 through Early Exit (Wagner, 6 ast, left in the 3rd). Bank $444.30.
+- **All time:** NBA 191-178 (-12.5 units); placed 173-160 (-8.6). NFL 62-52.
+- **Mistakes #39 and #40 (coded):**
+  - #39: a live parlay went out with no gate. `tracker.log` now refuses ungated live picks, and the morning re-run
+    lists them.
+  - #40: the halftime audit missed an in-game exit. `preflight --live` WARNs from ESPN's "won't return" notes.
+  - Tests: 146 pass (7 new in tests/test_review_dec13.py).
+- **The halftime blend misses late fouls** (4,443 player-games, Oct 29 - Dec 12):
+  - A 3rd foul before 6:00 of the 2nd: 1.15x the blend's second-half minutes (80).
+  - A 3rd foul in the 2nd's last 6 minutes: 0.93x (212).
+  - 4+ fouls: 0.84x (18).
+  - The Dec 11 average (0.98x) hid the two cancelling errors.
+  - The foul WARN text is corrected. The model change is a proposal.
+- **Big raw-edge unders:** 20%+ raw edge went 15-17 (-4.1 units) while the model said 79%. 10-20% went 26-21 (+2.5).
+  Kept on the WARN since Dec 6: 1-5. Proposal: BLOCK.
+- **The halftime board beat the picks:**
+  - 10%+ live overs went 26-13 (+12.3 units), the model at 66% against 67% hit.
+  - The playbook took 3 lines (1-2), the only close game.
+  - Team up 6+ went 17-5 on the board.
+- **Live calibration, Dec 10-12 (955 lines):** threes 1.12x the projection, points 0.94x. Model and DK Brier tied on
+  Dec 12. Watch item.
+- **Not changed:** stakes, caps, model weight, bet types, the market check, LIVE_MIN_EDGE, the playbook filters, the
+  minutes blend, the wind rule, the injury re-check.

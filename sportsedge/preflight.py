@@ -508,9 +508,20 @@ def foul_note(lr: dict) -> str:
     ml = lr.get("mins_left", float("nan"))
     head = f"foul trouble: {pf:.0f} fouls by period {per}; the live model's {ml:.1f} minutes left"
     st = lr.get("starter")
+    if _L.HT_MINUTES_BLEND and per <= 2 and pf >= 4:
+        # Dec 13 review (Ace Bailey, 4 fouls by 4:09 of the 2nd, a -340 parlay leg): the blend reads the minutes a foul
+        # has already cost, not the bench time still to come. 4+ first-half fouls: 0.84x the blend's second-half
+        # minutes (18 player-games, Oct 29 - Dec 12; 28% fouled out). Bailey: 16.2 projected, 8 played
+        return (f"{head} come from the halftime minutes blend, which does NOT read 4+ first-half fouls: those players "
+                "played 0.84x the blend's second half (18 player-games, 28% fouled out). Expect fewer minutes; "
+                "a minutes-dependent leg (needs 1 at a short price) is the most exposed")
     if _L.HT_MINUTES_BLEND and per <= 2 and pf < 5:
-        return (f"{head} come from the halftime minutes blend (user OK Dec 11), which reads his first-half minutes; "
-                "under it the foul effect was gone (starters 0.99x, bench 18+ 0.98x): don't cut them again")
+        # Dec 13 review: the Dec 11 average (3+ fouls: starters 0.99x, bench 0.98x) hides two errors that cancel. A 3rd
+        # foul before 6:00 of the 2nd has already cost first-half minutes: 1.15x the blend (80 player-games). One in
+        # the 2nd's last 6 minutes hasn't: 0.93x (212; both eras agree). Scoot Henderson, 3rd foul at 3:19: 0.70x
+        return (f"{head} come from the halftime minutes blend (user OK Dec 11), which reads his first-half minutes. "
+                "Check when the 3rd foul came: before 6:00 of the 2nd it is in them (1.15x the blend, 80 player-games): "
+                "don't cut them again; in the 2nd's last 6 minutes it isn't (0.93x, 212): the second half runs short")
     if pf >= 5 and not (per <= 2 and st is not None and pd.notna(st) and int(st) == 1):
         return (f"{head} already include the {FOUL_FIVE_CUT}x five-foul cut (5 fouls entering the 4th: 0.83x of a "
                 "usual 4th, 18 games): don't cut them again")
@@ -524,10 +535,51 @@ def foul_note(lr: dict) -> str:
             "0.90x the second half of other bench players after 3+ first-half fouls (69 games, Dec 11 review)")
 
 
+EXIT_RE = r"(?:won't|will not|did not|didn't|wouldn't|would not|isn't expected to|not expected to) return"
+
+
+def in_game_exits(inj: pd.DataFrame, now=None, hours: float = 8) -> pd.DataFrame:
+    """Players ESPN says won't return to tonight's game (MISTAKES #40, Dec 12). The ATL @ POR halftime audit said "no
+    one left the game"; Jalen Johnson (ATL, 34 min) had left 9 minutes in with an ankle sprain ("will not return",
+    04:08Z). Only recent entries (ESPN's `date`, last `hours`) count, so an old comment doesn't flag a later game."""
+    if inj is None or inj.empty or "comment" not in inj.columns:
+        return pd.DataFrame(columns=list(getattr(inj, "columns", [])))
+    hit = inj.comment.fillna("").str.contains(EXIT_RE, case=False, regex=True)
+    if "date" in inj.columns:
+        now = pd.Timestamp.now(tz="UTC") if now is None else pd.Timestamp(now)
+        now = now.tz_localize("UTC") if now.tzinfo is None else now
+        when = pd.to_datetime(inj.date, utc=True, errors="coerce")
+        hit &= (when >= now - pd.Timedelta(hours=hours)) & (when <= now + pd.Timedelta(hours=1))
+    return inj[hit]
+
+
+def ungated_live(date: str, picks: pd.DataFrame | None = None, pre_dir: Path | None = None) -> pd.DataFrame:
+    """Live picks logged for `date` with no row in any live gate record (history/preflight/<date>-live-*.csv).
+    MISTAKES #39 (Dec 12): the DEN @ UTAH halftime parlay (Sensabaugh 25+ pts, Ace Bailey 4+ reb at -340) went to the
+    user "with a manual check only". The gate would have BLOCKed both legs (alt lines not on the snapshot, team down 10,
+    wing rebounds) and WARNed Bailey's 4 first-half fouls. A BLOCKed pick the user overrides is gated; a missing one
+    isn't."""
+    pre_dir = Path(pre_dir) if pre_dir is not None else ROOT / "history/preflight"
+    if picks is None:
+        picks = pd.read_csv(ROOT / "history/prop_picks.csv")
+    lv = picks[(picks.date == date) & (picks.kind == "live")]
+    if lv.empty:
+        return lv
+    recs = [pd.read_csv(f) for f in sorted(pre_dir.glob(f"{date}-live-*.csv"))]
+    rec = pd.concat(recs, ignore_index=True) if recs else pd.DataFrame(columns=["player", "stat", "side", "line"])
+    seen = {(_norm(r.player), r.stat, r.side, float(r.line)) for r in rec.itertuples(index=False)}
+    keep = [(_norm(r.player), r.stat, r.side, float(r.line)) not in seen for r in lv.itertuples(index=False)]
+    return lv[keep]
+
+
 def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj: pd.DataFrame,
-               names: dict, rosters: dict | None = None, live: pd.DataFrame | None = None) -> list[list]:
-    """`live`: a live snapshot. Extra picks ("extra" source) are then live picks, priced from it (MISTAKES #20)."""
+               names: dict, rosters: dict | None = None, live: pd.DataFrame | None = None,
+               now=None) -> list[list]:
+    """`live`: a live snapshot. Extra picks ("extra" source) are then live picks, priced from it (MISTAKES #20).
+    `now`: the time for the in-game exit read (default: the clock)."""
     full2abbr = {v: k for k, v in names.items()}
+    exits = in_game_exits(inj, now) if live is not None else pd.DataFrame()
+    exits = exits.assign(abbr=exits.team_name.map(full2abbr)) if not exits.empty else exits
     inj = ruled_out(inj)
     inj = inj.assign(abbr=inj.team_name.map(full2abbr)) if not inj.empty else inj
     status = {_norm(p): s for p, s in zip(inj.player, inj.status)} if not inj.empty else {}
@@ -655,6 +707,11 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
                                           "(waived for halftime playbook overs, user Dec 10)"))
                        if lvl == "BLOCK" and m.startswith("pregame market check") else (lvl, m) for lvl, m in out]
             out += live_checks(p, lr)
+            if not exits.empty:     # MISTAKES #40: a player who left tonight changes both teams' minutes and roles
+                for x in exits[exits.abbr.isin(p.game.split(" @ "))].itertuples(index=False):
+                    out.append(("WARN", f"in-game exit: {x.player} ({x.abbr}) won't return tonight (ESPN: "
+                                        f"\"{str(x.comment)[:90]}\"): the live minutes and the pregame roles don't "
+                                        "know it; re-read both teams' rotations before betting"))
         res.append([p, team, out])
     return res
 
@@ -779,6 +836,11 @@ def main(argv=None):
     print(df.to_string(index=False))
     print(f"\n{(df.verdict == 'BLOCK').sum()} BLOCK, {(df.verdict == 'WAIT').sum()} WAIT, "
           f"{(df.verdict == 'WARN').sum()} WARN, {(df.verdict == 'PASS').sum()} PASS -> {out}")
+    if not a.live and not a.csv:      # the morning re-run: live picks that never went through the live gate (#39)
+        ug = ungated_live(a.date)
+        for r in ug.itertuples(index=False):
+            print(f"UNGATED live pick (MISTAKES #39): {r.player} {r.side} {r.line:g} {r.stat} ({r.game}) has no row in "
+                  f"history/preflight/{a.date}-live-*.csv")
 
 
 if __name__ == "__main__":

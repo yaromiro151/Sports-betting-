@@ -42,10 +42,23 @@ def save(df: pd.DataFrame) -> None:
     df[COLS].to_csv(PATH, index=False)
 
 
-def log(rows: list[dict] | pd.DataFrame) -> pd.DataFrame:
-    """Add picks (skips exact duplicates of date/sport/kind/player/stat/side/line)."""
+def log(rows: list[dict] | pd.DataFrame, ungated_ok: bool = False) -> pd.DataFrame:
+    """Add picks (skips exact duplicates of date/sport/kind/player/stat/side/line).
+
+    Live picks must have gone through the live gate first (`preflight --live <snapshot> --csv <picks>`, which writes
+    history/preflight/<date>-live-*.csv). MISTAKES #39 (Dec 12): a halftime parlay was sent "with a manual check only";
+    the gate would have BLOCKed both legs. A gated pick logs whatever its verdict (a BLOCK the user overrides is his
+    call); an ungated one raises unless `ungated_ok=True` (say why in the commit)."""
     df = load()
     new = pd.DataFrame(rows).reindex(columns=COLS)
+    if not ungated_ok and (new.kind == "live").any():
+        from .preflight import ungated_live
+        for d in new[new.kind == "live"].date.unique():
+            ug = ungated_live(d, new)
+            if not ug.empty:
+                names = ", ".join(f"{r.player} {r.side} {r.line:g} {r.stat}" for r in ug.itertuples(index=False))
+                raise ValueError(f"live pick(s) not gated: {names}. Run `python -m sportsedge.preflight {d} --live "
+                                 "<snapshot> --csv <picks>` first (MISTAKES #39)")
     from datetime import datetime, timezone
     new["placed"] = new["placed"].fillna(True)
     new["logged_at"] = new["logged_at"].fillna(datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"))

@@ -137,9 +137,9 @@ date,bet_id,placed_et,game,bet_type,odds,wager,result,paid,player,prop,leg_resul
 2026-12-07,D401,12:41pm,DAL@SEA,4-pick SGP,2000,80.0,L,0.0,George Pickens,6+ rec,L
 2026-12-07,D401,12:41pm,DAL@SEA,4-pick SGP,2000,80.0,L,0.0,Zach Charbonnet,110+ rush+rec yds,W
 2026-12-08,D402,12:04pm,BOS@ATL,single,109,4.0,L,0.0,Kingston Flemings,U0.5 3pm,L
-2026-12-12,D403,,ORL@PHI,6-pick SGP (Early Exit: +3500 to +1900),1900,60.0,pending (5 of 5 live legs hit),,Franz Wagner,7+ ast,"early exit (6 ast, left in Q3)"
-2026-12-12,D403,,ORL@PHI,6-pick SGP (Early Exit: +3500 to +1900),1900,60.0,pending (5 of 5 live legs hit),,Desmond Bane,4+ 3pm,W
-2026-12-12,D403,,ORL@PHI,6-pick SGP (Early Exit: +3500 to +1900),1900,60.0,pending (5 of 5 live legs hit),,Tristan da Silva,3+ 3pm,W
-2026-12-12,D403,,ORL@PHI,6-pick SGP (Early Exit: +3500 to +1900),1900,60.0,pending (5 of 5 live legs hit),,Anthony Black,4+ reb,W
-2026-12-12,D403,,ORL@PHI,6-pick SGP (Early Exit: +3500 to +1900),1900,60.0,pending (5 of 5 live legs hit),,Anthony Black,4+ ast,W
-2026-12-12,D403,,ORL@PHI,6-pick SGP (Early Exit: +3500 to +1900),1900,60.0,pending (5 of 5 live legs hit),,VJ Edgecombe,4+ ast,W
+2026-12-12,D403,,ORL@PHI,6-pick SGP (Early Exit: +3500 to +1900),1900,60.0,W,1200.0,Franz Wagner,"7+ ast (6 ast, left 2:34 into Q3 with a left ankle sprain; Early Exit protected)",V
+2026-12-12,D403,,ORL@PHI,6-pick SGP (Early Exit: +3500 to +1900),1900,60.0,W,1200.0,Desmond Bane,4+ 3pm,W
+2026-12-12,D403,,ORL@PHI,6-pick SGP (Early Exit: +3500 to +1900),1900,60.0,W,1200.0,Tristan da Silva,3+ 3pm,W
+2026-12-12,D403,,ORL@PHI,6-pick SGP (Early Exit: +3500 to +1900),1900,60.0,W,1200.0,Anthony Black,4+ reb,W
+2026-12-12,D403,,ORL@PHI,6-pick SGP (Early Exit: +3500 to +1900),1900,60.0,W,1200.0,Anthony Black,4+ ast,W
+2026-12-12,D403,,ORL@PHI,6-pick SGP (Early Exit: +3500 to +1900),1900,60.0,W,1200.0,VJ Edgecombe,4+ ast,W

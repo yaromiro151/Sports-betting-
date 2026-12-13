@@ -261,6 +261,18 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
     player-games). Out of sample, 2025-26 regular season: 1.10x (1,944), and 1.165x in the same Oct-Dec window (388).
     In those spots the model put the under at the nearest half-rung at 55%; it happened 46% (Oct-Dec, both seasons)
     and 51% (all of 2025-26). A cold run is not a reason for the under, for points, threes or rebounds.
+  - **Added Dec 13 (learning review, MISTAKES #39-#40; only tightens):**
+    - **No ungated live picks.** A live pick reaches the user only after `preflight --live <snapshot> --csv <picks>` (that
+      is the Dec 6 gate). `tracker.log` refuses a live pick with no row in `history/preflight/<date>-live-*.csv`, and the
+      morning re-run lists any that slipped through. Each leg of a live parlay is gated at the line bet; an alt line not
+      in the snapshot is a BLOCK until the live check is re-run with it. Dec 12: the DEN @ UTAH parlay went out "with a
+      manual check only"; the gate BLOCKs both legs.
+    - **In-game exits.** `preflight --live` WARNs when ESPN says a player in the game won't return. Dec 12: Jalen Johnson
+      (ATL) left 9 minutes in, and the halftime audit said no one had left.
+    - **Foul timing under the halftime blend** (WARN text; the model is unchanged until the user decides). League-wide,
+      4,443 player-games (Oct 29 - Dec 12): a 3rd foul before 6:00 of the 2nd is already in the blend (1.15x its
+      second-half minutes, 80); one in the 2nd's last 6 minutes isn't (0.93x, 212; both halves of the sample agree);
+      a 4th isn't (0.84x, 18; 28% fouled out). The Dec 11 average (0.98-0.99x) hid the two cancelling errors.
 
 - **User decisions, Dec 8 (after the learning review; user said OK to all seven):**
   - #14 QB-change block: unchanged (not yet; revisit at 15 cleared cases). Proposal A: no. Proposal B: no.
