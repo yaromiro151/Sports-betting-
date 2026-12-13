@@ -259,9 +259,10 @@ def test_questionable_teammate_who_sat_only_the_last_game_warns():
     sat_two = sat_last[~((sat_last.player == "Big Starter") & (sat_last.game_date == prev))]
     assert not any("sat the last game" in m for _, m in PF.nba_checks(_dec8_pick(), _dec8_priced(), sat_two, inj,
                                                                        NAMES)[0][2])
-    # overs are not held for a teammate's status
-    assert not any("sat the last game" in m for _, m in PF.nba_checks(_dec8_pick(side="over"), _dec8_priced(),
-                                                                       sat_last, inj, NAMES)[0][2])
+    # overs don't get this under WARN; since #37 (Dec 12) they WAIT instead: a returning regular cuts their minutes
+    over = PF.nba_checks(_dec8_pick(side="over"), _dec8_priced(), sat_last, inj, NAMES)[0][2]
+    assert not any("played the one before" in m for _, m in over)
+    assert any(lvl == "WAIT" and "if he returns" in m for lvl, m in over)
 
 
 def test_main_on_a_day_with_no_picks(capsys):
@@ -415,3 +416,52 @@ def test_likely_replacement_starter_warns():
     assert PF.replacement_starter(g, qg, sorted(box.game_date.unique())) is None
     g = box[box.player == "Bench Forward"]
     assert PF.replacement_starter(g, qg.assign(starter=0), sorted(box.game_date.unique())) is None
+
+
+DIABATE_PTS = [10, 8, 12, 9, 11, 7, 10, 9, 8, 11, 10, 14, 7, 10, 19, 15]   # season 10.6, last 5 13.0 (1.22x)
+
+
+def test_hot_base_edge_warns_when_the_hot_run_is_the_over_edge(monkeypatch):
+    """#36, Diabate O9.5 pts (-113/-113): +2.4% on the board, +1.2% at 0.96x the base after a 1.22x hot run."""
+    _pin_weight(monkeypatch)
+    dia = dict(stat="pts", mu=11.8, line=9.5, over=-113, under=-113)
+    msg = PF.hot_base_edge(pd.DataFrame({"pts": DIABATE_PTS}), dia)
+    assert msg and "edge from a hot run" in msg and "+1.2%" in msg and "1.22x" in msg
+    # not hot, threes, fewer than 10 games, or no over price: quiet
+    assert PF.hot_base_edge(pd.DataFrame({"pts": [11] * 15}), dia) is None
+    assert PF.hot_base_edge(pd.DataFrame({"3pm": [1] * 10 + [3] * 5}), dict(dia, stat="3pm", line=1.5)) is None
+    assert PF.hot_base_edge(pd.DataFrame({"pts": DIABATE_PTS[-9:]}), dia) is None
+    assert PF.hot_base_edge(pd.DataFrame({"pts": DIABATE_PTS}), dict(dia, over=float("nan"))) is None
+    # a big enough edge survives the 0.96x base
+    assert PF.hot_base_edge(pd.DataFrame({"pts": DIABATE_PTS}), dict(dia, mu=14.0)) is None
+
+
+def test_hot_base_edge_runs_in_nba_checks_for_overs_only(monkeypatch):
+    _pin_weight(monkeypatch)
+    dates = pd.date_range("2026-11-01", periods=len(DIABATE_PTS), freq="2D").strftime("%Y-%m-%d")
+    box = pd.DataFrame(dict(game_date=dates, team="UTAH", player="Cold Scorer", min=32, pts=DIABATE_PTS, reb=4,
+                            ast=3, starter=1))
+    priced = pd.DataFrame([dict(player="Cold Scorer", stat="pts", line=9.5, over=-113, under=-113, mu=11.8,
+                                season=10.6, model_over=0.685, rule_ok=True, mkt_ok_o=True, mkt_ok_u=True)])
+    res = PF.nba_checks(_dec8_pick(side="over", line=9.5), priced, box, NO_INJ, NAMES)
+    assert any("edge from a hot run" in m for _, m in res[0][2])
+    res = PF.nba_checks(_dec8_pick(line=9.5), priced, box, NO_INJ, NAMES)
+    assert not any("edge from a hot run" in m for _, m in res[0][2])
+
+
+def test_questionable_teammate_who_sat_last_game_waits_an_over():
+    """#37, Shamet O10.5 pts: Anunoby (questionable, 30+ min) had sat NY's last 2; with him playing Shamet was 10.2
+    pts in 26 min, without him 15.2 in 34. Preflight's questionable-teammate WAIT only read unders."""
+    inj = pd.DataFrame([dict(team_name="Utah Jazz", player="Kuz Starter", status="Questionable")])
+    box = _dec12_box(out_fresh=False)                 # Kuz sat the last two
+    msgs = [(l, m) for l, m in PF.nba_checks(_dec12_pick(side="over"), _dec12_priced(), box, inj, NAMES)[0][2]]
+    assert ("WAIT", next(m for l, m in msgs if "if he returns" in m)) in msgs
+    # he played the last game: his presence is already in the recent numbers, no over WAIT
+    msgs = [m for _, m in PF.nba_checks(_dec12_pick(side="over"), _dec12_priced(), _dec12_box(), inj, NAMES)[0][2]]
+    assert not any("if he returns" in m for m in msgs)
+    # unders keep their own rules; Out isn't questionable
+    msgs = [m for _, m in PF.nba_checks(_dec12_pick(), _dec12_priced(), box, inj, NAMES)[0][2]]
+    assert not any("if he returns" in m for m in msgs)
+    out = inj.assign(status="Out")
+    msgs = [m for _, m in PF.nba_checks(_dec12_pick(side="over"), _dec12_priced(), box, out, NAMES)[0][2]]
+    assert not any("if he returns" in m for m in msgs)

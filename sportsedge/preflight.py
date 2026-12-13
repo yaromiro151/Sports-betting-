@@ -319,6 +319,38 @@ def season_base_edge(g: pd.DataFrame, r: dict) -> str | None:
             "model's base (Oct-Dec, two seasons), so the under edge is the cold run")
 
 
+HOT_BASE_BAND = 1.2                         # last 5 at or above 1.2x the season
+HOT_BASE_SHRINK = 0.96                      # next game after a hot run, as a share of the model's base
+
+
+def hot_base_edge(g: pd.DataFrame, r: dict) -> str | None:
+    """MISTAKES #36 (Dec 12 override audit): the over-side mirror of #34. Moussa Diabate O9.5 pts (-112) reached the
+    audit at +2.5% shrunk: his last 5 were 1.23x his season (13.0 vs 10.5, the 19 on 12 FTA), and the 0.6 season +
+    0.4 last-5 base carried the hot run into the over. Oct-Dec, last 5 at 1.2-1.35x the season: the next game came in
+    0.97x the model's base in 2025-26 (549 player-games) and 0.96x in 2026-27 (347). So re-price the over at 0.96x the
+    base and WARN when `staking.single` then gives less than the 1.5% bar: the over edge is the hot run."""
+    s = r.get("stat")
+    if s not in COLD_BASE_FLOOR or s not in g.columns or len(g) < 10:
+        return None
+    season, l5 = g[s].mean(), g[s].tail(5).mean()
+    if season < COLD_BASE_FLOOR[s] or l5 < HOT_BASE_BAND * season:
+        return None
+    mu, line, under, over = r.get("mu"), r.get("line"), r.get("under"), r.get("over")
+    if any(v is None or pd.isna(v) for v in (mu, line, over)) or line <= 0:
+        return None
+    from .props import DISPERSION, prob_at_least
+    from .staking import single
+    mu_h = mu * HOT_BASE_SHRINK
+    p_over = prob_at_least(mu_h, DISPERSION[s], int(np.floor(line)) + 1)
+    st = single(p_over, over, other=None if under is None or pd.isna(under) else under, side="over")
+    if st["edge"] >= MIN_SHRUNK_EDGE:
+        return None
+    return (f"edge from a hot run: {l5:.1f} {s} a game last 5 vs {season:.1f} season ({l5 / season:.2f}x); at "
+            f"{HOT_BASE_SHRINK:.2f}x the base (mu {mu_h:.1f}) the shrunk edge is {st['edge']:+.1%} at DK {over:+.0f}, "
+            f"under the {MIN_SHRUNK_EDGE:.1%} bar. After hot runs (1.2x+) the next game came in 3-4% below the model's "
+            "base (Oct-Dec, two seasons)")
+
+
 def replacement_starter(g: pd.DataFrame, qg: pd.DataFrame, team_dates: list) -> tuple[int, int, float] | None:
     """MISTAKES #35 (Dec 12 audit). Nate Ament U8.5 pts: Kyle Kuzma (MIL starter, 26 min on Dec 10) was ruled out,
     and Ament, a bench player (4 starts in 23 games), had started both MIL games Kuzma missed (35 and 20 min). The
@@ -577,6 +609,13 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
                     out.append(("WARN", f"teammate {q.player} questionable ({avg_min:.0f} min) sat the last game but "
                                         "played the one before: if he sits again his absence is barely in the history; "
                                         "check his status and re-price at the pre-tip check"))
+                # MISTAKES #37 (Dec 12): Shamet O10.5 pts was priced from a season mean that mixes two roles (10.2
+                # pts in 26 min with Anunoby, 15.2 in 34 without); Anunoby, questionable, had sat NY's last 2. For
+                # an over, a regular who sat the last game and may return cuts the minutes the over depends on.
+                if (q.status in ("Questionable", "Day-To-Day") and avg_min >= 20 and not played_last
+                        and p.side == "over"):
+                    out.append(("WAIT", f"teammate {q.player} questionable ({avg_min:.0f} min) sat the last game: "
+                                        "if he returns, the minutes this over depends on drop; wait for his status"))
                 if q.status == "Out" and avg_min >= 25 and qg.game_date.max() in last2 and p.side == "under":
                     out.append(("WARN", f"fresh absence: {q.player} ({avg_min:.0f} min) just went out; usage may rise"))
                     rs = replacement_starter(g, qg, dates)
@@ -602,6 +641,10 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
                 sb = season_base_edge(g, r)       # MISTAKES #34
                 if sb:
                     out.append(("WARN", sb))
+            if p.side == "over" and not is_live and len(g):
+                hb = hot_base_edge(g, r)          # MISTAKES #36
+                if hb:
+                    out.append(("WARN", hb))
         else:
             out.append(("WARN", "not on today's priced board: can't re-check model or market"))
         if is_live:
