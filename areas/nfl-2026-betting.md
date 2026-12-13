@@ -107,3 +107,4 @@ N19. (Dec 13) Game lines go through `staking.single` at DK's price like props, a
   completions now +102 (attempts line 29.5 -> 30.5). Kept at $4; take +100 or better. McCord starts for MIA; Swift on
   track to be inactive; Miami wind still 16-18 mph E (no bet there). Daniel Jones is on ATL's roster (Dalton's backup),
   not IND's.
+- Card page: https://claude.ai/artifact/UcKoj8sywYZTPFwLE7oUko
