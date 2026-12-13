@@ -321,3 +321,14 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
   - **No minutes re-count drops on live overs:** the pick-auditor no longer drops a live over on a hand re-count of
     minutes (MISTAKES 31: five such drops all won). News, a role change tonight and unseen foul trouble still count.
   - Proposal 3 (bench foul cut) not needed: the blend absorbs it.
+
+## Dec 13 (user OK on the Dec 13 review's four proposals)
+- **NBA pregame unders with a 20%+ raw model edge are blocked** (`preflight.RAW_UNDER_BLOCK`). They went 15-17, -4.1u
+  (model 79%, hit 47%, 32 picks); 10-20% went 26-21, +2.5u. 15-20% stays a WARN. NFL keeps the WARN (NBA evidence).
+- **Halftime minutes read foul timing** (`live.HT_FOUL_LATE3_CUT` 0.93x for a 3rd foul in the 2nd's last 6 minutes,
+  212 player-games; `HT_FOUL_FOUR_CUT` 0.84x for 4 first-half fouls, 18; 5 fouls keep the 0.83x cut). The live box
+  sets `foul3_late` from ESPN play-by-play. The early-3rd-foul boost (1.15x, 80) waits for a 2025-26 test.
+- **No halftime parlays** (`live.HT_PARLAYS = False`). If the user asks, every leg passes as a single first, $5 cap.
+- **"Props anyway" at halftime** = overs that fail only the score filter (team up or down 6+), at the 10% live edge
+  (`live.props_anyway`; printed by `sportsedge.halftime` when the playbook is empty). 96 lines, about +10%.
+- Kept as is: the #35 replacement-starter check stays a WARN until 10 cases.

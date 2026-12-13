@@ -58,10 +58,50 @@ def worth_betting(g: dict) -> bool:
     return g["played"] >= 24 and g["lead"] >= 10
 
 
+_FOUL_EXCL = re.compile(r"technical|techfoul|3-seconds|turnover|free throw", re.I)
+
+
+def _truthy(v) -> bool:
+    return v is not None and not (isinstance(v, float) and np.isnan(v)) and bool(v)
+
+
+def _clock_secs(t) -> float:
+    t = str(t)
+    if ":" in t:
+        m, sec = t.split(":")
+        return int(m) * 60 + float(sec)
+    return float(t)
+
+
+def foul_times(plays: list) -> dict:
+    """ESPN play-by-play -> {player id: elapsed game seconds of each personal foul} (the Dec 13 review's parser)."""
+    out = {}
+    for p in plays or []:
+        ty = (p.get("type") or {}).get("text", "")
+        parts = [x["athlete"]["id"] for x in (p.get("participants") or []) if x.get("athlete")]
+        if not parts or not ("Foul" in ty or "Charge" in ty) or _FOUL_EXCL.search(ty):
+            continue
+        per = int((p.get("period") or {}).get("number", 0) or 0)
+        cl = _clock_secs((p.get("clock") or {}).get("displayValue", "0"))
+        t = (per - 1) * 720 + (720 - cl) if per <= 4 else 2880 + (per - 5) * 300 + (300 - cl)
+        out.setdefault(str(parts[0]), []).append(t)
+    return out
+
+
+def late_third_foul(times: list) -> bool:
+    """Exactly 3 first-half fouls, the 3rd in the 2nd quarter's last 6 minutes."""
+    h1 = sorted(t for t in times if t <= 1440)
+    return len(h1) == 3 and h1[2] >= LATE_Q2_FROM
+
+
 def live_box(espn_id: str, game: dict) -> pd.DataFrame:
     data = get_json(P.SUMMARY, {"event": espn_id})
     g = dict(game_id=espn_id, game_date="", home=game["home"])
-    return pd.DataFrame(P._parse_box(g, data, fouls=True))
+    df = pd.DataFrame(P._parse_box(g, data, fouls=True))
+    if len(df):
+        ft = foul_times(data.get("plays", []))
+        df["foul3_late"] = [late_third_foul(ft.get(str(pid), [])) for pid in df.pid]
+    return df
 
 
 HOT = 1.5          # scoring at 1.5x his usual per-minute rate (with real volume) = on a heater
@@ -98,6 +138,18 @@ FOUL_HALF_CUT = 0.89   # 3+ fouls by halftime (starters)
 HT_MINUTES_BLEND = True
 HT_BLEND = {"bench": (0.20, 0.975), "starter": (0.30, 1.025)}
 HT_BLEND_WINDOW = (18.0, 26.0)     # minutes played in the game
+# Foul timing under the blend (Dec 13 review, user OK Dec 13). 2026-27 play-by-play, 291 games, 4,443 player-games:
+# the blend reads minutes a foul has already cost, not the bench time still to come. Second-half minutes vs the blend
+# were 0.93x after a 3rd foul in the 2nd quarter's last 6 minutes (212; both halves of the season agree) and 0.84x
+# after exactly 4 first-half fouls (18; 5 fouls keep FOUL_FIVE_CUT). The early-3rd-foul boost (1.15x, 80) is not
+# applied until it is tested on 2025-26.
+HT_FOUL_LATE3_CUT = 0.93
+HT_FOUL_FOUR_CUT = 0.84
+LATE_Q2_FROM = 1080.0              # elapsed game seconds at 6:00 of the 2nd quarter
+# Halftime parlays (Dec 13 review, user OK Dec 13): not offered. The one sent (Dec 12, Sensabaugh + Bailey) skipped the
+# gate and lost; none are in the playbook's graded record. If the user asks for one, every leg must first pass as a
+# single (playbook + preflight --live + auditor), $5 cap.
+HT_PARLAYS = False
 FOUL_FIVE_CUT = 0.83   # 5 fouls
 
 
@@ -122,6 +174,12 @@ def project(row: pd.Series, season: pd.DataFrame, game: dict, stat: str) -> tupl
         w, k = HT_BLEND["starter" if starter else "bench"]
         pace = row["min"] / max(game["played"], 1.0) * GAME_MIN
         mins_left = min(max(w * season_min + (1 - w) * pace * k - row["min"], 0.0), left_game)
+        f = row.get("fouls", row.get("pf", 0))
+        f = 0.0 if f is None or pd.isna(f) else float(f)
+        if f == 4:
+            mins_left *= HT_FOUL_FOUR_CUT
+        elif f == 3 and _truthy(row.get("foul3_late")):
+            mins_left *= HT_FOUL_LATE3_CUT
     else:
         # tonight's minutes pace counts when a player is clearly in a bigger role than usual
         pace_min = row["min"] / max(game["played"], 1.0) * GAME_MIN * 0.9 if game["played"] >= 12 else 0.0
@@ -190,6 +248,7 @@ def price_live(board: pd.DataFrame, box_now: pd.DataFrame, season_box: pd.DataFr
             heat=round(heat, 2), hot=bool(heat >= HOT),
             # for preflight --live (MISTAKES #20): fouls so far and the period, so foul trouble is visible
             pf=float(b["fouls"]) if "fouls" in b.index and pd.notna(b["fouls"]) else np.nan,
+            foul3_late=bool(_truthy(b["foul3_late"])) if "foul3_late" in b.index else np.nan,
             period=int(game.get("period", 0) or 0),
             # MISTAKES #28 (Dec 11 review): tonight's starter flag, the one `project` uses for the foul cut. `role` is
             # the season read (under 80% starts), so LaRavia (started tonight, role=True) was taken for a bench player
@@ -288,6 +347,19 @@ def halftime_playbook(priced: pd.DataFrame, min_edge: float = LIVE_MIN_EDGE) -> 
     df["ht_why"] = ["; ".join(w) for w in whys]
     df["ht_tier"] = [ht_tier(r) for _, r in df.iterrows()]
     return df.sort_values(["ht_ok", "ht_tier", "edge_over"], ascending=[False, True, False]).reset_index(drop=True)
+
+
+def props_anyway(board: pd.DataFrame, min_edge: float = LIVE_MIN_EDGE) -> pd.DataFrame:
+    """Halftime "props anyway" (Dec 13 review, user OK Dec 13): when the playbook finds nothing, offer only overs that
+    fail the score filter (team up or down 6+) and nothing else, at the live edge minimum. 96 such lines made about
+    +10%; 13-7 on Dec 12. Everything else that fails stays off the list."""
+    if board is None or board.empty:
+        return board
+    keep = []
+    for _, r in board.iterrows():
+        why = halftime_why(r, min_edge)
+        keep.append(bool(why) and all(w.startswith(("team up", "team down")) for w in why))
+    return board[keep]
 
 
 def check(event_map: dict[str, str] | None = None, force: list[str] | None = None,

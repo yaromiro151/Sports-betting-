@@ -71,7 +71,13 @@ def stake_check(r, side: str) -> dict | None:
     return single(mp, price, other=None if other is None or pd.isna(other) else other, side=side)
 
 
-def _market_edge(r, side: str, out: list, live: bool = False) -> None:
+# Dec 13 review (user OK Dec 13): NBA pregame unders with a 20%+ raw model edge went 15-17, -4.1u (model 79%, hit 47%,
+# 32 picks); 10-20% went 26-21, +2.5u. Since Dec 6 the ones kept through the "too big" WARN went 1-5. NBA only: the
+# evidence is NBA, and NFL raw edges get re-priced by the auditor (Milton, Dec 13: 30% raw, +2.1% re-priced).
+RAW_UNDER_BLOCK = 0.20
+
+
+def _market_edge(r, side: str, out: list, live: bool = False, block_under_at: float | None = None) -> None:
     ok = r.get(f"mkt_ok_{side[0]}")
     if ok is not None and pd.notna(ok) and not bool(ok):
         out.append(("BLOCK", "pregame market check: DK was 3+ pts worse than a solid read before tip (no live market "
@@ -84,7 +90,10 @@ def _market_edge(r, side: str, out: list, live: bool = False) -> None:
     price = r[_side_cols(side)[0]]
     if pd.notna(price):
         e = mp - implied_prob(price)
-        if e >= 0.15:
+        if side == "under" and block_under_at is not None and e >= block_under_at:
+            out.append(("BLOCK", f"raw edge {e:.0%} on a pregame under: NBA unders at 20%+ raw edge went 15-17, -4.1u "
+                                 "(model 79%, hit 47%; user OK Dec 13)"))
+        elif e >= 0.15:
             out.append(("BLOCK" if side == "over" else "WARN",
                         f"raw edge {e:.0%}: too big, find the reason before betting"))
     s = stake_check(r, side)
@@ -512,16 +521,27 @@ def foul_note(lr: dict) -> str:
         # Dec 13 review (Ace Bailey, 4 fouls by 4:09 of the 2nd, a -340 parlay leg): the blend reads the minutes a foul
         # has already cost, not the bench time still to come. 4+ first-half fouls: 0.84x the blend's second-half
         # minutes (18 player-games, Oct 29 - Dec 12; 28% fouled out). Bailey: 16.2 projected, 8 played
-        return (f"{head} come from the halftime minutes blend, which does NOT read 4+ first-half fouls: those players "
-                "played 0.84x the blend's second half (18 player-games, 28% fouled out). Expect fewer minutes; "
-                "a minutes-dependent leg (needs 1 at a short price) is the most exposed")
+        if pf == 4:
+            return (f"{head} already include the {_L.HT_FOUL_FOUR_CUT}x cut for 4 first-half fouls (18 player-games, "
+                    "28% fouled out; user OK Dec 13): don't cut them again. A minutes-dependent leg (needs 1 at a short "
+                    "price) is still the most exposed")
+        return (f"{head} come from the halftime minutes blend plus the {FOUL_FIVE_CUT}x five-foul cut: don't cut them "
+                "again. 4+ first-half fouls played 0.84x the blend's second half (18, 28% fouled out)")
     if _L.HT_MINUTES_BLEND and per <= 2 and pf < 5:
         # Dec 13 review: the Dec 11 average (3+ fouls: starters 0.99x, bench 0.98x) hides two errors that cancel. A 3rd
         # foul before 6:00 of the 2nd has already cost first-half minutes: 1.15x the blend (80 player-games). One in
         # the 2nd's last 6 minutes hasn't: 0.93x (212; both eras agree). Scoot Henderson, 3rd foul at 3:19: 0.70x
+        late = lr.get("foul3_late")
+        if pf == 3 and late is not None and not (isinstance(late, float) and pd.isna(late)):
+            if bool(late):
+                return (f"{head} already include the {_L.HT_FOUL_LATE3_CUT}x cut for a 3rd foul in the 2nd's last 6 "
+                        "minutes (212 player-games; user OK Dec 13): don't cut them again")
+            return (f"{head} come from the halftime minutes blend, which reads a 3rd foul that came before 6:00 of the "
+                    "2nd (those players played 1.15x the blend, 80): don't cut them again")
         return (f"{head} come from the halftime minutes blend (user OK Dec 11), which reads his first-half minutes. "
                 "Check when the 3rd foul came: before 6:00 of the 2nd it is in them (1.15x the blend, 80 player-games): "
-                "don't cut them again; in the 2nd's last 6 minutes it isn't (0.93x, 212): the second half runs short")
+                "don't cut them again; in the 2nd's last 6 minutes the model cuts 0.93x only when the snapshot has "
+                "foul3_late (this one doesn't): cut by hand")
     if pf >= 5 and not (per <= 2 and st is not None and pd.notna(st) and int(st) == 1):
         return (f"{head} already include the {FOUL_FIVE_CUT}x five-foul cut (5 fouls entering the 4th: 0.83x of a "
                 "usual 4th, 18 games): don't cut them again")
@@ -688,7 +708,7 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
                                          "kept until the user decides)" if is_live else
                                          f"rule: {r.get('rule_note') or 'not rule-ok'}"))
             _ratio_checks(r, out, live=is_live)
-            _market_edge(r, p.side, out, live=is_live)
+            _market_edge(r, p.side, out, live=is_live, block_under_at=RAW_UNDER_BLOCK)
             if p.side == "under" and not is_live and len(g):
                 sb = season_base_edge(g, r)       # MISTAKES #34
                 if sb:

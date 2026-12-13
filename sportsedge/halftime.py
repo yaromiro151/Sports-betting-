@@ -64,7 +64,8 @@ def run(teams: list[str], tag: str, date: str | None = None, min_edge: float = L
         pf = PF.run(date, extra_csv=str(pcsv), live_csv=str(snap))
         pf = pf[pf.source == "extra"]
         pf.to_csv(ROOT / f"history/preflight/{date}-live-{snap.stem}.csv", index=False)
-    return dict(games=games, snapshot=snap, board=board, picks=picks, preflight=pf, credits=credits)
+    anyway = L.props_anyway(board, min_edge=min_edge) if not len(picks) else board.iloc[0:0]
+    return dict(games=games, snapshot=snap, board=board, picks=picks, preflight=pf, credits=credits, anyway=anyway)
 
 
 def main(argv=None):
@@ -87,6 +88,10 @@ def main(argv=None):
             "model_over", "edge_over"]
     print("\nPlaybook overs:")
     print(res["picks"][cols + ["stake"]].to_string(index=False) if len(res["picks"]) else "none")
+    if not len(res["picks"]):
+        a = res.get("anyway")
+        print("\nProps anyway (fail only the score filter, 10%+ edge; user OK Dec 13; no halftime parlays):")
+        print(a[cols + ["ht_why"]].to_string(index=False) if a is not None and len(a) else "none")
     near = b[~b.ht_ok & (b.ht_why.str.count(";") == 0)].head(12)
     print("\nOne reason short:")
     print(near[cols + ["ht_why"]].to_string(index=False) if len(near) else "none")

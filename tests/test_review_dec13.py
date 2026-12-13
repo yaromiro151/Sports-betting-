@@ -114,8 +114,74 @@ def test_live_gate_warns_on_an_in_game_exit_in_the_game():
 # ---- the foul WARN under the halftime minutes blend ----
 
 def test_foul_note_says_the_blend_misses_four_fouls_and_a_late_third():
+    # Dec 13 user OK: the model now cuts 4 first-half fouls (0.84x) and a late 3rd (0.93x), so the note says so
     four = PF.foul_note(dict(pf=4.0, period=2, mins_left=16.2, starter=1))       # Ace Bailey at 2:57 of the 2nd
-    assert "does NOT read 4+ first-half fouls" in four and "0.84x" in four and "don't cut" not in four
+    assert "0.84x cut for 4 first-half fouls" in four and "don't cut them again" in four
     three = PF.foul_note(dict(pf=3.0, period=2, mins_left=16.3, starter=0))      # Scoot Henderson at 2:53 of the 2nd
-    assert "halftime minutes blend" in three and "0.93x, 212" in three and "1.15x" in three
+    assert "halftime minutes blend" in three and "0.93x" in three and "1.15x" in three and "cut by hand" in three
     assert "foul effect was gone" not in three
+
+
+# ---- Dec 13 user OK: the four approved changes ----
+import numpy as np  # noqa: E402
+import pandas as pd  # noqa: E402
+from sportsedge import live as LV  # noqa: E402
+
+
+def _season13():
+    return pd.DataFrame([dict(player="A", _n="a", game_date=f"2026-11-{d:02d}", min=30.0, pts=18.0, reb=6.0,
+                              ast=3.0, starter=0, **{"3pm": 2.0}) for d in range(1, 11)])
+
+
+def _row13(fouls, late=False):
+    return pd.Series({"player": "A", "_n": "a", "team": "X", "min": 14.0, "pts": 14.0, "reb": 3.0, "ast": 1.0,
+                      "3pm": 1.0, "starter": 0, "fouls": fouls, "foul3_late": late})
+
+
+def test_halftime_blend_cuts_four_fouls_and_a_late_third_only():
+    g = {"played": 24.0, "lead": 2}
+    _, m0 = LV.project(_row13(0), _season13(), g, "pts")
+    _, m3e = LV.project(_row13(3, late=False), _season13(), g, "pts")
+    _, m3l = LV.project(_row13(3, late=True), _season13(), g, "pts")
+    _, m4 = LV.project(_row13(4), _season13(), g, "pts")
+    _, m5 = LV.project(_row13(5), _season13(), g, "pts")
+    assert m3e == m0                                            # early 3rd: no change (the 1.15x boost isn't applied)
+    assert abs(m3l - LV.HT_FOUL_LATE3_CUT * m0) < 1e-9
+    assert abs(m4 - LV.HT_FOUL_FOUR_CUT * m0) < 1e-9
+    assert abs(m5 - LV.FOUL_FIVE_CUT * m0) < 1e-9               # 5 fouls: the old cut, not both
+
+
+def test_late_third_foul_from_play_by_play():
+    def foul(pid, per, clock, ty="Personal Foul"):
+        return {"type": {"text": ty}, "participants": [{"athlete": {"id": pid}}], "period": {"number": per},
+                "clock": {"displayValue": clock}}
+    plays = [foul("1", 1, "9:00"), foul("1", 2, "10:00"), foul("1", 2, "3:19"),           # Scoot: 3rd at 3:19 of Q2
+             foul("2", 1, "9:00"), foul("2", 1, "2:00"), foul("2", 2, "8:00"),            # early 3rd
+             foul("3", 1, "5:00"), foul("3", 2, "5:00", ty="Technical Foul"), foul("3", 2, "1:00")]
+    ft = LV.foul_times(plays)
+    assert LV.late_third_foul(ft["1"]) and not LV.late_third_foul(ft["2"])
+    assert len(ft["3"]) == 2 and not LV.late_third_foul(ft["3"])                         # technicals don't count
+
+
+def test_props_anyway_keeps_only_lines_failing_the_score_filter():
+    base = dict(stat="pts", need=8, exp_left=10.0, over=-130, edge_over=0.15, stale=False, team_lead=12.0)
+    rows = pd.DataFrame([dict(base, player="lead only"),
+                         dict(base, player="lead and edge", edge_over=0.05),
+                         dict(base, player="assists", stat="ast"),
+                         dict(base, player="close game", team_lead=2.0)])
+    rows = rows.assign(team_lead=rows.team_lead)
+    out = LV.props_anyway(rows)
+    assert list(out.player) == ["lead only"]
+    assert LV.HT_PARLAYS is False
+
+
+def test_nba_pregame_under_with_20pct_raw_edge_blocks_nfl_warns():
+    r = dict(model_over=0.20, under=-110, over=-110, mkt_ok_u=True)
+    nba, nfl = [], []
+    PF._market_edge(r, "under", nba, block_under_at=PF.RAW_UNDER_BLOCK)
+    PF._market_edge(r, "under", nfl)
+    assert any(v == "BLOCK" and "20%+ raw edge" in m for v, m in nba)
+    assert any(v == "WARN" and "too big" in m for v, m in nfl) and not any(v == "BLOCK" for v, _ in nfl)
+    mid = []
+    PF._market_edge(dict(r, model_over=0.35), "under", mid, block_under_at=PF.RAW_UNDER_BLOCK)   # 13% raw: no BLOCK
+    assert not any(v == "BLOCK" for v, _ in mid)
