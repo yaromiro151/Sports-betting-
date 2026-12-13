@@ -539,3 +539,10 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-13,nfl,live,TB @ BAL,Cade Otton,rec,over,5.5,-135.0,0.72,5.0,,,,False,2026-12-13T19:29Z
 2026-12-13,nfl,live,TEN @ DET,Amon-Ra St. Brown,rec,over,8.5,-160.0,0.77,3.0,,,,False,2026-12-13T19:29Z
 2026-12-13,nfl,live,CHI @ MIA,Caleb Williams,rush_yds,over,15.5,-110.0,0.75,3.0,,,,False,2026-12-13T19:29Z
+2026-12-13,nfl,pregame,LAC @ LV,Brock Bowers,rec_yds,over,79.5,149.0,0.43,3.0,,,,False,2026-12-13T20:39Z
+2026-12-13,nfl,pregame,LA @ SF,Mike Evans,rec_yds,over,69.5,155.0,0.5,4.0,,,,False,2026-12-13T20:39Z
+2026-12-13,nfl,pregame,LA @ SF,Christian McCaffrey,rec_yds,over,49.5,207.0,0.41,3.0,,,,False,2026-12-13T20:39Z
+2026-12-13,nfl,pregame,LA @ SF,Deebo Samuel,rush_yds,over,19.5,241.0,0.5,2.0,,,,False,2026-12-13T20:39Z
+2026-12-13,nfl,pregame,NYG @ SEA,Sam Darnold,rush_yds,over,14.5,199.0,0.45,3.0,,,,False,2026-12-13T20:39Z
+2026-12-13,nfl,pregame,NYG @ SEA,Cam Skattebo,rush_yds,over,39.5,171.0,0.59,3.0,,,,False,2026-12-13T20:39Z
+2026-12-13,nfl,pregame,NYG @ SEA,Zach Charbonnet,rush_yds,over,89.5,170.0,0.42,3.0,,,,False,2026-12-13T20:39Z
