@@ -1,0 +1,559 @@
+player,team,stat,line,over,under,now,need,exp_left,model_over,edge_over,edge_under,stale,qb_change,note,game,margin
+Kenneth Walker III,KC,anytime_td,0.5,-105,,0.0,1.0,0.3,0.284,-0.228,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Ja'Marr Chase,CIN,anytime_td,0.5,310,,0.0,1.0,0.1,0.084,-0.16,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Travis Kelce,KC,anytime_td,0.5,320,,0.0,1.0,0.1,0.121,-0.117,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Josh Downs,KC,anytime_td,0.5,350,,0.0,1.0,0.0,0.023,-0.199,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Rashee Rice,KC,anytime_td,0.5,370,,0.0,1.0,0.0,0.03,-0.183,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Tee Higgins,CIN,anytime_td,0.5,450,,0.0,1.0,0.2,0.186,0.004,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Samaje Perine,CIN,anytime_td,0.5,450,,0.0,1.0,0.1,0.08,-0.102,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Chase Brown,CIN,anytime_td,0.5,475,,0.0,1.0,0.0,0.037,-0.137,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Emmett Johnson,KC,anytime_td,0.5,650,,0.0,1.0,0.1,0.132,-0.001,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Xavier Worthy,KC,anytime_td,0.5,650,,0.0,1.0,0.1,0.057,-0.077,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Noah Gray,KC,anytime_td,0.5,850,,0.0,1.0,0.0,0.012,-0.093,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Patrick Mahomes,KC,anytime_td,0.5,900,,0.0,1.0,0.0,0.012,-0.088,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Mike Gesicki,CIN,anytime_td,0.5,1000,,0.0,1.0,0.1,0.072,-0.018,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Andrei Iosivas,CIN,anytime_td,0.5,1200,,0.0,1.0,0.0,0.0,-0.077,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Cyrus Allen,KC,anytime_td,0.5,1200,,0.0,1.0,0.0,0.012,-0.064,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Jack Endries,CIN,anytime_td,0.5,1600,,0.0,1.0,0.0,0.019,-0.04,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Drew Sample,CIN,anytime_td,0.5,1700,,0.0,1.0,0.0,0.025,-0.031,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Colbie Young,CIN,anytime_td,0.5,1700,,0.0,1.0,0.1,0.092,0.037,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Dohnte Meyers,CIN,anytime_td,0.5,2500,,0.0,1.0,0.0,0.012,-0.026,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Jake Briningstool,KC,anytime_td,0.5,2500,,0.0,1.0,0.0,0.0,-0.038,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Andrew Armstrong,KC,anytime_td,0.5,4000,,0.0,1.0,0.0,0.019,-0.006,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Tahj Brooks,CIN,anytime_td,0.5,6000,,0.0,1.0,0.0,0.0,-0.016,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Jaydn Ott,KC,anytime_td,0.5,7000,,0.0,1.0,0.0,0.0,-0.014,,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Patrick Mahomes,KC,pass_att,35.5,-120,-115.0,16.0,20.0,16.9,0.314,-0.232,0.151,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Joe Burrow,CIN,pass_att,33.5,-130,-105.0,19.0,15.0,18.6,0.688,0.123,-0.201,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Patrick Mahomes,KC,pass_cmp,21.5,-115,-115.0,8.0,14.0,9.8,0.187,-0.348,0.278,True,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Joe Burrow,CIN,pass_cmp,20.5,-135,100.0,11.0,10.0,11.6,0.628,0.053,-0.128,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Patrick Mahomes,KC,pass_int,1.5,185,-250.0,1.0,1.0,0.6,0.474,0.124,-0.189,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Joe Burrow,CIN,pass_int,0.5,245,-350.0,0.0,1.0,0.1,0.114,-0.176,0.108,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Patrick Mahomes,KC,pass_tds,1.5,180,-245.0,0.0,2.0,0.4,0.055,-0.302,0.235,True,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Joe Burrow,CIN,pass_tds,0.5,-155,115.0,0.0,1.0,0.5,0.379,-0.229,0.156,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Joe Burrow,CIN,pass_yds,233.5,-115,-120.0,122.0,112.0,130.5,0.624,0.089,-0.169,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Patrick Mahomes,KC,pass_yds,219.5,-115,-120.0,60.0,160.0,97.3,0.111,-0.424,0.343,True,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Ja'Marr Chase,CIN,rec_yds,74.5,-120,-115.0,45.0,30.0,43.6,0.637,0.092,-0.172,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Travis Kelce,KC,rec_yds,63.5,-115,-115.0,34.0,30.0,30.8,0.526,-0.009,-0.061,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Tee Higgins,CIN,rec_yds,42.5,-115,-115.0,20.0,23.0,27.8,0.568,0.033,-0.102,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Rashee Rice,KC,rec_yds,35.5,-115,-115.0,10.0,26.0,16.6,0.321,-0.214,0.144,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Chase Brown,CIN,rec_yds,29.5,-115,-120.0,23.0,7.0,17.8,0.836,0.301,-0.381,True,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Josh Downs,KC,rec_yds,28.5,-120,-115.0,0.0,29.0,11.8,0.171,-0.375,0.294,True,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Mike Gesicki,CIN,rec_yds,25.5,-120,-115.0,22.0,4.0,18.9,0.824,0.279,-0.359,True,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Kenneth Walker III,KC,rec_yds,25.5,-115,-120.0,16.0,10.0,14.8,0.672,0.137,-0.217,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Xavier Worthy,KC,rec_yds,10.5,-115,-115.0,0.0,11.0,7.8,0.426,-0.109,0.039,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Emmett Johnson,KC,rec_yds,9.5,-110,-120.0,0.0,10.0,8.2,0.471,-0.053,-0.017,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Noah Gray,KC,rec_yds,7.5,-115,-120.0,0.0,8.0,5.4,0.413,-0.122,0.041,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Samaje Perine,CIN,rec_yds,7.5,150,-205.0,7.0,1.0,8.0,0.762,0.362,-0.434,True,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Jack Endries,CIN,rec_yds,5.5,-105,-130.0,5.0,1.0,7.0,0.758,0.246,-0.323,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Andrei Iosivas,CIN,rec_yds,0.5,-115,-115.0,0.0,1.0,7.8,0.713,0.178,-0.248,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Cyrus Allen,KC,rec_yds,0.5,-105,-130.0,0.0,1.0,4.8,0.681,0.169,-0.246,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Ja'Marr Chase,CIN,rec,6.5,-125,-110.0,4.0,3.0,3.6,0.659,0.103,-0.183,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Travis Kelce,KC,rec,5.5,100,-135.0,3.0,3.0,2.5,0.451,-0.049,-0.025,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Kenneth Walker III,KC,rec,4.5,-110,-125.0,3.0,2.0,2.4,0.65,0.126,-0.205,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Chase Brown,CIN,rec,4.5,100,-135.0,3.0,2.0,2.6,0.688,0.188,-0.262,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Rashee Rice,KC,rec,4.5,115,-160.0,2.0,3.0,2.0,0.331,-0.134,0.053,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Tee Higgins,CIN,rec,2.5,-135,100.0,1.0,2.0,1.7,0.498,-0.077,0.002,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Josh Downs,KC,rec,2.5,100,-135.0,0.0,3.0,1.0,0.091,-0.409,0.334,True,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Mike Gesicki,CIN,rec,1.5,-130,-105.0,1.0,1.0,1.1,0.639,0.074,-0.151,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Jack Endries,CIN,rec,1.5,-110,-120.0,1.0,1.0,1.0,0.606,0.082,-0.151,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Emmett Johnson,KC,rec,1.5,110,-150.0,0.0,2.0,0.8,0.178,-0.298,0.222,True,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Samaje Perine,CIN,rec,1.5,140,-195.0,1.0,1.0,0.8,0.552,0.135,-0.213,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Noah Gray,KC,rec,0.5,-225,165.0,0.0,1.0,0.6,0.425,-0.268,0.198,True,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Xavier Worthy,KC,rec,0.5,-220,160.0,0.0,1.0,0.6,0.464,-0.224,0.151,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Andrei Iosivas,CIN,rec,0.5,-115,-115.0,0.0,1.0,0.5,0.387,-0.148,0.078,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Cyrus Allen,KC,rec,0.5,-110,-125.0,0.0,1.0,0.3,0.268,-0.255,0.176,True,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Kenneth Walker III,KC,rush_att,19.5,-125,-105.0,11.0,9.0,10.5,0.631,0.075,-0.143,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Chase Brown,CIN,rush_att,12.5,-140,105.0,8.0,5.0,6.4,0.699,0.115,-0.186,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Samaje Perine,CIN,rush_att,7.5,-115,-120.0,3.0,5.0,3.4,0.269,-0.266,0.186,True,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Patrick Mahomes,KC,rush_att,2.5,-105,-130.0,1.0,2.0,1.2,0.327,-0.185,0.108,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Kenneth Walker III,KC,rush_yds,91.5,-115,-120.0,48.0,44.0,47.4,0.549,0.014,-0.094,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Chase Brown,CIN,rush_yds,75.5,-115,-120.0,55.0,21.0,35.8,0.888,0.353,-0.433,True,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Samaje Perine,CIN,rush_yds,20.5,-120,-115.0,6.0,15.0,10.3,0.364,-0.181,0.101,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",7.0
+Patrick Mahomes,KC,rush_yds,14.5,-115,-120.0,8.0,7.0,6.5,0.504,-0.031,-0.05,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Emmett Johnson,KC,rush_yds,7.5,-110,-120.0,4.0,4.0,12.7,0.678,0.154,-0.224,False,False,,"KC @ CIN (0:03 - 2nd, 6-13)",-7.0
+Bijan Robinson,ATL,anytime_td,0.5,155,,0.0,1.0,0.2,0.154,-0.239,,False,False,,"ATL @ CLE (Halftime, 6-17)",-11.0
+Dylan Sampson,CLE,anytime_td,0.5,340,,0.0,1.0,0.1,0.053,-0.174,,False,False,,"ATL @ CLE (Halftime, 6-17)",11.0
+Harold Fannin Jr.,CLE,anytime_td,0.5,425,,0.0,1.0,0.0,0.049,-0.142,,False,False,,"ATL @ CLE (Halftime, 6-17)",11.0
+KC Concepcion,CLE,anytime_td,0.5,600,,0.0,1.0,0.1,0.099,-0.044,,False,False,,"ATL @ CLE (Halftime, 6-17)",11.0
+Kyle Pitts,ATL,anytime_td,0.5,900,,0.0,1.0,0.0,0.049,-0.051,,False,False,,"ATL @ CLE (Halftime, 6-17)",-11.0
+Shedeur Sanders,CLE,anytime_td,0.5,950,,0.0,1.0,0.0,0.0,-0.095,,False,False,,"ATL @ CLE (Halftime, 6-17)",11.0
+Jahan Dotson,ATL,anytime_td,0.5,1000,,0.0,1.0,0.0,0.03,-0.061,,False,False,,"ATL @ CLE (Halftime, 6-17)",-11.0
+Jerry Jeudy,CLE,anytime_td,0.5,1500,,0.0,1.0,0.1,0.088,0.025,,False,False,,"ATL @ CLE (Halftime, 6-17)",11.0
+Zachariah Branch,ATL,anytime_td,0.5,1500,,0.0,1.0,0.0,0.0,-0.062,,False,False,,"ATL @ CLE (Halftime, 6-17)",-11.0
+Charlie Woerner,ATL,anytime_td,0.5,1700,,0.0,1.0,0.0,0.012,-0.043,,False,False,,"ATL @ CLE (Halftime, 6-17)",-11.0
+Tylan Wallace,CLE,anytime_td,0.5,1900,,0.0,1.0,0.0,0.0,-0.05,,False,False,,"ATL @ CLE (Halftime, 6-17)",11.0
+Olamide Zaccheaus,ATL,anytime_td,0.5,2200,,0.0,1.0,0.0,0.0,-0.043,,False,False,,"ATL @ CLE (Halftime, 6-17)",-11.0
+Chris Blair,ATL,anytime_td,0.5,2500,,0.0,1.0,0.0,0.0,-0.038,,False,False,,"ATL @ CLE (Halftime, 6-17)",-11.0
+Blake Whiteheart,CLE,anytime_td,0.5,2800,,0.0,1.0,0.0,0.012,-0.022,,False,False,,"ATL @ CLE (Halftime, 6-17)",11.0
+Austin Hooper,ATL,anytime_td,0.5,2800,,0.0,1.0,0.0,0.012,-0.022,,False,False,,"ATL @ CLE (Halftime, 6-17)",-11.0
+Carsen Ryan,CLE,anytime_td,0.5,3500,,0.0,1.0,0.0,0.0,-0.028,,False,False,,"ATL @ CLE (Halftime, 6-17)",11.0
+Khalil Herbert,ATL,anytime_td,0.5,3500,,0.0,1.0,0.0,0.0,-0.028,,False,False,,"ATL @ CLE (Halftime, 6-17)",-11.0
+Zaire Mitchell-Paden,CLE,anytime_td,0.5,4000,,0.0,1.0,0.0,0.0,-0.024,,False,False,,"ATL @ CLE (Halftime, 6-17)",11.0
+Nick Muse,ATL,anytime_td,0.5,4000,,0.0,1.0,0.0,0.012,-0.012,,False,False,,"ATL @ CLE (Halftime, 6-17)",-11.0
+Malachi Corley,CLE,anytime_td,0.5,4500,,0.0,1.0,0.0,0.0,-0.022,,False,False,,"ATL @ CLE (Halftime, 6-17)",11.0
+Shedeur Sanders,CLE,pass_att,34.5,100,-135.0,23.0,12.0,12.7,0.547,0.047,-0.122,True,True,QB change: Shedeur Sanders for Deshaun Watson; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",11.0
+Shedeur Sanders,CLE,pass_cmp,28.5,-110,-125.0,21.0,8.0,10.8,0.739,0.215,-0.294,True,True,QB change: Shedeur Sanders for Deshaun Watson; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",11.0
+Shedeur Sanders,CLE,pass_int,0.5,320,-475.0,0.0,1.0,0.0,0.0,-0.238,0.174,True,True,QB change: Shedeur Sanders for Deshaun Watson; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",11.0
+Shedeur Sanders,CLE,pass_tds,0.5,105,-140.0,0.0,1.0,0.2,0.194,-0.294,0.223,True,True,QB change: Shedeur Sanders for Deshaun Watson; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",11.0
+Shedeur Sanders,CLE,pass_yds,238.5,-120,-115.0,164.0,75.0,97.0,0.652,0.107,-0.187,True,True,QB change: Shedeur Sanders for Deshaun Watson; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",11.0
+Drake London,ATL,rec_yds,85.5,-120,-115.0,55.0,31.0,57.6,0.788,0.243,-0.323,True,True,QB change: Andy Dalton for Michael Penix Jr.; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",-11.0
+KC Concepcion,CLE,rec_yds,69.5,-115,-115.0,56.0,14.0,34.9,0.83,0.296,-0.365,True,True,QB change: Shedeur Sanders for Deshaun Watson; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",11.0
+Dylan Sampson,CLE,rec_yds,62.5,-125,-110.0,56.0,7.0,28.7,0.977,0.422,-0.501,True,True,QB change: Shedeur Sanders for Deshaun Watson; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",11.0
+Harold Fannin Jr.,CLE,rec_yds,28.5,-120,-110.0,12.0,17.0,17.9,0.521,-0.024,-0.045,True,True,QB change: Shedeur Sanders for Deshaun Watson; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",11.0
+Bijan Robinson,ATL,rec_yds,25.5,-115,-115.0,9.0,17.0,14.7,0.457,-0.077,0.008,True,True,QB change: Andy Dalton for Michael Penix Jr.; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",-11.0
+Zachariah Branch,ATL,rec_yds,21.5,-120,-115.0,19.0,3.0,13.3,0.999,0.454,-0.534,True,True,QB change: Andy Dalton for Michael Penix Jr.; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",-11.0
+Kyle Pitts,ATL,rec_yds,18.5,-120,-110.0,8.0,11.0,13.7,0.598,0.053,-0.122,True,True,QB change: Andy Dalton for Michael Penix Jr.; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",-11.0
+Jahan Dotson,ATL,rec_yds,6.5,-120,-115.0,0.0,7.0,13.8,0.64,0.094,-0.175,True,True,QB change: Andy Dalton for Michael Penix Jr.; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",-11.0
+Jerry Jeudy,CLE,rec_yds,5.5,100,-135.0,5.0,1.0,10.4,0.721,0.221,-0.295,True,True,QB change: Shedeur Sanders for Deshaun Watson; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",11.0
+KC Concepcion,CLE,rec,8.5,-110,-125.0,7.0,2.0,3.8,0.85,0.326,-0.405,True,True,QB change: Shedeur Sanders for Deshaun Watson; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",11.0
+Dylan Sampson,CLE,rec,7.5,135,-180.0,6.0,2.0,3.1,0.779,0.354,-0.422,True,True,QB change: Shedeur Sanders for Deshaun Watson; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",11.0
+Drake London,ATL,rec,6.5,-130,-105.0,4.0,3.0,4.0,0.71,0.144,-0.222,True,True,QB change: Andy Dalton for Michael Penix Jr.; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",-11.0
+Harold Fannin Jr.,CLE,rec,4.5,-125,-110.0,3.0,2.0,2.4,0.652,0.097,-0.176,True,True,QB change: Shedeur Sanders for Deshaun Watson; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",11.0
+Bijan Robinson,ATL,rec,3.5,105,-140.0,1.0,3.0,1.7,0.237,-0.251,0.18,True,True,QB change: Andy Dalton for Michael Penix Jr.; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",-11.0
+Zachariah Branch,ATL,rec,2.5,-145,105.0,2.0,1.0,1.5,0.752,0.16,-0.24,True,True,QB change: Andy Dalton for Michael Penix Jr.; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",-11.0
+Kyle Pitts,ATL,rec,2.5,100,-130.0,1.0,2.0,1.5,0.418,-0.082,0.016,True,True,QB change: Andy Dalton for Michael Penix Jr.; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",-11.0
+Jerry Jeudy,CLE,rec,1.5,100,-135.0,1.0,1.0,1.0,0.603,0.103,-0.177,True,True,QB change: Shedeur Sanders for Deshaun Watson; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",11.0
+Jahan Dotson,ATL,rec,0.5,-180,135.0,0.0,1.0,0.6,0.44,-0.203,0.135,True,True,QB change: Andy Dalton for Michael Penix Jr.; season rates are the other QB's,"ATL @ CLE (Halftime, 6-17)",-11.0
+Raheim Sanders,CLE,rush_att,12.5,-110,-125.0,7.0,6.0,4.6,0.326,-0.198,0.119,False,False,,"ATL @ CLE (Halftime, 6-17)",11.0
+Bijan Robinson,ATL,rush_att,11.5,-125,-110.0,4.0,8.0,5.8,0.254,-0.301,0.222,True,False,,"ATL @ CLE (Halftime, 6-17)",-11.0
+Dylan Sampson,CLE,rush_att,11.5,110,-150.0,5.0,7.0,3.9,0.137,-0.339,0.263,True,False,,"ATL @ CLE (Halftime, 6-17)",11.0
+Shedeur Sanders,CLE,rush_att,5.5,-105,-130.0,2.0,4.0,2.7,0.288,-0.224,0.147,False,False,,"ATL @ CLE (Halftime, 6-17)",11.0
+Raheim Sanders,CLE,rush_yds,64.5,-120,-115.0,44.0,21.0,27.6,0.982,0.436,-0.517,True,False,,"ATL @ CLE (Halftime, 6-17)",11.0
+Dylan Sampson,CLE,rush_yds,44.5,-125,-110.0,26.0,19.0,19.4,0.548,-0.008,-0.071,False,False,,"ATL @ CLE (Halftime, 6-17)",11.0
+Bijan Robinson,ATL,rush_yds,43.5,-120,-115.0,15.0,29.0,25.1,0.455,-0.091,0.01,False,False,,"ATL @ CLE (Halftime, 6-17)",-11.0
+Shedeur Sanders,CLE,rush_yds,29.5,-115,-115.0,21.0,9.0,19.6,0.777,0.243,-0.312,False,False,,"ATL @ CLE (Halftime, 6-17)",11.0
+Sione Vaki,DET,anytime_td,0.5,125,,0.0,1.0,0.0,0.0,-0.444,,True,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Tony Pollard,TEN,anytime_td,0.5,180,,0.0,1.0,0.1,0.087,-0.27,,True,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Jameson Williams,DET,anytime_td,0.5,400,,0.0,1.0,0.1,0.107,-0.093,,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Sam LaPorta,DET,anytime_td,0.5,425,,0.0,1.0,0.1,0.083,-0.107,,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Elic Ayomanor,TEN,anytime_td,0.5,475,,0.0,1.0,0.1,0.103,-0.071,,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Gunnar Helm,TEN,anytime_td,0.5,550,,0.0,1.0,0.0,0.0,-0.154,,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Cam Ward,TEN,anytime_td,0.5,750,,0.0,1.0,0.2,0.156,0.038,,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Xavier Restrepo,TEN,anytime_td,0.5,850,,0.0,1.0,0.0,0.0,-0.105,,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Isaac TeSlaa,DET,anytime_td,0.5,1000,,0.0,1.0,0.1,0.059,-0.032,,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Daniel Bellinger,TEN,anytime_td,0.5,1000,,0.0,1.0,0.0,0.013,-0.078,,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Calvin Ridley,TEN,anytime_td,0.5,1100,,0.0,1.0,0.0,0.048,-0.035,,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Jacob Saylors,DET,anytime_td,0.5,1200,,0.0,1.0,0.0,0.0,-0.077,,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Brock Wright,DET,anytime_td,0.5,1800,,0.0,1.0,0.0,0.0,-0.053,,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Nicholas Singleton,TEN,anytime_td,0.5,1800,,0.0,1.0,0.0,0.0,-0.053,,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Tyler Conklin,DET,anytime_td,0.5,2500,,0.0,1.0,0.0,0.0,-0.038,,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+David Martin-Robinson,TEN,anytime_td,0.5,3500,,0.0,1.0,0.0,0.0,-0.028,,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Julius Chestnut,TEN,anytime_td,0.5,4500,,0.0,1.0,0.0,0.0,-0.022,,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Tay Martin,DET,anytime_td,0.5,5500,,0.0,1.0,0.0,0.0,-0.018,,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Cam Ward,TEN,pass_att,38.5,-115,-115.0,15.0,24.0,17.2,0.172,-0.363,0.294,True,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Jared Goff,DET,pass_att,30.5,-125,-110.0,17.0,14.0,15.9,0.611,0.055,-0.134,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Cam Ward,TEN,pass_cmp,27.5,100,-135.0,12.0,16.0,12.8,0.28,-0.22,0.145,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Jared Goff,DET,pass_cmp,20.5,-145,105.0,11.0,10.0,10.6,0.548,-0.044,-0.036,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Cam Ward,TEN,pass_int,0.5,145,-200.0,0.0,1.0,0.1,0.081,-0.327,0.252,True,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Jared Goff,DET,pass_int,0.5,425,-650.0,0.0,1.0,0.1,0.088,-0.103,0.045,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Jared Goff,DET,pass_tds,1.5,-250,180.0,1.0,1.0,0.9,0.582,-0.132,0.061,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Cam Ward,TEN,pass_tds,1.5,-230,170.0,1.0,1.0,0.9,0.607,-0.09,0.022,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Jared Goff,DET,pass_yds,259.5,-120,-115.0,140.0,120.0,133.9,0.611,0.065,-0.146,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Cam Ward,TEN,pass_yds,230.5,-115,-120.0,78.0,153.0,108.7,0.157,-0.378,0.297,True,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Amon-Ra St. Brown,DET,rec_yds,89.5,-115,-120.0,55.0,35.0,46.2,0.646,0.111,-0.191,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Jameson Williams,DET,rec_yds,86.5,-115,-120.0,62.0,25.0,44.3,0.831,0.296,-0.376,True,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Carnell Tate,TEN,rec_yds,80.5,-120,-115.0,34.0,47.0,47.2,0.507,-0.039,-0.042,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Gunnar Helm,TEN,rec_yds,45.5,-115,-115.0,26.0,20.0,19.3,0.49,-0.044,-0.025,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Elic Ayomanor,TEN,rec_yds,29.5,-115,-115.0,13.0,17.0,15.5,0.471,-0.064,-0.006,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Sam LaPorta,DET,rec_yds,20.5,-115,-120.0,4.0,17.0,12.6,0.408,-0.127,0.047,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Xavier Restrepo,TEN,rec_yds,17.5,-120,-110.0,0.0,18.0,5.4,0.124,-0.421,0.352,True,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Tony Pollard,TEN,rec_yds,11.5,-120,-115.0,2.0,10.0,4.0,0.266,-0.28,0.199,True,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Daniel Bellinger,TEN,rec_yds,7.5,-115,-120.0,3.0,5.0,4.2,0.475,-0.06,-0.021,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Sione Vaki,DET,rec_yds,5.5,-120,-115.0,-1.0,7.0,0.8,0.045,-0.5,0.42,True,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Calvin Ridley,TEN,rec_yds,4.5,-120,-115.0,0.0,5.0,5.5,0.535,-0.011,-0.069,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Isaac TeSlaa,DET,rec_yds,0.5,110,-145.0,0.0,1.0,4.4,0.608,0.132,-0.2,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Amon-Ra St. Brown,DET,rec,8.5,-160,120.0,6.0,3.0,4.5,0.766,0.151,-0.221,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Carnell Tate,TEN,rec,7.5,-130,-105.0,4.0,4.0,3.7,0.483,-0.082,0.005,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Gunnar Helm,TEN,rec,5.5,-175,125.0,3.0,3.0,2.2,0.382,-0.254,0.173,True,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Tony Pollard,TEN,rec,3.5,-185,135.0,2.0,2.0,1.7,0.503,-0.146,0.071,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Jameson Williams,DET,rec,3.5,-130,-105.0,2.0,2.0,1.8,0.525,-0.04,-0.037,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Elic Ayomanor,TEN,rec,3.5,-105,-130.0,2.0,2.0,1.7,0.502,-0.01,-0.067,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Sam LaPorta,DET,rec,2.5,-120,-115.0,1.0,2.0,1.4,0.384,-0.162,0.081,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Xavier Restrepo,TEN,rec,2.5,135,-180.0,0.0,3.0,0.7,0.046,-0.38,0.312,True,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Sione Vaki,DET,rec,2.5,175,-240.0,1.0,2.0,0.8,0.177,-0.187,0.117,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Daniel Bellinger,TEN,rec,1.5,-195,145.0,1.0,1.0,1.0,0.606,-0.055,-0.015,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Calvin Ridley,TEN,rec,0.5,-145,110.0,0.0,1.0,0.4,0.331,-0.261,0.193,True,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Isaac TeSlaa,DET,rec,0.5,100,-135.0,0.0,1.0,0.2,0.18,-0.32,0.246,True,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Tony Pollard,TEN,rush_att,16.5,-115,-115.0,9.0,8.0,9.5,0.643,0.108,-0.178,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Sione Vaki,DET,rush_att,13.5,-115,-120.0,6.0,8.0,4.7,0.144,-0.391,0.311,True,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Cam Ward,TEN,rush_att,4.5,-180,135.0,3.0,2.0,2.4,0.668,0.025,-0.094,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Sione Vaki,DET,rush_yds,67.5,-115,-120.0,34.0,34.0,25.0,0.204,-0.331,0.25,True,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Tony Pollard,TEN,rush_yds,45.5,-120,-115.0,21.0,25.0,30.4,0.594,0.049,-0.129,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Cam Ward,TEN,rush_yds,19.5,-125,-110.0,12.0,8.0,9.9,0.613,0.057,-0.137,False,False,,"TEN @ DET (0:52 - 2nd, 7-17)",-10.0
+Jared Goff,DET,rush_yds,1.5,-205,150.0,2.0,0.0,3.1,1.0,0.328,-0.4,True,False,,"TEN @ DET (0:52 - 2nd, 7-17)",10.0
+Rome Odunze,CHI,anytime_td,0.5,390,,0.0,1.0,0.2,0.182,-0.022,,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Luther Burden III,CHI,anytime_td,0.5,500,,0.0,1.0,0.1,0.05,-0.117,,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Salvon Ahmed,CHI,anytime_td,0.5,500,,0.0,1.0,0.0,0.0,-0.167,,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Caleb Douglas,MIA,anytime_td,0.5,700,,0.0,1.0,0.0,0.034,-0.091,,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Kaytron Allen,MIA,anytime_td,0.5,750,,0.0,1.0,0.0,0.0,-0.118,,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Sam Roush,CHI,anytime_td,0.5,850,,0.0,1.0,0.0,0.0,-0.105,,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Greg Dulcich,MIA,anytime_td,0.5,1000,,0.0,1.0,0.0,0.046,-0.045,,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Caleb Williams,CHI,anytime_td,0.5,1000,,0.0,1.0,0.0,0.034,-0.057,,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Chris Bell,MIA,anytime_td,0.5,1200,,0.0,1.0,0.0,0.047,-0.03,,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Zavion Thomas,CHI,anytime_td,0.5,1200,,0.0,1.0,0.0,0.047,-0.03,,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Roschon Johnson,CHI,anytime_td,0.5,1900,,0.0,1.0,0.0,0.017,-0.033,,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Kevin Coleman Jr.,MIA,anytime_td,0.5,2000,,0.0,1.0,0.0,0.025,-0.022,,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Kyle McCord,MIA,anytime_td,0.5,2200,,0.0,1.0,0.0,0.038,-0.006,,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Jalen Tolbert,MIA,anytime_td,0.5,2500,,0.0,1.0,0.0,0.019,-0.019,,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Will Kacmarek,MIA,anytime_td,0.5,3500,,0.0,1.0,0.0,0.0,-0.028,,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Jahdae Walker,CHI,anytime_td,0.5,4000,,0.0,1.0,0.0,0.013,-0.012,,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+DJ Herman,MIA,anytime_td,0.5,4500,,0.0,1.0,0.0,0.0,-0.022,,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Caleb Williams,CHI,pass_att,26.5,-125,-110.0,14.0,13.0,15.7,0.663,0.108,-0.187,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Caleb Williams,CHI,pass_cmp,16.5,-145,110.0,9.0,8.0,10.1,0.691,0.1,-0.168,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Kyle McCord,MIA,pass_int,0.5,-125,-110.0,0.0,1.0,0.2,0.196,-0.36,0.28,True,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Caleb Williams,CHI,pass_int,0.5,255,-360.0,0.0,1.0,0.1,0.128,-0.154,0.09,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Caleb Williams,CHI,pass_tds,1.5,-125,-105.0,1.0,1.0,1.0,0.635,0.08,-0.147,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Kyle McCord,MIA,pass_tds,0.5,165,-230.0,0.0,1.0,0.1,0.135,-0.242,0.168,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Caleb Williams,CHI,pass_yds,209.5,-115,-115.0,114.0,96.0,123.8,0.725,0.19,-0.26,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Rome Odunze,CHI,rec_yds,53.5,-115,-120.0,33.0,21.0,35.9,0.739,0.204,-0.284,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Jaylen Wright,MIA,rec_yds,41.5,-110,-125.0,36.0,6.0,18.9,1.0,0.476,-0.556,True,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Kalif Raymond,CHI,rec_yds,40.5,-125,-110.0,35.0,6.0,23.6,0.893,0.338,-0.417,True,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Jalen Tolbert,MIA,rec_yds,38.5,115,-155.0,38.0,1.0,22.5,0.997,0.532,-0.605,True,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Greg Dulcich,MIA,rec_yds,34.5,-115,-115.0,20.0,15.0,17.5,0.583,0.048,-0.118,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Sam Roush,CHI,rec_yds,33.5,-110,-125.0,28.0,6.0,17.4,0.975,0.451,-0.531,True,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Chris Bell,MIA,rec_yds,30.5,-110,-120.0,20.0,11.0,15.5,0.673,0.149,-0.219,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Luther Burden III,CHI,rec_yds,21.5,-115,-115.0,3.0,19.0,14.0,0.413,-0.121,0.052,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Kyle Monangai,CHI,rec_yds,10.5,105,-145.0,10.0,1.0,7.5,0.932,0.444,-0.524,True,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Kevin Coleman Jr.,MIA,rec_yds,5.5,-110,-120.0,0.0,6.0,2.0,0.301,-0.223,0.154,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Salvon Ahmed,CHI,rec_yds,5.5,105,-140.0,5.0,1.0,3.8,0.822,0.334,-0.406,True,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Zavion Thomas,CHI,rec_yds,0.5,-105,-130.0,0.0,1.0,5.3,0.677,0.165,-0.242,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Kaytron Allen,MIA,rec_yds,0.5,195,-265.0,0.0,1.0,0.8,0.518,0.179,-0.245,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Rome Odunze,CHI,rec,4.5,-125,-105.0,3.0,2.0,2.7,0.706,0.15,-0.218,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Jaylen Wright,MIA,rec,4.5,155,-210.0,3.0,2.0,1.7,0.495,0.102,-0.172,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Greg Dulcich,MIA,rec,3.5,-145,110.0,2.0,2.0,1.8,0.531,-0.061,-0.007,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Chris Bell,MIA,rec,3.5,130,-180.0,2.0,2.0,1.4,0.41,-0.025,-0.053,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Kalif Raymond,CHI,rec,2.5,-220,160.0,2.0,1.0,1.7,0.795,0.108,-0.18,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Luther Burden III,CHI,rec,2.5,-145,110.0,1.0,2.0,1.6,0.464,-0.128,0.06,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Sam Roush,CHI,rec,1.5,-200,145.0,1.0,1.0,0.9,0.561,-0.105,0.031,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Salvon Ahmed,CHI,rec,1.5,-110,-125.0,1.0,1.0,0.7,0.471,-0.053,-0.027,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Jalen Tolbert,MIA,rec,1.5,-105,-130.0,1.0,1.0,0.7,0.49,-0.022,-0.055,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Kyle Monangai,CHI,rec,1.5,-105,-130.0,1.0,1.0,0.7,0.508,-0.004,-0.073,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Kevin Coleman Jr.,MIA,rec,0.5,-180,135.0,0.0,1.0,0.3,0.224,-0.419,0.351,True,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Zavion Thomas,CHI,rec,0.5,-120,-115.0,0.0,1.0,0.3,0.249,-0.296,0.216,True,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Kaytron Allen,MIA,rec,0.5,165,-220.0,0.0,1.0,0.1,0.082,-0.296,0.231,True,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Kyle Monangai,CHI,rush_att,20.5,-130,-105.0,11.0,10.0,8.5,0.363,-0.203,0.125,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Jaylen Wright,MIA,rush_att,10.5,110,-150.0,6.0,5.0,4.0,0.37,-0.106,0.03,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Kaytron Allen,MIA,rush_att,9.5,-135,100.0,6.0,4.0,3.5,0.45,-0.124,0.05,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Caleb Williams,CHI,rush_att,3.5,-115,-115.0,1.0,3.0,1.6,0.212,-0.322,0.253,True,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Kyle Monangai,CHI,rush_yds,81.5,-120,-115.0,43.0,39.0,34.1,0.425,-0.12,0.04,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Kaytron Allen,MIA,rush_yds,45.5,-115,-120.0,33.0,13.0,18.6,0.913,0.378,-0.459,True,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Salvon Ahmed,CHI,rush_yds,22.5,-110,-120.0,8.0,15.0,11.1,0.376,-0.148,0.079,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Jaylen Wright,MIA,rush_yds,20.5,-125,-110.0,9.0,12.0,5.8,0.028,-0.528,0.448,True,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",-9.0
+Caleb Williams,CHI,rush_yds,15.5,-110,-125.0,12.0,4.0,9.9,0.746,0.222,-0.302,False,False,,"CHI @ MIA (0:30 - 2nd, 19-10)",9.0
+Jonah Coleman,DEN,anytime_td,0.5,165,,0.0,1.0,0.3,0.238,-0.14,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Breece Hall,NYJ,anytime_td,0.5,270,,0.0,1.0,0.1,0.075,-0.195,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Braelon Allen,NYJ,anytime_td,0.5,400,,0.0,1.0,0.0,0.038,-0.162,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Garrett Wilson,NYJ,anytime_td,0.5,400,,0.0,1.0,0.0,0.041,-0.159,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+RJ Harvey,DEN,anytime_td,0.5,500,,0.0,1.0,0.2,0.155,-0.012,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Jaylen Waddle,DEN,anytime_td,0.5,600,,0.0,1.0,0.0,0.025,-0.118,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Adonai Mitchell,NYJ,anytime_td,0.5,700,,0.0,1.0,0.1,0.07,-0.055,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Courtland Sutton,DEN,anytime_td,0.5,700,,0.0,1.0,0.0,0.025,-0.1,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Omar Cooper Jr.,NYJ,anytime_td,0.5,750,,0.0,1.0,0.1,0.05,-0.068,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Evan Engram,DEN,anytime_td,0.5,750,,0.0,1.0,0.1,0.058,-0.06,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Bo Nix,DEN,anytime_td,0.5,950,,0.0,1.0,0.0,0.025,-0.07,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Mason Taylor,NYJ,anytime_td,0.5,1000,,0.0,1.0,0.0,0.03,-0.061,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Kenyon Sadiq,NYJ,anytime_td,0.5,1100,,0.0,1.0,0.0,0.025,-0.058,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Adam Trautman,DEN,anytime_td,0.5,1800,,0.0,1.0,0.0,0.046,-0.007,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Nate Adkins,DEN,anytime_td,0.5,1900,,0.0,1.0,0.0,0.038,-0.012,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Marvin Mims Jr.,DEN,anytime_td,0.5,1900,,0.0,1.0,0.0,0.0,-0.05,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Isaiah Williams,NYJ,anytime_td,0.5,2000,,0.0,1.0,0.0,0.028,-0.02,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Geno Smith,NYJ,anytime_td,0.5,2000,,0.0,1.0,0.0,0.0,-0.048,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Troy Franklin,DEN,anytime_td,0.5,2200,,0.0,1.0,0.0,0.0,-0.043,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Tyler Badie,DEN,anytime_td,0.5,2500,,0.0,1.0,0.0,0.0,-0.038,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Andrew Beck,NYJ,anytime_td,0.5,2800,,0.0,1.0,0.0,0.047,0.013,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Isaiah Davis,NYJ,anytime_td,0.5,3500,,0.0,1.0,0.0,0.0,-0.028,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Adam Prentice,DEN,anytime_td,0.5,3500,,0.0,1.0,0.0,0.0,-0.028,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Jeremy Ruckert,NYJ,anytime_td,0.5,4000,,0.0,1.0,0.0,0.013,-0.012,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Kene Nwangwu,NYJ,anytime_td,0.5,4500,,0.0,1.0,0.0,0.0,-0.022,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Malik McClain,NYJ,anytime_td,0.5,4500,,0.0,1.0,0.0,0.0,-0.022,,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Geno Smith,NYJ,pass_att,34.5,-125,-110.0,18.0,17.0,15.7,0.409,-0.146,0.067,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Bo Nix,DEN,pass_att,30.5,-130,-105.0,15.0,16.0,16.2,0.498,-0.067,-0.01,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Geno Smith,NYJ,pass_cmp,21.5,105,-145.0,11.0,11.0,10.1,0.417,-0.071,-0.009,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Bo Nix,DEN,pass_cmp,20.5,-135,100.0,10.0,11.0,10.4,0.444,-0.13,0.056,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Geno Smith,NYJ,pass_int,0.5,160,-215.0,0.0,1.0,0.0,0.038,-0.347,0.28,True,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Bo Nix,DEN,pass_int,0.5,230,-320.0,0.0,1.0,0.2,0.175,-0.128,0.063,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Bo Nix,DEN,pass_tds,1.5,-170,125.0,1.0,1.0,0.8,0.569,-0.06,-0.014,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Geno Smith,NYJ,pass_tds,0.5,-125,-110.0,0.0,1.0,0.3,0.29,-0.266,0.187,True,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Bo Nix,DEN,pass_yds,233.5,-115,-120.0,122.0,112.0,115.4,0.539,0.005,-0.085,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Geno Smith,NYJ,pass_yds,227.5,-115,-115.0,118.0,110.0,113.9,0.541,0.006,-0.076,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Garrett Wilson,NYJ,rec_yds,69.5,-120,-115.0,42.0,28.0,40.4,0.695,0.15,-0.23,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Jaylen Waddle,DEN,rec_yds,52.5,-115,-120.0,36.0,17.0,30.2,0.743,0.208,-0.289,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+RJ Harvey,DEN,rec_yds,47.5,-115,-120.0,34.0,14.0,27.9,0.825,0.29,-0.371,True,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Mason Taylor,NYJ,rec_yds,46.5,-115,-115.0,38.0,9.0,26.5,0.93,0.395,-0.465,True,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Pat Bryant,DEN,rec_yds,38.5,-115,-115.0,20.0,19.0,24.0,0.602,0.067,-0.137,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Evan Engram,DEN,rec_yds,35.5,-110,-120.0,27.0,9.0,19.5,0.802,0.279,-0.348,True,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Kenyon Sadiq,NYJ,rec_yds,25.5,-110,-125.0,18.0,8.0,14.2,0.687,0.163,-0.242,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Omar Cooper Jr.,NYJ,rec_yds,17.5,-120,-110.0,2.0,16.0,10.9,0.423,-0.123,0.054,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Breece Hall,NYJ,rec_yds,14.5,-115,-120.0,7.0,8.0,11.0,0.597,0.062,-0.143,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Adonai Mitchell,NYJ,rec_yds,13.5,-110,-120.0,0.0,14.0,13.3,0.497,-0.027,-0.043,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Braelon Allen,NYJ,rec_yds,11.5,-115,-115.0,11.0,1.0,8.6,0.921,0.386,-0.456,True,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Courtland Sutton,DEN,rec_yds,9.5,-120,-110.0,0.0,10.0,3.6,0.268,-0.277,0.208,True,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Jonah Coleman,DEN,rec_yds,6.5,-110,-125.0,0.0,7.0,6.0,0.485,-0.039,-0.04,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Garrett Wilson,NYJ,rec,6.5,105,-140.0,4.0,3.0,3.3,0.608,0.121,-0.192,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+RJ Harvey,DEN,rec,4.5,-165,120.0,3.0,2.0,2.5,0.685,0.063,-0.14,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Jaylen Waddle,DEN,rec,4.5,-125,-105.0,3.0,2.0,2.5,0.684,0.129,-0.197,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Breece Hall,NYJ,rec,3.5,140,-190.0,2.0,2.0,1.7,0.491,0.074,-0.146,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Mason Taylor,NYJ,rec,3.5,165,-230.0,2.0,2.0,1.7,0.504,0.126,-0.201,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Pat Bryant,DEN,rec,2.5,-130,-105.0,1.0,2.0,1.6,0.45,-0.115,0.038,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Omar Cooper Jr.,NYJ,rec,2.5,115,-155.0,1.0,2.0,1.3,0.366,-0.099,0.026,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Jonah Coleman,DEN,rec,2.5,155,-210.0,1.0,2.0,1.5,0.417,0.025,-0.095,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Evan Engram,DEN,rec,2.5,160,-220.0,1.0,2.0,1.0,0.269,-0.116,0.044,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Kenyon Sadiq,NYJ,rec,1.5,-235,170.0,1.0,1.0,1.1,0.636,-0.065,-0.007,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Braelon Allen,NYJ,rec,1.5,-135,100.0,1.0,1.0,0.9,0.577,0.002,-0.077,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Adonai Mitchell,NYJ,rec,1.5,130,-175.0,0.0,2.0,0.7,0.171,-0.264,0.192,True,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Courtland Sutton,DEN,rec,1.5,155,-210.0,0.0,2.0,0.4,0.056,-0.336,0.267,True,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Jonah Coleman,DEN,rush_att,15.5,-130,-105.0,8.0,8.0,8.1,0.513,-0.053,-0.025,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Breece Hall,NYJ,rush_att,14.5,100,-135.0,8.0,7.0,7.9,0.609,0.109,-0.183,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Braelon Allen,NYJ,rush_att,9.5,-110,-125.0,4.0,6.0,5.3,0.428,-0.095,0.016,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Bo Nix,DEN,rush_att,3.5,-140,100.0,2.0,2.0,1.9,0.55,-0.033,-0.05,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+RJ Harvey,DEN,rush_att,2.5,-190,140.0,1.0,2.0,1.6,0.453,-0.202,0.131,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Jonah Coleman,DEN,rush_yds,49.5,-120,-115.0,23.0,27.0,27.6,0.52,-0.025,-0.055,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Breece Hall,NYJ,rush_yds,49.5,-115,-115.0,26.0,24.0,26.7,0.569,0.034,-0.104,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Braelon Allen,NYJ,rush_yds,35.5,-120,-110.0,14.0,22.0,22.8,0.521,-0.024,-0.045,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+RJ Harvey,DEN,rush_yds,10.5,-110,-125.0,3.0,8.0,5.5,0.35,-0.174,0.094,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Bo Nix,DEN,rush_yds,8.5,-115,-115.0,6.0,3.0,5.2,0.63,0.095,-0.165,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",1.0
+Geno Smith,NYJ,rush_yds,2.5,105,-145.0,2.0,1.0,1.8,0.669,0.181,-0.261,False,False,,"DEN @ NYJ (0:31 - 2nd, 10-9)",-1.0
+Jonathan Taylor,IND,anytime_td,0.5,220,,0.0,1.0,0.2,0.176,-0.137,,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Saquon Barkley,PHI,anytime_td,0.5,270,,0.0,1.0,0.2,0.174,-0.096,,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+DeVonta Smith,PHI,anytime_td,0.5,270,,0.0,1.0,0.2,0.188,-0.082,,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Makai Lemon,PHI,anytime_td,0.5,450,,0.0,1.0,0.1,0.057,-0.125,,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Anthony Richardson,IND,anytime_td,0.5,450,,0.0,1.0,0.1,0.081,-0.101,,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Darius Cooper,PHI,anytime_td,0.5,550,,0.0,1.0,0.1,0.092,-0.062,,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Joe Milton,PHI,anytime_td,0.5,600,,0.0,1.0,0.1,0.069,-0.074,,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Eli Stowers,PHI,anytime_td,0.5,850,,0.0,1.0,0.0,0.0,-0.105,,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Tyler Warren,IND,anytime_td,0.5,1000,,0.0,1.0,0.0,0.044,-0.047,,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Elijah Moore,PHI,anytime_td,0.5,1200,,0.0,1.0,0.0,0.0,-0.077,,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Zach Ertz,PHI,anytime_td,0.5,1300,,0.0,1.0,0.0,0.0,-0.071,,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Will Shipley,PHI,anytime_td,0.5,1500,,0.0,1.0,0.0,0.019,-0.044,,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Tank Bigsby,PHI,anytime_td,0.5,1700,,0.0,1.0,0.1,0.069,0.013,,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Laquon Treadwell,IND,anytime_td,0.5,1800,,0.0,1.0,0.0,0.045,-0.008,,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Ashton Dulin,IND,anytime_td,0.5,2200,,0.0,1.0,0.0,0.019,-0.025,,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Grant Calcaterra,PHI,anytime_td,0.5,2500,,0.0,1.0,0.0,0.0,-0.038,,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Johnny Mundt,PHI,anytime_td,0.5,2800,,0.0,1.0,0.0,0.0,-0.034,,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Deion Burks,IND,anytime_td,0.5,2800,,0.0,1.0,0.0,0.0,-0.034,,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Britain Covey,PHI,anytime_td,0.5,3000,,0.0,1.0,0.0,0.0,-0.032,,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+DJ Giddens,IND,anytime_td,0.5,3000,,0.0,1.0,0.0,0.0,-0.032,,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Pharaoh Brown,IND,anytime_td,0.5,5000,,0.0,1.0,0.0,0.0,-0.02,,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Joe Milton,PHI,pass_att,29.5,-120,-115.0,11.0,19.0,13.5,0.18,-0.365,0.285,True,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Anthony Richardson,IND,pass_att,28.5,-120,-115.0,18.0,11.0,10.6,0.462,-0.083,0.003,True,True,QB change: Anthony Richardson Sr. for Daniel Jones; season rates are the other QB's,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Anthony Richardson,IND,pass_cmp,17.5,-105,-130.0,12.0,6.0,6.8,0.611,0.099,-0.176,True,True,QB change: Anthony Richardson Sr. for Daniel Jones; season rates are the other QB's,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Joe Milton,PHI,pass_cmp,15.5,-110,-120.0,4.0,12.0,6.5,0.078,-0.446,0.377,True,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Joe Milton,PHI,pass_int,1.5,-120,-115.0,1.0,1.0,0.8,0.539,-0.006,-0.074,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Anthony Richardson,IND,pass_int,0.5,195,-270.0,0.0,1.0,0.1,0.074,-0.265,0.196,True,True,QB change: Anthony Richardson Sr. for Daniel Jones; season rates are the other QB's,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Anthony Richardson,IND,pass_tds,2.5,225,-310.0,2.0,1.0,0.9,0.604,0.297,-0.36,True,True,QB change: Anthony Richardson Sr. for Daniel Jones; season rates are the other QB's,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Joe Milton,PHI,pass_tds,0.5,-225,165.0,0.0,1.0,0.4,0.32,-0.373,0.303,True,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Anthony Richardson,IND,pass_yds,196.5,-115,-115.0,143.0,54.0,82.2,0.768,0.233,-0.302,True,True,QB change: Anthony Richardson Sr. for Daniel Jones; season rates are the other QB's,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Joe Milton,PHI,pass_yds,165.5,-115,-115.0,38.0,128.0,75.9,0.138,-0.397,0.327,True,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Laquon Treadwell,IND,rec_yds,45.5,105,-145.0,45.0,1.0,24.9,0.995,0.507,-0.586,True,True,QB change: Anthony Richardson Sr. for Daniel Jones; season rates are the other QB's,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Makai Lemon,PHI,rec_yds,44.5,-120,-115.0,23.0,22.0,20.5,0.471,-0.075,-0.006,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+DeVonta Smith,PHI,rec_yds,38.5,-120,-115.0,0.0,39.0,25.2,0.356,-0.189,0.109,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Anthony Gould,IND,rec_yds,14.5,-115,-120.0,12.0,3.0,12.2,0.764,0.229,-0.309,True,True,QB change: Anthony Richardson Sr. for Daniel Jones; season rates are the other QB's,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Darius Cooper,PHI,rec_yds,14.5,-110,-120.0,0.0,15.0,7.9,0.304,-0.22,0.151,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Jonathan Taylor,IND,rec_yds,13.5,-115,-120.0,10.0,4.0,10.2,0.737,0.202,-0.283,True,True,QB change: Anthony Richardson Sr. for Daniel Jones; season rates are the other QB's,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Deion Burks,IND,rec_yds,13.5,205,-285.0,13.0,1.0,7.5,0.898,0.57,-0.638,True,True,QB change: Anthony Richardson Sr. for Daniel Jones; season rates are the other QB's,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Eli Stowers,PHI,rec_yds,6.5,-115,-120.0,0.0,7.0,2.9,0.351,-0.184,0.104,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Saquon Barkley,PHI,rec_yds,0.5,100,-135.0,0.0,1.0,1.1,0.566,0.066,-0.14,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Laquon Treadwell,IND,rec,4.5,-105,-130.0,4.0,1.0,2.2,0.864,0.352,-0.429,True,True,QB change: Anthony Richardson Sr. for Daniel Jones; season rates are the other QB's,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Tyler Warren,IND,rec,3.5,115,-155.0,2.0,2.0,1.9,0.533,0.068,-0.141,True,True,QB change: Anthony Richardson Sr. for Daniel Jones; season rates are the other QB's,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+DeVonta Smith,PHI,rec,3.5,125,-175.0,0.0,4.0,1.8,0.123,-0.321,0.24,True,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Makai Lemon,PHI,rec,3.5,135,-185.0,1.0,3.0,1.5,0.198,-0.227,0.153,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Jonathan Taylor,IND,rec,2.5,-195,145.0,2.0,1.0,1.6,0.775,0.114,-0.184,True,True,QB change: Anthony Richardson Sr. for Daniel Jones; season rates are the other QB's,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Anthony Gould,IND,rec,2.5,-135,100.0,2.0,1.0,1.2,0.67,0.096,-0.17,True,True,QB change: Anthony Richardson Sr. for Daniel Jones; season rates are the other QB's,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Darius Cooper,PHI,rec,1.5,130,-175.0,0.0,2.0,0.5,0.102,-0.333,0.262,True,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Deion Burks,IND,rec,1.5,190,-260.0,1.0,1.0,0.6,0.432,0.088,-0.155,True,True,QB change: Anthony Richardson Sr. for Daniel Jones; season rates are the other QB's,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Eli Stowers,PHI,rec,0.5,-190,140.0,0.0,1.0,0.3,0.259,-0.396,0.324,True,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Saquon Barkley,PHI,rec,0.5,-105,-125.0,0.0,1.0,0.2,0.153,-0.36,0.292,True,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Jonathan Taylor,IND,rush_att,25.5,-130,-105.0,14.0,12.0,12.2,0.51,-0.055,-0.022,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Anthony Richardson,IND,rush_att,11.5,-140,105.0,6.0,6.0,4.7,0.341,-0.243,0.172,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Saquon Barkley,PHI,rush_att,10.5,-120,-110.0,6.0,5.0,5.3,0.567,0.022,-0.091,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Joe Milton,PHI,rush_att,4.5,110,-150.0,2.0,3.0,2.1,0.345,-0.131,0.055,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Jonathan Taylor,IND,rush_yds,80.5,-120,-115.0,38.0,43.0,41.4,0.482,-0.064,-0.017,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Anthony Richardson,IND,rush_yds,58.5,-115,-120.0,43.0,16.0,28.7,0.875,0.34,-0.421,True,False,,"IND @ PHI (0:09 - 2nd, 17-0)",17.0
+Saquon Barkley,PHI,rush_yds,58.5,-115,-115.0,41.0,18.0,31.3,0.748,0.213,-0.283,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Joe Milton,PHI,rush_yds,21.5,-120,-110.0,12.0,10.0,9.0,0.482,-0.064,-0.005,False,False,,"IND @ PHI (0:09 - 2nd, 17-0)",-17.0
+Jacory Croskey-Merritt,WAS,anytime_td,0.5,205,,0.0,1.0,0.2,0.217,-0.111,,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Woody Marks,HOU,anytime_td,0.5,300,,0.0,1.0,0.0,0.027,-0.223,,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Stefon Diggs,WAS,anytime_td,0.5,330,,0.0,1.0,0.1,0.078,-0.154,,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Nico Collins,HOU,anytime_td,0.5,400,,0.0,1.0,0.1,0.116,-0.084,,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Chig Okonkwo,WAS,anytime_td,0.5,550,,0.0,1.0,0.0,0.0,-0.154,,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Jayden Daniels,WAS,anytime_td,0.5,600,,0.0,1.0,0.0,0.029,-0.113,,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Treylon Burks,WAS,anytime_td,0.5,750,,0.0,1.0,0.0,0.029,-0.088,,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Rachaad White,WAS,anytime_td,0.5,750,,0.0,1.0,0.0,0.04,-0.078,,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Marvin Harrison Jr.,HOU,anytime_td,0.5,750,,0.0,1.0,0.1,0.08,-0.038,,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Van Jefferson,WAS,anytime_td,0.5,1000,,0.0,1.0,0.0,0.021,-0.07,,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Tank Dell,HOU,anytime_td,0.5,1000,,0.0,1.0,0.0,0.025,-0.066,,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Dalton Schultz,HOU,anytime_td,0.5,1000,,0.0,1.0,0.1,0.056,-0.034,,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Austin Ekeler,WAS,anytime_td,0.5,1200,,0.0,1.0,0.0,0.0,-0.077,,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Marlin Klein,HOU,anytime_td,0.5,1400,,0.0,1.0,0.1,0.099,0.032,,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+C.J. Stroud,HOU,anytime_td,0.5,1700,,0.0,1.0,0.0,0.012,-0.043,,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Ben Sinnott,WAS,anytime_td,0.5,2000,,0.0,1.0,0.0,0.012,-0.035,,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Emari Demercado,HOU,anytime_td,0.5,2200,,0.0,1.0,0.0,0.0,-0.043,,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Foster Moreau,HOU,anytime_td,0.5,2500,,0.0,1.0,0.0,0.037,-0.002,,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Cade Stover,HOU,anytime_td,0.5,2800,,0.0,1.0,0.0,0.0,-0.034,,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+John Bates,WAS,anytime_td,0.5,4500,,0.0,1.0,0.0,0.0,-0.022,,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Nikko Remigio,HOU,anytime_td,0.5,4500,,0.0,1.0,0.0,0.0,-0.022,,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Colson Yankoff,WAS,anytime_td,0.5,6500,,0.0,1.0,0.0,0.0,-0.015,,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+C.J. Stroud,HOU,pass_att,34.5,-110,-120.0,19.0,16.0,18.4,0.621,0.097,-0.167,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Jayden Daniels,WAS,pass_att,22.5,-130,-105.0,6.0,17.0,9.5,0.066,-0.499,0.422,True,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+C.J. Stroud,HOU,pass_cmp,25.5,-105,-130.0,16.0,10.0,13.8,0.759,0.247,-0.325,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Jayden Daniels,WAS,pass_cmp,13.5,-135,100.0,3.0,11.0,5.7,0.067,-0.507,0.433,True,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+C.J. Stroud,HOU,pass_int,0.5,210,-290.0,0.0,1.0,0.1,0.121,-0.202,0.136,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Jayden Daniels,WAS,pass_int,0.5,220,-310.0,0.0,1.0,0.1,0.075,-0.237,0.169,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+C.J. Stroud,HOU,pass_tds,1.5,-135,100.0,1.0,1.0,1.0,0.635,0.061,-0.135,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Jayden Daniels,WAS,pass_tds,0.5,-125,-105.0,0.0,1.0,0.1,0.139,-0.417,0.349,True,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+C.J. Stroud,HOU,pass_yds,238.5,-120,-115.0,132.0,107.0,132.0,0.685,0.14,-0.22,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Jayden Daniels,WAS,pass_yds,147.5,-120,-115.0,30.0,118.0,59.0,0.116,-0.429,0.349,True,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Nico Collins,HOU,rec_yds,105.5,-115,-115.0,82.0,24.0,56.4,0.914,0.38,-0.449,True,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Stefon Diggs,WAS,rec_yds,50.5,-115,-120.0,24.0,27.0,23.8,0.426,-0.109,0.028,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Xavier Hutchinson,HOU,rec_yds,22.5,-115,-115.0,13.0,10.0,15.7,0.658,0.123,-0.193,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Chig Okonkwo,WAS,rec_yds,20.5,-115,-115.0,2.0,19.0,10.0,0.287,-0.248,0.178,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Dalton Schultz,HOU,rec_yds,20.5,-115,-115.0,15.0,6.0,14.1,0.691,0.156,-0.225,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Marvin Harrison Jr.,HOU,rec_yds,18.5,-120,-115.0,10.0,9.0,13.6,0.646,0.101,-0.181,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Treylon Burks,WAS,rec_yds,16.5,-115,-120.0,0.0,17.0,9.9,0.348,-0.187,0.106,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Woody Marks,HOU,rec_yds,15.5,-110,-120.0,11.0,5.0,9.8,0.764,0.24,-0.309,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Tank Dell,HOU,rec_yds,12.5,-120,-115.0,3.0,10.0,12.5,0.562,0.016,-0.097,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Jacory Croskey-Merritt,WAS,rec_yds,5.5,-115,-120.0,4.0,2.0,4.3,0.672,0.137,-0.217,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Van Jefferson,WAS,rec_yds,4.5,-120,-110.0,0.0,5.0,2.7,0.425,-0.12,0.051,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Austin Ekeler,WAS,rec_yds,3.5,-115,-120.0,0.0,4.0,3.2,0.477,-0.058,-0.023,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Marlin Klein,HOU,rec_yds,2.5,-105,-130.0,2.0,1.0,4.7,0.73,0.218,-0.295,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Nico Collins,HOU,rec,7.5,-190,140.0,6.0,2.0,4.1,0.876,0.221,-0.292,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Xavier Hutchinson,HOU,rec,4.5,170,-230.0,3.0,2.0,2.2,0.608,0.238,-0.305,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Stefon Diggs,WAS,rec,3.5,-130,-105.0,1.0,3.0,1.6,0.234,-0.331,0.254,True,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Chig Okonkwo,WAS,rec,3.5,145,-195.0,1.0,3.0,1.4,0.171,-0.237,0.168,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Woody Marks,HOU,rec,2.5,-185,135.0,2.0,1.0,1.5,0.759,0.11,-0.184,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Tank Dell,HOU,rec,2.5,175,-240.0,1.0,2.0,1.3,0.379,0.015,-0.085,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Marvin Harrison Jr.,HOU,rec,1.5,-210,155.0,1.0,1.0,1.1,0.662,-0.015,-0.054,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Dalton Schultz,HOU,rec,1.5,-175,130.0,1.0,1.0,1.2,0.671,0.034,-0.106,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Jacory Croskey-Merritt,WAS,rec,1.5,-135,100.0,1.0,1.0,0.9,0.558,-0.016,-0.058,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Marlin Klein,HOU,rec,1.5,-110,-120.0,1.0,1.0,0.9,0.57,0.046,-0.115,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Treylon Burks,WAS,rec,1.5,165,-225.0,0.0,2.0,0.5,0.079,-0.299,0.229,True,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Austin Ekeler,WAS,rec,0.5,-175,130.0,0.0,1.0,0.5,0.365,-0.271,0.2,True,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Van Jefferson,WAS,rec,0.5,-155,115.0,0.0,1.0,0.2,0.148,-0.46,0.387,True,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Jacory Croskey-Merritt,WAS,rush_att,17.5,-140,105.0,11.0,7.0,8.8,0.684,0.101,-0.172,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Woody Marks,HOU,rush_att,13.5,110,-150.0,7.0,7.0,6.1,0.408,-0.068,-0.008,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Jayden Daniels,WAS,rush_att,6.5,-135,100.0,4.0,3.0,3.2,0.585,0.011,-0.085,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Jacory Croskey-Merritt,WAS,rush_yds,66.5,-120,-110.0,44.0,23.0,32.3,0.754,0.209,-0.278,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Jayden Daniels,WAS,rush_yds,43.5,-115,-120.0,29.0,15.0,22.8,0.703,0.168,-0.248,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+Woody Marks,HOU,rush_yds,34.5,-120,-110.0,16.0,19.0,17.7,0.476,-0.07,0.0,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Austin Ekeler,WAS,rush_yds,20.5,-115,-115.0,16.0,5.0,13.6,0.852,0.317,-0.387,True,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",-7.0
+C.J. Stroud,HOU,rush_yds,2.5,-115,-115.0,0.0,3.0,4.1,0.607,0.072,-0.142,False,False,,"HOU @ WAS (14:56 - 3rd, 13-6)",7.0
+Tetairoa McMillan,CAR,anytime_td,0.5,330,,0.0,1.0,0.1,0.132,-0.1,,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Chris Olave,NO,anytime_td,0.5,340,,0.0,1.0,0.0,0.027,-0.2,,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Travis Etienne Jr.,NO,anytime_td,0.5,380,,0.0,1.0,0.0,0.0,-0.208,,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Jordyn Tyson,NO,anytime_td,0.5,425,,0.0,1.0,0.0,0.0,-0.19,,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Devaughn Vele,NO,anytime_td,0.5,475,,0.0,1.0,0.1,0.132,-0.042,,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Jalen Coker,CAR,anytime_td,0.5,500,,0.0,1.0,0.1,0.092,-0.075,,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Audric Estime,NO,anytime_td,0.5,600,,0.0,1.0,0.1,0.064,-0.079,,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Juwan Johnson,NO,anytime_td,0.5,750,,0.0,1.0,0.1,0.058,-0.06,,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Mitchell Evans,CAR,anytime_td,0.5,800,,0.0,1.0,0.1,0.096,-0.015,,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Jonathon Brooks,CAR,anytime_td,0.5,850,,0.0,1.0,0.0,0.0,-0.105,,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Noah Fant,NO,anytime_td,0.5,850,,0.0,1.0,0.1,0.092,-0.013,,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Alvin Kamara,NO,anytime_td,0.5,850,,0.0,1.0,0.1,0.119,0.014,,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Bryce Young,CAR,anytime_td,0.5,1100,,0.0,1.0,0.0,0.014,-0.07,,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+John Metchie III,CAR,anytime_td,0.5,1400,,0.0,1.0,0.0,0.015,-0.052,,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Trevor Etienne,CAR,anytime_td,0.5,1700,,0.0,1.0,0.0,0.0,-0.056,,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Brycen Tremayne,CAR,anytime_td,0.5,2000,,0.0,1.0,0.0,0.0,-0.048,,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Oscar Delp,NO,anytime_td,0.5,2200,,0.0,1.0,0.0,0.0,-0.043,,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Anthony Tyus III,CAR,anytime_td,0.5,3500,,0.0,1.0,0.0,0.016,-0.011,,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Feleipe Franks,CAR,anytime_td,0.5,4000,,0.0,1.0,0.0,0.0,-0.024,,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Bryce Young,CAR,pass_att,28.5,-135,100.0,15.0,14.0,16.3,0.635,0.06,-0.135,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Bryce Young,CAR,pass_cmp,20.5,-120,-110.0,11.0,10.0,11.2,0.6,0.055,-0.124,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Bryce Young,CAR,pass_int,0.5,380,-575.0,0.0,1.0,0.1,0.115,-0.093,0.033,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Bryce Young,CAR,pass_tds,2.5,-175,130.0,2.0,1.0,1.5,0.775,0.138,-0.209,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Bryce Young,CAR,pass_yds,289.5,-115,-115.0,177.0,113.0,157.3,0.83,0.295,-0.365,True,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Tommy Tremble,CAR,rec_yds,91.5,-110,-120.0,83.0,9.0,47.7,1.0,0.476,-0.545,True,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Chris Olave,NO,rec_yds,81.5,-115,-120.0,40.0,42.0,48.1,0.578,0.043,-0.123,True,True,QB change: Spencer Rattler for Tyler Shough; season rates are the other QB's,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Tetairoa McMillan,CAR,rec_yds,68.5,-115,-115.0,40.0,29.0,39.7,0.642,0.107,-0.176,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Juwan Johnson,NO,rec_yds,63.5,-115,-120.0,53.0,11.0,37.8,0.981,0.446,-0.526,True,True,QB change: Spencer Rattler for Tyler Shough; season rates are the other QB's,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Jalen Coker,CAR,rec_yds,48.5,-115,-115.0,29.0,20.0,30.5,0.636,0.101,-0.171,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Devaughn Vele,NO,rec_yds,35.5,-120,-115.0,14.0,22.0,21.1,0.491,-0.054,-0.026,True,True,QB change: Spencer Rattler for Tyler Shough; season rates are the other QB's,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Travis Etienne Jr.,NO,rec_yds,28.5,-110,-120.0,22.0,7.0,16.7,0.949,0.425,-0.494,True,True,QB change: Spencer Rattler for Tyler Shough; season rates are the other QB's,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Jordyn Tyson,NO,rec_yds,23.5,-120,-115.0,0.0,24.0,10.1,0.193,-0.352,0.272,True,True,QB change: Spencer Rattler for Tyler Shough; season rates are the other QB's,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Chuba Hubbard,CAR,rec_yds,10.5,-110,-120.0,3.0,8.0,7.6,0.502,-0.022,-0.047,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Noah Fant,NO,rec_yds,8.5,-110,-120.0,0.0,9.0,4.2,0.272,-0.252,0.183,True,True,QB change: Spencer Rattler for Tyler Shough; season rates are the other QB's,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Mitchell Evans,CAR,rec_yds,5.5,-115,-115.0,0.0,6.0,6.0,0.521,-0.014,-0.056,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Alvin Kamara,NO,rec_yds,3.5,-120,-110.0,0.0,4.0,3.8,0.514,-0.032,-0.038,True,True,QB change: Spencer Rattler for Tyler Shough; season rates are the other QB's,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+John Metchie III,CAR,rec_yds,0.5,120,-160.0,0.0,1.0,3.7,0.666,0.211,-0.281,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Chris Olave,NO,rec,5.5,-110,-120.0,2.0,4.0,3.0,0.348,-0.175,0.106,True,True,QB change: Spencer Rattler for Tyler Shough; season rates are the other QB's,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Tetairoa McMillan,CAR,rec,5.5,125,-170.0,3.0,3.0,2.9,0.532,0.088,-0.162,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Jalen Coker,CAR,rec,4.5,-120,-110.0,3.0,2.0,2.5,0.671,0.126,-0.195,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Tommy Tremble,CAR,rec,4.5,170,-230.0,3.0,2.0,2.1,0.595,0.225,-0.292,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Jordyn Tyson,NO,rec,3.5,-115,-115.0,1.0,3.0,1.6,0.218,-0.317,0.247,True,True,QB change: Spencer Rattler for Tyler Shough; season rates are the other QB's,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Juwan Johnson,NO,rec,3.5,110,-145.0,2.0,2.0,1.8,0.519,0.043,-0.111,True,True,QB change: Spencer Rattler for Tyler Shough; season rates are the other QB's,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Devaughn Vele,NO,rec,3.5,140,-190.0,1.0,3.0,1.8,0.285,-0.132,0.06,True,True,QB change: Spencer Rattler for Tyler Shough; season rates are the other QB's,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Travis Etienne Jr.,NO,rec,3.5,145,-200.0,2.0,2.0,1.9,0.552,0.144,-0.219,True,True,QB change: Spencer Rattler for Tyler Shough; season rates are the other QB's,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Chuba Hubbard,CAR,rec,2.5,120,-165.0,1.0,2.0,1.3,0.356,-0.099,0.022,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Noah Fant,NO,rec,0.5,-240,175.0,0.0,1.0,0.5,0.402,-0.303,0.234,True,True,QB change: Spencer Rattler for Tyler Shough; season rates are the other QB's,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Mitchell Evans,CAR,rec,0.5,-190,140.0,0.0,1.0,0.6,0.449,-0.206,0.134,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Alvin Kamara,NO,rec,0.5,-185,140.0,0.0,1.0,0.6,0.452,-0.197,0.131,True,True,QB change: Spencer Rattler for Tyler Shough; season rates are the other QB's,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+John Metchie III,CAR,rec,0.5,110,-150.0,0.0,1.0,0.4,0.322,-0.154,0.078,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Chuba Hubbard,CAR,rush_att,29.5,-105,-130.0,17.0,13.0,15.9,0.674,0.162,-0.239,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Travis Etienne Jr.,NO,rush_att,8.5,100,-135.0,4.0,5.0,5.4,0.578,0.078,-0.152,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Audric Estime,NO,rush_att,5.5,-150,110.0,2.0,4.0,3.8,0.498,-0.102,0.026,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Chuba Hubbard,CAR,rush_yds,132.5,-115,-115.0,81.0,52.0,78.6,0.796,0.261,-0.331,True,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Jonathon Brooks,CAR,rush_yds,17.5,-110,-120.0,8.0,10.0,8.1,0.356,-0.168,0.099,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Travis Etienne Jr.,NO,rush_yds,17.5,-110,-120.0,2.0,16.0,17.4,0.534,0.01,-0.08,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Audric Estime,NO,rush_yds,14.5,-120,-115.0,2.0,13.0,12.3,0.496,-0.05,-0.031,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Alvin Kamara,NO,rush_yds,0.5,135,-180.0,0.0,1.0,2.1,0.599,0.174,-0.242,False,False,,"NO @ CAR (1:54 - 2nd, 14-28)",-14.0
+Bryce Young,CAR,rush_yds,-0.5,-210,155.0,0.0,0.0,0.6,1.0,0.323,-0.392,True,False,,"NO @ CAR (1:54 - 2nd, 14-28)",14.0
+Bucky Irving,TB,anytime_td,0.5,150,,0.0,1.0,0.3,0.247,-0.153,,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Zay Flowers,BAL,anytime_td,0.5,400,,0.0,1.0,0.1,0.084,-0.116,,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Emeka Egbuka,TB,anytime_td,0.5,425,,0.0,1.0,0.1,0.089,-0.101,,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Ja'Kobi Lane,BAL,anytime_td,0.5,750,,0.0,1.0,0.0,0.0,-0.118,,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Cade Otton,TB,anytime_td,0.5,750,,0.0,1.0,0.0,0.0,-0.118,,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Mark Andrews,BAL,anytime_td,0.5,850,,0.0,1.0,0.0,0.012,-0.093,,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Justice Hill,BAL,anytime_td,0.5,900,,0.0,1.0,0.1,0.099,-0.001,,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Tez Johnson,TB,anytime_td,0.5,1100,,0.0,1.0,0.0,0.012,-0.071,,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Matthew Hibner,BAL,anytime_td,0.5,1200,,0.0,1.0,0.0,0.014,-0.063,,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Baker Mayfield,TB,anytime_td,0.5,1200,,0.0,1.0,0.1,0.064,-0.012,,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Jacoby Brissett,BAL,anytime_td,0.5,1300,,0.0,1.0,0.0,0.014,-0.058,,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Sean Tucker,TB,anytime_td,0.5,1300,,0.0,1.0,0.0,0.037,-0.035,,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Devontez Walker,BAL,anytime_td,0.5,1400,,0.0,1.0,0.0,0.014,-0.053,,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Bauer Sharp,TB,anytime_td,0.5,2500,,0.0,1.0,0.0,0.0,-0.038,,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Payne Durham,TB,anytime_td,0.5,5000,,0.0,1.0,0.0,0.0,-0.02,,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Rasheen Ali,BAL,anytime_td,0.5,6000,,0.0,1.0,0.0,0.0,-0.016,,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Kameron Johnson,TB,anytime_td,0.5,6500,,0.0,1.0,0.0,0.0,-0.015,,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Ko Kieft,TB,anytime_td,0.5,8000,,0.0,1.0,0.0,0.0,-0.012,,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Baker Mayfield,TB,pass_att,36.5,-115,-120.0,20.0,17.0,17.7,0.524,-0.011,-0.07,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Jacoby Brissett,BAL,pass_att,28.5,-125,-110.0,13.0,16.0,16.0,0.486,-0.07,-0.009,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Baker Mayfield,TB,pass_cmp,26.5,100,-135.0,15.0,12.0,12.4,0.527,0.027,-0.102,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Jacoby Brissett,BAL,pass_cmp,19.5,100,-135.0,9.0,11.0,10.4,0.448,-0.052,-0.023,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Baker Mayfield,TB,pass_int,0.5,160,-220.0,0.0,1.0,0.2,0.195,-0.19,0.118,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Jacoby Brissett,BAL,pass_int,0.5,190,-260.0,0.0,1.0,0.2,0.173,-0.172,0.105,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Baker Mayfield,TB,pass_tds,2.5,-135,100.0,2.0,1.0,1.2,0.713,0.139,-0.213,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Jacoby Brissett,BAL,pass_tds,1.5,-125,-110.0,1.0,1.0,0.7,0.518,-0.037,-0.042,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Baker Mayfield,TB,pass_yds,260.5,-120,-115.0,146.0,115.0,125.6,0.582,0.037,-0.117,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Jacoby Brissett,BAL,pass_yds,246.5,-120,-115.0,138.0,109.0,133.2,0.684,0.139,-0.219,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Zay Flowers,BAL,rec_yds,80.5,-115,-120.0,48.0,33.0,45.6,0.653,0.118,-0.199,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Ted Hurst III,TB,rec_yds,69.5,-120,-115.0,50.0,20.0,33.5,0.849,0.304,-0.384,True,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Emeka Egbuka,TB,rec_yds,42.5,-115,-120.0,18.0,25.0,20.4,0.399,-0.136,0.056,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Cade Otton,TB,rec_yds,40.5,-120,-110.0,27.0,14.0,21.9,0.725,0.179,-0.249,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Matthew Hibner,BAL,rec_yds,39.5,-110,-120.0,0.0,40.0,3.3,0.0,-0.524,0.455,True,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Ja'Kobi Lane,BAL,rec_yds,24.5,-115,-120.0,15.0,10.0,12.3,0.601,0.066,-0.147,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Josh Cuevas,BAL,rec_yds,19.5,-105,-125.0,19.0,1.0,13.2,0.933,0.42,-0.488,True,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Bucky Irving,TB,rec_yds,18.5,-115,-120.0,9.0,10.0,9.4,0.496,-0.039,-0.041,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Devontez Walker,BAL,rec_yds,13.5,155,-210.0,13.0,1.0,11.8,0.841,0.449,-0.518,True,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Justice Hill,BAL,rec_yds,9.5,-110,-125.0,4.0,6.0,7.3,0.592,0.068,-0.147,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Mark Andrews,BAL,rec_yds,8.5,-115,-120.0,0.0,9.0,8.3,0.494,-0.041,-0.039,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Derrick Henry,BAL,rec_yds,2.5,-110,-120.0,0.0,3.0,2.3,0.483,-0.041,-0.028,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Cade Otton,TB,rec,5.5,-135,100.0,4.0,2.0,2.7,0.721,0.147,-0.221,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Bucky Irving,TB,rec,4.5,-160,115.0,3.0,2.0,2.1,0.603,-0.012,-0.068,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Zay Flowers,BAL,rec,4.5,-120,-115.0,2.0,3.0,2.5,0.437,-0.109,0.028,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Ted Hurst III,TB,rec,4.5,-105,-130.0,3.0,2.0,2.1,0.592,0.08,-0.158,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Emeka Egbuka,TB,rec,4.5,125,-170.0,2.0,3.0,2.1,0.357,-0.087,0.013,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Josh Cuevas,BAL,rec,3.5,-110,-120.0,3.0,1.0,1.8,0.81,0.286,-0.356,True,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Justice Hill,BAL,rec,2.5,165,-230.0,1.0,2.0,1.3,0.351,-0.026,-0.048,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Ja'Kobi Lane,BAL,rec,1.5,-240,175.0,1.0,1.0,0.8,0.547,-0.158,0.089,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Matthew Hibner,BAL,rec,1.5,-115,-115.0,0.0,2.0,0.3,0.032,-0.502,0.433,True,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Mark Andrews,BAL,rec,1.5,140,-190.0,0.0,2.0,0.9,0.242,-0.175,0.103,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Devontez Walker,BAL,rec,1.5,150,-200.0,1.0,1.0,0.6,0.467,0.067,-0.133,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Derrick Henry,BAL,rec,0.5,-160,120.0,0.0,1.0,0.6,0.446,-0.169,0.099,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Bucky Irving,TB,rush_att,18.5,-105,-130.0,8.0,11.0,9.0,0.32,-0.192,0.115,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Derrick Henry,BAL,rush_att,16.5,-125,-110.0,9.0,8.0,8.7,0.572,0.017,-0.096,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Justice Hill,BAL,rush_att,4.5,105,-140.0,2.0,3.0,2.2,0.369,-0.118,0.047,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Baker Mayfield,TB,rush_att,1.5,-165,120.0,0.0,2.0,1.0,0.276,-0.347,0.27,True,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Bucky Irving,TB,rush_yds,73.5,-120,-115.0,31.0,43.0,39.4,0.46,-0.086,0.005,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Justice Hill,BAL,rush_yds,66.5,-125,-110.0,60.0,7.0,38.2,0.979,0.423,-0.503,True,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Derrick Henry,BAL,rush_yds,48.5,-115,-120.0,22.0,27.0,28.2,0.53,-0.005,-0.076,False,False,,"TB @ BAL (Halftime, 14-16)",2.0
+Sean Tucker,TB,rush_yds,23.5,-115,-120.0,20.0,4.0,11.5,0.874,0.339,-0.419,True,False,,"TB @ BAL (Halftime, 14-16)",-2.0
+Baker Mayfield,TB,rush_yds,7.5,-110,-125.0,0.0,8.0,5.1,0.378,-0.146,0.066,False,False,,"TB @ BAL (Halftime, 14-16)",-2.0

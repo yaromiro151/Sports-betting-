@@ -530,3 +530,12 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-13,nba,pregame,NO @ SAC,Zach LaVine,pts,over,14.5,-124.0,0.801,10.0,,,,False,2026-12-13T16:49Z
 2026-12-13,nba,pregame,TOR @ OKC,Immanuel Quickley,ast,over,6.5,-116.0,0.703,7.0,,,,False,2026-12-13T16:49Z
 2026-12-13,nba,pregame,HOU @ CHI,Alperen Sengun,pts,over,21.5,-113.0,0.656,5.0,,,,False,2026-12-13T16:49Z
+2026-12-13,nfl,live,ATL @ CLE,Bijan Robinson,rush_att,under,11.5,-110.0,0.75,5.0,,,,False,2026-12-13T19:29Z
+2026-12-13,nfl,live,DEN @ NYJ,Jaylen Waddle,rec_yds,over,52.5,-115.0,0.74,5.0,,,,False,2026-12-13T19:29Z
+2026-12-13,nfl,live,HOU @ WAS,C.J. Stroud,pass_cmp,over,25.5,-105.0,0.76,5.0,,,,False,2026-12-13T19:29Z
+2026-12-13,nfl,live,IND @ PHI,Saquon Barkley,rush_yds,over,58.5,-115.0,0.75,5.0,,,,False,2026-12-13T19:29Z
+2026-12-13,nfl,live,KC @ CIN,Chase Brown,rec,over,4.5,100.0,0.69,5.0,,,,False,2026-12-13T19:29Z
+2026-12-13,nfl,live,NO @ CAR,Chuba Hubbard,rush_att,over,29.5,-105.0,0.67,5.0,,,,False,2026-12-13T19:29Z
+2026-12-13,nfl,live,TB @ BAL,Cade Otton,rec,over,5.5,-135.0,0.72,5.0,,,,False,2026-12-13T19:29Z
+2026-12-13,nfl,live,TEN @ DET,Amon-Ra St. Brown,rec,over,8.5,-160.0,0.77,3.0,,,,False,2026-12-13T19:29Z
+2026-12-13,nfl,live,CHI @ MIA,Caleb Williams,rush_yds,over,15.5,-110.0,0.75,3.0,,,,False,2026-12-13T19:29Z
