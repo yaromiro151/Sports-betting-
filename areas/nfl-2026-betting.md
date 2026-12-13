@@ -1,0 +1,87 @@
+# NFL 2026-27 betting memory (Yaron, DraftKings)
+
+Kept current after every NFL card. Read this file first before building a card.
+Created Dec 13, 2026: the file the card prompt names (`/areas/nfl-2026-betting.md`) didn't exist, so it
+lives here in the repo and is pushed with the rest of the history. Pick-level records stay in
+`history/prop_picks.csv` (graded by `tracker.grade`); this file holds the cards, grades, running total
+and the numbered rules bank.
+
+## Units and running total
+
+- 1u = 2% of the Challenge balance (about $9 on $444.30). Pregame unders and parlays cap at 1% ($5).
+- Stakes are quarter-Kelly on the shrunk probability (0.3 model / 0.7 DK no-vig), bar +1.5%.
+
+| Through | Placed bets | Units (flat 1u a bet) | All logged model picks |
+|---|---|---|---|
+| Dec 10 (TNF) | 2-4 | -2.18u | 62-52, -0.57u |
+
+Placed means Yaron confirmed the bet. Model picks include every logged lean (Nov 25 - Dec 10).
+
+## Graded cards
+
+### Dec 3 TNF, KC @ LA (model picks, none placed): 4-9, -6.28u
+Unders on Mahomes (att, cmp, rush yds) all lost; Stafford TDs and Higbee catches unders won.
+Read: the backfield and Mahomes reads leaned on stale history (rule N10). Unders on an elite QB
+went 0-3, which is where rule N14 comes from.
+
+### Dec 6 Sunday card: 2-4 placed, -2.18u
+
+| Bet | Price | Result | Expected? | Read right? |
+|---|---|---|---|---|
+| Purdy U30.5 att | -120 | L | coin flip | no: no QB downgrade, SF threw |
+| Penix U1.5 pass TDs | -110 | W | yes | yes |
+| Olave O5.5 rec | -105 | L | coin flip | partly: volume there, catches not |
+| Milton U18.5 cmp | -110 | W | yes | yes: backup QB |
+| Nix U1.5 pass TDs | -126 | L | unexpected | no: established starter |
+| Allen U1.5 pass TDs | -139 | L | unexpected | no: elite QB |
+
+Lesson: QB unders on established starters went 0-3 (Purdy, Nix, Allen); the backup-QB under (Milton) won (N14).
+
+### Dec 7 MNF, DAL @ SEA: Yaron's own SGP D401 lost. No card bets.
+
+### Dec 10 TNF, MIN @ NE (final MIN 10, NE 9): no bets placed
+
+| Read / pick | Result | Expected? | Read right? |
+|---|---|---|---|
+| Jefferson O7.5 rec (+109), logged, not placed | L, 7 catches on 14 targets | close miss | yes: volume was there (14 targets), Cousins 2 INT |
+| DeVito U28.5 att (lean, rule-blocked) | would have lost, 33 att | unexpected | no: NE threw more than his 3 starts |
+| DeVito U18.5 cmp (lean) | would have won, 16 cmp | yes | yes |
+| DeVito U176.5 yds (lean) | would have won, 163 yds | yes | yes |
+| Stevenson 17-18 carries read | wrong, 13 for 34 | unexpected | no: a tight, low game didn't mean more carries |
+| Game model: no edge on total 39.5 | finished 19 | unexpected | no: two downgraded QBs (DeVito, Cousins) |
+
+Lesson: with a backup QB on both sides the game model has no idea; the total went 20 points under (N17).
+
+## Rules bank (numbered; apply every card)
+
+N1. Volume only: starting QBs (25+ att), RBs with 12+ carries, receivers with 6+ targets. No backups or gadget players.
+N2. Wind (tightened Dec 13): outdoors at **12+ mph**, no passing, receiving-yards or reception overs. Rushing overs and
+    passing unders are fine. nflverse 2012-26 outdoor games: 11-14 mph totals finished 1.3 under the close (59.0% under,
+    n=305); 14-17 mph 2.3 under (54.4%, n=182); 17+ mph 0.9 under (57.1%, n=112). Domes and closed roofs don't count.
+N3. Upset check: when the game model makes the dog 4+ points closer than the spread, skip the favorite's rushing overs.
+N4. A main-line edge of 15%+ means missing news (role, injury, weather), not a bet. Preflight blocks 20%+ raw edges.
+N5. Anytime TDs and unders are singles, never parlay legs. ATDs are satellites only, never a parlay core.
+N6. A questionable QB puts his whole passing game on the swap list.
+N7. Re-check inactives 90 minutes before kickoff (11:30am ET for 1pm, 2:55pm ET for 4pm).
+N8. A big lead by a bad defense is not safe (PHI 39, DAL 38 after trailing 21-3).
+N9. Live NFL: carries, attempts and catches are steadier than yards. Bet volume first.
+N10. Backfield role shifts: when a teammate's carries jumped in the last 1-2 games, or the player is back from
+     missed weeks, weight the last 2 games' role and take no rushing over the market disagrees with.
+N11. QB change = new history: skip a team's passing and receiving props until the new QB has 2+ starts.
+N12. Price SGPs with `staking.parlay_script` (margin N(spread, 12.3)); every leg must survive the most likely script.
+     Max 2 player-prop SGPs a card, max 3 legs, a price gate, and name the weakest leg and the script that kills it.
+N13. Never pair a favorite's pass-yards over with the underdog's lead-back rush over (opposite scripts).
+N14. (Dec 13) Unders only with a concrete QB downgrade (backup, rookie with few starts, injured starter) or an elite
+     defense. Dec 3 + Dec 6: QB unders on established starters 1-6 (Mahomes x3, Purdy, Nix, Allen lost; Stafford
+     won). On backups: Milton won; DeVito's completions and yards leans would have won, his attempts lean lost.
+N15. (Dec 13) Sides and totals are the profit center; props second. Buy the hook off 3 and 7 when betting a side there.
+N16. (Dec 13) Big favorites: nflverse 2012-26 favorites of 13.5+ covered 44.2% (n=154). A lean to the dog, not a bet
+     on its own; it needs a second reason (wind, QB downgrade on the favorite).
+N17. (Dec 13) When either QB is a backup with 0-2 starts, the game model has no rating for that offense: give it no weight
+     and use the market plus the QB change. Two downgraded QBs lean the total under (Dec 10: 19 vs 39.5).
+N18. (Dec 13) Usage props first: carries, receptions, QB designed runs, pass volume for the trailing QB. Efficiency
+     (yards per carry, TD rate, one-game defensive samples) regresses; volume is sticky.
+
+## Cards
+
+<!-- New cards are appended below, newest last. -->

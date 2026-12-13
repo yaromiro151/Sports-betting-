@@ -1,0 +1,2 @@
+source,sport,game,team,player,stat,side,line,verdict,reasons
+extra,nfl,LAC @ LV,LAC,Justin Herbert,rush_att,over,4.5,BLOCK,"BLOCK: rule: low volume | BLOCK: raw edge 22%: too big, find the reason before betting"
