@@ -511,3 +511,8 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-12,nba,pregame,CHA @ WSH,Coby White,reb,under,3.5,-101.0,0.64,5.0,,,,False,2026-12-12T16:49Z
 2026-12-12,nba,pregame,CHA @ WSH,Brandon Miller,pts,under,19.5,-116.0,0.664,4.0,,,,False,2026-12-12T16:49Z
 2026-12-12,nba,live,MIL @ MEM,Jaime Jaquez Jr,3pm,over,3.5,-125.0,0.68,3.0,,,,False,2026-12-12T23:01Z
+2026-12-12,nba,pregame,GS @ CLE,Brandin Podziemski,pts,over,11.5,-282.0,0.9,3.0,,,,False,2026-12-13T00:51Z
+2026-12-12,nba,pregame,NY @ MIA,Josh Hart,pts,over,9.5,-115.0,0.69,3.0,,,,False,2026-12-13T00:51Z
+2026-12-12,nba,pregame,CHA @ WSH,Moussa Diabate,pts,over,9.5,-112.0,0.68,3.0,,,,False,2026-12-13T00:51Z
+2026-12-12,nba,pregame,NY @ MIA,Landry Shamet,pts,over,10.5,-103.0,0.64,3.0,,,,False,2026-12-13T00:51Z
+2026-12-12,nba,pregame,DEN @ UTAH,Keyonte George,pts,over,17.5,-159.0,0.77,3.0,,,,False,2026-12-13T00:51Z
