@@ -151,12 +151,24 @@ def price(board: pd.DataFrame, now: pd.DataFrame, season: pd.DataFrame, game: di
         qb_change = team in qbx and stat in PASSING
         out.append(dict(
             player=r.player, team=team, stat=r.stat, line=line, over=r.over, under=r.under, now=cur,
-            need=max(need, 0), exp_left=round(exp_left, 1), model_over=round(p, 3), edge_over=round(edge, 3),
+            need=max(need, 0), exp_left=round(exp_left, 1), model_over=round(p, 3),
+            # Dec 14 (user OK, review proposal 2): quote the realistic chance, the model blended with DK's no-vig the
+            # way staking.single does (615 halftime lines: model 69% hit 55%; k = 0.29). The raw model stays beside it.
+            real_over=round(_real(p, r.over, r.under), 3), edge_over=round(edge, 3),
             edge_under=round((1 - p) - implied_prob(r.under), 3) if pd.notna(r.under) else np.nan,
             # a QB change makes the season rates another QB's: not a bet either way (stale = don't use)
             stale=bool(abs(edge) > 0.25 or need <= 0 or qb_change), qb_change=qb_change,
             note=(f"QB change: {qbx[team][0]} for {qbx[team][1]}; season rates are the other QB's" if qb_change else "")))
     return pd.DataFrame(out)
+
+
+def _real(p: float, over, under) -> float:
+    """The chance to quote to the user: staking.shrunk (model weight ~0.3, the rest DK's no-vig)."""
+    from .staking import shrunk
+    try:
+        return shrunk(p, float(over), other=float(under) if pd.notna(under) else None)
+    except Exception:
+        return float("nan")
 
 
 def check(espn_id: str, odds_event_id: str, season_csv: str | None = None, season_year: int = 2026):

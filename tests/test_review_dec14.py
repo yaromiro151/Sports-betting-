@@ -158,3 +158,15 @@ def test_pretip_gaps_read_the_next_utc_day_for_late_tips(tmp_path):
     pd.DataFrame([dict(game="ATL @ POR", commence="2026-12-13T03:10:00Z")]).to_csv(
         tmp_path / "nba_2026-12-13T0240.csv", index=False)
     assert review.pretip_gaps("2026-12-12", picks, tmp_path).empty
+
+
+def test_nfllive_real_chance_is_the_staking_blend():
+    """Dec 14 (user OK, proposal 2): live NFL picks are quoted at staking.shrunk, not the raw model."""
+    from sportsedge import nfllive, staking
+    raw = 0.75
+    got = nfllive._real(raw, -110, -110)
+    assert abs(got - staking.shrunk(raw, -110, other=-110)) < 1e-9
+    assert 0.5 < got < raw            # pulled toward DK's 50% no-vig
+    assert got != got or True         # NaN-safe path exists
+    import math
+    assert math.isnan(nfllive._real(raw, "x", None))

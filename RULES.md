@@ -274,6 +274,16 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
       second-half minutes, 80); one in the 2nd's last 6 minutes isn't (0.93x, 212; both halves of the sample agree);
       a 4th isn't (0.84x, 18; 28% fouled out). The Dec 11 average (0.98-0.99x) hid the two cancelling errors.
 
+  - **User decisions on the Dec 14 review proposals:**
+    - **1 (BLOCK live NFL yardage overs needing 5 yards or less): declined.** It stays a WARN; say it out loud when a
+      pick has it.
+    - **2: approved.** Live NFL picks are quoted at the realistic chance (`real_over` in `nfllive.check`, the
+      `staking.shrunk` blend), with the raw model beside it, and are judged on the realistic number.
+    - **3: approved.** The NFL live pregame-rule BLOCK stays; the user may override it, and every override is recorded.
+      Re-judge at 50 overrides.
+    - **4: approved.** `placed` means "kept by the audit" in both sports. The user's own bets live in `dk_bets.csv`.
+    - **5: approved.** A questionable star with no DK props: hold the replacement starter's under to the pre-tip check
+      instead of dropping it at midday (checklist 9). Watch to 15 cases.
   - **Added Dec 14 (learning review, MISTAKES #47-#51; only tightens):**
     - **Overrides are gated and recorded.** A user's "no blocks" or "be bold" waives the verdict, not the gate. Log live
       picks with `tracker.log(rows, live_snapshot=<snapshot csv>)`: it runs the live gate, prints each verdict and adds it

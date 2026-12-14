@@ -533,3 +533,4 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   - Script fit on the Dec 13 NFL board: script-aligned overs 44% (108) against 58% (128).
 - **Not changed:** stakes, caps, model weight, bet types, the market check, LIVE_MIN_EDGE, the playbook, the minutes
   blend, the wind rule, the injury re-check.
+- **Dec 14 (user decisions on the review):** proposals 2-5 approved, 1 declined. Live NFL chances are now quoted at the realistic number (`nfllive.check` adds `real_over`, the `staking.shrunk` blend; 615 lines: a raw 69% hit 55%). `placed` means kept by the audit (Milton U17.5 set to placed). Questionable star with no DK props: hold the under to pre-tip (checklist 9). The NFL live pregame-rule BLOCK stays (re-judge at 50 overrides). Tiny-need yardage overs stay a WARN, by the user's choice.
