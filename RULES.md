@@ -274,6 +274,20 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
       second-half minutes, 80); one in the 2nd's last 6 minutes isn't (0.93x, 212; both halves of the sample agree);
       a 4th isn't (0.84x, 18; 28% fouled out). The Dec 11 average (0.98-0.99x) hid the two cancelling errors.
 
+  - **Added Dec 14 (learning review, MISTAKES #47-#51; only tightens):**
+    - **Overrides are gated and recorded.** A user's "no blocks" or "be bold" waives the verdict, not the gate. Log live
+      picks with `tracker.log(rows, live_snapshot=<snapshot csv>)`: it runs the live gate, prints each verdict and adds it
+      to `history/preflight/<date>-live-<snapshot>.csv`. `ungated_ok` is only for a pick with no snapshot, and it needs
+      the reason as a string. Name to the user any BLOCK that is information (Out or questionable, a stale or QB-change
+      row, a role change, a tiny yardage need). Dec 13: all 20 NFL live picks went out with no gate record.
+    - **NFL live yardage overs needing 5 yards or less: WARN** (`preflight.nfl_live_checks`). The live model's normal
+      curve has no "no more touches" outcome. On the halftime boards (Nov 29 - Dec 13, not stale), these lines hit 24 of
+      63 (38%), while the model said 62% and DK's no-vig 46%. Darnold O0.5 and Kaleb Johnson O2.5 rush yds lost on Dec 13.
+      Making it a BLOCK is a proposal.
+    - **NFL VOIDs are re-checked** after nflverse posts the week (`tracker.grade`). A player on the field for a snap with
+      no stat is a loss for an over, the way DK settles it (Kaleb Johnson, 2 snaps).
+    - **Pre-tip record:** every kept NBA pick needs a DK snapshot in `history/consensus/` within 60 minutes of its tip.
+      `python -m sportsedge.review pretip <date>` lists the ones without (Claxton on Dec 13: 180 minutes).
 - **User decisions, Dec 8 (after the learning review; user said OK to all seven):**
   - #14 QB-change block: unchanged (not yet; revisit at 15 cleared cases). Proposal A: no. Proposal B: no.
   - **Minimum stakes on pregame unders:** `staking.single(..., side="under")` caps a pregame under at 1% of the
