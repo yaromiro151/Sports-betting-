@@ -368,3 +368,11 @@ date,kind,game,player,stat,side,line,final,result,minutes,usual_min,line_vs_avg,
 2026-12-12,live,DEN @ UTAH,Ace Bailey,reb,over,3.5,3.0,L,18.0,31.5,0.6,True,True,,,,
 2026-12-12,live,ATL @ POR,Scoot Henderson,pts,over,19.5,19.0,L,25.0,28.8,1.68,False,True,,,,Jalen Johnson
 2026-12-12,live,ATL @ POR,Donovan Clingan,pts,over,11.5,10.0,L,31.0,29.5,1.01,False,False,,,,Jalen Johnson
+2026-12-13,pregame,LAC @ SA,Brandon Ingram,pts,under,20.5,22.0,L,41.0,31.6,1.12,False,False,,De'Aaron Fox; Dylan Harper,,
+2026-12-13,pregame,NO @ SAC,Yves Missi,pts,under,5.5,8.0,L,19.0,21.3,1.12,False,False,Trey Murphy III,Keegan Murray,Saddiq Bey,
+2026-12-13,pregame,HOU @ CHI,Nic Claxton,reb,under,4.5,5.0,L,24.0,21.4,1.04,False,True,,,,
+2026-12-13,pregame,LAC @ SA,Luke Kornet,ast,under,1.5,1.0,W,11.0,15.3,1.2,False,False,De'Aaron Fox; Dylan Harper,,,
+2026-12-13,pregame,HOU @ CHI,Buddy Hield,3pm,under,2.5,4.0,L,18.0,25.3,0.99,False,False,,,,
+2026-12-13,pregame,NO @ SAC,Zach LaVine,pts,over,14.5,20.0,W,32.0,32.3,0.71,False,False,Keegan Murray,Trey Murphy III,,Saddiq Bey
+2026-12-13,pregame,TOR @ OKC,Immanuel Quickley,ast,over,6.5,11.0,W,33.0,34.2,0.88,False,False,,Isaiah Hartenstein,Allen Graves,
+2026-12-13,pregame,HOU @ CHI,Alperen Sengun,pts,over,21.5,18.0,L,33.0,31.9,0.95,False,False,,,,
