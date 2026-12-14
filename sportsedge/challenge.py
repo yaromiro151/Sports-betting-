@@ -82,6 +82,11 @@ def candidates(nba: pd.DataFrame | None, nfl: pd.DataFrame | None, windy_homes: 
         o = nfl[nfl.rule_ok & nfl.stat.isin(keep) & nfl.edge_over.between(0.04, 0.15) & (nfl.hit_season >= 0.6)
                 & nfl.over.between(-200, 150)]
         for r in o.itertuples(index=False):
+            # Dec 14: rain/wind at the home stadium = no passing or receiving overs (RULES NFL 2). Preflight BLOCKs
+            # these, but select() logged them first (Lawrence O225.5 pass yds in a JAX thunderstorm).
+            if (r.stat.startswith("pass") or r.stat.startswith("rec")) and windy_homes \
+                    and r.game.split(" @ ")[-1] in windy_homes:
+                continue
             rows.append(dict(sport="nfl", game=r.game, player=r.player, stat=r.stat, side="over", line=r.line,
                              price=r.over, other=r.under, model_p=r.model_over,
                              why=f"Model {r.model_over:.0%} vs DK {implied_prob(r.over):.0%}; hit {r.hit_season:.0%} this season"))

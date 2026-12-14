@@ -170,3 +170,18 @@ def test_nfllive_real_chance_is_the_staking_blend():
     assert got != got or True         # NaN-safe path exists
     import math
     assert math.isnan(nfllive._real(raw, "x", None))
+
+
+def test_challenge_skips_passing_and_receiving_overs_at_weather_homes():
+    """Dec 14: Lawrence O225.5 pass yds came up as a Challenge candidate in a JAX thunderstorm."""
+    import pandas as pd
+    from sportsedge import challenge
+    row = dict(game="PIT @ JAX", player="Trevor Lawrence", stat="pass_yds", line=225.5, over=-112, under=-112,
+               model_over=0.70, edge_over=0.10, edge_under=-0.2, hit_season=0.67, hit_l3=0.67, rule_ok=True, note="")
+    rec = {**row, "player": "Jakobi Meyers", "stat": "rec", "line": 4.5}
+    rush = {**row, "player": "Jaylen Warren", "stat": "rush_att", "line": 15.5}
+    nfl = pd.DataFrame([row, rec, rush])
+    wet = challenge.candidates(None, nfl, {"JAX"})
+    assert set(wet.player) <= {"Jaylen Warren"}
+    dry = challenge.candidates(None, nfl, set())
+    assert "Trevor Lawrence" in set(dry.player)
