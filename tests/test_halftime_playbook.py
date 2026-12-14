@@ -109,6 +109,9 @@ def test_halftime_run_filters_teams_and_first_half(tmp_path, monkeypatch):
     res = HT.run(["NY", "CHA"], "t", date="2026-12-10", min_edge=0.99, priced=priced)
     assert list(res["board"].player) == ["Bench Shooter"]
     assert res["picks"].empty and res["snapshot"].exists()
+    # pin the blend weight: the weekly learn changes history/learned.json (0.30 -> 0.20 on Dec 14)
+    from sportsedge import staking
+    monkeypatch.setattr(staking, "model_weight", lambda: 0.3)
     staked = HT.stakes(pd.DataFrame([_row(model_over=0.72, over=-130, under=100)]))
     assert staked.stake.iloc[0] == 5
 
