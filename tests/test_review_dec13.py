@@ -63,7 +63,8 @@ def test_tracker_logs_a_gated_live_pick_and_an_explicit_exception(tmp_path, monk
     monkeypatch.setattr(PF, "ROOT", tmp_path)
     _gate_record(tmp_path / "history/preflight", [dict(player="Ace Bailey", stat="reb", side="over", line=3.5)])
     tracker.log([_live_pick("Ace Bailey", "reb", 3.5)])
-    tracker.log([_live_pick("Brice Sensabaugh", "pts", 24.5)], ungated_ok=True)
+    # Dec 14 (MISTAKES #48): the exception needs its reason as a string
+    tracker.log([_live_pick("Brice Sensabaugh", "pts", 24.5)], ungated_ok="no live snapshot saved")
     assert set(tracker.load().player) == {"Ace Bailey", "Brice Sensabaugh"}
 
 

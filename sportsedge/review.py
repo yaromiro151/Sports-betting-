@@ -121,6 +121,53 @@ def summary(a: pd.DataFrame) -> dict:
                 high_line_unders=high_line)
 
 
+PRETIP_MAX_GAP = 60      # minutes: the last pre-tip record of a kept pick (CHALLENGE.md: re-check 30 min before tip)
+
+
+def pretip_gaps(date: str, picks: pd.DataFrame | None = None, snap_dir=None,
+                max_gap: float = PRETIP_MAX_GAP) -> pd.DataFrame:
+    """Kept NBA pregame picks whose last pre-tip market snapshot came more than `max_gap` minutes before the tip.
+
+    MISTAKES #50 (Dec 12 and 13): the 30-minute pre-tip re-check leaves its record as a DK snapshot in
+    history/consensus/nba_<UTC date>T<HHMM>.csv. On Dec 13 the last one was 20:10Z (the first tip); Claxton's game
+    (HOU @ CHI) tipped at 23:10Z, so nothing shows a re-check in his last 3 hours. Dec 12 had the same gap for the
+    9 and 10 PM games. Snapshots are read for the date and the next UTC day (late tips are after midnight UTC)."""
+    from pathlib import Path
+    if picks is None:
+        from .tracker import load
+        picks = load()
+    snap_dir = Path(snap_dir) if snap_dir is not None else config.HISTORY_DIR / "consensus"
+    kept = picks[(picks.date == date) & (picks.sport == "nba") & (picks.kind != "live")
+                 & (picks.placed.astype(str) == "True")]
+    cols = ["date", "player", "stat", "side", "line", "game", "tip", "last_snapshot", "gap_min"]
+    if kept.empty:
+        return pd.DataFrame(columns=cols)
+    nxt = (pd.Timestamp(date) + pd.Timedelta(days=1)).strftime("%Y-%m-%d")
+    files = sorted(snap_dir.glob(f"nba_{date}T*.csv")) + sorted(snap_dir.glob(f"nba_{nxt}T*.csv"))
+    times, tips = [], {}
+    for f in files:
+        times.append(pd.Timestamp(f.stem.split("_", 1)[1].replace("T", " ")[:13] + ":" + f.stem[-2:], tz="UTC"))
+        s = pd.read_csv(f, usecols=lambda c: c in ("game", "commence"))
+        if {"game", "commence"} <= set(s.columns):
+            for g, c in zip(s.game, s.commence):
+                tips.setdefault(g, pd.Timestamp(c))
+    rows = []
+    for r in kept.drop_duplicates(["player", "stat", "side", "line"]).itertuples(index=False):
+        tip = tips.get(r.game)
+        if tip is None:
+            continue
+        tip = tip.tz_convert("UTC") if tip.tzinfo else tip.tz_localize("UTC")
+        before = [t for t in times if t <= tip]
+        last = max(before) if before else None
+        gap = (tip - last).total_seconds() / 60 if last is not None else float("inf")
+        if gap > max_gap:
+            rows.append(dict(date=date, player=r.player, stat=r.stat, side=r.side, line=r.line, game=r.game,
+                             tip=tip.strftime("%Y-%m-%dT%H:%MZ"),
+                             last_snapshot=last.strftime("%Y-%m-%dT%H:%MZ") if last is not None else "",
+                             gap_min=round(gap)))
+    return pd.DataFrame(rows, columns=cols)
+
+
 def run() -> str:
     a = audit()
     OUT.mkdir(parents=True, exist_ok=True)
@@ -276,6 +323,10 @@ if __name__ == "__main__":
         print(f"\nSame-line picks: {len(moved)}, average move {moved.mean():+.2f} points "
               f"({(moved > 0).sum()} toward us, {(moved < 0).sum()} against); "
               f"line moves toward us: {(out.line_move > 0).sum()}, against: {(out.line_move < 0).sum()}")
+    elif len(sys.argv) >= 3 and sys.argv[1] == "pretip":       # python -m sportsedge.review pretip <YYYY-MM-DD>
+        g = pretip_gaps(sys.argv[2])
+        print("No kept pick without a pre-tip record." if g.empty else
+              "Kept picks with no pre-tip record within the last hour before tip (MISTAKES #50):\n" + g.to_string(index=False))
     elif len(sys.argv) >= 3 and sys.argv[1] == "market":
         t = market_test(sys.argv[2:])
 

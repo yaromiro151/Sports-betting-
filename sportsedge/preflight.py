@@ -238,9 +238,20 @@ def nfl_live_checks(p, lr: dict | None) -> list:
         out.append(("BLOCK", f"no live DK {col} price or live model for this line"))
         return out
     mp = float(lr["model_over"]) if p.side == "over" else 1 - float(lr["model_over"])
+    need = lr.get("need", float("nan"))
+    if p.side == "over" and p.stat in TINY_NEED_STATS and pd.notna(need) and 0 < float(need) <= TINY_YARDS_NEED:
+        out.append(("WARN", f"needs only {float(need):g} more yards: the live model's yards curve has no 'no more "
+                            "touches' outcome, so it reads a few yards as near-certain. NFL halftime yardage overs "
+                            "needing 1-5 went 24 of 63 (38%) while the model said 62% and DK's no-vig 46%; 36 of the 63 "
+                            "gained nothing after the snapshot (Dec 14 review). Price it at DK's number"))
     out.append(("PASS", f"live edge {mp - implied_prob(price):+.1%} at live DK {price:+.0f} (live model {mp:.1%}, "
                         f"{lr.get('now', float('nan')):g} so far, needs {lr.get('need', float('nan')):g})"))
     return out
+
+
+# Dec 14 review: NFL live yardage overs that need only a few yards (Darnold O0.5 rush, Kaleb Johnson O2.5 rush, Dec 13)
+TINY_NEED_STATS = ("rush_yds", "rec_yds")
+TINY_YARDS_NEED = 5
 
 
 def ruled_out(inj: pd.DataFrame, now=None, hours: float = 36) -> pd.DataFrame:
@@ -981,9 +992,13 @@ def main(argv=None):
           f"{(df.verdict == 'WARN').sum()} WARN, {(df.verdict == 'PASS').sum()} PASS -> {out}")
     if not a.live and not a.csv:      # the morning re-run: live picks that never went through the live gate (#39)
         ug = ungated_live(a.date)
+        why = ROOT / f"history/preflight/{a.date}-ungated.csv"      # reasons given to tracker.log (MISTAKES #48)
+        why = ({(_norm(r.player), r.stat, float(r.line)): r.reason for r in pd.read_csv(why).itertuples(index=False)}
+               if why.exists() else {})
         for r in ug.itertuples(index=False):
+            reason = why.get((_norm(r.player), r.stat, float(r.line)))
             print(f"UNGATED live pick (MISTAKES #39): {r.player} {r.side} {r.line:g} {r.stat} ({r.game}) has no row in "
-                  f"history/preflight/{a.date}-live-*.csv")
+                  f"history/preflight/{a.date}-live-*.csv" + (f" (logged as: {reason})" if reason else ""))
 
 
 if __name__ == "__main__":

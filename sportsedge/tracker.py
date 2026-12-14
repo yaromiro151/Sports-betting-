@@ -42,15 +42,71 @@ def save(df: pd.DataFrame) -> None:
     df[COLS].to_csv(PATH, index=False)
 
 
-def log(rows: list[dict] | pd.DataFrame, ungated_ok: bool = False) -> pd.DataFrame:
+def gate_live(picks: pd.DataFrame, snapshot: str, gate=None) -> pd.DataFrame:
+    """Run the live gate on live picks priced from `snapshot` and add the verdicts to
+    history/preflight/<date>-live-<snapshot>.csv (appended to an earlier run on the same snapshot).
+
+    MISTAKES #48 (Dec 13): the user asked for halftime props with "no blocks", and all 20 NFL live picks were logged
+    with `ungated_ok`, so the gate never ran. Its verdicts (a stale row under Bijan's under, questionable Deebo and
+    Bech, Darnold's and Kaleb Johnson's tiny rushing lines) were neither named to the user nor on the record. "No
+    blocks" overrides the verdicts; it doesn't skip the record. `gate(date, wx, extra_csv, live_csv)` defaults to
+    `preflight.run`."""
+    import tempfile
+    from pathlib import Path
+    from . import preflight as PF
+    gate = gate or PF.run
+    picks = pd.DataFrame(picks)
+    out = []
+    for d, g in picks.groupby("date"):
+        with tempfile.TemporaryDirectory() as td:
+            f = Path(td) / "picks.csv"
+            g[["sport", "game", "player", "stat", "side", "line"]].to_csv(f, index=False)
+            r = gate(d, None, str(f), snapshot)
+        if "source" in r.columns:
+            r = r[r.source == "extra"]
+        path = PF.out_path(d, live_csv=snapshot)
+        if path.exists():
+            r = pd.concat([pd.read_csv(path), r], ignore_index=True).drop_duplicates(
+                ["player", "stat", "side", "line"], keep="last")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        r.to_csv(path, index=False)
+        out.append(r)
+    return pd.concat(out, ignore_index=True) if out else pd.DataFrame()
+
+
+def log(rows: list[dict] | pd.DataFrame, ungated_ok: bool | str = False, live_snapshot: str | None = None,
+        gate=None) -> pd.DataFrame:
     """Add picks (skips exact duplicates of date/sport/kind/player/stat/side/line).
 
     Live picks must have gone through the live gate first (`preflight --live <snapshot> --csv <picks>`, which writes
     history/preflight/<date>-live-*.csv). MISTAKES #39 (Dec 12): a halftime parlay was sent "with a manual check only";
     the gate would have BLOCKed both legs. A gated pick logs whatever its verdict (a BLOCK the user overrides is his
-    call); an ungated one raises unless `ungated_ok=True` (say why in the commit)."""
+    call); an ungated one raises.
+
+    `live_snapshot`: the snapshot the live picks were priced from. They are gated here first (`gate_live`) and the
+    verdicts printed, so a user override ("no blocks") goes on the record with the BLOCKs it overrides (MISTAKES #48).
+    `ungated_ok`: only when there is no snapshot to gate against. Give the reason as a string; it is saved to
+    history/preflight/<date>-ungated.csv, and the morning re-run still lists the picks as UNGATED."""
     df = load()
     new = pd.DataFrame(rows).reindex(columns=COLS)
+    if ungated_ok is True or (ungated_ok is not False and not str(ungated_ok).strip()):
+        raise ValueError("ungated_ok needs the reason as a string (MISTAKES #48), e.g. ungated_ok='no live snapshot "
+                         "saved'. A user override isn't a reason to skip the gate: pass live_snapshot=<snapshot csv> "
+                         "and the verdicts are recorded and printed")
+    if live_snapshot is not None and (new.kind == "live").any():
+        v = gate_live(new[new.kind == "live"], live_snapshot, gate)
+        for r in v.itertuples(index=False):
+            print(f"GATE {r.verdict}: {r.player} {r.side} {r.line:g} {r.stat} | {r.reasons}")
+    if ungated_ok and (new.kind == "live").any():
+        from . import preflight as PF
+        lv = new[new.kind == "live"]
+        for d, g in lv.groupby("date"):
+            path = PF.ROOT / f"history/preflight/{d}-ungated.csv"
+            rec = g[["date", "sport", "game", "player", "stat", "side", "line"]].assign(reason=str(ungated_ok))
+            if path.exists():
+                rec = pd.concat([pd.read_csv(path), rec], ignore_index=True)
+            path.parent.mkdir(parents=True, exist_ok=True)
+            rec.to_csv(path, index=False)
     if not ungated_ok and (new.kind == "live").any():
         from .preflight import ungated_live
         for d in new[new.kind == "live"].date.unique():
@@ -151,7 +207,10 @@ def grade() -> pd.DataFrame:
     df["result"] = df["result"].astype(object)
     df["final"] = pd.to_numeric(df["final"], errors="coerce")
     df["profit"] = pd.to_numeric(df["profit"], errors="coerce")
-    todo = df[df.result.isna()]
+    # MISTAKES #47 (Dec 13): an NFL VOID graded from ESPN's box can be a player who played without a stat (Kaleb
+    # Johnson, 2 offensive snaps, O2.5 rush yds: DK settles that as a loss). ESPN lists only players with a stat; once
+    # nflverse posts the week, its snap counts add a zero row for him (`nflprops.weekly`), so NFL VOIDs are re-checked.
+    todo = df[df.result.isna() | ((df.sport == "nfl") & (df.result == "VOID"))]
     cache, done = {}, {}
     for i, r in todo.iterrows():
         k = (r.sport, r.date)
