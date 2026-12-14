@@ -505,3 +505,91 @@ def test_off_board_line_helper():
     assert PF.off_board_line({"line": 268.5}, 249.5)[0][0] == "WARN"
     assert PF.off_board_line({"line": 268.5}, 268.5) == []
     assert PF.off_board_line({"line": float("nan")}, 249.5) == []
+
+
+# ---- Dec 14 pick-auditor (parlay audit): MISTAKES #52-#54
+
+def test_disabled_over_blocks_pregame_threes_overs(monkeypatch):
+    """#52, Bane 4+ threes (+103) went onto two parlays with a WARN only: pregame threes overs are off (learned.json
+    disables nba 3pm over; RULES Nov 29 / Dec 3 / Dec 8), but the board's rule_ok (7+ attempts, rested) passed him."""
+    off = {"model_weight": 0.3, "disabled": [["nba", "pts", "over"], ["nba", "3pm", "over"]], "stake_mult": 1.0}
+    assert "pregame threes over" in PF.disabled_over("3pm", off)
+    assert PF.disabled_over("3pm", dict(off, disabled=[])) is None       # turned back on: quiet
+    assert PF.disabled_over("pts", off) is None                          # points overs keep their own rule (#41)
+    box = _dec8_box(cold=False).assign(**{"3pm": 2, "tpa": 8})
+    priced = _dec8_priced(stat="3pm", line=1.5).assign(rule_ok=True, rule_note="", mu=2.0, model_over=0.6)
+    monkeypatch.setattr("sportsedge.learn.load", lambda: off)
+    res = PF.nba_checks(_dec8_pick(stat="3pm", side="over", line=1.5), priced, box, NO_INJ, NAMES)
+    assert any(lvl == "BLOCK" and "pregame threes over" in m for lvl, m in res[0][2])
+    res = PF.nba_checks(_dec8_pick(stat="3pm", side="under", line=1.5), priced, box, NO_INJ, NAMES)
+    assert not any("pregame threes over" in m for _, m in res[0][2])
+    monkeypatch.setattr("sportsedge.learn.load", lambda: dict(off, disabled=[]))
+    res = PF.nba_checks(_dec8_pick(stat="3pm", side="over", line=1.5), priced, box, NO_INJ, NAMES)
+    assert not any("pregame threes over" in m for _, m in res[0][2])
+
+
+def _trade_box():
+    """NO plays 6 games. Late Arrival: PHX for 4, then NO's last 2 (first NO game inside the last 3). Early Arrival:
+    PHX once, then NO from game 2 on (old news). Gone Wing: NO's first 5 games at 30 min, then BKN on game 6's date."""
+    rows = []
+    dates = pd.date_range("2026-12-01", periods=6, freq="2D").strftime("%Y-%m-%d")
+    for i, d in enumerate(dates):
+        rows.append(dict(game_date=d, team="NO", player="Point Guard", min=32, pts=14, reb=3, ast=6, starter=1))
+        rows.append(dict(game_date=d, team="NO" if i >= 4 else "PHX", player="Late Arrival", min=28, pts=15, reb=3,
+                         ast=3, starter=1))
+        rows.append(dict(game_date=d, team="NO" if i >= 1 else "PHX", player="Early Arrival", min=24, pts=10, reb=3,
+                         ast=2, starter=0))
+        rows.append(dict(game_date=d, team="NO" if i < 5 else "BKN", player="Gone Wing", min=30, pts=16, reb=4,
+                         ast=2, starter=1))
+    from sportsedge.props import _norm
+    return pd.DataFrame(rows).assign(_n=lambda x: x.player.map(_norm))
+
+
+def test_roster_window_keeps_a_trade_visible_after_the_debut():
+    """#53, Fears 4+ ast: Green (Dec 7) and Porter Jr. (Dec 13) had joined NO and Murphy had played for BKN, so the old
+    check (arrival = last game elsewhere; departure = last game here) saw nothing."""
+    box = _trade_box()
+    dates = sorted(box[box.team == "NO"].game_date.unique())
+    arr, dep = PF.roster_changes(box, "NO", ["Point Guard", "Late Arrival", "Early Arrival"], dates)
+    assert [(a[0], a[1], a[3]) for a in arr] == [("Late Arrival", "PHX", 2)]
+    assert [d[0] for d in dep] == ["Gone Wing"]
+    # through nba_checks: both lines reach the pick
+    pick = pd.DataFrame([dict(source="mine", sport="nba", game="NO @ LAL", player="Point Guard", stat="ast",
+                              side="over", line=3.5)])
+    priced = pd.DataFrame([dict(player="Point Guard", stat="ast", line=5.5, over=120, under=-158, mu=6.0, season=6.0,
+                                model_over=0.45, rule_ok=True, mkt_ok_o=True, mkt_ok_u=True)])
+    msgs = [m for _, m in PF.nba_checks(pick, priced, box.drop(columns="_n"), NO_INJ, {"NO": "New Orleans Pelicans"},
+                                        {"NO": ["Point Guard", "Late Arrival", "Early Arrival"]})[0][2]]
+    assert any("new teammate: Late Arrival joined from PHX and has played 2 NO game(s)" in m for m in msgs)
+    assert any("Gone Wing (30 min) is no longer on the roster" in m for m in msgs)
+    assert not any("Early Arrival" in m for m in msgs)
+
+
+def _return_box(missed=(12, 13, 14, 15), star_last=True, without_pts=32):
+    """18 UTAH games. Back Star (34 min) misses `missed`; Hot Wing scores 20 with him, `without_pts` without."""
+    rows = []
+    dates = pd.date_range("2026-11-01", periods=18, freq="2D").strftime("%Y-%m-%d")
+    for i, d in enumerate(dates):
+        out = i in missed or (not star_last and i == 17)
+        rows.append(dict(game_date=d, team="UTAH", player="Hot Wing", min=34, pts=without_pts if out else 20, reb=5,
+                         ast=4, starter=1))
+        if not out:
+            rows.append(dict(game_date=d, team="UTAH", player="Back Star", min=34, pts=25, reb=6, ast=5, starter=1))
+    return pd.DataFrame(rows)
+
+
+def test_returning_teammate_warns_on_overs():
+    """#54, Barnes 30+ pts: his hot last 5 came with Barrett out (38.0 a game, 30+ in 5 of 6); Barrett was back for
+    TOR's last 2 games, and with him Barnes averages 24.1 (2 of 12 over 29.5)."""
+    pick = pd.DataFrame([dict(source="mine", sport="nba", game="MIL @ UTAH", player="Hot Wing", stat="pts",
+                              side="over", line=24.5)])
+    priced = pd.DataFrame([dict(player="Hot Wing", stat="pts", line=24.5, over=-110, under=-110, mu=25.0,
+                                season=23.0, model_over=0.55, rule_ok=True, mkt_ok_o=True, mkt_ok_u=True)])
+    msgs = [m for _, m in PF.nba_checks(pick, priced, _return_box(), NO_INJ, NAMES)[0][2]]
+    hit = [m for m in msgs if m.startswith("returning teammate: Back Star")]
+    assert hit and "missed 3 of his last 5" in hit[0] and "With him: 20.0 pts" in hit[0] and "4 of 4" in hit[0]
+    # unders, a teammate who missed only 1 of the last 5, one who sat the last game, or no real split: quiet
+    for p, box in ((pick.assign(side="under"), _return_box()), (pick, _return_box(missed=(5, 6, 7, 15))),
+                   (pick, _return_box(star_last=False)), (pick, _return_box(without_pts=21))):
+        assert not any(m.startswith("returning teammate") for _, m in PF.nba_checks(p, priced, box, NO_INJ,
+                                                                                   NAMES)[0][2])

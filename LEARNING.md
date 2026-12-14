@@ -485,3 +485,21 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   it is -0.5%. Checklist 11 now covers NFL unders, and an NFL season-base check is proposed. Cook O20.5 att: the 24%
   rests on GB's last 2 games of carries faced (27.5 a game through week 10, league 27.0); corrected it is +1-3%, so no
   override was recommended. Not changed: stakes, caps, rules, the Challenge ledger.
+- **Dec 14 (pick-auditor, the user's 3 NBA floor parlays, +932 / +1059 / +1321):**
+  - All three tickets were dropped as built. Rebuilt A (+987) and B (+856) are on HOLD to the pre-tip check, at
+    -9% to -10% shrunk EV (-3% to -4% only with the Kyrie-out usage boost, which the market isn't giving).
+    `staking.parlay` = $0, so any stake is the user's override.
+  - Mistakes #52-#54, numbered after the morning review's #50-#51; renumber if the review uses #47-#49:
+    - #52: a pregame threes over (Bane) passed on a WARN. Preflight now BLOCKs pregame NBA overs whose bet type
+      learned.json disables (`disabled_over`; points overs keep #41).
+    - #53: Fears 4+ ast rode a stale role. The NO trades (Green Dec 7; Porter Jr. in, Murphy and Poole out Dec 13)
+      were invisible once the players had played. `roster_changes` now keeps a trade visible for the team's last 3
+      games.
+    - #54: Barnes 30+ pts came from a hot run built without Barrett, who is back. New `returning_teammate` WARN on
+      overs; Quickley's assists get it too and were kept on the 11 and 11 since Barrett returned.
+  - Checklist 16 now covers a teammate who has already returned, and new item 21 covers floors and alt ladders.
+    DK's alt rungs ran 2-10% above its own main-line no-vig, and Mitchell's 9+ rung (-112) was the O8.5 main (-107)
+    at a worse price.
+  - For the coach: RULES disagree on pregame rebound overs (Nov 29 / Dec 6 "OFF", Dec 3 "only centers and stars"),
+    and learned.json doesn't disable them.
+  - Tests: 156 pass. Not changed: stakes, caps, rules, bet types, the Challenge ledger.

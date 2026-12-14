@@ -420,23 +420,96 @@ def regular_minutes(qg: pd.DataFrame) -> float:
     return float(max(m.mean(), m.tail(10).median()))
 
 
+ROSTER_WINDOW = 3     # MISTAKES #53: a trade stays news for the team's last 3 games, not only until the player plays
+
+
 def roster_changes(box: pd.DataFrame, team: str, roster: list[str], dates: list) -> tuple[list, list]:
     """Dec 7: Jalen Green (PHX) was traded to NO and played 28 minutes off the bench in his first game; Fears went
     from 35 to 25 minutes and the audit said "no news". Box scores can't see a trade until the player plays.
-    arrivals = rostered players whose last game was for another team (rotation players, 15+ min);
-    departures = regulars (20+ min) in the team's last 2 games who are no longer on the roster."""
+    arrivals = rostered rotation players (15+ min) whose last game was for another team, or whose first game for
+    this team is one of its last 3 (they played elsewhere before): (player, old team, minutes, games here);
+    departures = regulars (20+ min) in the team's last 3 games who are no longer on the roster, including those who
+    have already played for their new team.
+    MISTAKES #53 (Dec 14): the first version saw an arrival only until his first game here and a departure only until
+    his first game elsewhere. Fears 4+ ast (-347) reached the parlay audit with no roster line although Green (Dec 7)
+    and Michael Porter Jr. (Dec 13, starting) had joined and Trey Murphy III had gone to BKN: Fears was at 24 minutes
+    and 3, 2, 4 assists in the new rotation, against a 5.1 projection built on the old one."""
     on = {_norm(x) for x in roster}
     arrivals, departures = [], []
-    last = box.sort_values("game_date").groupby("_n").tail(1).set_index("_n")
+    srt = box.sort_values("game_date")
+    last = srt.groupby("_n").tail(1).set_index("_n")
     avg = box.groupby("_n")["min"].mean()
+    recent = set(dates[-ROSTER_WINDOW:])
     for n in on:
-        if n in last.index and last.at[n, "team"] != team and avg.get(n, 0) >= 15:
-            arrivals.append((last.at[n, "player"], last.at[n, "team"], float(avg[n])))
-    tb = box[(box.team == team) & box.game_date.isin(dates[-2:])]
+        if n not in last.index or avg.get(n, 0) < 15:
+            continue
+        mine = srt[srt._n == n]
+        here = mine[mine.team == team]
+        if last.at[n, "team"] != team:
+            arrivals.append((last.at[n, "player"], last.at[n, "team"], float(avg[n]), 0))
+        elif len(here) < len(mine) and here.game_date.min() in recent:
+            before = mine[mine.game_date < here.game_date.min()]
+            if len(before):
+                arrivals.append((last.at[n, "player"], before.team.iloc[-1], float(avg[n]), len(here)))
+    tb = box[(box.team == team) & box.game_date.isin(dates[-ROSTER_WINDOW:])]
     for n, gg in tb.groupby("_n"):
-        if n not in on and gg["min"].mean() >= 20 and last.at[n, "team"] == team:
+        if n not in on and gg["min"].mean() >= 20:
             departures.append((gg.player.iloc[-1], float(avg[n])))
     return arrivals, departures
+
+
+# MISTAKES #52 (Dec 14): Desmond Bane 4+ threes went onto two of the user's parlays with a WARN only. Pregame NBA threes
+# overs have been off since Nov 29 (3 of 12, -48%; RULES Nov 29 / Dec 3, kept off by the user on Dec 8), and
+# history/learned.json lists ("nba", "3pm", "over") as disabled, but preflight BLOCKed an over only when the board's
+# `rule_ok` was False, and `rule_ok` checks core rule 3 (7+ attempts, rested team), which Bane passed. Same shape as #41.
+# Points overs are left to their own conditional rule (#41: 60% of the last 10); live and halftime picks are untouched.
+def disabled_over(stat: str, learned: dict | None = None) -> str | None:
+    """BLOCK text for a pregame NBA over whose bet type history/learned.json disables (points overs excepted)."""
+    from .learn import load, is_disabled
+    if stat == "pts" or not is_disabled("nba", stat, "over", learned if learned is not None else load()):
+        return None
+    what = {"3pm": "threes", "reb": "rebound", "ast": "assist"}.get(stat, stat)
+    return (f"pregame {what} over: this bet type is off (history/learned.json disables nba {stat} over; RULES Nov 29 / "
+            "Dec 3 / Dec 8). Not a parlay leg either; only the user can turn it back on")
+
+
+RETURN_RATIO = 0.9    # with the returning teammate, the stat runs at or under 0.9x its level without him
+
+
+def returning_teammate(g: pd.DataFrame, tb: pd.DataFrame, stat: str, line: float, dates: list) -> list[str]:
+    """MISTAKES #54 (Dec 14): Scottie Barnes 30+ pts (+187) reached the parlay audit priced off a hot last 5 (37.0 vs
+    28.7) that came while RJ Barrett was out (Nov 18 - Dec 7: 38.0 a game, 30+ in 5 of 6). Barrett was back for TOR's
+    last 2 games (Barnes 27, 24); with him Barnes averages 24.1 and cleared 29.5 in 2 of 12. The hot-run WARN's 0.96x
+    haircut is a generic regression, and the over WAIT (#37) only reads a questionable teammate who sat. WARN on an
+    over when a regular teammate (20+ min) missed 2+ of the player's last 5 games, played the team's last game, and
+    with him the stat runs at or under 0.9x its level without him (5+ games with, 3+ without)."""
+    if not dates or stat not in g.columns or len(g) < 8:
+        return []
+    g = g.sort_values("game_date")
+    me = _norm(g.player.iloc[-1])
+    last5 = list(g.game_id.tail(5)) if "game_id" in g.columns else list(g.game_date.tail(5))
+    key = "game_id" if "game_id" in g.columns else "game_date"
+    out = []
+    for n, qg in tb[tb._n != me].groupby("_n"):
+        played = qg[qg["min"] > 0]
+        if played.empty or regular_minutes(played) < 20 or played.game_date.max() != dates[-1]:
+            continue
+        on = set(played[key])
+        k = sum(x not in on for x in last5)
+        if k < 2:
+            continue
+        w, wo = g[g[key].isin(on)], g[~g[key].isin(on)]
+        if len(w) < 5 or len(wo) < 3 or wo[stat].mean() <= 0:
+            continue
+        a, b = w[stat].mean(), wo[stat].mean()
+        if a > RETURN_RATIO * b:
+            continue
+        out.append(f"returning teammate: {played.player.iloc[-1]} ({regular_minutes(played):.0f} min) missed {k} of "
+                   f"his last 5 and played the team's last game. With him: {a:.1f} {stat} a game, over {line} in "
+                   f"{int((w[stat] > line).sum())} of {len(w)}; without him: {b:.1f}, {int((wo[stat] > line).sum())} "
+                   f"of {len(wo)}. The recent numbers came without him: price the over from the games with him "
+                   "(checklist 16)")
+    return out
 
 
 def nba_rosters(teams) -> dict:
@@ -675,9 +748,15 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
                 out.append(("WARN", cold))
         if rosters and team in rosters and dates:
             arr, dep = roster_changes(box, team, rosters[team], dates)
-            for who, old, mins in arr:
-                out.append(("WARN", f"new teammate: {who} joined from {old} ({mins:.0f} min there) and isn't in anyone's "
-                                    "history here: minutes and touches may shift"))
+            for who, old, mins, here in arr:
+                if here == 0:
+                    out.append(("WARN", f"new teammate: {who} joined from {old} ({mins:.0f} min there) and isn't in "
+                                        "anyone's history here: minutes and touches may shift"))
+                else:      # MISTAKES #53
+                    out.append(("WARN", f"new teammate: {who} joined from {old} and has played {here} {team} game(s) "
+                                        f"(his first here is one of the team's last {ROSTER_WINDOW}): most of this "
+                                        "player's history is without him; read the minutes and role in the games "
+                                        "since he arrived"))
             for who, mins in dep:
                 if _norm(who) != _norm(p.player):
                     out.append(("WARN", f"{who} ({mins:.0f} min) is no longer on the roster (trade/release): "
@@ -727,6 +806,13 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
                                             f"{q.player} missed ({rs[2]:.0f} min a game there); price him as a starter "
                                             "or skip the under (RULES Dec 2)"))
         is_live = live is not None and getattr(p, "source", "") == "extra"
+        if p.side == "over" and not is_live:
+            dis = disabled_over(p.stat)               # MISTAKES #52
+            if dis:
+                out.append(("BLOCK", dis))
+            if len(g) and team != "?":
+                for msg in returning_teammate(g[g.team == team], tb, p.stat, p.line, dates):    # MISTAKES #54
+                    out.append(("WARN", msg))
         if len(m):
             r = m.iloc[0].to_dict()
             if not is_live:
