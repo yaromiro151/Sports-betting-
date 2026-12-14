@@ -146,3 +146,11 @@ N19. (Dec 13) Game lines go through `staking.single` at DK's price like props, a
 - N20. (Dec 13) A defense's carries or attempts faced over its last 2 games is script, not identity: check the
   season number before using it (Cook carries). Price SGPs with `staking.parlay_script`, never a hand sim, and keep
   unders out of them (N5).
+
+### Dec 13 4pm grades (none confirmed placed)
+- Bold pregame alt-line overs (user: "be bold", blocks overridden): 1-6, -$12.87. Only Skattebo 40+ rush (45) won;
+  Evans 18, Deebo 2 rush, Darnold 0 rush, Charbonnet 65, CMC 37 rec, Bowers 55. Read: hit-rate floors at plus money
+  were mostly priced right by DK; 4-of-5 recent games is not an edge by itself (same lesson as the NBA floors list).
+- 4pm halftime overrides: 2-5, -$11.79 (Deebo 6 rec W, Bech 54 W; CMC 69 vs 69.5, Likely 66 vs 70.5, K. Allen 29,
+  Corum 18, Darnold 0). SEA and SF won comfortably, so the leaders ran the clock and the trailing teams' catches
+  never came.
