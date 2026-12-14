@@ -503,3 +503,33 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   - For the coach: RULES disagree on pregame rebound overs (Nov 29 / Dec 6 "OFF", Dec 3 "only centers and stars"),
     and learned.json doesn't disable them.
   - Tests: 156 pass. Not changed: stakes, caps, rules, bet types, the Challenge ledger.
+
+## Learning coach review 2026-12-14 (Sun Dec 13: NFL week 14 + 6 NBA games; full write-up: history/reviews/2026-12-14.md)
+- **Night:** 17-19 logged, -2.8 units.
+  - Kept by the system: 2-1. Milton U17.5 cmp and the Challenge's Bryce Young O249.5 won (+$8.04). Claxton U4.5 reb
+    lost by one.
+  - The user's overrides went 13-14: halftime "no blocks" 12-8 (1pm 7-2, 4pm 2-5, SNF 3-1); 4pm "bold" alt overs 1-6.
+  - D404 cashed out for +$896.71; Kincaid's 38 would have lost it. Bank $452.34.
+- **The NFL live model's edge is about 70% noise.** 615 halftime lines (23 games): Brier 0.2527 against DK's 0.2445.
+  On 10%+ edges the model said 69%, DK 50%, and 55% happened (262 lines).
+  - Fitted share of the model's edge that's real: 0.29 (90%: 0.02-0.56). `staking.single` already uses 0.3.
+  - The edge size barely ranks the bets (0-5%: 57%; 15-25%: 55%).
+- **NFL live yardage overs needing 1-5 yards hit 24 of 63 (38%)** while the model said 62% (DK 46%). The normal curve
+  has no "no more touches" outcome. Preflight WARNs now; making it a BLOCK is proposal 1.
+- **The pregame-rule BLOCK still sorts NFL halftime overs:** 49.6% when BLOCKed (123) against 59.1% rule-ok (44), at the
+  10% edge. The user's overrides of it went 11-8 on Dec 13. Keep the rule, and record the overrides.
+- **Mistakes #47-#51:**
+  - #47: an NFL VOID was a loss (Kaleb Johnson, 2 snaps). `grade` re-checks NFL VOIDs.
+  - #48: 20 override picks had no gate record. `tracker.log(live_snapshot=...)` gates and records them, and
+    `ungated_ok` needs a reason.
+  - #49: the bold set went out unaudited, 3 of 7 on questionable players (checklist 22).
+  - #50: no pre-tip record for late tips. `review.pretip_gaps`.
+  - #51: kept Claxton logged as not placed (fixed).
+  - Tests: 164 pass.
+- **Watch:**
+  - NBA unders at a 15-20% raw edge: 13-13.
+  - "Line vs season" WARN: 2-9.
+  - "No DK props = likely out": 2 of 6 (Wembanyama played 39 min).
+  - Script fit on the Dec 13 NFL board: script-aligned overs 44% (108) against 58% (128).
+- **Not changed:** stakes, caps, model weight, bet types, the market check, LIVE_MIN_EDGE, the playbook, the minutes
+  blend, the wind rule, the injury re-check.

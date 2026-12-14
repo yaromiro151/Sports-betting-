@@ -162,3 +162,6 @@ N19. (Dec 13) Game lines go through `staking.single` at DK's price like props, a
   O2.5 rush had no carries (void in our log). Jacobs O77.5, dropped at the half, finished 76.
 - Read: the trailing-team receiving script at the half was right; Allen went 28/34, 256, 4 TD. The pregame "no bet"
   held: Cook got only 14 carries (96 yds), Allen 256 pass yds (the under we dropped would have lost).
+- Correction (Dec 14 review): Kaleb Johnson O2.5 rush yds was a loss, not a void. He played 2 offensive snaps (nflverse
+  snap counts), and DK settles that as action. SNF halftime: 3-1. Dec 13 halftime overrides: 12-8. NFL live model
+  calibration and the override record: history/reviews/2026-12-14.md.
