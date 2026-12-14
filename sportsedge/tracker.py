@@ -47,8 +47,8 @@ def gate_live(picks: pd.DataFrame, snapshot: str, gate=None) -> pd.DataFrame:
     history/preflight/<date>-live-<snapshot>.csv (appended to an earlier run on the same snapshot).
 
     MISTAKES #48 (Dec 13): the user asked for halftime props with "no blocks", and all 20 NFL live picks were logged
-    with `ungated_ok`, so the gate never ran. Its verdicts (a stale row under Bijan's under, questionable Deebo and
-    Bech, Darnold's and Kaleb Johnson's tiny rushing lines) were neither named to the user nor on the record. "No
+    with `ungated_ok`, so the gate never ran. Its verdicts (a stale row under Bijan's under, a questionable Deebo,
+    Keenan Allen's shrunken role, Darnold's and Kaleb Johnson's tiny rushing lines) were neither named to the user nor on the record. "No
     blocks" overrides the verdicts; it doesn't skip the record. `gate(date, wx, extra_csv, live_csv)` defaults to
     `preflight.run`."""
     import tempfile
