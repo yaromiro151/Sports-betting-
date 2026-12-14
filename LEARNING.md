@@ -549,3 +549,9 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
     unchanged. Proposal: measure that bar against the no-vig market. Also, Carter was bet at -129 without re-running the
     gate at that price (checklist 12/22).
   - Not changed: stakes, caps, rules, bet types, the Challenge ledger.
+
+## Review 2026-12-14
+- Graded bets: 532; model weight 0.30 -> 0.20 (best fit 0.10 on 394 bets); bankroll $452 vs peak $500 (90%) -> stakes x1.0
+- OFF nba pts under: 45 bets, return -12%
+- model weight 0.30 -> 0.20 (best fit 0.10 on 394 bets)
+- Dec 14, 20:05Z: with NBA pregame points unders now OFF, the held Hart U10.5 pts is dropped (no pre-tip check needed for it).
