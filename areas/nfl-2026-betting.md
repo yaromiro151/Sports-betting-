@@ -82,6 +82,10 @@ N17. (Dec 13) When either QB is a backup with 0-2 starts, the game model has no 
      and use the market plus the QB change. Two downgraded QBs lean the total under (Dec 10: 19 vs 39.5).
 N18. (Dec 13) Usage props first: carries, receptions, QB designed runs, pass volume for the trailing QB. Efficiency
      (yards per carry, TD rate, one-game defensive samples) regresses; volume is sticky.
+N20. (Dec 14) Rain: nflverse 2012-25 outdoor games with recorded rain finished 2.1 under the closing total (60.9% under,
+     n=173); rain plus 10+ mph wind 3.9 under (69.4%, n=64); about 2 fewer completions per team (comp% 58.8 -> 55.7).
+     Recorded rain, not forecast: rain forecast days ahead is partly in the close (N19), so treat a forecast as a lean
+     toward totals and backup-QB completion unders, not as a measured edge. history/analysis/rain-2026-12-14/.
 
 ## Cards
 
