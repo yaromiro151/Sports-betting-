@@ -2,16 +2,16 @@
 
 | | Bets | Won | Staked | Net | Return |
 |---|---|---|---|---|---|
-| **Your bets** | 57 | 18 | $1520 | $+4009.70 | +264% |
-| **Challenge** | 12 | 5 | $228 | $-55.70 | -24% |
+| **Your bets** | 58 | 19 | $1640 | $+4906.41 | +299% |
+| **Challenge** | 13 | 6 | $237 | $-47.66 | -20% |
 
-Challenge bankroll: $444.30 (started $500).
+Challenge bankroll: $452.34 (started $500).
 
 ## Your bets by type
 
 | kind | bets | won | staked | net | roi |
 |---|---|---|---|---|---|
-| parlay/SGP | 37 | 8 | 1286 | 4015.75 | 3.123 |
+| parlay/SGP | 38 | 9 | 1406 | 4912.46 | 3.494 |
 | single | 20 | 10 | 234.5 | -6.05 | -0.026 |
 
 ## Your bets by day
@@ -27,3 +27,4 @@ Challenge bankroll: $444.30 (started $500).
 | 2026-12-07 | 1 | 80 | -80 |
 | 2026-12-08 | 1 | 4 | -4 |
 | 2026-12-12 | 1 | 60 | 1140 |
+| 2026-12-13 | 1 | 120 | 896.71 |

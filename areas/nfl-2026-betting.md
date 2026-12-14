@@ -154,3 +154,11 @@ N19. (Dec 13) Game lines go through `staking.single` at DK's price like props, a
 - 4pm halftime overrides: 2-5, -$11.79 (Deebo 6 rec W, Bech 54 W; CMC 69 vs 69.5, Likely 66 vs 70.5, K. Allen 29,
   Corum 18, Darnold 0). SEA and SF won comfortably, so the leaders ran the clock and the trailing teams' catches
   never came.
+
+### Dec 13 SNF result: BUF 40, GB 37 (Bills came back from 23-7)
+- Yaron's own live SGP D404 (Kincaid 40+, Cook 20+ rec, Jacobs 10+ rec, DJ Moore 80+, Shakir 60+ rec yds; +4100,
+  $120): **cashed out for $1,016.71 (+$896.71)**. Right call: Kincaid finished with 38, so the ticket would have lost.
+- Our halftime re-check (GB 23-13): Shakir O59.5 (68) W, DJ Moore O80.5 (98) W, Kincaid O37.5 (38) W; Kaleb Johnson
+  O2.5 rush had no carries (void in our log). Jacobs O77.5, dropped at the half, finished 76.
+- Read: the trailing-team receiving script at the half was right; Allen went 28/34, 256, 4 TD. The pregame "no bet"
+  held: Cook got only 14 carries (96 yds), Allen 256 pass yds (the under we dropped would have lost).

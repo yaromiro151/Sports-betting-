@@ -553,7 +553,7 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-13,nfl,live,NYG @ SEA,Sam Darnold,rush_yds,over,0.5,-115.0,0.74,3.0,L,0.0,-1.0,False,2026-12-13T22:31Z
 2026-12-13,nfl,live,LA @ SF,Keenan Allen,rec_yds,over,37.5,-120.0,0.75,3.0,L,29.0,-1.0,False,2026-12-13T22:36Z
 2026-12-13,nfl,live,LA @ SF,Blake Corum,rec_yds,over,25.5,-110.0,0.76,3.0,L,18.0,-1.0,False,2026-12-13T22:36Z
-2026-12-13,nfl,live,BUF @ GB,Kaleb Johnson,rush_yds,over,2.5,-110.0,0.63,3.0,,,,False,2026-12-14T02:49Z
-2026-12-13,nfl,live,BUF @ GB,Dalton Kincaid,rec_yds,over,37.5,-115.0,0.6,3.0,,,,False,2026-12-14T02:49Z
-2026-12-13,nfl,live,BUF @ GB,Khalil Shakir,rec_yds,over,59.5,-115.0,0.72,5.0,,,,False,2026-12-14T03:00Z
-2026-12-13,nfl,live,BUF @ GB,DJ Moore,rec_yds,over,80.5,-115.0,0.67,4.0,,,,False,2026-12-14T03:00Z
+2026-12-13,nfl,live,BUF @ GB,Kaleb Johnson,rush_yds,over,2.5,-110.0,0.63,3.0,VOID,,0.0,False,2026-12-14T02:49Z
+2026-12-13,nfl,live,BUF @ GB,Dalton Kincaid,rec_yds,over,37.5,-115.0,0.6,3.0,W,38.0,0.8695652173913042,False,2026-12-14T02:49Z
+2026-12-13,nfl,live,BUF @ GB,Khalil Shakir,rec_yds,over,59.5,-115.0,0.72,5.0,W,68.0,0.8695652173913042,False,2026-12-14T03:00Z
+2026-12-13,nfl,live,BUF @ GB,DJ Moore,rec_yds,over,80.5,-115.0,0.67,4.0,W,98.0,0.8695652173913042,False,2026-12-14T03:00Z
