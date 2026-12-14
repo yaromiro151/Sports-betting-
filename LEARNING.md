@@ -534,3 +534,18 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 - **Not changed:** stakes, caps, model weight, bet types, the market check, LIVE_MIN_EDGE, the playbook, the minutes
   blend, the wind rule, the injury re-check.
 - **Dec 14 (user decisions on the review):** proposals 2-5 approved, 1 declined. Live NFL chances are now quoted at the realistic number (`nfllive.check` adds `real_over`, the `staking.shrunk` blend; 615 lines: a raw 69% hit 55%). `placed` means kept by the audit (Milton U17.5 set to placed). Questionable star with no DK props: hold the under to pre-tip (checklist 9). The NFL live pregame-rule BLOCK stays (re-judge at 50 overrides). Tiny-need yardage overs stay a WARN, by the user's choice.
+- **Dec 14, 19:45Z (pick-auditor, the 11:47 NBA picks and override tickets T1-T3; history/preflight/2026-12-14-audit-1147.md):**
+  - Kept 0 of 9 logged picks. Carter O7.5 reb is BLOCKed (raw edge 16%) at the price the user bet (-129). Hart U10.5
+    is held on Brunson. White (Tatum and Pritchard ruled out after logging), Coward, Suggs, Simons, McDaniels, Maluach
+    and Spencer are dropped. T1-T3 are dropped: each has 2-3 BLOCKed legs.
+  - MISTAKES #55 (coded): the #54 returning-teammate WARN ignored tonight's status. It still said "price from the
+    games with Barrett" after Barrett was ruled out. Tests: 167 pass.
+  - Tested, not coded: an "absent teammate" re-price for unders (a regular out for the last 2+ games, and the player's
+    stat without him 1.1x+ his level with him). Points in the 1.2x+ band came in at 1.055x the model base in 2025-26
+    (2,750) and at 1.005x this season (258). Rebounds and assists were mixed. The "without him" average overshot by
+    6-14% in every band. Not enough to code (history/analysis/audit-2026-12-14/).
+  - For the coach: the over BLOCK at a 15%+ raw edge measures the model against DK's vigged price, so a better DK price
+    can trip it with no news. Carter PASSed at -136 and BLOCKs at -130, with the model (72.5%) and Pinnacle (55.7%)
+    unchanged. Proposal: measure that bar against the no-vig market. Also, Carter was bet at -129 without re-running the
+    gate at that price (checklist 12/22).
+  - Not changed: stakes, caps, rules, bet types, the Challenge ledger.

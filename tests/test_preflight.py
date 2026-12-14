@@ -593,3 +593,21 @@ def test_returning_teammate_warns_on_overs():
                    (pick, _return_box(star_last=False)), (pick, _return_box(without_pts=21))):
         assert not any(m.startswith("returning teammate") for _, m in PF.nba_checks(p, priced, box, NO_INJ,
                                                                                    NAMES)[0][2])
+
+
+def test_returning_teammate_ruled_out_tonight_is_quiet():
+    """#55 (Dec 14, 19:20Z run): RJ Barrett was ruled out at 17:51Z, yet the #54 WARN still said "price the over from
+    the games with him" on Barnes 30+ and Quickley 9+. A teammate listed Out (or Doubtful) tonight isn't returning."""
+    pick = pd.DataFrame([dict(source="mine", sport="nba", game="MIL @ UTAH", player="Hot Wing", stat="pts",
+                              side="over", line=24.5)])
+    priced = pd.DataFrame([dict(player="Hot Wing", stat="pts", line=24.5, over=-110, under=-110, mu=25.0,
+                                season=23.0, model_over=0.55, rule_ok=True, mkt_ok_o=True, mkt_ok_u=True)])
+    for status, warns in (("Out", False), ("Doubtful", False), ("Questionable", True)):
+        inj = pd.DataFrame([dict(team_name="Utah Jazz", player="Back Star", status=status)])
+        msgs = [m for _, m in PF.nba_checks(pick, priced, _return_box(), inj, NAMES)[0][2]]
+        assert any(m.startswith("returning teammate: Back Star") for m in msgs) == warns, status
+    # the helper alone: the same split, skipped only for the name passed as out tonight
+    box = _return_box().assign(_n=lambda d: d.player.map(PF._norm))
+    g, dates = box[box.player == "Hot Wing"], sorted(box.game_date.unique())
+    assert PF.returning_teammate(g, box, "pts", 24.5, dates)
+    assert not PF.returning_teammate(g, box, "pts", 24.5, dates, {PF._norm("Back Star")})

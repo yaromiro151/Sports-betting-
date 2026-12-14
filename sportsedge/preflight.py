@@ -487,13 +487,16 @@ def disabled_over(stat: str, learned: dict | None = None) -> str | None:
 RETURN_RATIO = 0.9    # with the returning teammate, the stat runs at or under 0.9x its level without him
 
 
-def returning_teammate(g: pd.DataFrame, tb: pd.DataFrame, stat: str, line: float, dates: list) -> list[str]:
+def returning_teammate(g: pd.DataFrame, tb: pd.DataFrame, stat: str, line: float, dates: list,
+                       out_tonight: set | None = None) -> list[str]:
     """MISTAKES #54 (Dec 14): Scottie Barnes 30+ pts (+187) reached the parlay audit priced off a hot last 5 (37.0 vs
     28.7) that came while RJ Barrett was out (Nov 18 - Dec 7: 38.0 a game, 30+ in 5 of 6). Barrett was back for TOR's
     last 2 games (Barnes 27, 24); with him Barnes averages 24.1 and cleared 29.5 in 2 of 12. The hot-run WARN's 0.96x
     haircut is a generic regression, and the over WAIT (#37) only reads a questionable teammate who sat. WARN on an
     over when a regular teammate (20+ min) missed 2+ of the player's last 5 games, played the team's last game, and
-    with him the stat runs at or under 0.9x its level without him (5+ games with, 3+ without)."""
+    with him the stat runs at or under 0.9x its level without him (5+ games with, 3+ without).
+    `out_tonight`: normalized names listed Out/Doubtful tonight. MISTAKES #55 (Dec 14, 19:20Z run): Barrett was ruled
+    out at 17:51Z, and the WARN still told the auditor to price Barnes and Quickley "from the games with him"."""
     if not dates or stat not in g.columns or len(g) < 8:
         return []
     g = g.sort_values("game_date")
@@ -502,6 +505,8 @@ def returning_teammate(g: pd.DataFrame, tb: pd.DataFrame, stat: str, line: float
     key = "game_id" if "game_id" in g.columns else "game_date"
     out = []
     for n, qg in tb[tb._n != me].groupby("_n"):
+        if out_tonight and n in out_tonight:
+            continue        # not returning tonight: the games without him are the relevant ones
         played = qg[qg["min"] > 0]
         if played.empty or regular_minutes(played) < 20 or played.game_date.max() != dates[-1]:
             continue
@@ -822,7 +827,8 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
             if dis:
                 out.append(("BLOCK", dis))
             if len(g) and team != "?":
-                for msg in returning_teammate(g[g.team == team], tb, p.stat, p.line, dates):    # MISTAKES #54
+                out_tonight = {n for n, s in status.items() if s in OUT}                       # MISTAKES #55
+                for msg in returning_teammate(g[g.team == team], tb, p.stat, p.line, dates, out_tonight):  # #54
                     out.append(("WARN", msg))
         if len(m):
             r = m.iloc[0].to_dict()
