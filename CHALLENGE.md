@@ -38,6 +38,8 @@ code `sportsedge/challenge.py`, dashboard https://claude.ai/artifact/79ftw532kd7
 (30+ bets of evidence), refits how much to trust the model vs DraftKings (40+ bets), and applies the
 drawdown brake (stakes halve below 85% of peak, quarter below 70%). Changes go to LEARNING.md and
 history/learned.json, which `challenge.select` reads automatically.
+**Run it before the day's picks (step 4).** On Dec 14 it ran after the Challenge pick, which used last week's model
+weight (MISTAKES #60). `challenge.select` now refuses to pick when learned.json is 7+ days old.
 
 ## Rules
 - Bet types with a winning track record only: NFL props (catches, receiving/rushing/passing yards,

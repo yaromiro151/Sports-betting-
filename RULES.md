@@ -369,3 +369,15 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 - Context: the market was calibrated (said 55.5%, hit 55.4%); where our model sat 20%+ above the line it said 62.5%
   and hit 54.1% (-4.7%, 1,105 props). Last-5 form adds almost nothing once the season average and line are known.
 
+
+## Dec 15 (learning review: process checks only; nothing loosened; history/reviews/2026-12-15.md)
+- **The Monday weekly learn runs before the day's picks.** `challenge.select` refuses to pick when
+  `history/learned.json` is 7+ days old (`challenge.learn_stale`; MISTAKES #60). On Dec 14 the learn ran after the
+  Challenge pick. At the new 0.20 weight, Carter O7.5 reb had no edge (0.0% against the 1.5% bar).
+- **Live stakes come from the gate's `coded stake:` line**: `staking.single(live=True)` with DK's other side passed
+  (`preflight.live_stake_line`; MISTAKES #58). Don't work out a stake by hand.
+- **Fresh-absence WARN wording** says whether it is the teammate's first game out or a repeat, and how many of the
+  player's games were already without him (`preflight.fresh_absence_note`; MISTAKES #59).
+- **Halftime drops:** the Dec 11 rule (live overs are dropped only for news, a role change tonight or unseen foul
+  trouble) also covers a hand re-price of tonight's rate (MISTAKES #61, checklist 23). The user decides proposal (a)
+  of the Dec 15 review. Tested: on 125 props-anyway lines, the drops it makes did better than the keeps.

@@ -556,3 +556,34 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 - model weight 0.30 -> 0.20 (best fit 0.10 on 394 bets)
 - Dec 14, 20:05Z: with NBA pregame points unders now OFF, the held Hart U10.5 pts is dropped (no pre-tip check needed for it).
 - Dec 14 (MISTAKES #57): the 20+ margin starter minutes cut now covers the late-Q2 halftime window; blowout props anyway were priced ~15% high on late-Q2 snapshots.
+
+## Learning coach review 2026-12-15 (Mon Dec 14: 11 NBA games + MNF PIT @ JAX; full write-up: history/reviews/2026-12-15.md)
+- **Night:** 10-7 logged, +2.1 units. Halftime picks 7-1 (+5.2 units, +$15.54 at logged stakes): NBA 4-1, MNF 3-0.
+  The 9 pregame picks were all dropped or BLOCKed (3-6 on paper). Whether the user placed the live picks is unknown.
+- **Real money:** Carter O7.5 reb, $9 at -129 (Challenge 2026-12-14-1 = DK D405), lost with 7. He played 26 minutes in
+  a 32-point win by a 1.5-point home underdog. The edge was the Franz usage boost (Pinnacle: about even). Bank $443.34.
+- **Drops:** the pregame under drops went 5-3 for us (+$8.69). The 23 NBA halftime drops went 12-11 (-0.33u, a wash).
+  The six dropped on a re-price at the season/last-10 rate went 5-1 (+3.74u missed).
+- **Props-anyway re-price test** (proposal a): 125 lines. Those whose 10% edge fails at the season rate hit 64%
+  (+17.4%), those it keeps 57% (+8.3%). Hot halves (1.5x+) came in at 1.08-1.10x the season-rate projection (685
+  rows). The auditor's rule drops the better half. Recommendation: no.
+- **Fresh-absence unders test** (proposal b): halftime unders at a 10%+ edge with a fresh 30+ minute absence on the
+  player's team hit 32 of 78 (41%, -24%, 23 team-games), against 54% (+2%, 278) without. First and second games out
+  lose alike. Luka was on his 2nd straight game out, not his first (#59). Recommendation: yes, as a live-under BLOCK.
+- **Live calibration:** NBA, all halftime overs k = 0.25 (2,751 lines), which supports the 0.20 weight. Props-anyway
+  lines k = 0.55 (125, +12.8%). Dec 14 board Brier: model 0.2481 against DK 0.2414. Threes ran 1.12x the projection,
+  Dec 10-14 (337). MNF: 1 game, realistic chance Brier 0.2691 against DK 0.2715. Logged NFL live all time: 38-28.
+- **Mistakes #58-#61:**
+  - #58 (coded): a hand-run stake without `other=` (Bam, about 3x). The live gate prints the coded stake.
+  - #59 (coded): "just went out" on a 2nd straight absence. The WARN now says first game or repeat, and counts the
+    games already without him.
+  - #60 (coded): the Monday learn ran after the Challenge pick. `challenge.select` refuses on a 7+ day-old learned.json.
+  - #61 (checklist 23): props-anyway drops on an untested rate re-price, with no halftime audit table.
+  - 179 tests pass.
+- **Watch:**
+  - 2x+ hot halves run at 0.85x the live projection (356).
+  - "Line vs season" WARN: 4-11.
+  - Non-points pregame unders at a 15%+ raw edge: 14-14.
+  - Shadow log: 31 of 100 (clean assists 7 of 10).
+- **Not changed:** stakes, caps, model weight, bet types, the market check, LIVE_MIN_EDGE, the playbook, the
+  props-anyway rule, the minutes blend, the wind rule, the injury re-check.

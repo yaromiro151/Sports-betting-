@@ -112,12 +112,38 @@ def candidates(nba: pd.DataFrame | None, nfl: pd.DataFrame | None, windy_homes: 
     return c.sort_values("edge", ascending=False)
 
 
+# MISTAKES #60 (Dec 14): the Monday weekly learn ran at 19:30Z, 2.5 hours after the 11:47 run had picked the Challenge
+# bet with last week's settings. The learn moved the model weight 0.30 -> 0.20 and turned NBA pregame points unders off.
+# At 0.20 the Challenge's Carter O7.5 reb (-136) has a shrunk edge of 0.0%, under the 1.5% bar: it would not have been
+# picked ($9, lost). The weekly learn has to run first.
+LEARN_MAX_AGE_DAYS = 7
+
+
+def learn_stale(day: str, learned: dict | None = None) -> str | None:
+    """A reason to wait when this week's learn hasn't run (learned.json last updated 7+ days before `day`)."""
+    if learned is None:
+        from .learn import load as _load
+        learned = _load()
+    up = learned.get("updated")
+    if not up:
+        return "no weekly learn on record: run `python -m sportsedge learn` before picking"
+    age = (_date.fromisoformat(day) - _date.fromisoformat(str(up)[:10])).days
+    if age >= LEARN_MAX_AGE_DAYS:
+        return (f"the weekly learn last ran {up} ({age} days before {day}): run `python -m sportsedge learn` first; it "
+                "sets the model weight and the bet-type switches `select` uses (MISTAKES #60)")
+    return None
+
+
 def select(day: str, nba: pd.DataFrame | None = None, nfl: pd.DataFrame | None = None,
            windy_homes: set | None = None) -> pd.DataFrame:
-    """Pick today's bets (one per player), size them, log them. Returns the new rows."""
+    """Pick today's bets (one per player), size them, log them. Returns the new rows. Refuses to pick when this
+    week's learn hasn't run (MISTAKES #60)."""
     df = load()
     if (df.date == day).any():
         return df[df.date == day]
+    stale = learn_stale(day)
+    if stale:
+        raise RuntimeError(stale)
     bank = bankroll(df)
     c = candidates(nba, nfl, windy_homes)
     picks, used, games, risk, unders = [], set(), set(), 0.0, 0

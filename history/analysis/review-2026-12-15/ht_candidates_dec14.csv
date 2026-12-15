@@ -1,0 +1,30 @@
+snap,player,stat,side,line,price,now,need,live_edge,edge_season,team_lead,final,result,units,what,reason
+tor,Brandon Miller,pts,over,17.5,-110,9.0,9.0,0.172,0.1662263050132263,6.0,23.0,W,0.909,logged $2,"props anyway, auditor KEEP"
+hou,Jabari Smith Jr,reb,over,9.5,-160,7.0,3.0,0.195,0.0610821375737979,-10.0,8.0,L,-1.0,logged $3,user override (NY @ HOU)
+hou,Amen Thompson,reb,over,12.5,100,9.0,4.0,0.268,0.0545716374432657,-10.0,17.0,W,1.0,logged $4,user override (NY @ HOU)
+utah,Ace Bailey,pts,over,11.5,-120,6.0,6.0,0.209,0.2254967540327328,-17.0,17.0,W,0.833,logged $4,"props anyway, auditor KEEP"
+lal,Yves Missi,reb,over,7.5,-110,5.0,3.0,0.267,0.2543190652083468,-3.0,8.0,W,0.909,logged $1,"logged 'auditor KEEP' on a BLOCK row (stale, need-3 rung)"
+dal,Nate Ament,pts,over,14.5,105,10.0,5.0,0.173,0.0516621451371796,7.0,19.0,W,1.05,dropped,re-priced at season/last-10 rate
+chi,Bam Adebayo,pts,over,28.5,-120,19.0,10.0,0.164,-0.0450563695592183,11.0,30.0,W,0.833,dropped,re-priced at season/last-10 rate
+chi,Klay Thompson,pts,over,14.5,-120,8.0,7.0,0.12,0.090096931956321,11.0,14.0,L,-1.0,dropped,re-priced at season/last-10 rate
+hou,Landry Shamet,pts,over,18.5,-110,13.0,6.0,0.211,0.0469906601073545,10.0,19.0,W,0.909,dropped,re-priced at season/last-10 rate
+orl,Anthony Black,pts,over,20.5,100,14.0,7.0,0.195,0.0233009037494761,9.0,26.0,W,1.0,dropped,re-priced at season/last-10 rate
+orl,Anthony Black,3pm,over,3.5,-105,3.0,1.0,0.133,-0.0056108920602964,9.0,5.0,W,0.952,dropped,re-priced at season/last-10 rate
+tor,Grayson Allen,pts,over,17.5,-130,11.0,7.0,0.178,0.0972592280920185,6.0,16.0,L,-1.0,dropped,not recorded
+orl,Wendell Carter Jr,pts,over,12.5,-105,7.0,6.0,0.155,0.1010652662422195,9.0,7.0,L,-1.0,dropped,not recorded (the user already had his rebounds)
+orl,Goga Bitadze,pts,over,14.5,110,10.0,5.0,0.121,-0.0599232642125144,9.0,16.0,W,1.1,dropped,role-change and line BLOCKs
+bos,Kyshawn George,pts,over,6.5,-115,1.0,6.0,0.175,0.2575965155541372,-24.0,5.0,L,-1.0,dropped,#57 blowout re-price: +5.8%
+mem,Kris Murray,reb,over,4.5,-120,3.0,2.0,0.103,0.035462249457759,10.0,5.0,W,0.833,dropped,role-change BLOCK
+chi,Nic Claxton,pts,over,8.5,105,4.0,5.0,0.109,0.143445788530966,-11.0,6.0,L,-1.0,dropped,not recorded
+hou,Marcus Smart,reb,over,5.5,124,4.0,2.0,0.191,0.0249733988408411,-10.0,5.0,L,-1.0,dropped,not in the anyway set (+124 price filter)
+phx,Collin Gillespie,3pm,over,5.5,-215,5.0,1.0,0.115,-0.0093020347567653,11.0,7.0,W,0.465,dropped,no stake vs DK no-vig
+phx,Aaron Wiggins,pts,over,20.5,-130,13.0,8.0,0.147,0.0595406485597413,-11.0,18.0,L,-1.0,dropped,no stake vs DK no-vig
+phx,Khaman Maluach,pts,over,12.5,105,8.0,5.0,0.14,0.0490827750299046,11.0,12.0,L,-1.0,dropped,no stake vs DK no-vig
+utah,Bones Hyland,reb,over,7.5,-105,6.0,2.0,0.171,-0.1018290969393752,17.0,8.0,W,0.952,dropped,not recorded
+lal,Derik Queen,pts,over,10.5,-125,6.0,5.0,0.158,0.15089346918293,-3.0,14.0,W,0.8,dropped,"playbook, stake under the bar after DK under"
+lal,Saddiq Bey,pts,over,7.5,-110,3.0,5.0,0.11,0.1343455918436981,-3.0,5.0,L,-1.0,dropped,"playbook, stake under the bar after DK under"
+lal,Jeremiah Fears,pts,over,16.5,-135,10.0,7.0,0.133,0.053529017942802,-3.0,14.0,L,-1.0,dropped,"playbook, stake under the bar after DK under"
+lal2,Collin Sexton,pts,under,9.5,-110,3.0,7.0,0.28,-0.3126364972164174,3.0,9.0,W,0.909,dropped,"live-under playbook BLOCK, stale, Luka out"
+lal2,Austin Reaves,pts,under,33.5,-115,18.0,16.0,0.089,-0.2483832591175798,3.0,31.0,W,0.87,dropped,"live-under playbook BLOCK, under the 10% edge"
+lal2,Quentin Grimes,ast,under,3.5,150,2.0,2.0,0.203,-0.2643890717437629,3.0,5.0,L,-1.0,dropped,"live-under playbook BLOCK, stale, replacement starter"
+lal,Zion Williamson,reb,over,6.5,135,3.0,4.0,-0.03,-0.0839908635673463,-3.0,5.0,L,-1.0,not bet,"fair-priced (model 39.6%, DK 40.1%)"

@@ -218,6 +218,36 @@ def nfl_checks(picks: pd.DataFrame, priced: pd.DataFrame, w: pd.DataFrame, inj: 
     return res
 
 
+def fresh_absence_note(who: str, avg_min: float, qg: pd.DataFrame, g: pd.DataFrame, dates: list) -> str:
+    """MISTAKES #59 (Dec 14): the WARN said "just went out" for a 2nd straight absence too (Luka Doncic, Payton
+    Pritchard, Terrence Shannon Jr.), and the LAL halftime deep look read Luka as out for the first time with "the live
+    model's history is with the star". He had also missed LAL's last game (Dec 10) and 2 before it. Say which it is,
+    and how many of this player's games were already without him."""
+    without = int((~g.game_date.isin(set(qg.game_date))).sum()) if len(g) else 0
+    if dates and qg.game_date.max() == dates[-1]:
+        head = f"fresh absence: {who} ({avg_min:.0f} min) just went out (played the team's last game)"
+    else:
+        head = (f"fresh absence: {who} ({avg_min:.0f} min) is out again: he sat the team's last game too, so this is "
+                "not his first game out")
+    return f"{head}; {without} of this player's {len(g)} games were without him; usage may rise"
+
+
+def live_stake_line(side: str, lr: dict, mp: float, price: float) -> tuple[str, str]:
+    """MISTAKES #58 (Dec 14): a halftime stake worked out by hand without DK's other side (`other=`) came out about 3x
+    the coded one (Bam O28.5: $3.83 against $1.22 on $500). Print what `staking.single(live=True)` gives at the live
+    DK price with the other side passed, so the number quoted to the user is the coded one. Informational: it never
+    changes the verdict."""
+    from .staking import BANKROLL, OVERROUND, single
+    other_col = "under" if side == "over" else "over"
+    other = lr.get(other_col)
+    other = None if other is None or pd.isna(other) else float(other)
+    st = single(mp, float(price), other=other, live=True)
+    vs = (f"other=DK {other_col} {other:+.0f}" if other is not None
+          else f"no DK {other_col} price, so a {OVERROUND - 1:.1%} margin is assumed")
+    return ("PASS", f"coded stake: staking.single(live=True, {vs}) gives p {st['p_shrunk']:.3f}, edge "
+                    f"{st['edge']:+.1%}, stake ${st['stake']:.0f} on ${BANKROLL:.0f}. Quote this stake, not a hand-run")
+
+
 def nfl_live_checks(p, lr: dict | None) -> list:
     """An NFL live pick judged on the live board (MISTAKES #30). BLOCK when it isn't in the snapshot, the live line
     isn't the pick's, or the row is stale or a QB change; otherwise quote the live DK price and live model. No live
@@ -246,6 +276,7 @@ def nfl_live_checks(p, lr: dict | None) -> list:
                             "gained nothing after the snapshot (Dec 14 review). Price it at DK's number"))
     out.append(("PASS", f"live edge {mp - implied_prob(price):+.1%} at live DK {price:+.0f} (live model {mp:.1%}, "
                         f"{lr.get('now', float('nan')):g} so far, needs {lr.get('need', float('nan')):g})"))
+    out.append(live_stake_line(p.side, lr, mp, price))
     return out
 
 
@@ -635,6 +666,7 @@ def live_checks(p, lr: dict | None) -> list:
         out.append(("PASS", f"live edge {e:+.1%} at live DK {price:+.0f} (live model {mp:.1%}; minimum "
                             f"{LIVE_MIN_EDGE:.0%}). The edge alone isn't enough at halftime: 10%+ live overs outside "
                             "the playbook lost 3% (249 lines), inside it they won 14.6% (75), Nov 25-Dec 11"))
+    out.append(live_stake_line(p.side, lr, mp, price))
     # Halftime playbook (Dec 10 review, sportsedge/live.py): first-half and halftime live picks only
     per = lr.get("period")
     if per is not None and pd.notna(per) and 1 <= int(per) <= 2:
@@ -839,7 +871,7 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
                     out.append(("WAIT", f"teammate {q.player} questionable ({avg_min:.0f} min) sat the last game: "
                                         "if he returns, the minutes this over depends on drop; wait for his status"))
                 if q.status == "Out" and avg_min >= 25 and qg.game_date.max() in last2 and p.side == "under":
-                    out.append(("WARN", f"fresh absence: {q.player} ({avg_min:.0f} min) just went out; usage may rise"))
+                    out.append(("WARN", fresh_absence_note(q.player, avg_min, qg, g, dates)))
                     rs = replacement_starter(g, qg, dates)
                     if rs:     # MISTAKES #35: the start that hasn't happened yet
                         out.append(("WARN", f"likely replacement starter: he started {rs[0]} of the {rs[1]} {team} games "
