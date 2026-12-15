@@ -184,7 +184,9 @@ def project(row: pd.Series, season: pd.DataFrame, game: dict, stat: str) -> tupl
         # tonight's minutes pace counts when a player is clearly in a bigger role than usual
         pace_min = row["min"] / max(game["played"], 1.0) * GAME_MIN * 0.9 if game["played"] >= 12 else 0.0
         mins_left = min(max(max(season_min, pace_min) - row["min"], 0.0), left_game)
-    if 24 <= game["played"] < 36 and game["lead"] >= 20 and row.get("starter", 0) == 1:
+    # MISTAKES #57 (Dec 14): the cut started at 24 minutes played, but the halftime check runs from 18 (late Q2), so a
+    # late-Q2 snapshot of a 20+ game priced starters 15% higher than the same game at the half (Kyshawn George, -24).
+    if (blend or 24 <= game["played"]) and game["played"] < 36 and game["lead"] >= 20 and row.get("starter", 0) == 1:
         mins_left *= 0.85                                 # big halftime lead: starters' 4th is at risk
     if game["played"] >= 36 and game["lead"] >= 20:      # garbage time is coming
         if row.get("starter", 0) == 1:

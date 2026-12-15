@@ -555,3 +555,4 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 - OFF nba pts under: 45 bets, return -12%
 - model weight 0.30 -> 0.20 (best fit 0.10 on 394 bets)
 - Dec 14, 20:05Z: with NBA pregame points unders now OFF, the held Hart U10.5 pts is dropped (no pre-tip check needed for it).
+- Dec 14 (MISTAKES #57): the 20+ margin starter minutes cut now covers the late-Q2 halftime window; blowout props anyway were priced ~15% high on late-Q2 snapshots.

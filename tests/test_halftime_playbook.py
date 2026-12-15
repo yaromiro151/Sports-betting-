@@ -159,3 +159,14 @@ def test_halftime_minutes_blend_user_ok_dec11():
     assert abs(mq3 - (30.0 - 20.0)) < 1e-9
     note = PF.foul_note(dict(pf=3.0, period=2, mins_left=12.0, starter=1))
     assert "halftime minutes blend" in note and "don't cut them again" in note
+
+
+def test_blowout_cut_applies_in_late_q2_blend_window_mistake57():
+    season = _season_min(30.0)
+    _, late_q2 = L.project(_r(11.0, 1), season, {"played": 21.2, "lead": 24}, "pts")
+    _, close = L.project(_r(11.0, 1), season, {"played": 21.2, "lead": 3}, "pts")
+    assert abs(late_q2 - close * 0.85) < 1e-9
+    # bench players are not cut
+    _, b24 = L.project(_r(11.0, 0), season, {"played": 21.2, "lead": 24}, "pts")
+    _, b3 = L.project(_r(11.0, 0), season, {"played": 21.2, "lead": 3}, "pts")
+    assert b24 == b3
