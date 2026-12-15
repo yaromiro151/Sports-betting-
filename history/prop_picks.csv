@@ -557,20 +557,20 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-13,nfl,live,BUF @ GB,Dalton Kincaid,rec_yds,over,37.5,-115.0,0.6,3.0,W,38.0,0.8695652173913042,False,2026-12-14T02:49Z
 2026-12-13,nfl,live,BUF @ GB,Khalil Shakir,rec_yds,over,59.5,-115.0,0.72,5.0,W,68.0,0.8695652173913042,False,2026-12-14T03:00Z
 2026-12-13,nfl,live,BUF @ GB,DJ Moore,rec_yds,over,80.5,-115.0,0.67,4.0,W,98.0,0.8695652173913042,False,2026-12-14T03:00Z
-2026-12-14,nba,pregame,PHI @ ORL,Wendell Carter Jr,reb,over,7.5,-129.0,0.725,5.0,,,,False,2026-12-14T16:51Z
-2026-12-14,nba,pregame,WSH @ BOS,Derrick White,pts,under,16.5,-103.0,0.663,4.0,,,,False,2026-12-14T16:51Z
-2026-12-14,nba,pregame,GS @ MEM,Cedric Coward,pts,under,19.5,-103.0,0.695,4.0,,,,False,2026-12-14T16:51Z
-2026-12-14,nba,pregame,PHI @ ORL,Anfernee Simons,pts,under,9.5,-115.0,0.713,4.0,,,,False,2026-12-14T16:51Z
-2026-12-14,nba,pregame,ATL @ PHX,Khaman Maluach,pts,under,8.5,-118.0,0.728,4.0,,,,False,2026-12-14T16:51Z
-2026-12-14,nba,pregame,MIN @ UTAH,Jaden McDaniels,pts,under,17.5,-118.0,0.719,4.0,,,,False,2026-12-14T16:51Z
-2026-12-14,nba,pregame,NY @ HOU,Josh Hart,pts,under,10.5,-121.0,0.687,4.0,,,,False,2026-12-14T16:51Z
-2026-12-14,nba,pregame,GS @ MEM,Cam Spencer,ast,under,7.5,113.0,0.63,4.0,,,,False,2026-12-14T16:51Z
-2026-12-14,nba,pregame,PHI @ ORL,Jalen Suggs,pts,under,12.5,-117.0,0.688,4.0,,,,False,2026-12-14T16:51Z
-2026-12-14,nba,live,TOR @ CHA,Brandon Miller,pts,over,17.5,-110.0,0.696,2.0,,,,False,2026-12-15T01:04Z
-2026-12-14,nfl,live,PIT @ JAX,Bhayshul Tuten,rush_yds,over,73.5,-120.0,0.562,3.0,,,,False,2026-12-15T02:34Z
-2026-12-14,nfl,live,PIT @ JAX,Jakobi Meyers,rec_yds,over,79.5,-120.0,0.582,4.0,,,,False,2026-12-15T02:34Z
-2026-12-14,nfl,live,PIT @ JAX,DK Metcalf,rec_yds,over,78.5,-115.0,0.56,3.0,,,,False,2026-12-15T02:34Z
-2026-12-14,nba,live,NY @ HOU,Jabari Smith Jr,reb,over,9.5,-160.0,0.81,3.0,,,,False,2026-12-15T02:35Z
-2026-12-14,nba,live,NY @ HOU,Amen Thompson,reb,over,12.5,100.0,0.768,4.0,,,,False,2026-12-15T02:35Z
-2026-12-14,nba,live,MIN @ UTAH,Ace Bailey,pts,over,11.5,-120.0,0.755,4.0,,,,False,2026-12-15T03:04Z
-2026-12-14,nba,live,NO @ LAL,Yves Missi,reb,over,7.5,-105.0,0.669,1.0,,,,False,2026-12-15T04:09Z
+2026-12-14,nba,pregame,PHI @ ORL,Wendell Carter Jr,reb,over,7.5,-129.0,0.725,5.0,L,7.0,-1.0,False,2026-12-14T16:51Z
+2026-12-14,nba,pregame,WSH @ BOS,Derrick White,pts,under,16.5,-103.0,0.663,4.0,L,23.0,-1.0,False,2026-12-14T16:51Z
+2026-12-14,nba,pregame,GS @ MEM,Cedric Coward,pts,under,19.5,-103.0,0.695,4.0,L,44.0,-1.0,False,2026-12-14T16:51Z
+2026-12-14,nba,pregame,PHI @ ORL,Anfernee Simons,pts,under,9.5,-115.0,0.713,4.0,W,8.0,0.8695652173913042,False,2026-12-14T16:51Z
+2026-12-14,nba,pregame,ATL @ PHX,Khaman Maluach,pts,under,8.5,-118.0,0.728,4.0,L,12.0,-1.0,False,2026-12-14T16:51Z
+2026-12-14,nba,pregame,MIN @ UTAH,Jaden McDaniels,pts,under,17.5,-118.0,0.719,4.0,L,21.0,-1.0,False,2026-12-14T16:51Z
+2026-12-14,nba,pregame,NY @ HOU,Josh Hart,pts,under,10.5,-121.0,0.687,4.0,W,4.0,0.8264462809917354,False,2026-12-14T16:51Z
+2026-12-14,nba,pregame,GS @ MEM,Cam Spencer,ast,under,7.5,113.0,0.63,4.0,W,6.0,1.13,False,2026-12-14T16:51Z
+2026-12-14,nba,pregame,PHI @ ORL,Jalen Suggs,pts,under,12.5,-117.0,0.688,4.0,L,26.0,-1.0,False,2026-12-14T16:51Z
+2026-12-14,nba,live,TOR @ CHA,Brandon Miller,pts,over,17.5,-110.0,0.696,2.0,W,23.0,0.9090909090909092,False,2026-12-15T01:04Z
+2026-12-14,nfl,live,PIT @ JAX,Bhayshul Tuten,rush_yds,over,73.5,-120.0,0.562,3.0,W,79.0,0.8333333333333335,False,2026-12-15T02:34Z
+2026-12-14,nfl,live,PIT @ JAX,Jakobi Meyers,rec_yds,over,79.5,-120.0,0.582,4.0,W,88.0,0.8333333333333335,False,2026-12-15T02:34Z
+2026-12-14,nfl,live,PIT @ JAX,DK Metcalf,rec_yds,over,78.5,-115.0,0.56,3.0,W,91.0,0.8695652173913042,False,2026-12-15T02:34Z
+2026-12-14,nba,live,NY @ HOU,Jabari Smith Jr,reb,over,9.5,-160.0,0.81,3.0,L,8.0,-1.0,False,2026-12-15T02:35Z
+2026-12-14,nba,live,NY @ HOU,Amen Thompson,reb,over,12.5,100.0,0.768,4.0,W,17.0,1.0,False,2026-12-15T02:35Z
+2026-12-14,nba,live,MIN @ UTAH,Ace Bailey,pts,over,11.5,-120.0,0.755,4.0,W,17.0,0.8333333333333335,False,2026-12-15T03:04Z
+2026-12-14,nba,live,NO @ LAL,Yves Missi,reb,over,7.5,-105.0,0.669,1.0,W,8.0,0.9523809523809523,False,2026-12-15T04:09Z
