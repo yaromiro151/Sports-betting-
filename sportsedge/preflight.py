@@ -105,9 +105,21 @@ def _market_edge(r, side: str, out: list, live: bool = False, block_under_at: fl
         if side == "under" and block_under_at is not None and e >= block_under_at:
             out.append(("BLOCK", f"raw edge {e:.0%} on a pregame under: NBA unders at 20%+ raw edge went 15-17, -4.1u "
                                  "(model 79%, hit 47%; user OK Dec 13)"))
+        elif side == "over":
+            # Dec 15 review, proposal 4 (user OK Dec 15): measure the over "too big" BLOCK against DK's no-vig price.
+            # Carter O7.5 reb PASSed at -136 and BLOCKed at -129 with no news; against the no-vig price his raw edge
+            # was 18.6-19.7% at every price. Low confidence on the size (the over raw-edge BLOCK is 4-5, 9 picks).
+            other = r.get(_side_cols(side)[1])
+            if other is not None and pd.notna(other):
+                po, pu = implied_prob(price), implied_prob(other)
+                e_nv = mp - po / (po + pu)
+            else:
+                e_nv = e
+            if e_nv >= 0.15:
+                out.append(("BLOCK", f"raw edge {e_nv:.0%} vs DK's no-vig price: too big, find the reason before "
+                                     "betting"))
         elif e >= 0.15:
-            out.append(("BLOCK" if side == "over" else "WARN",
-                        f"raw edge {e:.0%}: too big, find the reason before betting"))
+            out.append(("WARN", f"raw edge {e:.0%}: too big, find the reason before betting"))
     s = stake_check(r, side)
     if s is not None and s["edge"] < MIN_SHRUNK_EDGE:
         out.append(("WARN", f"shrunk edge {s['edge']:+.1%} at DK {price:+.0f} is under the {MIN_SHRUNK_EDGE:.1%} bar "
@@ -870,6 +882,14 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
                         and p.side == "over"):
                     out.append(("WAIT", f"teammate {q.player} questionable ({avg_min:.0f} min) sat the last game: "
                                         "if he returns, the minutes this over depends on drop; wait for his status"))
+                # Dec 15 review, proposal (b) (user OK Dec 15): live unders on a team with a fresh absence of a 30+
+                # minute regular (he played one of the team's last 2 games) went 32-46, -24.4% at a 10%+ live edge
+                # (78 lines, 23 team-games; without one: 54%, +2.2%). The live model's history has him in it.
+                if (live is not None and getattr(p, "source", "") == "extra" and p.side == "under"
+                        and q.status in OUT and avg_min >= 30 and qg.game_date.max() in last2):
+                    out.append(("BLOCK", f"live under with a fresh absence: {q.player} ({avg_min:.0f} min) played one "
+                                         f"of {team}'s last 2 games and is out tonight; such unders went 32-46, -24% "
+                                         "(user OK Dec 15)"))
                 if q.status == "Out" and avg_min >= 25 and qg.game_date.max() in last2 and p.side == "under":
                     out.append(("WARN", fresh_absence_note(q.player, avg_min, qg, g, dates)))
                     rs = replacement_starter(g, qg, dates)

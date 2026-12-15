@@ -381,3 +381,15 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 - **Halftime drops:** the Dec 11 rule (live overs are dropped only for news, a role change tonight or unseen foul
   trouble) also covers a hand re-price of tonight's rate (MISTAKES #61, checklist 23). The user decides proposal (a)
   of the Dec 15 review. Tested: on 125 props-anyway lines, the drops it makes did better than the keeps.
+
+## Dec 15 (user OK on the Dec 15 review)
+- **(a) declined:** props-anyway picks whose edge comes from a hot first half are not dropped or WARNed. The drops it
+  would make hit 64% (+17.4%, 62 lines) vs 57% for the keeps. MISTAKES #61 stands: no hand re-price drops.
+- **(b) live unders, fresh absence: BLOCK.** A live under on a team missing a 30+ minute regular who played one of
+  the team's last 2 games (listed Out/Doubtful). 78 halftime lines at a 10%+ edge went 32-46, -24.4% (23 team-games).
+  Coded in `preflight.nba_checks` (live picks only); tests in `tests/test_user_ok_dec15.py`.
+- **(c) halftime stakes:** quote only the coded `staking.single(p, over, other=under, side=..., live=True)` stake that
+  live preflight prints (#58). No hand-worked stakes. Re-fit the props-anyway weight at 200 lines.
+- **(4) over "raw edge too big" BLOCK vs no-vig:** the 15% over BLOCK is measured against DK's no-vig price (both
+  sides), about 2 points tighter. The NBA pregame under BLOCK (20%, vigged) and the under 15% WARN are unchanged.
+- **Missi O7.5 reb (Dec 14 live, W)** was the user's override of a gate BLOCK ("get all props"), not an auditor KEEP.

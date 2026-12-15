@@ -587,3 +587,4 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   - Shadow log: 31 of 100 (clean assists 7 of 10).
 - **Not changed:** stakes, caps, model weight, bet types, the market check, LIVE_MIN_EDGE, the playbook, the
   props-anyway rule, the minutes blend, the wind rule, the injury re-check.
+- Dec 15: user OK'd review proposals (b) live fresh-absence under BLOCK, (c) coded halftime stakes only, (4) over raw-edge BLOCK vs no-vig; declined (a).

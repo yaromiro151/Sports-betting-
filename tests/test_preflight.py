@@ -42,8 +42,9 @@ def _pin_weight(monkeypatch, w=0.3):
 
 def test_nfl_clean_pick_passes(monkeypatch):
     _pin_weight(monkeypatch)
-    # clean = a real edge too: 65% at -110 shrinks to +2.1% (58% would be +0.0%, under the 1.5% bar)
-    res = PF.nfl_checks(_pick(), _priced(model_over=0.65), _nfl_weekly(), pd.DataFrame(columns=["player", "status"]),
+    # clean = a real edge too: 64% at -110 shrinks to +1.8% (58% would be +0.0%, under the 1.5% bar). Not 65%: that is
+    # a 15% raw edge against the no-vig 50%, which the over "too big" BLOCK now measures (user OK Dec 15)
+    res = PF.nfl_checks(_pick(), _priced(model_over=0.64), _nfl_weekly(), pd.DataFrame(columns=["player", "status"]),
                         set())
     assert _verdict(res) == "PASS"
 
@@ -491,12 +492,12 @@ def test_nfl_alt_line_off_the_board_warns(monkeypatch):
     """MISTAKES #44: Love 250+ pass yds (alt, -171) was checked against the 268.5 main line at -112 with no word
     that the line differed. A pick on a line the board doesn't have gets a WARN naming the board line."""
     _pin_weight(monkeypatch)
-    res = PF.nfl_checks(_pick(line=4.5), _priced(model_over=0.65), _nfl_weekly(),
+    res = PF.nfl_checks(_pick(line=4.5), _priced(model_over=0.64), _nfl_weekly(),
                         pd.DataFrame(columns=["player", "status"]), set())
     msgs = [m for lvl, m in res[0][2] if lvl == "WARN"]
     assert _verdict(res) == "WARN" and any("isn't on the DK board" in m and "6.5" in m for m in msgs)
     # the board's own line: no such WARN (the clean pick still passes)
-    res = PF.nfl_checks(_pick(), _priced(model_over=0.65), _nfl_weekly(), pd.DataFrame(columns=["player", "status"]),
+    res = PF.nfl_checks(_pick(), _priced(model_over=0.64), _nfl_weekly(), pd.DataFrame(columns=["player", "status"]),
                         set())
     assert _verdict(res) == "PASS" and not any("isn't on the DK board" in m for _, m in res[0][2])
 
