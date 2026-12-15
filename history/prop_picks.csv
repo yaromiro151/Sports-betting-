@@ -566,3 +566,4 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-14,nba,pregame,NY @ HOU,Josh Hart,pts,under,10.5,-121.0,0.687,4.0,,,,False,2026-12-14T16:51Z
 2026-12-14,nba,pregame,GS @ MEM,Cam Spencer,ast,under,7.5,113.0,0.63,4.0,,,,False,2026-12-14T16:51Z
 2026-12-14,nba,pregame,PHI @ ORL,Jalen Suggs,pts,under,12.5,-117.0,0.688,4.0,,,,False,2026-12-14T16:51Z
+2026-12-14,nba,live,TOR @ CHA,Brandon Miller,pts,over,17.5,-110.0,0.696,2.0,,,,False,2026-12-15T01:04Z
