@@ -1,0 +1,330 @@
+"""Shadow news signal (user OK Dec 15): the official NBA injury report and Rotowire's lineups and
+projected minutes, logged next to ESPN's status. Nothing here feeds pricing or bets. Each morning the
+review grades it (did the player play, his real minutes); after 100+ graded rows we decide whether it
+earns a place in the model.
+
+Run:  python -m sportsedge.newsfeed snapshot [YYYY-MM-DD]
+      python -m sportsedge.newsfeed grade YYYY-MM-DD
+"""
+from __future__ import annotations
+
+import io
+import re
+import sys
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import pandas as pd
+import requests
+
+from .usage import NBA_TEAM_NAMES
+
+ET = ZoneInfo("America/New_York")
+REPORT_URL = "https://ak-static.cms.nba.com/referee/injury/Injury-Report_{d}_{hh:02d}_{mm:02d}{ap}.pdf"
+LINEUPS_URL = "https://www.rotowire.com/basketball/nba-lineups.php"
+MINUTES_URL = "https://www.rotowire.com/basketball/projected-minutes.php"
+UA = {"User-Agent": "Mozilla/5.0"}
+ROOT = Path(__file__).resolve().parent.parent
+LOG = ROOT / "history" / "shadow_news.csv"
+GRADED = ROOT / "history" / "shadow_news_graded.csv"
+STATUSES = ("Out", "Doubtful", "Questionable", "Probable", "Available")
+COLS = ["ts_utc", "day", "source", "report", "gdate", "game", "team", "player", "key", "status", "reason",
+        "starter", "pct_play", "proj_min"]
+# Rotowire abbreviations that differ from ours (ESPN's)
+RW_ABBR = {"SAS": "SA", "GSW": "GS", "NYK": "NY", "NOP": "NO", "UTA": "UTAH", "WAS": "WSH", "PHO": "PHX"}
+_SUFFIX = re.compile(r"(iii|ii|iv|jr|sr)$")
+
+
+def _letters(s: str) -> str:
+    return re.sub(r"[^a-z]", "", str(s).lower())
+
+
+def name_key(name: str) -> str:
+    """One key for 'De'Aaron Fox', 'Fox,De'Aaron' and 'HolmesII,DaRon' / 'DaRon Holmes II'."""
+    name = str(name).strip()
+    if "," in name:
+        last, first = name.split(",", 1)
+    else:
+        parts = name.split()
+        first, last = (parts[0], " ".join(parts[1:])) if len(parts) > 1 else ("", name)
+    # order-free, so 'Yang,Hansen' (report: family name first) meets Rotowire's 'Yang Hansen'
+    return "".join(sorted([_letters(first), _SUFFIX.sub("", _letters(last))]))
+
+
+def team_abbr(name: str) -> str | None:
+    """'SanAntonioSpurs', 'San Antonio Spurs', 'Spurs', 'SAS' or 'SA' -> 'SA'."""
+    n = str(name).strip()
+    if n.upper() in NBA_TEAM_NAMES:
+        return n.upper()
+    if n.upper() in RW_ABBR:
+        return RW_ABBR[n.upper()]
+    k = _letters(n)
+    for ab, full in NBA_TEAM_NAMES.items():
+        if len(k) >= 4 and (_letters(full) == k or _letters(full).endswith(k)):
+            return ab
+    return None
+
+
+# ---------- official injury report ----------
+
+def report_url(t: datetime) -> str:
+    """URL of the report published at ET time t (reports come every 15 minutes)."""
+    t = t.astimezone(ET)
+    hh = t.hour % 12 or 12
+    return REPORT_URL.format(d=t.strftime("%Y-%m-%d"), hh=hh, mm=t.minute - t.minute % 15,
+                             ap="AM" if t.hour < 12 else "PM")
+
+
+def latest_report(now: datetime | None = None, back_steps: int = 48) -> tuple[str, bytes] | None:
+    """Newest report PDF at or before now, walking back 15 minutes at a time (up to 12 hours)."""
+    now = (now or datetime.now(timezone.utc)).astimezone(ET)
+    t = now.replace(minute=now.minute - now.minute % 15, second=0, microsecond=0)
+    for _ in range(back_steps):
+        url = report_url(t)
+        try:
+            r = requests.get(url, headers=UA, timeout=20)
+        except requests.RequestException:
+            r = None
+        if r is not None and r.status_code == 200 and r.content[:4] == b"%PDF":
+            return url, r.content
+        t -= timedelta(minutes=15)
+    return None
+
+
+def pdf_text(content: bytes) -> str:
+    import pdfplumber
+    with pdfplumber.open(io.BytesIO(content)) as pdf:
+        return "\n".join(p.extract_text() or "" for p in pdf.pages)
+
+
+_ENTRY = re.compile(r"(?P<name>[^\s,]+,[^\s]+)\s+(?P<status>" + "|".join(STATUSES) + r")(?:\s+(?P<reason>.+))?$")
+_DATE = re.compile(r"^(?P<m>\d{2})/(?P<d>\d{2})/(?P<y>\d{4})\s+")
+_TIME = re.compile(r"^\d{1,2}:\d{2}\s*\(ET\)\s+")
+_GAME = re.compile(r"^(?P<a>[A-Z]{2,4})@(?P<h>[A-Z]{2,4})\s+")
+_SKIP = re.compile(r"^(Injury Report:|GameDate|Page\s*\d+\s*of\s*\d+)")
+
+
+def parse_report(text: str) -> pd.DataFrame:
+    """Rows (game, team, player, status, reason) from the report's extracted text.
+
+    Long reasons wrap onto a line above and/or below the row; those orphan lines go to the nearest
+    row with no reason of its own, else to the row above."""
+    rows: list[dict] = []
+    game = team = gdate = None
+    pending: list[str] = []
+    open_row = None  # row whose reason came from wrapped lines and may continue below
+    for raw in text.splitlines():
+        line = raw.strip()
+        if not line or _SKIP.match(line):
+            continue
+        m = _DATE.match(line)
+        if m:
+            gdate = f"{m['y']}-{m['m']}-{m['d']}"
+            line = line[m.end():]
+        line = _TIME.sub("", line)
+        m = _GAME.match(line)
+        if m:
+            game = f"{team_abbr(m['a']) or m['a']}@{team_abbr(m['h']) or m['h']}"
+            line = line[m.end():]
+        if "NOTYETSUBMITTED" in line.replace(" ", "").upper():
+            team = line.split()[0]
+            rows.append(dict(gdate=gdate, game=game, team=team, player=None, status="Not submitted", reason=""))
+            continue
+        e = _ENTRY.search(line)
+        if e:
+            head = line[:e.start()].strip()
+            if head:
+                team = head.split()[-1]
+            r = dict(gdate=gdate, game=game, team=team, player=e["name"], status=e["status"], reason=(e["reason"] or "").strip())
+            if not r["reason"] and pending:
+                r["reason"] = " ".join(pending)
+                open_row = r
+            else:
+                open_row = None if r["reason"] else r
+            pending = []
+            rows.append(r)
+            continue
+        # an orphan line: a team-only header or a wrapped reason
+        if re.fullmatch(r"[A-Za-z0-9.]+", line) and team_abbr(line) and not line.startswith("Injury"):
+            team = line
+            continue
+        if open_row is not None and open_row["reason"]:
+            open_row["reason"] += " " + line
+            open_row = None
+        elif open_row is not None:
+            open_row["reason"] = line
+        else:
+            pending.append(line)
+    d = pd.DataFrame(rows, columns=["gdate", "game", "team", "player", "status", "reason"])
+    if len(d):
+        d["team"] = d.team.map(lambda t: team_abbr(t) if isinstance(t, str) else None)
+        d["key"] = d.player.map(lambda p: name_key(p) if isinstance(p, str) else None)
+        d["player"] = d.player.map(lambda p: " ".join(reversed(p.split(",", 1))) if isinstance(p, str) else None)
+    return d
+
+
+# ---------- Rotowire lineups and projected minutes ----------
+
+def parse_lineups(html: str) -> pd.DataFrame:
+    """Expected/confirmed starters, play chance (0-100) and injury tag for each team."""
+    from bs4 import BeautifulSoup
+    s = BeautifulSoup(html, "lxml")
+    rows = []
+    for g in s.select("div.lineup.is-nba"):
+        ab = [x.get_text(strip=True) for x in g.select(".lineup__abbr")]
+        if len(ab) != 2:
+            continue
+        away, home = (team_abbr(a) or a for a in ab)
+        game = f"{away}@{home}"
+        for lst in g.select("ul.lineup__list"):
+            team = home if "is-home" in (lst.get("class") or []) else away
+            st = lst.select_one(".lineup__status")
+            conf = "confirmed" if st and "is-confirmed" in (st.get("class") or []) else "expected"
+            section = "starter"
+            seen = set()
+            for li in lst.select("li"):
+                cls = li.get("class") or []
+                if "lineup__title" in cls:
+                    section = "may_not_play"
+                    continue
+                if "lineup__player" not in cls:
+                    continue
+                a = li.select_one("a")
+                name = (a.get("title") if a else None) or li.get_text(" ", strip=True)
+                pct = next((int(c.split("-")[-1]) for c in cls if c.startswith("is-pct-play-")), None)
+                inj = li.select_one(".lineup__inj")
+                k = name_key(name)
+                if section == "may_not_play" and k in seen:
+                    continue  # a questionable starter is listed twice
+                seen.add(k)
+                rows.append(dict(game=game, team=team, player=name, key=k,
+                                 status=inj.get_text(strip=True) if inj else "",
+                                 reason=conf, starter=section == "starter", pct_play=pct))
+    return pd.DataFrame(rows)
+
+
+def parse_minutes(html: str) -> pd.DataFrame:
+    """Projected minutes for the teams the free page shows (the rest sit behind a paywall)."""
+    from bs4 import BeautifulSoup
+    s = BeautifulSoup(html, "lxml")
+    rows = []
+    for box in s.select("div.lineup.proj-min"):
+        if box.select(".lineups-viz-wall"):
+            continue
+        ab = [x.get_text(strip=True) for x in box.select(".lineup__abbr")]
+        team = team_abbr(ab[0]) if ab else None
+        for p in box.select(".lineups-viz__player"):
+            nm = p.select_one(".lineups-viz__player-name")
+            a = nm.select_one("a") if nm else None
+            name = a.select_one("span").get_text(strip=True) if a and a.select_one("span") else (
+                nm.get_text(strip=True) if nm else "")
+            r = p.select_one(".minutes-meter__range")
+            proj = r.get("data-proj") if r is not None else None
+            inj = p.select_one(".lineups-viz__inj")
+            rows.append(dict(team=team, player=name, key=name_key(name),
+                             status=inj.get_text(strip=True) if inj else "",
+                             proj_min=float(proj) if proj not in (None, "") else None))
+    return pd.DataFrame(rows)
+
+
+# ---------- snapshot and grading ----------
+
+def _get(url: str) -> str | None:
+    try:
+        r = requests.get(url, headers=UA, timeout=30)
+        return r.text if r.status_code == 200 else None
+    except requests.RequestException:
+        return None
+
+
+def snapshot(day: date | None = None, now: datetime | None = None, save: bool = True) -> pd.DataFrame:
+    now = now or datetime.now(timezone.utc)
+    day = day or now.astimezone(ET).date()
+    ts = now.strftime("%Y-%m-%dT%H:%MZ")
+    parts = []
+    rep = latest_report(now)
+    if rep:
+        url, content = rep
+        d = parse_report(pdf_text(content))
+        d = d[d.player.notna() & (d.gdate == str(day))].assign(source="official",
+                                                              report=url.split("Injury-Report_")[-1][:-4])
+        parts.append(d)
+    html = _get(LINEUPS_URL)
+    if html:
+        parts.append(parse_lineups(html).assign(source="lineups", report="rotowire"))
+    html = _get(MINUTES_URL)
+    if html:
+        parts.append(parse_minutes(html).assign(source="minutes", report="rotowire"))
+    try:
+        from .props import load_injuries
+        inj = load_injuries()
+        inj = inj.assign(team=inj.team_name.map(team_abbr), key=inj.player.map(name_key), reason=inj.comment,
+                         source="espn", report="espn")
+        parts.append(inj[["team", "player", "key", "status", "reason", "source", "report"]])
+    except Exception as ex:  # ESPN down: log the other sources anyway
+        print("espn injuries failed:", type(ex).__name__)
+    out = pd.concat(parts, ignore_index=True) if parts else pd.DataFrame(columns=COLS)
+    out = out.assign(ts_utc=ts, day=str(day)).reindex(columns=COLS)
+    if save and len(out):
+        out.to_csv(LOG, mode="a", header=not LOG.exists(), index=False)
+    return out
+
+
+def grade(day: str, box: pd.DataFrame | None = None, log: pd.DataFrame | None = None,
+          save: bool = True) -> dict:
+    """Score the day's last snapshot per player and source against the box scores."""
+    log = log if log is not None else pd.read_csv(LOG)
+    log = log[log.day == day]
+    if box is None:
+        from .props import load_boxscores
+        box = load_boxscores(int(day[:4]) + (1 if int(day[5:7]) >= 7 else 0))
+    box = box.assign(key=box.player.map(name_key))
+    today = box[box.game_date == day]
+    if not len(log) or not len(today):
+        return {"day": day, "rows": 0}
+    teams_played = set(today.team)
+    hist = box[box.game_date < day].sort_values("game_date")
+    l10 = hist.groupby("key")["min"].apply(lambda m: m.tail(10).mean())
+    last = log.sort_values("ts_utc").groupby(["source", "key"]).tail(1)
+    last = last[last.team.isin(teams_played)]
+    mins = today.set_index("key")["min"]
+    g = last.assign(played=last.key.map(lambda k: bool(mins.get(k, 0) and mins.get(k, 0) > 0)),
+                    actual_min=last.key.map(lambda k: float(mins.get(k, 0) or 0)),
+                    l10_min=last.key.map(l10))
+    if save:
+        g.to_csv(GRADED, mode="a", header=not GRADED.exists(), index=False)
+    res: dict = {"day": day, "rows": int(len(g))}
+    for src in ("official", "espn"):
+        s = g[g.source == src]
+        res[src] = {st: f"{int(x.played.sum())}/{len(x)} played" for st, x in s.groupby("status")}
+    # where the official report and ESPN disagreed, who was right about playing
+    o = g[g.source == "official"].set_index("key")
+    e = g[g.source == "espn"].set_index("key")
+    both = o.join(e[["status"]], rsuffix="_espn", how="inner")
+    res["disagree"] = both.loc[both.status != both.status_espn, ["player", "status", "status_espn", "played"]] \
+        .to_dict("records")
+    m = g[(g.source == "minutes") & g.proj_min.notna() & g.played]
+    if len(m):
+        res["minutes_mae_rotowire"] = round(float((m.proj_min - m.actual_min).abs().mean()), 2)
+        mm = m[m.l10_min.notna()]
+        res["minutes_mae_last10"] = round(float((mm.l10_min - mm.actual_min).abs().mean()), 2)
+        res["minutes_n"] = int(len(m))
+    lu = g[(g.source == "lineups") & g.starter]
+    if len(lu):
+        st = today.set_index("key")["starter"]
+        res["starters_right"] = f"{int(sum(bool(st.get(k, False)) for k in lu.key))}/{len(lu)}"
+    return res
+
+
+if __name__ == "__main__":
+    cmd = sys.argv[1] if len(sys.argv) > 1 else "snapshot"
+    if cmd == "snapshot":
+        d = date.fromisoformat(sys.argv[2]) if len(sys.argv) > 2 else None
+        out = snapshot(d)
+        print(out.groupby("source").size().to_string())
+        q = out[(out.source == "official") & out.status.isin(["Questionable", "Doubtful"])]
+        print(q[["game", "team", "player", "status"]].to_string(index=False))
+    elif cmd == "grade":
+        import json
+        print(json.dumps(grade(sys.argv[2]), indent=1, default=str))

@@ -393,3 +393,14 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 - **(4) over "raw edge too big" BLOCK vs no-vig:** the 15% over BLOCK is measured against DK's no-vig price (both
   sides), about 2 points tighter. The NBA pregame under BLOCK (20%, vigged) and the under 15% WARN are unchanged.
 - **Missi O7.5 reb (Dec 14 live, W)** was the user's override of a gate BLOCK ("get all props"), not an auditor KEEP.
+
+## Dec 15: news shadow signal (user OK, no bets)
+- `python -m sportsedge.newsfeed snapshot` logs the official NBA injury report (ak-static.cms.nba.com PDFs,
+  every 15 min), Rotowire's expected lineups (play chance 0/50/100) and free projected minutes (2 of the
+  day's teams; the rest are paywalled), next to ESPN's status, in history/shadow_news.csv.
+- It runs in the 11:47 daily run and at each pre-tip check. The morning review runs
+  `python -m sportsedge.newsfeed grade <yesterday>` (history/shadow_news_graded.csv): who played by status
+  and source, official-vs-ESPN disagreements and who was right, Rotowire minutes error vs the last-10 average.
+- Nothing from it prices a prop or gates a pick until 100+ graded rows show it beats what we use now.
+- First snapshot (Dec 15, 4 PM report): Lillard Doubtful on the official report, Out on ESPN and Rotowire;
+  Rotowire projected Wemby at 37 minutes.

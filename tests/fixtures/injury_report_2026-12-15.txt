@@ -1,0 +1,40 @@
+Injury Report: 12/15/26 02:30 PM
+GameDate GameTime Matchup Team PlayerName CurrentStatus Reason
+12/15/2026 08:00(ET) SAS@CLE SanAntonioSpurs Fox,De'Aaron Out Injury/Illness-RightHamstringStrain
+Harper,Dylan Questionable Injury/Illness-RightAnkleSoreness
+Johnson,Keldon Out Injury/Illness-RightHamstringStrain
+Kornet,Luke Out PersonalReasons
+Quaintance,Jayden Out Injury/Illness-RightKneeSurgery
+ClevelandCavaliers Diop,Khalifa Out GLeague-OnAssignment
+Mobley,Evan Questionable Injury/Illness-Illness
+Injury/Illness-LowBackStress
+Tomlin,Nae'Qwan Out
+Reaction
+UdehJr.,Ernest Out GLeague-Two-Way
+11:00(ET) DEN@POR DenverNuggets HolmesII,DaRon Out GLeague-OnAssignment
+Hopkins,Bryce Out GLeague-Two-Way
+Jones,Spencer Out Injury/Illness-LeftThumbSprain
+Whitmore,Cam Out GLeague-Two-Way
+PortlandTrailBlazers Camara,Toumani Questionable Injury/Illness-Illness
+Holiday,Jrue Out Injury/Illness-LeftShoulderStrain
+Krejci,Vit Out Injury/Illness-LeftAnkleFracture
+Lillard,Damian Doubtful Injury/Illness-RightCalfInjury
+Page1of3
+Injury Report: 12/15/26 02:30 PM
+Management
+Injury/Illness-RightMeniscus
+Sharpe,Shaedon Out
+Surgery
+Yang,Hansen Out Injury/Illness-LeftAnkleSprain
+12/16/2026 07:00(ET) CLE@ORL ClevelandCavaliers NOTYETSUBMITTED
+OrlandoMagic NOTYETSUBMITTED
+GSW@IND GoldenStateWarriors NOTYETSUBMITTED
+IndianaPacers NOTYETSUBMITTED
+LAC@CHA LAClippers NOTYETSUBMITTED
+CharlotteHornets NOTYETSUBMITTED
+PHX@DET PhoenixSuns NOTYETSUBMITTED
+DetroitPistons NOTYETSUBMITTED
+WAS@BOS WashingtonWizards NOTYETSUBMITTED
+BostonCeltics NOTYETSUBMITTED
+07:30(ET) DAL@BKN DallasMavericks NOTYETSUBMITTED
+BrooklynNets NOTYETSUBMITTED
