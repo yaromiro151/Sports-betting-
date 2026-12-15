@@ -19,6 +19,8 @@ code `sportsedge/challenge.py`, dashboard https://claude.ai/artifact/79ftw532kd7
      with ESPN weather (wind 20+ mph outdoors) and the upset check, upset favorites =
      `card.upset_favorites(card.build("nfl", 1)[0])` (override where a QB change explains the gap; write
      the override down in the day's notes).
+4b. Shadow log (Dec 14, no bets): `python -m sportsedge.shadow log <today>` after the NBA board is priced;
+   `python -m sportsedge.shadow grade` in the morning review.
 5. `challenge.select(today, nba_priced, nfl_priced, windy_homes)`. It applies the rules below and logs the bets.
    Other American sports (NHL, college) have no model yet: no bets there until one is built and
    backtested.

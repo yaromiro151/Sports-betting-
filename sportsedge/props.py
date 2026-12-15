@@ -19,6 +19,8 @@ SUMMARY = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary"
 INJURIES = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries"
 STATS = ["pts", "reb", "ast", "3pm"]
 DISPERSION = {"pts": 0.05, "reb": 0.06, "ast": 0.09, "3pm": 0.18}   # variance = mu + k*mu^2
+BOOST_HOT_MIN = 1.05     # usage boosts this big are dropped when the player is already running hot (Dec 14)
+BOOST_HOT_RATIO = 1.1    # last 5 at 1.1x+ the season
 RUNGS = {"pts": [10, 15, 20, 25, 30, 35, 40], "reb": [4, 6, 8, 10, 12, 14],
          "ast": [2, 4, 6, 8, 10, 12], "3pm": [1, 2, 3, 4, 5, 6]}
 
@@ -262,7 +264,13 @@ def price_board(board: pd.DataFrame, box: pd.DataFrame, defense: pd.DataFrame,
         season, l5, l3 = g[s].mean(), g[s].tail(5).mean(), g[s].tail(3).mean()
         base = threes_base(g) if s == "3pm" else 0.6 * season + 0.4 * l5
         mu = base * (defense.loc[opp, s] / league[s]) * (0.96 if team in b2b_teams else 1)
-        usage = (usage_factors or {}).get((n, s), 1.0)        # injury & usage layer
+        usage_raw = (usage_factors or {}).get((n, s), 1.0)    # injury & usage layer
+        usage = usage_raw
+        # Dec 14 (user OK; history/analysis/market-gap-2026-12-14): a big boost on a player whose last 5 already
+        # run 1.1x+ his season came in at 0.85-0.90 of the projection (238 props); without the boost, 0.98-1.01.
+        # The hot run already carries the absence (or is noise), so the boost counts it twice: drop it.
+        if usage_raw >= BOOST_HOT_MIN and season > 0 and l5 >= BOOST_HOT_RATIO * season:
+            usage = 1.0
         mu *= usage
         rung = int(np.floor(r.line)) + 1                       # over 5.5 == 6+
         p_over = prob_at_least(mu, DISPERSION[s], rung)
@@ -302,7 +310,7 @@ def price_board(board: pd.DataFrame, box: pd.DataFrame, defense: pd.DataFrame,
             edge_under=round((1 - p_over) - imp_u, 3) if pd.notna(imp_u) else np.nan,
             hit_season=round((g[s] >= rung).mean(), 2), hit_l10=round((g[s].tail(10) >= rung).mean(), 2),
             hit_l5=round((g[s].tail(5) >= rung).mean(), 2), tag=tag, rule_ok=ok, rule_note=why,
-            usage=round(usage, 3),
+            usage=round(usage, 3), usage_raw=round(usage_raw, 3),
             opp_rank=int(defense.loc[opp, f"{s}_rank"]), log=", ".join(str(int(x)) for x in g[s].tail(5)),
         ))
     return pd.DataFrame(rows)

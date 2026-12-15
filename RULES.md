@@ -356,3 +356,16 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 - **"Props anyway" at halftime** = overs that fail only the score filter (team up or down 6+), at the 10% live edge
   (`live.props_anyway`; printed by `sportsedge.halftime` when the playbook is empty). 96 lines, about +10%.
 - Kept as is: the #35 replacement-starter check stays a WARN until 10 cases.
+
+## Dec 14 (user OK: what the market knew; history/analysis/market-gap-2026-12-14)
+- **No injury boost on a player already running hot:** a 1.05+ usage boost is dropped when the last 5 run 1.1x+ the
+  season (`props.BOOST_HOT_MIN`, `BOOST_HOT_RATIO`). Those projections came in at 0.85-0.90 of the projection with the
+  boost, 0.98-1.01 without (238 props). Small boosts and boosts on players who aren't hot are unchanged.
+- **BLOCK pregame overs with a hot run plus an injury boost** (`preflight.hot_boost_block`: 1.05+ boost, last 5 at
+  1.25x+ the season): 48.6% hit, -11.7% at DK, 109 props.
+- **Shadow log, no bets:** NBA assists and rebounds overs with the model 20%+ above the line go to
+  `history/shadow_gap_overs.csv` (`python -m sportsedge.shadow log <date>` after pricing; `grade` in the morning
+  review). History: assists 58% (+2%, 288), clean rebounds 61% (+8%, 75). Judge after 100 more graded rows.
+- Context: the market was calibrated (said 55.5%, hit 55.4%); where our model sat 20%+ above the line it said 62.5%
+  and hit 54.1% (-4.7%, 1,105 props). Last-5 form adds almost nothing once the season average and line are known.
+

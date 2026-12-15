@@ -402,6 +402,30 @@ def hot_base_edge(g: pd.DataFrame, r: dict) -> str | None:
             "base (Oct-Dec, two seasons)")
 
 
+HOT_BOOST_USAGE = 1.05                      # injury boost on the board (before the Dec 14 drop)
+HOT_BOOST_RUN = 1.25                        # last 5 at 1.25x+ the season
+
+
+def hot_boost_block(g: pd.DataFrame, r: dict) -> str | None:
+    """Dec 14 (user OK; history/analysis/market-gap-2026-12-14). Quickley O8.5 ast and Barnes O29.5 pts reached the
+    parlay audit with the model 8.9 assists and 33 points against every book's 6.5 and 26.5. Both had a hot run (last
+    5 at 1.25x+ the season) and an injury boost (Barrett out) on top. On 17 slates, overs with both came in at 0.85 of
+    the projection; the over hit 48.6% where the model said 65.3% and the market 51.3%, -11.7% at DK (109 props).
+    BLOCK text for a pregame over with a 1.05+ boost on a 1.25x+ hot run."""
+    s = r.get("stat")
+    if s not in ("pts", "reb", "ast", "3pm") or s not in g.columns or len(g) < 5:
+        return None
+    boost = r.get("usage_raw", r.get("usage"))
+    if boost is None or pd.isna(boost) or boost < HOT_BOOST_USAGE:
+        return None
+    season, l5 = g[s].mean(), g.sort_values("game_date")[s].tail(5).mean()
+    if season <= 0 or l5 < HOT_BOOST_RUN * season:
+        return None
+    return (f"hot run plus injury boost: last 5 {l5:.1f} {s} vs {season:.1f} season ({l5 / season:.2f}x) and a "
+            f"{boost:.3f} usage boost. Overs with both hit 48.6% (model 65%, market 51%), -11.7% at DK on 109 props "
+            "(Dec 14 study): the hot run already carries the absence")
+
+
 def replacement_starter(g: pd.DataFrame, qg: pd.DataFrame, team_dates: list) -> tuple[int, int, float] | None:
     """MISTAKES #35 (Dec 12 audit). Nate Ament U8.5 pts: Kyle Kuzma (MIL starter, 26 min on Dec 10) was ruled out,
     and Ament, a bench player (4 starts in 23 games), had started both MIL games Kuzma missed (35 and 20 min). The
@@ -857,6 +881,9 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
                 hb = hot_base_edge(g, r)          # MISTAKES #36
                 if hb:
                     out.append(("WARN", hb))
+                hbb = hot_boost_block(g, r)       # Dec 14 market-gap study
+                if hbb:
+                    out.append(("BLOCK", hbb))
         else:
             out.append(("WARN", "not on today's priced board: can't re-check model or market"))
         if is_live:
