@@ -1,0 +1,6 @@
+sport,game,player,stat,side,line
+nfl,PIT @ JAX,Bhayshul Tuten,rush_yds,over,73.5
+nfl,PIT @ JAX,Jakobi Meyers,rec_yds,over,79.5
+nfl,PIT @ JAX,Josh Cameron,rec_yds,over,38.5
+nfl,PIT @ JAX,Mason Rudolph,pass_cmp,under,18.5
+nfl,PIT @ JAX,DK Metcalf,rec_yds,over,78.5
