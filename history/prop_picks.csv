@@ -567,3 +567,6 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-14,nba,pregame,GS @ MEM,Cam Spencer,ast,under,7.5,113.0,0.63,4.0,,,,False,2026-12-14T16:51Z
 2026-12-14,nba,pregame,PHI @ ORL,Jalen Suggs,pts,under,12.5,-117.0,0.688,4.0,,,,False,2026-12-14T16:51Z
 2026-12-14,nba,live,TOR @ CHA,Brandon Miller,pts,over,17.5,-110.0,0.696,2.0,,,,False,2026-12-15T01:04Z
+2026-12-14,nfl,live,PIT @ JAX,Bhayshul Tuten,rush_yds,over,73.5,-120.0,0.562,3.0,,,,False,2026-12-15T02:34Z
+2026-12-14,nfl,live,PIT @ JAX,Jakobi Meyers,rec_yds,over,79.5,-120.0,0.582,4.0,,,,False,2026-12-15T02:34Z
+2026-12-14,nfl,live,PIT @ JAX,DK Metcalf,rec_yds,over,78.5,-115.0,0.56,3.0,,,,False,2026-12-15T02:34Z
