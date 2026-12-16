@@ -575,3 +575,14 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-14,nba,live,MIN @ UTAH,Ace Bailey,pts,over,11.5,-120.0,0.755,4.0,W,17.0,0.8333333333333335,False,2026-12-15T03:04Z
 2026-12-14,nba,live,NO @ LAL,Yves Missi,reb,over,7.5,-105.0,0.669,1.0,W,8.0,0.9523809523809524,False,2026-12-15T04:09Z
 2026-12-15,nba,pregame,DEN @ POR,Deni Avdija,reb,over,8.5,151.0,0.52,0.0,L,3.0,-1.0,False,2026-12-16T03:36Z
+2026-12-16,nba,pregame,WSH @ BOS,Baylor Scheierman,reb,over,4.5,104.0,0.678,3.0,,,,False,2026-12-16T21:00Z
+2026-12-16,nba,pregame,LAC @ CHA,Derrick Jones,pts,over,8.5,-110.0,0.764,6.0,,,,False,2026-12-16T21:00Z
+2026-12-16,nba,pregame,CLE @ ORL,Evan Mobley,reb,under,7.5,-106.0,0.717,4.0,,,,False,2026-12-16T21:00Z
+2026-12-16,nba,pregame,PHX @ DET,Dejounte Murray,ast,under,4.5,-115.0,0.777,5.0,,,,False,2026-12-16T21:00Z
+2026-12-16,nba,pregame,DAL @ BKN,Danny Wolf,reb,over,5.5,112.0,0.634,2.0,,,,False,2026-12-16T21:00Z
+2026-12-16,nba,pregame,UTAH @ CHI,Keyonte George,pts,over,18.5,-125.0,0.755,4.0,,,,False,2026-12-16T21:00Z
+2026-12-16,nba,pregame,MIA @ MEM,Ryan Conwell,pts,over,7.5,-119.0,0.727,3.0,,,,False,2026-12-16T21:00Z
+2026-12-16,nba,pregame,NY @ NO,Michael Porter Jr.,ast,under,1.5,142.0,0.55,1.0,,,,False,2026-12-16T21:00Z
+2026-12-16,nba,pregame,MIL @ HOU,Ousmane Dieng,reb,under,3.5,-117.0,0.776,5.0,,,,False,2026-12-16T21:00Z
+2026-12-16,nba,pregame,MIL @ HOU,Alperen Sengun,pts,over,20.5,-102.0,0.694,4.0,,,,False,2026-12-16T21:00Z
+2026-12-16,nba,pregame,LAL @ MIN,Jaden McDaniels,ast,over,3.5,106.0,0.662,3.0,,,,False,2026-12-16T21:00Z
