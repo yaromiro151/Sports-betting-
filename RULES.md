@@ -407,3 +407,13 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 - Nothing from it prices a prop or gates a pick until 100+ graded rows show it beats what we use now.
 - First snapshot (Dec 15, 4 PM report): Lillard Doubtful on the official report, Out on ESPN and Rotowire;
   Rotowire projected Wemby at 37 minutes.
+
+## Dec 16 (learning review: process checks only; nothing loosened; history/reviews/2026-12-16.md)
+- **A disabled pregame bet type is BLOCKed on both sides** (MISTAKES #64). `preflight.disabled_under` BLOCKs a pregame
+  NBA under whose (stat, side) `history/learned.json` disables, as `disabled_over` does for overs (#52). It covers
+  singles, Challenge picks and parlay legs alike. Today that means pregame points unders (off since the Dec 14 learn:
+  45 bets, -12%). Live unders keep the live rules. Points overs keep the 60%-of-last-10 rule (#41); the user decides
+  whether that exception stays (review proposal 1).
+- **Live gate records add up:** a second `preflight --live` run on the same snapshot appends to
+  `<date>-live-<snapshot>.csv`, keeping the latest row per pick (`preflight.save_record`), as `tracker.gate_live` already
+  did. On Dec 15 the second run had replaced the first, including Castle O29.5's halftime row.

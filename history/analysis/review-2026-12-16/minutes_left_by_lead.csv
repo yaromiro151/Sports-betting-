@@ -1,0 +1,269 @@
+file,player,starter,lead,mins,mins_left,act_left,final_margin,err,lead_b
+nba_live_2026-12-11_cupfinal.csv,De'Aaron Fox,1,-13.0,16.0,16.2,4.0,,-12.2,11+
+nba_live_2026-12-11_cupfinal.csv,Jayson Tatum,1,13.0,20.0,19.2,21.0,,1.8000000000000007,11+
+nba_live_2026-12-11_cupfinal.csv,Dylan Harper,1,-13.0,16.0,15.2,16.0,,0.8000000000000007,11+
+nba_live_2026-12-11_cupfinal.csv,Paul George,1,13.0,18.0,17.1,19.0,,1.8999999999999986,11+
+nba_live_2026-12-11_cupfinal.csv,Stephon Castle,1,-13.0,18.0,17.5,18.0,,0.5,11+
+nba_live_2026-12-11_cupfinal.csv,Devin Vassell,1,-13.0,16.0,16.4,16.0,,-0.3999999999999986,11+
+nba_live_2026-12-11_cupfinal.csv,Derrick White,1,13.0,15.0,15.5,21.0,,5.5,11+
+nba_live_2026-12-11_cupfinal.csv,Payton Pritchard,0,13.0,13.0,13.0,14.0,,1.0,11+
+nba_live_2026-12-11_cupfinal.csv,Victor Wembanyama,1,-13.0,19.0,18.1,20.0,,1.8999999999999986,11+
+nba_live_2026-12-11_cupfinal.csv,Baylor Scheierman,0,13.0,15.0,12.0,13.0,,1.0,11+
+nba_live_2026-12-11_cupfinal.csv,Julian Champagnie,0,-13.0,16.0,14.6,14.0,,-0.5999999999999996,11+
+nba_live_2026-12-11_cupfinal.csv,Mitchell Robinson,0,13.0,13.0,11.0,13.0,,2.0,11+
+nba_live_2026-12-11_cupfinal.csv,Neemias Queta,1,13.0,10.0,11.2,12.0,,0.8000000000000007,11+
+nba_live_2026-12-11_cupfinal.csv,Sam Hauser,0,13.0,9.0,8.9,4.0,,-4.9,11+
+nba_live_2026-12-11_half.csv,Jayson Tatum,1,6.0,17.0,21.1,24.0,,2.8999999999999986,6-10
+nba_live_2026-12-11_half.csv,De'Aaron Fox,1,-6.0,13.0,17.3,7.0,,-10.3,6-10
+nba_live_2026-12-11_half.csv,Dylan Harper,1,-6.0,14.0,17.0,18.0,,1.0,6-10
+nba_live_2026-12-11_half.csv,Stephon Castle,1,-6.0,15.0,19.1,21.0,,1.8999999999999986,6-10
+nba_live_2026-12-11_half.csv,Paul George,1,6.0,15.0,18.6,22.0,,3.3999999999999986,6-10
+nba_live_2026-12-11_half.csv,Derrick White,1,6.0,13.0,17.1,23.0,,5.899999999999999,6-10
+nba_live_2026-12-11_half.csv,Devin Vassell,1,-6.0,13.0,17.5,19.0,,1.5,6-10
+nba_live_2026-12-11_half.csv,Payton Pritchard,0,6.0,13.0,15.7,14.0,,-1.6999999999999993,6-10
+nba_live_2026-12-11_half.csv,Victor Wembanyama,1,-6.0,17.0,20.5,22.0,,1.5,6-10
+nba_live_2026-12-11_half.csv,Baylor Scheierman,0,6.0,13.0,13.6,15.0,,1.4000000000000004,6-10
+nba_live_2026-12-11_half.csv,Julian Champagnie,0,-6.0,15.0,17.2,15.0,,-2.1999999999999993,6-10
+nba_live_2026-12-11_half.csv,Neemias Queta,1,6.0,10.0,13.1,12.0,,-1.0999999999999996,6-10
+nba_live_2026-12-11_half.csv,Mitchell Robinson,0,6.0,12.0,12.9,14.0,,1.0999999999999996,6-10
+nba_live_2026-12-11_half.csv,Sam Hauser,0,6.0,9.0,10.7,4.0,,-6.699999999999999,6-10
+nba_live_2026-12-12_atlpor.csv,Ja Morant,1,-0.0,15.0,18.1,24.0,,5.899999999999999,within 5
+nba_live_2026-12-12_atlpor.csv,Kingston Flemings,1,0.0,15.0,16.9,24.0,,7.100000000000001,within 5
+nba_live_2026-12-12_atlpor.csv,Deni Avdija,1,-0.0,14.0,18.4,21.0,,2.6000000000000014,within 5
+nba_live_2026-12-12_atlpor.csv,Dyson Daniels,1,0.0,12.0,17.7,15.0,,-2.6999999999999993,within 5
+nba_live_2026-12-12_atlpor.csv,Donovan Clingan,1,-0.0,15.0,18.3,16.0,,-2.3000000000000007,within 5
+nba_live_2026-12-12_atlpor.csv,Onyeka Okongwu,1,0.0,12.0,17.0,13.0,,-4.0,within 5
+nba_live_2026-12-12_atlpor.csv,Sidy Cissoko,0,-0.0,12.0,14.6,17.0,,2.4000000000000004,within 5
+nba_live_2026-12-12_atlpor.csv,Nickeil Alexander-Walker,1,0.0,14.0,18.3,20.0,,1.6999999999999993,within 5
+nba_live_2026-12-12_atlpor.csv,Scoot Henderson,0,-0.0,14.0,16.3,11.0,,-5.300000000000001,within 5
+nba_live_2026-12-12_atlpor.csv,Aaron Wiggins,0,0.0,12.0,14.6,23.0,,8.4,within 5
+nba_live_2026-12-12_atlpor.csv,Toumani Camara,1,-0.0,13.0,18.1,24.0,,5.899999999999999,within 5
+nba_live_2026-12-12_atlpor.csv,Corey Kispert,0,0.0,9.0,10.2,11.0,,0.8000000000000007,within 5
+nba_live_2026-12-12_chawsh.csv,Trae Young,1,16.0,14.0,17.2,20.0,,2.8000000000000007,11+
+nba_live_2026-12-12_chawsh.csv,Kyshawn George,1,16.0,14.0,17.4,19.0,,1.6000000000000014,11+
+nba_live_2026-12-12_chawsh.csv,Anthony Davis,1,16.0,16.0,19.1,16.0,,-3.1000000000000014,11+
+nba_live_2026-12-12_chawsh.csv,Coby White,1,-16.0,13.0,15.2,20.0,,4.800000000000001,11+
+nba_live_2026-12-12_chawsh.csv,AJ Dybantsa,1,16.0,16.0,18.8,19.0,,0.1999999999999993,11+
+nba_live_2026-12-12_chawsh.csv,Brandon Miller,1,-16.0,14.0,16.9,22.0,,5.100000000000001,11+
+nba_live_2026-12-12_chawsh.csv,Grayson Allen,1,-16.0,14.0,15.9,13.0,,-2.9000000000000004,11+
+nba_live_2026-12-12_chawsh.csv,Alex Sarr,1,16.0,12.0,14.0,15.0,,1.0,11+
+nba_live_2026-12-12_chawsh.csv,Naz Reid,1,-16.0,12.0,16.4,20.0,,3.6000000000000014,11+
+nba_live_2026-12-12_chawsh.csv,Moussa Diabate,1,-16.0,10.0,14.8,20.0,,5.199999999999999,11+
+nba_live_2026-12-12_chawsh.csv,Grant Williams,0,-16.0,13.0,12.7,6.0,,-6.699999999999999,11+
+nba_live_2026-12-12_denutah.csv,Keyonte George,1,-10.0,17.0,21.6,15.0,,-6.600000000000001,6-10
+nba_live_2026-12-12_denutah.csv,Nikola Jokic,1,10.0,13.0,19.2,17.0,,-2.1999999999999993,6-10
+nba_live_2026-12-12_denutah.csv,Cameron Johnson,1,10.0,11.0,15.2,12.0,,-3.1999999999999993,6-10
+nba_live_2026-12-12_denutah.csv,Jusuf Nurkic,1,-10.0,10.0,12.5,15.0,,2.5,6-10
+nba_live_2026-12-12_denutah.csv,Jamal Murray,1,10.0,15.0,20.1,17.0,,-3.1000000000000014,6-10
+nba_live_2026-12-12_denutah.csv,Aaron Gordon,1,10.0,14.0,17.0,12.0,,-5.0,6-10
+nba_live_2026-12-12_denutah.csv,Brice Sensabaugh,0,-10.0,12.0,14.3,18.0,,3.6999999999999993,6-10
+nba_live_2026-12-12_denutah.csv,Christian Braun,1,10.0,14.0,18.7,15.0,,-3.6999999999999993,6-10
+nba_live_2026-12-12_denutah.csv,Darryn Peterson,1,-10.0,15.0,19.4,19.0,,-0.3999999999999986,6-10
+nba_live_2026-12-12_denutah.csv,DeMar DeRozan,0,10.0,10.0,12.1,11.0,,-1.0999999999999996,6-10
+nba_live_2026-12-12_denutah.csv,Lauri Markkanen,1,-10.0,13.0,17.7,10.0,,-7.699999999999999,6-10
+nba_live_2026-12-12_denutah.csv,Ace Bailey,1,-10.0,10.0,16.2,8.0,,-8.2,6-10
+nba_live_2026-12-12_denutah.csv,Jaxson Hayes,0,-10.0,11.0,13.4,8.0,,-5.4,6-10
+nba_live_2026-12-12_denutah.csv,Julian Strawther,0,10.0,7.0,9.3,9.0,,-0.3000000000000007,6-10
+nba_live_2026-12-12_gscle.csv,Yaxel Lendeborg,1,-8.0,14.0,18.1,22.0,,3.8999999999999986,6-10
+nba_live_2026-12-12_gscle.csv,James Harden,1,8.0,14.0,18.4,23.0,,4.600000000000001,6-10
+nba_live_2026-12-12_gscle.csv,Donovan Mitchell,1,8.0,15.0,19.4,22.0,,2.6000000000000014,6-10
+nba_live_2026-12-12_gscle.csv,Brandin Podziemski,1,-8.0,14.0,18.7,23.0,,4.300000000000001,6-10
+nba_live_2026-12-12_gscle.csv,Sam Merrill,0,8.0,9.0,11.4,19.0,,7.6,6-10
+nba_live_2026-12-12_gscle.csv,Meleek Thomas,1,8.0,11.0,13.2,10.0,,-3.1999999999999993,6-10
+nba_live_2026-12-12_gscle.csv,Peyton Watson,0,8.0,11.0,13.7,20.0,,6.300000000000001,6-10
+nba_live_2026-12-12_gscle.csv,Evan Mobley,1,8.0,15.0,18.3,21.0,,2.6999999999999993,6-10
+nba_live_2026-12-12_gscle.csv,Stephen Curry,1,-8.0,13.0,15.6,17.0,,1.4000000000000004,6-10
+nba_live_2026-12-12_gscle.csv,Gui Santos,1,-8.0,12.0,13.1,13.0,,-0.09999999999999964,6-10
+nba_live_2026-12-12_gscle.csv,De'Anthony Melton,0,-8.0,7.0,10.2,17.0,,6.800000000000001,6-10
+nba_live_2026-12-12_gscle.csv,Jarrett Allen,1,8.0,12.0,16.1,12.0,,-4.100000000000001,6-10
+nba_live_2026-12-12_gscle.csv,Brandon Williams,0,-8.0,8.0,9.1,5.0,,-4.1,6-10
+nba_live_2026-12-12_gscle.csv,Charles Bassey,1,-8.0,10.0,11.9,14.0,,2.0999999999999996,6-10
+nba_live_2026-12-12_mem-half.csv,Cam Spencer,1,16.0,14.0,16.8,15.0,,-1.8000000000000007,11+
+nba_live_2026-12-12_mem-half.csv,Cedric Coward,1,16.0,13.0,17.0,17.0,,0.0,11+
+nba_live_2026-12-12_mem-half.csv,Tyler Herro,1,-16.0,12.0,17.3,20.0,,2.6999999999999993,11+
+nba_live_2026-12-12_mem-half.csv,Brayden Burries,0,-16.0,9.0,11.5,16.0,,4.5,11+
+nba_live_2026-12-12_mem-half.csv,Ryan Rollins,1,-16.0,12.0,15.7,8.0,,-7.699999999999999,11+
+nba_live_2026-12-12_mem-half.csv,Jaylen Wells,1,16.0,9.0,13.4,11.0,,-2.4000000000000004,11+
+nba_live_2026-12-12_mem-half.csv,Ousmane Dieng,0,-16.0,7.0,9.3,10.0,,0.6999999999999993,11+
+nba_live_2026-12-12_mem-half.csv,Isaiah Stewart,0,16.0,10.0,11.5,9.0,,-2.5,11+
+nba_live_2026-12-12_mem-half.csv,Zach Edey,1,16.0,11.0,12.3,12.0,,-0.3000000000000007,11+
+nba_live_2026-12-12_mem-half.csv,Kel'el Ware,1,-16.0,14.0,16.3,13.0,,-3.3000000000000007,11+
+nba_live_2026-12-12_mem-half.csv,Kris Murray,1,16.0,12.0,14.3,16.0,,1.6999999999999993,11+
+nba_live_2026-12-12_mem-half.csv,Taylor Hendricks,0,16.0,9.0,10.9,12.0,,1.0999999999999996,11+
+nba_live_2026-12-12_minphx.csv,Collin Gillespie,1,-18.0,15.0,14.3,12.0,,-2.3000000000000007,11+
+nba_live_2026-12-12_minphx.csv,Bones Hyland,1,18.0,19.0,14.5,15.0,,0.5,11+
+nba_live_2026-12-12_minphx.csv,Ayo Dosunmu,1,18.0,18.0,17.9,18.0,,0.10000000000000142,11+
+nba_live_2026-12-12_minphx.csv,Rudy Gobert,1,18.0,18.0,17.1,17.0,,-0.10000000000000142,11+
+nba_live_2026-12-12_minphx.csv,Devin Booker,1,-18.0,19.0,18.9,17.0,,-1.8999999999999986,11+
+nba_live_2026-12-12_minphx.csv,Jonathan Kuminga,1,18.0,17.0,17.2,18.0,,0.8000000000000007,11+
+nba_live_2026-12-12_minphx.csv,Miles Bridges,1,-18.0,14.0,14.7,15.0,,0.3000000000000007,11+
+nba_live_2026-12-12_minphx.csv,Dillon Brooks,1,-18.0,13.0,14.9,18.0,,3.0999999999999996,11+
+nba_live_2026-12-12_minphx.csv,Dejounte Murray,0,-18.0,10.0,11.1,10.0,,-1.0999999999999996,11+
+nba_live_2026-12-12_minphx.csv,Trey Lyles,0,18.0,13.0,11.8,16.0,,4.199999999999999,11+
+nba_live_2026-12-12_minphx.csv,Jordan Goodwin,0,-18.0,14.0,12.0,8.0,,-4.0,11+
+nba_live_2026-12-12_minphx.csv,Khaman Maluach,1,-18.0,12.0,11.5,7.0,,-4.5,11+
+nba_live_2026-12-12_nymia.csv,Davion Mitchell,1,10.0,16.0,19.4,22.0,,2.6000000000000014,6-10
+nba_live_2026-12-12_nymia.csv,Jalen Brunson,1,-10.0,15.0,19.1,22.0,,2.8999999999999986,6-10
+nba_live_2026-12-12_nymia.csv,Giannis Antetokounmpo,1,10.0,13.0,16.9,20.0,,3.1000000000000014,6-10
+nba_live_2026-12-12_nymia.csv,Mikal Bridges,1,-10.0,14.0,17.1,24.0,,6.899999999999999,6-10
+nba_live_2026-12-12_nymia.csv,Josh Hart,1,-10.0,15.0,18.1,17.0,,-1.1000000000000014,6-10
+nba_live_2026-12-12_nymia.csv,OG Anunoby,1,-10.0,9.0,15.5,17.0,,1.5,6-10
+nba_live_2026-12-12_nymia.csv,Karl-Anthony Towns,1,-10.0,12.0,16.8,19.0,,2.1999999999999993,6-10
+nba_live_2026-12-12_nymia.csv,Ryan Conwell,0,10.0,13.0,13.2,15.0,,1.8000000000000007,6-10
+nba_live_2026-12-12_nymia.csv,Bam Adebayo,1,10.0,14.0,17.9,17.0,,-0.8999999999999986,6-10
+nba_live_2026-12-12_nymia.csv,Klay Thompson,1,10.0,8.0,12.1,14.0,,1.9000000000000004,6-10
+nba_live_2026-12-12_nymia.csv,Andrew Wiggins,0,10.0,11.0,12.3,8.0,,-4.300000000000001,6-10
+nba_live_2026-12-12_nymia.csv,Bobby Portis,0,10.0,9.0,9.9,6.0,,-3.9000000000000004,6-10
+nba_live_2026-12-12_nymia.csv,Landry Shamet,0,-10.0,14.0,15.7,12.0,,-3.6999999999999993,6-10
+nba_live_2026-12-12_nymia.csv,Myron Gardner,1,10.0,11.0,9.3,16.0,,6.699999999999999,6-10
+nba_live_2026-12-12_orlphi.csv,Franz Wagner,1,16.0,13.0,18.9,5.0,,-13.899999999999999,11+
+nba_live_2026-12-12_orlphi.csv,LeBron James,1,-16.0,14.0,18.7,19.0,,0.3000000000000007,11+
+nba_live_2026-12-12_orlphi.csv,Jalen Suggs,1,16.0,12.0,15.7,15.0,,-0.6999999999999993,11+
+nba_live_2026-12-12_orlphi.csv,VJ Edgecombe,1,-16.0,19.0,21.8,19.0,,-2.8000000000000007,11+
+nba_live_2026-12-12_orlphi.csv,Tyrese Maxey,1,-16.0,15.0,19.8,19.0,,-0.8000000000000007,11+
+nba_live_2026-12-12_orlphi.csv,Joel Embiid,1,-16.0,17.0,20.2,18.0,,-2.1999999999999993,11+
+nba_live_2026-12-12_orlphi.csv,Anthony Black,0,16.0,10.0,13.5,20.0,,6.5,11+
+nba_live_2026-12-12_orlphi.csv,Desmond Bane,1,16.0,15.0,19.6,21.0,,1.3999999999999986,11+
+nba_live_2026-12-12_orlphi.csv,Kentavious Caldwell-Pope,0,-16.0,12.0,14.2,18.0,,3.8000000000000007,11+
+nba_live_2026-12-12_orlphi.csv,Tristan da Silva,0,16.0,12.0,15.1,20.0,,4.9,11+
+nba_live_2026-12-12_orlphi.csv,Dominick Barlow,1,-16.0,12.0,13.8,2.0,,-11.8,11+
+nba_live_2026-12-12_orlphi.csv,Anfernee Simons,0,-16.0,11.0,12.8,13.0,,0.1999999999999993,11+
+nba_live_2026-12-12_orlphi.csv,Goga Bitadze,1,16.0,13.0,14.5,15.0,,0.5,11+
+nba_live_2026-12-14_bos.csv,Paul George,1,24.0,15.0,18.9,10.0,,-8.899999999999999,11+
+nba_live_2026-12-14_bos.csv,Trae Young,1,-24.0,13.0,18.1,18.0,,-0.10000000000000142,11+
+nba_live_2026-12-14_bos.csv,AJ Dybantsa,1,-24.0,15.0,19.7,19.0,,-0.6999999999999993,11+
+nba_live_2026-12-14_bos.csv,Neemias Queta,1,24.0,10.0,13.2,17.0,,3.8000000000000007,11+
+nba_live_2026-12-14_bos.csv,Kyshawn George,1,-24.0,11.0,17.1,20.0,,2.8999999999999986,11+
+nba_live_2026-12-14_bos.csv,Anthony Davis,1,-24.0,15.0,20.0,18.0,,-2.0,11+
+nba_live_2026-12-14_bos.csv,Tre Johnson,0,-24.0,10.0,11.4,9.0,,-2.4000000000000004,11+
+nba_live_2026-12-14_bos.csv,Alex Sarr,1,-24.0,15.0,17.1,16.0,,-1.1000000000000014,11+
+nba_live_2026-12-14_bos.csv,Will Riley,0,-24.0,7.0,8.3,11.0,,2.6999999999999993,11+
+nba_live_2026-12-14_chi.csv,Davion Mitchell,1,11.0,14.0,18.9,21.0,,2.1000000000000014,11+
+nba_live_2026-12-14_chi.csv,Giannis Antetokounmpo,1,11.0,13.0,17.5,20.0,,2.5,11+
+nba_live_2026-12-14_chi.csv,Pelle Larsson,1,11.0,11.0,14.7,17.0,,2.3000000000000007,11+
+nba_live_2026-12-14_chi.csv,Klay Thompson,1,11.0,11.0,14.0,17.0,,3.0,11+
+nba_live_2026-12-14_chi.csv,Bam Adebayo,1,11.0,13.0,17.6,22.0,,4.399999999999999,11+
+nba_live_2026-12-14_chi.csv,Norman Powell,1,-11.0,12.0,16.1,22.0,,5.899999999999999,11+
+nba_live_2026-12-14_chi.csv,Ryan Conwell,0,11.0,10.0,11.8,10.0,,-1.8000000000000007,11+
+nba_live_2026-12-14_chi.csv,Andrew Wiggins,0,11.0,10.0,12.0,8.0,,-4.0,11+
+nba_live_2026-12-14_chi.csv,Bobby Portis,0,11.0,9.0,10.3,6.0,,-4.300000000000001,11+
+nba_live_2026-12-14_dal.csv,Cooper Flagg,1,-7.0,16.0,21.1,22.0,,0.8999999999999986,6-10
+nba_live_2026-12-14_dal.csv,Tyler Herro,1,7.0,11.0,16.8,16.0,,-0.8000000000000007,6-10
+nba_live_2026-12-14_dal.csv,Ryan Rollins,1,7.0,16.0,18.0,16.0,,-2.0,6-10
+nba_live_2026-12-14_dal.csv,Ousmane Dieng,0,7.0,9.0,10.8,7.0,,-3.8000000000000007,6-10
+nba_live_2026-12-14_dal.csv,Naji Marshall,0,-7.0,7.0,9.6,12.0,,2.4000000000000004,6-10
+nba_live_2026-12-14_dal.csv,Brayden Burries,0,7.0,8.0,10.7,17.0,,6.300000000000001,6-10
+nba_live_2026-12-14_dal.csv,Nate Ament,1,7.0,14.0,14.4,18.0,,3.5999999999999996,6-10
+nba_live_2026-12-14_dal.csv,Kel'el Ware,1,7.0,12.0,15.3,20.0,,4.699999999999999,6-10
+nba_live_2026-12-14_dal.csv,Daniel Gafford,1,-7.0,11.0,14.6,18.0,,3.4000000000000004,6-10
+nba_live_2026-12-14_dal.csv,P.J. Washington,1,-7.0,11.0,16.4,16.0,,-0.3999999999999986,6-10
+nba_live_2026-12-14_dal.csv,Zaccharie Risacher,0,-7.0,8.0,11.0,20.0,,9.0,6-10
+nba_live_2026-12-14_dal.csv,Santi Aldama,1,-7.0,9.0,10.6,6.0,,-4.6,6-10
+nba_live_2026-12-14_dal.csv,Morez Johnson Jr.,0,-7.0,12.0,13.1,10.0,,-3.0999999999999996,6-10
+nba_live_2026-12-14_dal.csv,Caleb Martin,1,-7.0,12.0,14.2,16.0,,1.8000000000000007,6-10
+nba_live_2026-12-14_hou.csv,Josh Hart,1,10.0,15.0,18.7,12.0,,-6.699999999999999,6-10
+nba_live_2026-12-14_hou.csv,Jalen Brunson,1,10.0,16.0,20.7,20.0,,-0.6999999999999993,6-10
+nba_live_2026-12-14_hou.csv,Mikal Bridges,1,10.0,14.0,18.2,27.0,,8.8,6-10
+nba_live_2026-12-14_hou.csv,Landry Shamet,0,10.0,14.0,16.4,20.0,,3.6000000000000014,6-10
+nba_live_2026-12-14_hou.csv,OG Anunoby,1,10.0,12.0,17.4,19.0,,1.6000000000000014,6-10
+nba_live_2026-12-14_hou.csv,Karl-Anthony Towns,1,10.0,10.0,16.1,18.0,,1.8999999999999986,6-10
+nba_live_2026-12-14_hou.csv,Steven Adams,0,-10.0,9.0,9.6,9.0,,-0.5999999999999996,6-10
+nba_live_2026-12-14_lal.csv,Austin Reaves,1,3.0,15.0,20.2,21.0,,0.8000000000000007,within 5
+nba_live_2026-12-14_lal.csv,Quentin Grimes,1,3.0,17.0,18.8,23.0,,4.199999999999999,within 5
+nba_live_2026-12-14_lal.csv,Collin Sexton,0,3.0,9.0,9.9,9.0,,-0.9000000000000004,within 5
+nba_live_2026-12-14_lal.csv,Walker Kessler,1,3.0,14.0,18.3,20.0,,1.6999999999999993,within 5
+nba_live_2026-12-14_lal.csv,Matisse Thybulle,1,3.0,10.0,12.9,17.0,,4.1,within 5
+nba_live_2026-12-14_lal.csv,Sandro Mamukelashvili,0,3.0,11.0,12.2,11.0,,-1.1999999999999993,within 5
+nba_live_2026-12-14_lal.csv,Jake LaRavia,1,3.0,10.0,13.4,19.0,,5.6,within 5
+nba_live_2026-12-14_lal.csv,Ziaire Williams,0,3.0,9.0,11.2,8.0,,-3.1999999999999993,within 5
+nba_live_2026-12-14_lal2.csv,Austin Reaves,1,3.0,18.0,18.9,18.0,,-0.8999999999999986,within 5
+nba_live_2026-12-14_lal2.csv,Collin Sexton,0,3.0,9.0,8.2,9.0,,0.8000000000000007,within 5
+nba_live_2026-12-14_lal2.csv,Quentin Grimes,1,3.0,20.0,17.1,20.0,,2.8999999999999986,within 5
+nba_live_2026-12-14_lal2.csv,Walker Kessler,1,3.0,17.0,17.2,17.0,,-0.1999999999999993,within 5
+nba_live_2026-12-14_lal2.csv,Matisse Thybulle,1,3.0,10.0,11.2,17.0,,5.800000000000001,within 5
+nba_live_2026-12-14_lal2.csv,Sandro Mamukelashvili,0,3.0,14.0,11.8,8.0,,-3.8000000000000007,within 5
+nba_live_2026-12-14_lal2.csv,Jake LaRavia,1,3.0,13.0,12.9,16.0,,3.0999999999999996,within 5
+nba_live_2026-12-14_lal2.csv,Ziaire Williams,0,3.0,9.0,9.5,8.0,,-1.5,within 5
+nba_live_2026-12-14_mem.csv,Cam Spencer,1,10.0,14.0,17.1,21.0,,3.8999999999999986,6-10
+nba_live_2026-12-14_mem.csv,Draymond Green,1,-10.0,10.0,14.1,22.0,,7.9,6-10
+nba_live_2026-12-14_mem.csv,Cedric Coward,1,10.0,12.0,16.6,24.0,,7.399999999999999,6-10
+nba_live_2026-12-14_mem.csv,Brandin Podziemski,1,-10.0,13.0,18.5,17.0,,-1.5,6-10
+nba_live_2026-12-14_mem.csv,Gui Santos,1,-10.0,10.0,12.7,12.0,,-0.6999999999999993,6-10
+nba_live_2026-12-14_mem.csv,Stephen Curry,1,-10.0,12.0,15.1,21.0,,5.9,6-10
+nba_live_2026-12-14_mem.csv,Jaylen Wells,1,10.0,9.0,13.2,14.0,,0.8000000000000007,6-10
+nba_live_2026-12-14_mem.csv,De'Anthony Melton,0,-10.0,10.0,12.6,15.0,,2.4000000000000004,6-10
+nba_live_2026-12-14_mem.csv,Zach Edey,1,10.0,12.0,13.5,14.0,,0.5,6-10
+nba_live_2026-12-14_mem.csv,Yaxel Lendeborg,1,-10.0,15.0,19.3,18.0,,-1.3000000000000007,6-10
+nba_live_2026-12-14_mem.csv,Charles Bassey,0,-10.0,9.0,10.9,6.0,,-4.9,6-10
+nba_live_2026-12-14_mem.csv,Kris Murray,1,10.0,11.0,13.8,15.0,,1.1999999999999993,6-10
+nba_live_2026-12-14_mem.csv,Isaiah Stewart,0,10.0,8.0,10.1,12.0,,1.9000000000000004,6-10
+nba_live_2026-12-14_orl.csv,Jalen Suggs,1,9.0,13.0,16.3,18.0,,1.6999999999999993,6-10
+nba_live_2026-12-14_orl.csv,LeBron James,1,-9.0,15.0,19.3,14.0,,-5.300000000000001,6-10
+nba_live_2026-12-14_orl.csv,Anthony Black,0,9.0,14.0,16.6,17.0,,0.3999999999999986,6-10
+nba_live_2026-12-14_orl.csv,Joel Embiid,1,-9.0,14.0,18.3,15.0,,-3.3000000000000007,6-10
+nba_live_2026-12-14_orl.csv,VJ Edgecombe,1,-9.0,19.0,22.1,15.0,,-7.100000000000001,6-10
+nba_live_2026-12-14_orl.csv,Desmond Bane,1,9.0,15.0,19.8,13.0,,-6.800000000000001,6-10
+nba_live_2026-12-14_orl.csv,Tyrese Maxey,1,-9.0,16.0,20.6,15.0,,-5.600000000000001,6-10
+nba_live_2026-12-14_orl.csv,Kevin Porter Jr.,0,9.0,8.0,9.4,13.0,,3.5999999999999996,6-10
+nba_live_2026-12-14_orl.csv,Goga Bitadze,1,9.0,14.0,15.1,14.0,,-1.0999999999999996,6-10
+nba_live_2026-12-14_orl.csv,Tristan da Silva,1,9.0,14.0,17.7,19.0,,1.3000000000000007,6-10
+nba_live_2026-12-14_orl.csv,Anfernee Simons,0,-9.0,7.0,9.9,13.0,,3.0999999999999996,6-10
+nba_live_2026-12-14_orl.csv,Dominick Barlow,0,-9.0,8.0,10.2,6.0,,-4.199999999999999,6-10
+nba_live_2026-12-14_orl.csv,Kentavious Caldwell-Pope,1,-9.0,12.0,15.1,13.0,,-2.0999999999999996,6-10
+nba_live_2026-12-14_phx.csv,Dyson Daniels,1,-11.0,13.0,18.3,17.0,,-1.3000000000000007,11+
+nba_live_2026-12-14_phx.csv,Kingston Flemings,1,-11.0,14.0,16.8,20.0,,3.1999999999999993,11+
+nba_live_2026-12-14_phx.csv,Collin Gillespie,1,11.0,15.0,17.4,17.0,,-0.3999999999999986,11+
+nba_live_2026-12-14_phx.csv,Miles Bridges,1,11.0,14.0,17.5,19.0,,1.5,11+
+nba_live_2026-12-14_phx.csv,Dejounte Murray,0,11.0,6.0,9.9,12.0,,2.0999999999999996,11+
+nba_live_2026-12-14_phx.csv,Onyeka Okongwu,1,-11.0,11.0,16.3,17.0,,0.6999999999999993,11+
+nba_live_2026-12-14_phx.csv,Devin Booker,1,11.0,14.0,19.6,19.0,,-0.6000000000000014,11+
+nba_live_2026-12-14_phx.csv,Aaron Wiggins,0,-11.0,15.0,17.3,13.0,,-4.300000000000001,11+
+nba_live_2026-12-14_phx.csv,Nickeil Alexander-Walker,1,-11.0,13.0,18.0,18.0,,0.0,11+
+nba_live_2026-12-14_phx.csv,Dillon Brooks,1,11.0,11.0,16.3,20.0,,3.6999999999999993,11+
+nba_live_2026-12-14_phx.csv,Khaman Maluach,1,11.0,11.0,13.3,13.0,,-0.3000000000000007,11+
+nba_live_2026-12-14_phx.csv,Luguentz Dort,1,-11.0,12.0,14.9,17.0,,2.0999999999999996,11+
+nba_live_2026-12-14_phx.csv,Corey Kispert,0,-11.0,8.0,9.6,11.0,,1.4000000000000004,11+
+nba_live_2026-12-14_phx.csv,Jordan Goodwin,0,11.0,10.0,12.0,7.0,,-5.0,11+
+nba_live_2026-12-14_tor.csv,Coby White,1,6.0,11.0,15.4,19.0,,3.5999999999999996,6-10
+nba_live_2026-12-14_tor.csv,Brandon Miller,1,6.0,14.0,18.4,19.0,,0.6000000000000014,6-10
+nba_live_2026-12-14_tor.csv,Grayson Allen,1,6.0,13.0,16.8,16.0,,-0.8000000000000007,6-10
+nba_live_2026-12-14_tor.csv,Naz Reid,1,6.0,15.0,19.3,18.0,,-1.3000000000000007,6-10
+nba_live_2026-12-14_tor.csv,Moussa Diabate,1,6.0,9.0,15.0,17.0,,2.0,6-10
+nba_live_2026-12-14_utah.csv,Jaden McDaniels,1,17.0,16.0,20.1,23.0,,2.8999999999999986,11+
+nba_live_2026-12-14_utah.csv,Jusuf Nurkic,1,-17.0,11.0,13.3,10.0,,-3.3000000000000007,11+
+nba_live_2026-12-14_utah.csv,Keyonte George,1,-17.0,14.0,19.5,24.0,,4.5,11+
+nba_live_2026-12-14_utah.csv,Bones Hyland,0,17.0,11.0,13.0,14.0,,1.0,11+
+nba_live_2026-12-14_utah.csv,Ayo Dosunmu,1,17.0,13.0,18.3,23.0,,4.699999999999999,11+
+nba_live_2026-12-14_utah.csv,LaMelo Ball,1,17.0,14.0,17.8,16.0,,-1.8000000000000007,11+
+nba_live_2026-12-14_utah.csv,Lauri Markkanen,1,-17.0,14.0,18.0,21.0,,3.0,11+
+nba_live_2026-12-14_utah.csv,Ace Bailey,1,-17.0,15.0,18.8,18.0,,-0.8000000000000007,11+
+nba_live_2026-12-14_utah.csv,Brice Sensabaugh,0,-17.0,8.0,11.3,14.0,,2.6999999999999993,11+
+nba_live_2026-12-14_utah.csv,Rudy Gobert,1,17.0,16.0,19.4,20.0,,0.6000000000000014,11+
+nba_live_2026-12-14_utah.csv,Jonathan Kuminga,1,17.0,12.0,17.5,17.0,,-0.5,11+
+nba_live_2026-12-14_utah.csv,Joan Beringer,0,17.0,4.0,7.1,4.0,,-3.0999999999999996,11+
+nba_live_2026-12-15_sacle.csv,Stephon Castle,1,5.0,17.0,20.8,19.0,,-1.8000000000000007,within 5
+nba_live_2026-12-15_sacle.csv,Donovan Mitchell,1,-5.0,13.0,18.5,23.0,,4.5,within 5
+nba_live_2026-12-15_sacle.csv,James Harden,1,-5.0,15.0,19.4,21.0,,1.6000000000000014,within 5
+nba_live_2026-12-15_sacle.csv,Evan Mobley,1,-5.0,13.0,17.5,22.0,,4.5,within 5
+nba_live_2026-12-15_sacle.csv,Sam Merrill,1,-5.0,11.0,14.2,19.0,,4.800000000000001,within 5
+nba_live_2026-12-15_sacle.csv,Victor Wembanyama,1,5.0,10.0,16.6,21.0,,4.399999999999999,within 5
+nba_live_2026-12-15_sacle.csv,Devin Vassell,1,5.0,15.0,19.3,21.0,,1.6999999999999993,within 5
+nba_live_2026-12-15_sacle.csv,Julian Champagnie,1,5.0,11.0,15.4,21.0,,5.6,within 5
+nba_live_2026-12-15_sacle.csv,Peyton Watson,0,-5.0,11.0,14.1,10.0,,-4.1,within 5
+nba_live_2026-12-15_sacle.csv,Meleek Thomas,0,-5.0,7.0,9.8,10.0,,0.1999999999999993,within 5
+nba_live_2026-12-15_sacle.csv,Tobias Harris,0,5.0,11.0,11.5,11.0,,-0.5,within 5
+nba_live_2026-12-15_sacle.csv,Jarrett Allen,1,-5.0,13.0,16.7,19.0,,2.3000000000000007,within 5
+nba_live_2026-12-15_sacle.csv,Carter Bryant,1,5.0,11.0,12.4,15.0,,2.5999999999999996,within 5
+nba_live_2026-12-16_denpor.csv,Nikola Jokic,1,8.0,13.0,18.7,21.0,,2.3000000000000007,6-10
+nba_live_2026-12-16_denpor.csv,Ja Morant,1,-8.0,14.0,17.9,20.0,,2.1000000000000014,6-10
+nba_live_2026-12-16_denpor.csv,Deni Avdija,1,-8.0,14.0,18.9,23.0,,4.100000000000001,6-10
+nba_live_2026-12-16_denpor.csv,Donovan Clingan,1,-8.0,14.0,17.4,13.0,,-4.399999999999999,6-10
+nba_live_2026-12-16_denpor.csv,Jamal Murray,1,8.0,11.0,17.4,22.0,,4.600000000000001,6-10
+nba_live_2026-12-16_denpor.csv,Julian Strawther,0,8.0,10.0,11.5,6.0,,-5.5,6-10
+nba_live_2026-12-16_denpor.csv,DeMar DeRozan,0,8.0,14.0,15.0,8.0,,-7.0,6-10
+nba_live_2026-12-16_denpor.csv,Aaron Gordon,1,8.0,7.0,12.4,20.0,,7.6,6-10
+nba_live_2026-12-16_denpor.csv,Scoot Henderson,0,-8.0,12.0,14.5,17.0,,2.5,6-10
+nba_live_2026-12-16_denpor.csv,Cameron Johnson,1,8.0,7.0,12.5,19.0,,6.5,6-10
+nba_live_2026-12-16_denpor.csv,Toumani Camara,1,-8.0,12.0,17.5,23.0,,5.5,6-10
+nba_live_2026-12-16_denpor.csv,Sidy Cissoko,0,-8.0,14.0,15.9,10.0,,-5.9,6-10
+nba_live_2026-12-16_denpor.csv,Christian Braun,1,8.0,11.0,16.6,21.0,,4.399999999999999,6-10

@@ -596,3 +596,26 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   which is noise. No over on the board was rule-ok and over the bar, so no replacement leg exists. Mistake #63:
   preflight now reads a `ticket` column, BLOCKs under and ATD parlay legs, and WARNs a leg on 3+ tickets (2 tests;
   193 pass). Not changed: stakes, caps, rules, the Challenge ledger.
+
+## Learning coach review 2026-12-16 (Tue Dec 15: SA @ CLE, DEN @ POR; full write-up: history/reviews/2026-12-16.md)
+- **Night:** no system bet and no Challenge bet. The one logged row, Avdija 9+ reb ($0, skipped at +151 against the +165
+  needed), lost with 3. Bank $443.34. The user's D413-D415 are open (legs not shown), and D416 ($400) plays Dec 16.
+- **Would-haves:** the 17 pre-tip gate lines would have gone 10-7 (+2.2u). All were BLOCK, WAIT or WARN, and none a PASS.
+  The winners were mostly disabled types or 20%+ raw-edge unders. Harris's three unders (priced from one SA game) went
+  0-3. The halftime candidates went 0-2, and the gate was right on both: Castle O29.5 (coded $0) and Strawther O13.5
+  (BLOCK x3, coded $3). The new fresh-absence live-under BLOCK went 2 for 2.
+- **Sim (Harper out):** SA by 4.5 against an actual 4. Player Brier 0.2424 against DK's 0.2540 (37 props), and 7-2 where it
+  was 8+ points off DK. One game. Wemby played 31 minutes (sim 35, Rotowire 37) and scored 39.
+- **Late news:** Harper (2nd straight out) was re-priced 40 minutes before tip. DK moved the 5 SA star lines 1-2 points,
+  all toward the result. Lillard was Out on the 10:30 PM official report; the Avdija hold, then skip, was right.
+  Mobley's and Camara's "Available" came only on the 10:30 PM report (after SA @ CLE tipped).
+- **Live:** Brier model 0.2188 against DK 0.2219 (67 lines). Props anyway are now 126 lines, +11.9%. Fresh-absence
+  unders are 34 of 80 (-21.6%). Close games at the half: starters +2.6 minutes over projection (28 player-snapshots,
+  3 games; watch).
+- **Shadows:** gap overs 36 of 100 (clean assists 7 of 11, +14.3%). News, first grade: Rotowire minutes miss 2.2
+  against 3.08 for the last-10 average (20 players); official statuses 20 of 20 right.
+- **Mistakes:** #63 (Dec 16 morning parlays, all unders, Pinnacle-only EV) was already coded by the auditor. #64
+  (coded): disabled pregame unders now BLOCK (`preflight.disabled_under`). Record fix: live gate runs append
+  (`preflight.save_record`), and Castle's overwritten row is restored. 199 tests pass.
+- **Not changed:** stakes, caps, model weight, bet-type switches, the market check, LIVE_MIN_EDGE, the playbook,
+  props anyway, the fresh-absence BLOCK, the minutes blend, the wind rule, the injury re-check.

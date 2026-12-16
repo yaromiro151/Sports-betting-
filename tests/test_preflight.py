@@ -40,6 +40,14 @@ def _pin_weight(monkeypatch, w=0.3):
     monkeypatch.setattr("sportsedge.learn.load", lambda: {"model_weight": w, "disabled": [], "stake_mult": 1.0})
 
 
+def _no_switches(monkeypatch):
+    """For tests about other checks on a pregame points under: keep learned.json's bet-type switches out of them
+    (Dec 16 review, MISTAKES #64: a disabled pregame under type is now a BLOCK). Everything else stays as on disk."""
+    from sportsedge import learn
+    real = learn.load()
+    monkeypatch.setattr("sportsedge.learn.load", lambda: dict(real, disabled=[]))
+
+
 def test_nfl_clean_pick_passes(monkeypatch):
     _pin_weight(monkeypatch)
     # clean = a real edge too: 64% at -110 shrinks to +1.8% (58% would be +0.0%, under the 1.5% bar). Not 65%: that is
@@ -96,7 +104,8 @@ def test_nba_role_change_blocks():
     assert _verdict(res) == "BLOCK" and any("role changed" in m for _, m in res[0][2])
 
 
-def test_nba_questionable_teammate_waits():
+def test_nba_questionable_teammate_waits(monkeypatch):
+    _no_switches(monkeypatch)
     inj = pd.DataFrame([dict(team_name="Utah Jazz", player="Big Starter", status="Questionable")])
     res = PF.nba_checks(_nba_pick(), _nba_priced(), _nba_box(), inj, NAMES)
     assert _verdict(res) == "WAIT"
@@ -180,9 +189,10 @@ def test_cold_rebounds_under_warns():
     assert PF.cold_rebounds(pd.DataFrame({"reb": [5] * 10 + [4] * 5})) is None
 
 
-def test_fresh_absence_survives_an_early_exit():
+def test_fresh_absence_survives_an_early_exit(monkeypatch):
     """#18, Dort: hurt 4 minutes into ATL's last game, season average 24.5 (< 25), 28 a game before. The check must
     still call him a fresh absence; the median of his last 10 games ignores the exit."""
+    _no_switches(monkeypatch)
     inj = pd.DataFrame([dict(team_name="Utah Jazz", player="Hurt Wing", status="Out")])
     box = _dec8_box(cold=False, early_exit=True)
     wing = box[box.player == "Hurt Wing"]
@@ -241,9 +251,10 @@ def test_shrunk_edge_at_or_over_the_bar_is_quiet(monkeypatch):
 
 # ---- Dec 10 audit (MISTAKES #24): a questionable star who sat only the last game
 
-def test_questionable_teammate_who_sat_only_the_last_game_warns():
+def test_questionable_teammate_who_sat_only_the_last_game_warns(monkeypatch):
     """Giannis (MIA, 32 min) sat MIA's last game and was questionable for Bam U9.5 reb. The WAIT needs 'played the
     last game', so nothing fired for him and the pick note named only Klay."""
+    _no_switches(monkeypatch)
     box = _dec8_box(cold=False, early_exit=False)
     last = box.game_date.max()
     sat_last = box[~((box.player == "Big Starter") & (box.game_date == last))]

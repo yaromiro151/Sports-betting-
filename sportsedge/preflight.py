@@ -552,6 +552,20 @@ def disabled_over(stat: str, learned: dict | None = None) -> str | None:
             "Dec 3 / Dec 8). Not a parlay leg either; only the user can turn it back on")
 
 
+# MISTAKES #64 (Dec 16 review): the Dec 14 weekly learn turned NBA pregame points unders off (45 bets, -12%), but only
+# challenge.select read the switch; #52 had coded the over side alone. On Dec 15 four pregame points unders (Barnes,
+# Bryant, Harris, Champagnie) were gated as leans with no "bet type off" line, and on Dec 16 Flagg U28.5 reached the
+# parlay-leg candidates as a WAIT and Champagnie U9.5 got a WARN. A switch the gate can't see is not a switch.
+def disabled_under(stat: str, learned: dict | None = None) -> str | None:
+    """BLOCK text for a pregame NBA under whose bet type history/learned.json disables."""
+    from .learn import load, is_disabled
+    if not is_disabled("nba", stat, "under", learned if learned is not None else load()):
+        return None
+    what = {"pts": "points", "3pm": "threes", "reb": "rebound", "ast": "assist"}.get(stat, stat)
+    return (f"pregame {what} under: this bet type is off (history/learned.json disables nba {stat} under; the weekly "
+            "learn, LEARNING.md). Not a single or a parlay leg; only the user or the weekly learn turns it back on")
+
+
 RETURN_RATIO = 0.9    # with the returning teammate, the stat runs at or under 0.9x its level without him
 
 
@@ -907,6 +921,10 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
                 out_tonight = {n for n, s in status.items() if s in OUT}                       # MISTAKES #55
                 for msg in returning_teammate(g[g.team == team], tb, p.stat, p.line, dates, out_tonight):  # #54
                     out.append(("WARN", msg))
+        if p.side == "under" and not is_live:
+            dis = disabled_under(p.stat)              # MISTAKES #64
+            if dis:
+                out.append(("BLOCK", dis))
         if len(m):
             r = m.iloc[0].to_dict()
             if not is_live:
@@ -1098,6 +1116,20 @@ def out_path(date: str, today: str | None = None, extra_csv: str | None = None, 
     return ROOT / f"history/preflight/{date}{rerun}.csv"
 
 
+def save_record(df: pd.DataFrame, out: Path, merge: bool = False) -> pd.DataFrame:
+    """Write the gate record. A live run (`merge=True`) adds to an earlier run on the same snapshot instead of replacing
+    it, keeping the latest row per pick, as `tracker.gate_live` already does. Dec 16 review: on Dec 15 the second
+    run on the SA @ CLE halftime snapshot (the 4 closest all-props lines) replaced the first, and Castle O29.5's row,
+    the one candidate that had passed the halftime filter (coded stake $0), survived only in git. `ungated_live` reads
+    these files, so a lost row can also make a gated pick look ungated."""
+    if merge and out.exists():
+        df = pd.concat([pd.read_csv(out), df], ignore_index=True).drop_duplicates(
+            ["source", "player", "stat", "side", "line"], keep="last")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    df.to_csv(out, index=False)
+    return df
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("date")
@@ -1114,8 +1146,7 @@ def main(argv=None):
     pd.set_option("display.max_colwidth", 140)
     # neither a live run nor a run with extra picks overwrites the day's pre-game record (MISTAKES #20, #30)
     out = out_path(a.date, extra_csv=a.csv, live_csv=a.live)
-    out.parent.mkdir(parents=True, exist_ok=True)
-    df.to_csv(out, index=False)
+    save_record(df, out, merge=bool(a.live))      # a 2nd live run on a snapshot adds to its record (Dec 16 review)
     print(df.to_string(index=False))
     print(f"\n{(df.verdict == 'BLOCK').sum()} BLOCK, {(df.verdict == 'WAIT').sum()} WAIT, "
           f"{(df.verdict == 'WARN').sum()} WARN, {(df.verdict == 'PASS').sum()} PASS -> {out}")
