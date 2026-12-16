@@ -16,6 +16,7 @@ Usage: python -m sportsedge.preflight 2026-12-06 [--wx TEN,CHI] [--csv extra_pic
 from __future__ import annotations
 
 import argparse
+import re
 from pathlib import Path
 
 import numpy as np
@@ -967,7 +968,49 @@ def cross_checks(picks: pd.DataFrame) -> dict:
         if g.player.nunique() > 1:
             for i in g.index:
                 extra.setdefault(i, []).append(("WARN", f"several passing-game unders in {game}: one bet"))
+    for i, msgs in parlay_leg_checks(picks).items():
+        extra.setdefault(i, []).extend(msgs)
     return extra
+
+
+# MISTAKES #63 (Dec 16): the user's four +400-750 NBA parlays reached the audit built only from unders (Garland ast,
+# Brooks, Hart, Klay and Goodwin threes), with Garland and Brooks on three tickets each. NBA rule 11 and NFL N5 make
+# unders (and anytime TDs) singles only, and rule 7 caps a leg at 2 tickets, but preflight never knew a pick was a
+# parlay leg: #45 (NFL SGP with an under leg) was the same gap. An extra CSV with a `ticket` column marks its rows as
+# parlay legs: one row per leg, the tickets it is on separated by ";" (e.g. "A;B;C"). Rows without a ticket are singles.
+PARLAY_SINGLES_ONLY = {"anytime_td"}
+MAX_TICKETS_PER_LEG = 2
+
+
+def _tickets(v) -> set[str]:
+    if v is None or (isinstance(v, float) and np.isnan(v)):
+        return set()
+    s = str(int(v)) if isinstance(v, (int, float, np.integer, np.floating)) and float(v).is_integer() else str(v)
+    return {t for t in re.split(r"[;|\s]+", s.strip()) if t and t.lower() != "nan"}
+
+
+def parlay_leg_checks(picks: pd.DataFrame) -> dict:
+    """Rows with a `ticket` are parlay legs: BLOCK an under or anytime-TD leg (NBA rule 11, NFL N5), WARN a leg on
+    more than 2 tickets (rule 7). Only tightens; rows with no ticket are untouched."""
+    out: dict = {}
+    if "ticket" not in picks.columns:
+        return out
+    tk = {i: _tickets(v) for i, v in picks.ticket.items()}
+    legs = picks[[bool(tk[i]) for i in picks.index]]
+    on: dict = {}
+    for i, r in legs.iterrows():         # the same leg listed on several rows: count its tickets once
+        on.setdefault((_norm(r.player), r.stat, r.side, float(r.line)), set()).update(tk[i])
+    for i, r in legs.iterrows():
+        if r.side == "under":
+            out.setdefault(i, []).append(("BLOCK", "parlay leg is an under: unders are singles, never parlay legs "
+                                          "(NBA rule 11, NFL N5; MISTAKES #45, #63). Only the user can override"))
+        if r.stat in PARLAY_SINGLES_ONLY:
+            out.setdefault(i, []).append(("BLOCK", "parlay leg is an anytime TD: singles only (NFL N5)"))
+        t = sorted(on[(_norm(r.player), r.stat, r.side, float(r.line))])
+        if len(t) > MAX_TICKETS_PER_LEG:
+            out.setdefault(i, []).append(("WARN", f"on {len(t)} tickets ({', '.join(t)}): no leg on more than "
+                                          f"{MAX_TICKETS_PER_LEG} tickets (rule 7); one miss sinks all {len(t)}"))
+    return out
 
 
 def _nfl_week(date: str, w: pd.DataFrame) -> int:
@@ -1059,7 +1102,8 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("date")
     ap.add_argument("--wx", default="", help="home teams with bad weather, comma separated")
-    ap.add_argument("--csv", default=None, help="extra picks to check (sport,game,player,stat,side,line)")
+    ap.add_argument("--csv", default=None, help="extra picks to check (sport,game,player,stat,side,line[,ticket]); "
+                    "a `ticket` column marks parlay legs, tickets separated by ';' (MISTAKES #63)")
     ap.add_argument("--live", default=None, help="live snapshot CSV: the --csv picks are live picks priced from it")
     a = ap.parse_args(argv)
     df = run(a.date, {t for t in a.wx.split(",") if t}, a.csv, a.live)

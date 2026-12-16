@@ -298,6 +298,9 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
       no stat is a loss for an over, the way DK settles it (Kaleb Johnson, 2 snaps).
     - **Pre-tip record:** every kept NBA pick needs a DK snapshot in `history/consensus/` within 60 minutes of its tip.
       `python -m sportsedge.review pretip <date>` lists the ones without (Claxton on Dec 13: 180 minutes).
+  - **Added Dec 16 (pick-auditor, MISTAKES #63; only tightens):** parlay legs go through `preflight --csv` with a
+    `ticket` column (tickets separated by ";"). An under or anytime-TD leg is a BLOCK (rule 11, N5), and a leg on
+    3+ tickets is a WARN (rule 7). The Dec 16 tickets were all unders, and two legs were on 3 tickets each.
 - **User decisions, Dec 8 (after the learning review; user said OK to all seven):**
   - #14 QB-change block: unchanged (not yet; revisit at 15 cleared cases). Proposal A: no. Proposal B: no.
   - **Minimum stakes on pregame unders:** `staking.single(..., side="under")` caps a pregame under at 1% of the

@@ -589,3 +589,10 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   props-anyway rule, the minutes blend, the wind rule, the injury re-check.
 - Dec 15: user OK'd review proposals (b) live fresh-absence under BLOCK, (c) coded halftime stakes only, (4) over raw-edge BLOCK vs no-vig; declined (a).
 - Dec 15: started the news shadow (official injury report + Rotowire lineups/minutes vs ESPN); graded each morning, no bets until 100+ rows.
+- **Dec 16 (pick-auditor, the user's four +400 to +750 NBA parlays):** all four tickets and all five legs DROP. Every
+  leg was an under (Garland U6.5 ast; Brooks, Hart, Klay and Goodwin threes unders), which breaks rule 11. Garland and
+  Brooks were each on 3 tickets (rule 7). Every leg was under the bar at DK (-0.3% to -3.0%), and the quoted EV used
+  Pinnacle alone (#19). Back-test on 12 saved slates: DK sides that Pinnacle priced as +EV went 54-49 (+1.8% on 103),
+  which is noise. No over on the board was rule-ok and over the bar, so no replacement leg exists. Mistake #63:
+  preflight now reads a `ticket` column, BLOCKs under and ATD parlay legs, and WARNs a leg on 3+ tickets (2 tests;
+  193 pass). Not changed: stakes, caps, rules, the Challenge ledger.

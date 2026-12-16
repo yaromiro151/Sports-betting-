@@ -612,3 +612,42 @@ def test_returning_teammate_ruled_out_tonight_is_quiet():
     g, dates = box[box.player == "Hot Wing"], sorted(box.game_date.unique())
     assert PF.returning_teammate(g, box, "pts", 24.5, dates)
     assert not PF.returning_teammate(g, box, "pts", 24.5, dates, {PF._norm("Back Star")})
+
+
+def _legs(rows):
+    cols = ["source", "sport", "game", "player", "stat", "side", "line", "ticket"]
+    return pd.DataFrame([dict(zip(cols, r)) for r in rows])
+
+
+def test_parlay_under_leg_blocks_mistake63():
+    """#63 (Dec 16): four user parlays were built only from unders (Garland U6.5 ast, Brooks/Hart/Klay/Goodwin threes
+    unders). NBA rule 11 and NFL N5: unders and anytime TDs are singles, never parlay legs. A `ticket` column marks
+    parlay legs; the same pick with no ticket is a single and gets no BLOCK."""
+    legs = _legs([("extra", "nba", "LAC @ CHA", "Darius Garland", "ast", "under", 6.5, "A;B;D"),
+                  ("extra", "nba", "WSH @ BOS", "Jayson Tatum", "ast", "over", 7.5, "A"),
+                  ("extra", "nfl", "BUF @ GB", "Some Back", "anytime_td", "over", 0.5, "A"),
+                  ("extra", "nba", "NY @ NO", "Josh Hart", "3pm", "under", 1.5, None)])
+    out = PF.parlay_leg_checks(legs)
+    assert any(lvl == "BLOCK" and "under" in m for lvl, m in out[0])
+    assert not any(lvl == "BLOCK" for lvl, _ in out.get(1, []))
+    assert any(lvl == "BLOCK" and "anytime TD" in m for lvl, m in out[2])
+    assert 3 not in out                              # no ticket: a single, untouched
+    # cross_checks carries it into the verdict path
+    assert any(lvl == "BLOCK" for lvl, _ in PF.cross_checks(legs)[0])
+    # no ticket column at all: nothing changes
+    assert PF.parlay_leg_checks(legs.drop(columns="ticket")) == {}
+
+
+def test_parlay_leg_on_three_tickets_warns_rule7():
+    """Rule 7: no leg on more than 2 tickets. Dec 16: Garland on A, B, D and Brooks on A, B, C. Tickets may be listed
+    on one row ("A;B;C") or on several rows for the same leg; numeric ticket ids read as floats still count once."""
+    legs = _legs([("extra", "nba", "PHX @ DET", "Over Guy", "ast", "over", 4.5, "A;B;C"),
+                  ("extra", "nba", "MIA @ MEM", "Two Ticket", "reb", "over", 7.5, "A;C"),
+                  ("extra", "nba", "NY @ NO", "Split Rows", "ast", "over", 5.5, 1.0),
+                  ("extra", "nba", "NY @ NO", "Split Rows", "ast", "over", 5.5, 2.0),
+                  ("extra", "nba", "NY @ NO", "Split Rows", "ast", "over", 5.5, "3")])
+    out = PF.parlay_leg_checks(legs)
+    assert any(lvl == "WARN" and "on 3 tickets (A, B, C)" in m for lvl, m in out[0])
+    assert 1 not in out
+    for i in (2, 3, 4):
+        assert any(lvl == "WARN" and "on 3 tickets (1, 2, 3)" in m for lvl, m in out[i])
