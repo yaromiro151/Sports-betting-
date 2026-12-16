@@ -35,3 +35,4 @@ Challenge bankroll: $443.34 (started $500).
 - 2026-12-15 7-pick SGP $6 at +5000: 4+, 13+, 3+, 35+, 7+, 3+, 4+ (legs not shown)
 - 2026-12-15 4-pick SGP (DK Crowns) $4 at +2600: 6+, 35+, 3+, 14+ (legs not shown)
 - 2026-12-15 12-pick SGP $0.14 at +23000: 26+, 12+, 12+, 3+, 25+, 11+, 9+, 12+, 3+, 3+, 7+, 7+ (legs not shown)
+- 2026-12-16 4-pick SGPx (+50% boost) $400 at +1028: 4+ 3pm; 5+ ast; 5+ 3pm; 7+ reb
