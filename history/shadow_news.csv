@@ -2424,3 +2424,651 @@ ts_utc,day,source,report,gdate,game,team,player,key,status,reason,starter,pct_pl
 2026-12-16T23:40Z,2026-12-16,espn,espn,,,WSH,Tristan Vukcevic,tristanvukcevic,Out,Vukcevic (hip) has been ruled out for Thursday's game at Miami.,,,
 2026-12-16T23:40Z,2026-12-16,espn,espn,,,WSH,Justin Champagnie,champagniejustin,Out,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,,
 2026-12-16T23:40Z,2026-12-16,espn,espn,,,WSH,Jamir Watkins,jamirwatkins,Out,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,CLE@ORL,CLE,Zack Austin,austinzack,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,CLE@ORL,CLE,Khalifa Diop,diopkhalifa,Out,GLeague-OnAssignment,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,CLE@ORL,CLE,Nae'Qwan Tomlin,naeqwantomlin,Out,Injury/Illness-LowBackStress Reaction,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,CLE@ORL,CLE,Ernest UdehJr.,ernestudeh,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,CLE@ORL,ORL,Paolo Banchero,bancheropaolo,Out,Injury/Illness-RightHighAnkle Sprain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,CLE@ORL,ORL,Jonathan Isaac,isaacjonathan,Out,Injury/Illness-LeftKneeInjury Management,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,CLE@ORL,ORL,Izaiyah Nelson,izaiyahnelson,Out,Injury/Illness-LeftAnkleinjury recovery,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,CLE@ORL,ORL,Noah Penda,noahpenda,Out,Injury/Illness-RightPartiallytorn hamstring,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,CLE@ORL,ORL,Franz Wagner,franzwagner,Out,Injury/Illness-LeftAnkleSprain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,GS@IND,GS,Jimmy ButlerIII,butlerjimmy,Out,Injury/Illness-RightACLRepair/ Surgery,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,GS@IND,GS,Stephen Curry,currystephen,Out,Injury/Illness-RightElbow Inflammation/Soreness,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,GS@IND,GS,Draymond Green,draymondgreen,Available,Injury/Illness-RightShoulder Impingement,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,GS@IND,GS,De'Anthony Melton,deanthonymelton,Out,Injury/Illness-LeftKneeSoreness,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,GS@IND,GS,Moses Moody,moodymoses,Out,Injury/Illness-LeftPatellarTendon Repair/Surgery,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,GS@IND,GS,Kristaps Porzingis,kristapsporzingis,Out,NotWithTeam,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,GS@IND,IND,Kobe Brown,brownkobe,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,GS@IND,IND,Johnny Furphy,furphyjohnny,Out,ReturntoCompetition Reconditioning,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,GS@IND,IND,Tyrese Haliburton,haliburtontyrese,Available,Injury/Illness-RightCalfTightness/ Soreness,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,GS@IND,IND,Quenton Jackson,jacksonquenton,Out,Injury/Illness-Left5thMetatarsal Fracture(JonesFracture),,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,GS@IND,IND,Ben Sheppard,bensheppard,Out,Injury/Illness-LeftMeniscusSurgery,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,GS@IND,IND,Braden Smith,bradensmith,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,LAC@CHA,LAC,Bradley Beal,bealbradley,Out,Injury/Illness-RightKneeInjury Management,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,LAC@CHA,LAC,Cam Christie,camchristie,Available,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,LAC@CHA,LAC,Nick Martinelli,martinellinick,Available,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,LAC@CHA,LAC,Jordan Miller,jordanmiller,Out,Injury/Illness-LeftRotatorCuff Surgery,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,LAC@CHA,LAC,YanicKonan Niederhauser,niederhauseryanickonan,Out,Injury/Illness-RightToeInjury Management,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,LAC@CHA,CHA,Michael Ajayi,ajayimichael,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,LAC@CHA,CHA,Kylan Boswell,boswellkylan,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,LAC@CHA,CHA,PJ Hall,hallpj,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,LAC@CHA,CHA,Kon Knueppel,knueppelkon,Out,Injury/Illness-LeftHamstringStrain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,LAC@CHA,CHA,Liam McNeeley,liammcneeley,Out,GLeague-OnAssignment,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,LAC@CHA,CHA,Hannes Steinbach,hannessteinbach,Out,GLeague-OnAssignment,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,PHX@DET,PHX,Collin Gillespie,collingillespie,Out,Injury/Illness-RightAnkleSprain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,PHX@DET,PHX,Luke Kennard,kennardluke,Out,Injury/Illness-CervicalThoracic Sprain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,PHX@DET,PHX,Koa Peat,koapeat,Out,Injury/Illness-LeftAnkleBoney Edema,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,PHX@DET,PHX,Drew Timme,drewtimme,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,PHX@DET,PHX,Mark Williams,markwilliams,Out,Injury/Illness-LeftShoulderSurgery,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,PHX@DET,DET,Cade Cunningham,cadecunningham,Out,Injury/Illness-RightKnee Tendinopathy,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,PHX@DET,DET,Jalen Duren,durenjalen,Available,"Injury/Illness-RightHamstring Strain,LeftAnkleSprain",,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,PHX@DET,DET,Javonte Green,greenjavonte,Out,Injury/Illness-LeftAdductorStrain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,PHX@DET,DET,Isaiah Joe,isaiahjoe,Out,Injury/Illness-Illness,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,PHX@DET,DET,Ugonna Onyenso,onyensougonna,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,PHX@DET,DET,Taurean Prince,princetaurean,Out,Injury/Illness-RightKnee Arthroscopy,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,PHX@DET,DET,Paul Reed,paulreed,Out,Injury/Illness-RightAnkleSprain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,WSH@BOS,WSH,Justin Champagnie,champagniejustin,Out,Injury/Illness-RightFootSurgery,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,WSH@BOS,WSH,Alex Sarr,alexsarr,Available,Injury/Illness-LeftFoot Inflammation/Soreness,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,WSH@BOS,WSH,Tristan Vukcevic,tristanvukcevic,Out,Injury/Illness-LeftHipImpingement,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,WSH@BOS,WSH,Jamir Watkins,jamirwatkins,Out,Injury/Illness-LeftACLRepair/ Surgery,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,WSH@BOS,BOS,Paul George,georgepaul,Out,Injury/Illness-LeftKneeStiffness,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,WSH@BOS,BOS,Dillon Mitchell,dillonmitchell,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,WSH@BOS,BOS,Payton Pritchard,paytonpritchard,Available,PersonalReasons,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,WSH@BOS,BOS,Derrick White,derrickwhite,Out,Rest,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,WSH@BOS,BOS,Amari Williams,amariwilliams,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,DAL@BKN,DAL,Tarik Biberovic,biberovictarik,Out,Injury/Illness-RightHeelBursitis,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,DAL@BKN,DAL,Sergio deLarrea,delarreasergio,Out,Injury/Illness-RightKneeSprain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,DAL@BKN,DAL,Jett Howard,howardjett,Out,Injury/Illness-RightKneeSprain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,DAL@BKN,DAL,Kyrie Irving,irvingkyrie,Available,Injury/Illness-LeftThumbSplint,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,DAL@BKN,DAL,Tobi Lawal,lawaltobi,Out,Injury/Illness-LeftAnkleSprain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,DAL@BKN,DAL,Dereck LivelyII,derecklively,Out,Injury/Illness-RightFootSurgery,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,DAL@BKN,DAL,Caleb Martin,calebmartin,Available,Injury/Illness-RightThumbSplint,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,DAL@BKN,DAL,P.J. Washington,pjwashington,Out,Injury/Illness-LeftFourthFinger Sprain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,DAL@BKN,BKN,Joshua Jefferson,jeffersonjoshua,Out,GLeague-OnAssignment,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,DAL@BKN,BKN,Drake Powell,drakepowell,Out,GLeague-OnAssignment,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,DAL@BKN,BKN,Ben Saraf,bensaraf,Out,GLeague-OnAssignment,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,DAL@BKN,BKN,Day'Ron Sharpe,dayronsharpe,Available,Injury/Illness-LeftKneeSoreness,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,DAL@BKN,BKN,Nolan Traore,nolantraore,Out,Injury/Illness-RightHamstringStrain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,DAL@BKN,BKN,Moritz Wagner,moritzwagner,Out,Injury/Illness-LeftKneeInjury Management,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SA@TOR,SA,De'Aaron Fox,deaaronfox,Out,Injury/Illness-RightHamstringStrain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SA@TOR,SA,Dylan Harper,dylanharper,Available,-,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SA@TOR,SA,Tobias Harris,harristobias,Out,Injury/Illness-LeftCalfInjury Management,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SA@TOR,SA,Keldon Johnson,johnsonkeldon,Out,Injury/Illness-RightHamstringStrain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SA@TOR,SA,Luke Kornet,kornetluke,Out,PersonalReasons,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SA@TOR,SA,Jayden Quaintance,jaydenquaintance,Out,Injury/Illness-RightKneeSurgery,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SA@TOR,SA,Victor Wembanyama,victorwembanyama,Available,-,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SA@TOR,TOR,Jamison Battle,battlejamison,Out,Injury/Illness-LowBackTightness,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SA@TOR,TOR,Jaden Bradley,bradleyjaden,Out,GLeague-OnAssignment,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SA@TOR,TOR,Trayce Jackson-Davis,jacksondavistrayce,Out,Injury/Illness-LeftAnkleSprain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SA@TOR,TOR,Kawhi Leonard,kawhileonard,Out,Injury/Illness-LeftKneeInjury Management,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SA@TOR,TOR,Kevin McCullarJr.,kevinmccullar,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SA@TOR,TOR,Collin Murray-Boyles,collinmurrayboyles,Out,Injury/Illness-LeftShin/Tibia Contusion,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SA@TOR,TOR,Malachi Smith,malachismith,Available,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,MIA@MEM,MIA,Nikola Jovic,jovicnikola,Available,Injury/Illness-LeftElbow Inflammation/Soreness,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,MIA@MEM,MIA,Pelle Larsson,larssonpelle,Available,Injury/Illness-LeftAnkleSprain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,MIA@MEM,MEM,Cameron Boozer,boozercameron,Out,Injury/Illness-RightMedialAnkle Sprain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,MIA@MEM,MEM,GG Jackson,ggjackson,Out,Injury/Illness-Left5thMetatarsal Fracture,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,MIA@MEM,MEM,Ty Jerome,jeromety,Out,Injury/Illness-RightHamstringStrain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,MIA@MEM,MEM,Karim Lopez,karimlopez,Out,Injury/Illness-RightHamstringStrain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,MIA@MEM,MEM,Quinten Post,postquinten,Out,Injury/Illness-LeftAnkleSprain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,MIA@MEM,MEM,Richie Saunders,richiesaunders,Out,Injury/Illness-RightKneeSurgery,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,NY@NO,NY,Jordan Clarkson,clarksonjordan,Out,Injury/Illness-RightPlantarFasciitis,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,NY@NO,NY,Mohamed Diawara,diawaramohamed,Out,Injury/Illness-LeftCalfStrain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,NY@NO,NY,Miles McBride,mcbridemiles,Out,Injury/Illness-LeftAthleticPubalgia,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,NY@NO,NO,Malik Dia,diamalik,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,NY@NO,NO,AJ Johnson,ajjohnson,Out,GLeague-OnAssignment,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,NY@NO,NO,Bennedict Mathurin,bennedictmathurin,Out,Injury/Illness-LeftPlantarFasciitis,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,NY@NO,NO,Karlo Matkovic,karlomatkovic,Out,Injury/Illness-LeftAchillesTendinitis,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,NY@NO,NO,Jaron PierreJr.,jaronpierre,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,NY@NO,NO,Julian Reese,julianreese,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SAC@OKC,SAC,Jonathan Mogbo,jonathanmogbo,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SAC@OKC,SAC,Keegan Murray,keeganmurray,Available,-,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SAC@OKC,SAC,Sean Pedulla,pedullasean,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SAC@OKC,SAC,Ben Simmons,bensimmons,Out,Injury/Illness-RightAchillesTendon Repair/Surgery,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SAC@OKC,OKC,Isaiah Hartenstein,hartensteinisaiah,Out,Injury/Illness-LowBackSpasms,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SAC@OKC,OKC,Chet Holmgren,chetholmgren,Out,Injury/Illness-RightKnee/Injury Recovery,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SAC@OKC,OKC,Thomas Sorber,sorberthomas,Out,Injury/Illness-RightKneeSurgery,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SAC@OKC,OKC,Cason Wallace,casonwallace,Out,Injury/Illness-LeftShoulderSurgery,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,SAC@OKC,OKC,Jalen Williams,jalenwilliams,Out,Injury/Illness-LeftAnkleSurgery,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,UTAH@CHI,UTAH,Jonas Aidoo,aidoojonas,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,UTAH@CHI,UTAH,Kobe Bufkin,bufkinkobe,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,UTAH@CHI,UTAH,Josh Green,greenjosh,Out,Injury/Illness-RightAnkleSprain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,UTAH@CHI,UTAH,Harrison Ingram,harrisoningram,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,UTAH@CHI,UTAH,Darryn Peterson,darrynpeterson,Out,Injury/Illness-RightAdductorStrain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,UTAH@CHI,CHI,Tobe Awaka,awakatobe,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,UTAH@CHI,CHI,Leonard Miller,leonardmiller,Available,-,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,UTAH@CHI,CHI,Jaylin Sellers,jaylinsellers,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,UTAH@CHI,CHI,Caleb Wilson,calebwilson,Out,Injury/Illness-RightMetacarpal Fracture,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,MIL@HOU,MIL,Nate Ament,amentnate,Out,Injury/Illness-LumbarSpineSpasm,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,MIL@HOU,MIL,Kasparas Jakucionis,jakucioniskasparas,Out,GLeague-OnAssignment,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,MIL@HOU,MIL,Jaime JaquezJr.,jaimejaquez,Out,Injury/Illness-LeftAnkle Inflammation,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,MIL@HOU,MIL,Kam Jones,joneskam,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,MIL@HOU,MIL,Kyle Kuzma,kuzmakyle,Out,Injury/Illness-RightAdductorInjury Management,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,MIL@HOU,MIL,Bogoljub Markovic,bogoljubmarkovic,Out,GLeague-OnAssignment,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,MIL@HOU,MIL,Myles Turner,mylesturner,Out,Injury/Illness-RightMCLSprain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,MIL@HOU,HOU,Quadir Copeland,copelandquadir,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,MIL@HOU,HOU,Julian Phillips,julianphillips,Out,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,MIL@HOU,HOU,Alperen Sengun,alperensengun,Available,Injury/Illness-Illness,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,LAL@MIN,LAL,Cameron Carr,cameroncarr,Out,Injury/Illness-Illness,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,LAL@MIN,LAL,Luka Doncic,doncicluka,Available,Injury/Illness-RightCalfContusion,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,LAL@MIN,LAL,Quentin Grimes,grimesquentin,Available,Injury/Illness-RightFingerSplint,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,LAL@MIN,LAL,Bronny James,bronnyjames,Out,Injury/Illness-Illness,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,LAL@MIN,MIN,Joan Beringer,beringerjoan,Out,Injury/Illness-LeftKneeSprain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,LAL@MIN,MIN,Jaylen Clark,clarkjaylen,Available,Injury/Illness-RightHamstringStrain,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,LAL@MIN,MIN,Donte DiVincenzo,divincenzodonte,Out,Injury/Illness-RightAchillesTendon Repair/Surgery,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,LAL@MIN,MIN,Anthony Edwards,anthonyedwards,Out,Injury/Illness-RightKnee Arthroscopy,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,LAL@MIN,MIN,Bones Hyland,boneshyland,Questionable,Injury/Illness-RightShin/Tibia Contusion,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,LAL@MIN,MIN,Terrence ShannonJr,shannonterrence,Out,Injury/Illness-LeftWristContusion,,,
+2026-12-17T01:40Z,2026-12-16,official,2026-12-16_08_30PM,2026-12-16,LAL@MIN,MIN,Rocco Zikarsky,roccozikarsky,Available,GLeague-Two-Way,,,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,WSH@BOS,WSH,Trae Young,traeyoung,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,WSH@BOS,WSH,Kyshawn George,georgekyshawn,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,WSH@BOS,WSH,AJ Dybantsa,ajdybantsa,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,WSH@BOS,WSH,Anthony Davis,anthonydavis,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,WSH@BOS,WSH,Alex Sarr,alexsarr,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,WSH@BOS,WSH,Justin Champagnie,champagniejustin,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,WSH@BOS,WSH,Tristan Vukcevic,tristanvukcevic,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,WSH@BOS,WSH,Jamir Watkins,jamirwatkins,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,WSH@BOS,BOS,Devin Carter,carterdevin,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,WSH@BOS,BOS,Jordan Walsh,jordanwalsh,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,WSH@BOS,BOS,Jayson Tatum,jaysontatum,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,WSH@BOS,BOS,Sam Hauser,hausersam,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,WSH@BOS,BOS,Neemias Queta,neemiasqueta,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,WSH@BOS,BOS,Paul George,georgepaul,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,WSH@BOS,BOS,Payton Pritchard,paytonpritchard,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,WSH@BOS,BOS,Derrick White,derrickwhite,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,PHX@DET,PHX,Dejounte Murray,dejountemurray,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,PHX@DET,PHX,Devin Booker,bookerdevin,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,PHX@DET,PHX,Dillon Brooks,brooksdillon,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,PHX@DET,PHX,Miles Bridges,bridgesmiles,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,PHX@DET,PHX,Khaman Maluach,khamanmaluach,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,PHX@DET,PHX,Collin Gillespie,collingillespie,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,PHX@DET,PHX,Luke Kennard,kennardluke,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,PHX@DET,PHX,Koa Peat,koapeat,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,PHX@DET,PHX,Mark Williams,markwilliams,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,PHX@DET,DET,Daniss Jenkins,danissjenkins,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,PHX@DET,DET,Duncan Robinson,duncanrobinson,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,PHX@DET,DET,Ausar Thompson,ausarthompson,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,PHX@DET,DET,John Collins,collinsjohn,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,PHX@DET,DET,Jalen Duren,durenjalen,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,PHX@DET,DET,Cade Cunningham,cadecunningham,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,PHX@DET,DET,Javonte Green,greenjavonte,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,PHX@DET,DET,Isaiah Joe,isaiahjoe,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,PHX@DET,DET,Taurean Prince,princetaurean,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,PHX@DET,DET,Paul Reed,paulreed,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,GS@IND,GS,Brandin Podziemski,brandinpodziemski,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,GS@IND,GS,Gui Santos,guisantos,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,GS@IND,GS,Yaxel Lendeborg,lendeborgyaxel,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,GS@IND,GS,Draymond Green,draymondgreen,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,GS@IND,GS,Charles Bassey,basseycharles,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,GS@IND,GS,Jimmy Butler,butlerjimmy,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,GS@IND,GS,Stephen Curry,currystephen,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,GS@IND,GS,De'Anthony Melton,deanthonymelton,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,GS@IND,GS,Moses Moody,moodymoses,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,GS@IND,GS,Kristaps Porzingis,kristapsporzingis,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,GS@IND,IND,Tyrese Haliburton,haliburtontyrese,Ques,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,GS@IND,IND,Andrew Nembhard,andrewnembhard,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,GS@IND,IND,Aaron Nesmith,aaronnesmith,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,GS@IND,IND,Pascal Siakam,pascalsiakam,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,GS@IND,IND,Ivica Zubac,ivicazubac,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,GS@IND,IND,Johnny Furphy,furphyjohnny,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,GS@IND,IND,Quenton Jackson,jacksonquenton,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,GS@IND,IND,Ben Sheppard,bensheppard,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,CLE@ORL,CLE,James Harden,hardenjames,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,CLE@ORL,CLE,Donovan Mitchell,donovanmitchell,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,CLE@ORL,CLE,Sam Merrill,merrillsam,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,CLE@ORL,CLE,Evan Mobley,evanmobley,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,CLE@ORL,CLE,Jarrett Allen,allenjarrett,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,CLE@ORL,CLE,Nae'Qwan Tomlin,naeqwantomlin,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,CLE@ORL,ORL,Jalen Suggs,jalensuggs,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,CLE@ORL,ORL,Desmond Bane,banedesmond,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,CLE@ORL,ORL,Tristan da Silva,dasilvatristan,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,CLE@ORL,ORL,Wendell Carter,carterwendell,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,CLE@ORL,ORL,Goga Bitadze,bitadzegoga,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,CLE@ORL,ORL,Paolo Banchero,bancheropaolo,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,CLE@ORL,ORL,Jonathan Isaac,isaacjonathan,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,CLE@ORL,ORL,Izaiyah Nelson,izaiyahnelson,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,CLE@ORL,ORL,Noah Penda,noahpenda,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,CLE@ORL,ORL,Franz Wagner,franzwagner,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAC@CHA,LAC,Darius Garland,dariusgarland,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAC@CHA,LAC,Brandon Ingram,brandoningram,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAC@CHA,LAC,Derrick Jones,derrickjones,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAC@CHA,LAC,Rui Hachimura,hachimurarui,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAC@CHA,LAC,Brook Lopez,brooklopez,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAC@CHA,LAC,Bradley Beal,bealbradley,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAC@CHA,LAC,Jordan Miller,jordanmiller,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAC@CHA,LAC,Yanic Konan Niederhauser,konanniederhauseryanic,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAC@CHA,CHA,Coby White,cobywhite,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAC@CHA,CHA,Grayson Allen,allengrayson,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAC@CHA,CHA,Brandon Miller,brandonmiller,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAC@CHA,CHA,Naz Reid,nazreid,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAC@CHA,CHA,Moussa Diabate,diabatemoussa,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAC@CHA,CHA,Kon Knueppel,knueppelkon,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,DAL@BKN,DAL,Kyrie Irving,irvingkyrie,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,DAL@BKN,DAL,Caleb Martin,calebmartin,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,DAL@BKN,DAL,Cooper Flagg,cooperflagg,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,DAL@BKN,DAL,Morez Johnson,johnsonmorez,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,DAL@BKN,DAL,Daniel Gafford,danielgafford,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,DAL@BKN,DAL,Tarik Biberovic,biberovictarik,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,DAL@BKN,DAL,Sergio de Larrea,delarreasergio,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,DAL@BKN,DAL,Jett Howard,howardjett,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,DAL@BKN,DAL,Tobi Lawal,lawaltobi,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,DAL@BKN,DAL,Dereck Lively,derecklively,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,DAL@BKN,DAL,P.J. Washington,pjwashington,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,DAL@BKN,BKN,Mikel Brown,brownmikel,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,DAL@BKN,BKN,Trey Murphy,murphytrey,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,DAL@BKN,BKN,Danny Wolf,dannywolf,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,DAL@BKN,BKN,Julius Randle,juliusrandle,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,DAL@BKN,BKN,Day'Ron Sharpe,dayronsharpe,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,DAL@BKN,BKN,Nolan Traore,nolantraore,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,DAL@BKN,BKN,Moritz Wagner,moritzwagner,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SA@TOR,SA,Dylan Harper,dylanharper,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SA@TOR,SA,Stephon Castle,castlestephon,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SA@TOR,SA,Julian Champagnie,champagniejulian,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SA@TOR,SA,Devin Vassell,devinvassell,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SA@TOR,SA,Victor Wembanyama,victorwembanyama,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SA@TOR,SA,De'Aaron Fox,deaaronfox,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SA@TOR,SA,Tobias Harris,harristobias,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SA@TOR,SA,Keldon Johnson,johnsonkeldon,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SA@TOR,SA,Luke Kornet,kornetluke,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SA@TOR,SA,Jayden Quaintance,jaydenquaintance,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SA@TOR,TOR,Immanuel Quickley,immanuelquickley,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SA@TOR,TOR,RJ Barrett,barrettrj,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SA@TOR,TOR,Allen Graves,allengraves,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SA@TOR,TOR,Scottie Barnes,barnesscottie,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SA@TOR,TOR,Jakob Poeltl,jakobpoeltl,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SA@TOR,TOR,Jamison Battle,battlejamison,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SA@TOR,TOR,Trayce Jackson-Davis,jacksondavistrayce,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SA@TOR,TOR,Kawhi Leonard,kawhileonard,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SA@TOR,TOR,Collin Murray-Boyles,collinmurrayboyles,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,NY@NO,NY,Jalen Brunson,brunsonjalen,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,NY@NO,NY,Josh Hart,hartjosh,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,NY@NO,NY,Mikal Bridges,bridgesmikal,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,NY@NO,NY,OG Anunoby,anunobyog,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,NY@NO,NY,Karl-Anthony Towns,karlanthonytowns,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,NY@NO,NY,Jordan Clarkson,clarksonjordan,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,NY@NO,NY,Mohamed Diawara,diawaramohamed,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,NY@NO,NY,Miles McBride,mcbridemiles,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,NY@NO,NO,Jeremiah Fears,fearsjeremiah,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,NY@NO,NO,Jalen Green,greenjalen,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,NY@NO,NO,Michael Porter,michaelporter,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,NY@NO,NO,Zion Williamson,williamsonzion,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,NY@NO,NO,Yves Missi,missiyves,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,NY@NO,NO,Bennedict Mathurin,bennedictmathurin,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,NY@NO,NO,Karlo Matkovic,karlomatkovic,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,UTAH@CHI,UTAH,Keyonte George,georgekeyonte,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,UTAH@CHI,UTAH,Svi Mykhailiuk,mykhailiuksvi,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,UTAH@CHI,UTAH,Ace Bailey,acebailey,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,UTAH@CHI,UTAH,Lauri Markkanen,laurimarkkanen,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,UTAH@CHI,UTAH,Jusuf Nurkic,jusufnurkic,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,UTAH@CHI,UTAH,Josh Green,greenjosh,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,UTAH@CHI,UTAH,Darryn Peterson,darrynpeterson,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,UTAH@CHI,CHI,Josh Giddey,giddeyjosh,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,UTAH@CHI,CHI,Norman Powell,normanpowell,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,UTAH@CHI,CHI,Isaac Okoro,isaacokoro,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,UTAH@CHI,CHI,Matas Buzelis,buzelismatas,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,UTAH@CHI,CHI,Jalen Smith,jalensmith,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,UTAH@CHI,CHI,Caleb Wilson,calebwilson,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SAC@OKC,SAC,Darius Acuff,acuffdarius,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SAC@OKC,SAC,Zach LaVine,lavinezach,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SAC@OKC,SAC,Keegan Murray,keeganmurray,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SAC@OKC,SAC,De'Andre Hunter,deandrehunter,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SAC@OKC,SAC,Domantas Sabonis,domantassabonis,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SAC@OKC,SAC,Ben Simmons,bensimmons,OFS,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SAC@OKC,OKC,Shai Gilgeous-Alexander,gilgeousalexandershai,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SAC@OKC,OKC,Jared McCain,jaredmccain,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SAC@OKC,OKC,Ajay Mitchell,ajaymitchell,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SAC@OKC,OKC,Alex Caruso,alexcaruso,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SAC@OKC,OKC,Aday Mara,adaymara,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SAC@OKC,OKC,Isaiah Hartenstein,hartensteinisaiah,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SAC@OKC,OKC,Chet Holmgren,chetholmgren,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SAC@OKC,OKC,Thomas Sorber,sorberthomas,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SAC@OKC,OKC,Cason Wallace,casonwallace,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,SAC@OKC,OKC,Jalen Williams,jalenwilliams,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIA@MEM,MIA,Davion Mitchell,davionmitchell,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIA@MEM,MIA,Klay Thompson,klaythompson,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIA@MEM,MIA,Pelle Larsson,larssonpelle,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIA@MEM,MIA,Giannis Antetokounmpo,antetokounmpogiannis,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIA@MEM,MIA,Bam Adebayo,adebayobam,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIA@MEM,MEM,Cam Spencer,camspencer,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIA@MEM,MEM,Cedric Coward,cedriccoward,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIA@MEM,MEM,Jaylen Wells,jaylenwells,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIA@MEM,MEM,Kris Murray,krismurray,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIA@MEM,MEM,Zach Edey,edeyzach,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIA@MEM,MEM,Cameron Boozer,boozercameron,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIA@MEM,MEM,GG Jackson,ggjackson,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIA@MEM,MEM,Ty Jerome,jeromety,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIA@MEM,MEM,Karim Lopez,karimlopez,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIA@MEM,MEM,Quinten Post,postquinten,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIL@HOU,MIL,Ryan Rollins,rollinsryan,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIL@HOU,MIL,Tyler Herro,herrotyler,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIL@HOU,MIL,Caris LeVert,carislevert,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIL@HOU,MIL,Pete Nance,nancepete,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIL@HOU,MIL,Kel'el Ware,kelelware,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIL@HOU,MIL,Nate Ament,amentnate,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIL@HOU,MIL,Kasparas Jakucionis,jakucioniskasparas,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIL@HOU,MIL,Jaime Jaquez,jaimejaquez,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIL@HOU,MIL,Kyle Kuzma,kuzmakyle,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIL@HOU,MIL,Myles Turner,mylesturner,Out,confirmed,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIL@HOU,HOU,Fred VanVleet,fredvanvleet,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIL@HOU,HOU,Amen Thompson,amenthompson,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIL@HOU,HOU,Kevin Durant,durantkevin,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIL@HOU,HOU,Jabari Smith,jabarismith,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,MIL@HOU,HOU,Alperen Sengun,alperensengun,,confirmed,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAL@MIN,LAL,Luka Doncic,doncicluka,,expected,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAL@MIN,LAL,Austin Reaves,austinreaves,,expected,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAL@MIN,LAL,Matisse Thybulle,matissethybulle,,expected,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAL@MIN,LAL,Jake LaRavia,jakelaravia,,expected,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAL@MIN,LAL,Walker Kessler,kesslerwalker,,expected,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAL@MIN,LAL,Cameron Carr,cameroncarr,Out,expected,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAL@MIN,LAL,Bronny James,bronnyjames,Out,expected,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAL@MIN,MIN,LaMelo Ball,balllamelo,,expected,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAL@MIN,MIN,Ayo Dosunmu,ayodosunmu,,expected,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAL@MIN,MIN,Jonathan Kuminga,jonathankuminga,,expected,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAL@MIN,MIN,Jaden McDaniels,jadenmcdaniels,,expected,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAL@MIN,MIN,Rudy Gobert,gobertrudy,,expected,True,100.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAL@MIN,MIN,Bones Hyland,boneshyland,Ques,expected,False,50.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAL@MIN,MIN,Joan Beringer,beringerjoan,Out,expected,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAL@MIN,MIN,Donte DiVincenzo,divincenzodonte,Out,expected,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAL@MIN,MIN,Anthony Edwards,anthonyedwards,Out,expected,False,0.0,
+2026-12-17T01:40Z,2026-12-16,lineups,rotowire,,LAL@MIN,MIN,Terrence Shannon,shannonterrence,Out,expected,False,0.0,
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIL,Tyler Herro,herrotyler,,,,,33.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIL,Ryan Rollins,rollinsryan,,,,,33.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIL,Kel'el Ware,kelelware,,,,,31.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIL,Pete Nance,nancepete,,,,,29.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIL,Caris LeVert,carislevert,,,,,24.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIL,Brayden Burries,braydenburries,,,,,30.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIL,Ousmane Dieng,diengousmane,,,,,22.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIL,AJ Green,ajgreen,,,,,21.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIL,Jericho Sims,jerichosims,,,,,11.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIL,Gary Trent,garytrent,,,,,6.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIL,Jaime Jaquez,jaimejaquez,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIL,Kyle Kuzma,kuzmakyle,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIL,Myles Turner,mylesturner,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIL,Nate Ament,amentnate,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIL,K. Jakucionis,jakucionisk,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,CLE,James Harden,hardenjames,,,,,32.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,CLE,Donovan Mitchell,donovanmitchell,,,,,32.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,CLE,Evan Mobley,evanmobley,,,,,29.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,CLE,Jarrett Allen,allenjarrett,,,,,28.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,CLE,Sam Merrill,merrillsam,,,,,24.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,CLE,Peyton Watson,peytonwatson,,,,,26.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,CLE,Jaylon Tyson,jaylontyson,,,,,23.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,CLE,Meleek Thomas,meleekthomas,,,,,16.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,CLE,Mario Hezonja,hezonjamario,,,,,10.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,CLE,Thomas Bryant,bryantthomas,,,,,10.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,CLE,Tyrese Proctor,proctortyrese,,,,,10.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,CLE,Craig Porter,craigporter,,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,CLE,Tristan Enaruna,enarunatristan,,,,,
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,CLE,Norchad Omier,norchadomier,,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,CLE,Nae'Qwan Tomlin,naeqwantomlin,Out,,,,
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAC,Brandon Ingram,brandoningram,,,,,35.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAC,Darius Garland,dariusgarland,,,,,32.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAC,Rui Hachimura,hachimurarui,,,,,28.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAC,Derrick Jones,derrickjones,,,,,27.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAC,Brook Lopez,brooklopez,,,,,25.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAC,Max Strus,maxstrus,,,,,23.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAC,Kris Dunn,dunnkris,,,,,19.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAC,Keaton Wagler,keatonwagler,,,,,18.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAC,Kobe Sanders,kobesanders,,,,,12.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAC,Isaiah Jackson,isaiahjackson,,,,,11.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAC,Gradey Dick,dickgradey,,,,,6.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAC,Baba Miller,babamiller,,,,,4.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAC,Cam Christie,camchristie,,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAC,Nick Martinelli,martinellinick,,,,,
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAC,Y. Niederhauser,niederhausery,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAC,Bradley Beal,bealbradley,Out,,,,
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAC,Jordan Miller,jordanmiller,Out,,,,
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIA,Davion Mitchell,davionmitchell,,,,,35.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIA,Giannis Antetokounmpo,antetokounmpogiannis,,,,,34.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIA,Bam Adebayo,adebayobam,,,,,33.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIA,Pelle Larsson,larssonpelle,,,,,29.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIA,Klay Thompson,klaythompson,,,,,27.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIA,Andrew Wiggins,andrewwiggins,,,,,26.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIA,Ryan Conwell,conwellryan,,,,,25.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIA,Bobby Portis,bobbyportis,,,,,15.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIA,Dru Smith,drusmith,,,,,9.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIA,Nikola Jovic,jovicnikola,,,,,7.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIA,Tim Hardaway,hardawaytim,,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIA,Nick Richards,nickrichards,,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIA,Simone Fontecchio,fontecchiosimone,,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,MIA,Myron Gardner,gardnermyron,,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,UTAH,Keyonte George,georgekeyonte,,,,,35.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,UTAH,Ace Bailey,acebailey,,,,,31.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,UTAH,Lauri Markkanen,laurimarkkanen,,,,,30.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,UTAH,Svi Mykhailiuk,mykhailiuksvi,,,,,21.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,UTAH,Jusuf Nurkic,jusufnurkic,,,,,20.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,UTAH,Jaren Jackson,jacksonjaren,,,,,25.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,UTAH,Brice Sensabaugh,bricesensabaugh,,,,,22.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,UTAH,Jaxson Hayes,hayesjaxson,,,,,20.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,UTAH,Cam Thomas,camthomas,,,,,16.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,UTAH,Josh Okogie,joshokogie,,,,,8.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,UTAH,Isaiah Collier,collierisaiah,,,,,6.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,UTAH,Kyle Filipowski,filipowskikyle,,,,,6.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,UTAH,Mo Bamba,bambamo,,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,UTAH,Darryn Peterson,darrynpeterson,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,UTAH,Josh Green,greenjosh,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SAC,Darius Acuff,acuffdarius,,,,,36.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SAC,De'Andre Hunter,deandrehunter,,,,,35.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SAC,Zach LaVine,lavinezach,,,,,30.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SAC,Keegan Murray,keeganmurray,,,,,30.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SAC,Domantas Sabonis,domantassabonis,,,,,28.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SAC,Precious Achiuwa,achiuwaprecious,,,,,20.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SAC,Gabe Vincent,gabevincent,,,,,16.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SAC,Maxime Raynaud,maximeraynaud,,,,,15.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SAC,Leaky Black,blackleaky,,,,,11.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SAC,Emanuel Sharp,emanuelsharp,,,,,11.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SAC,Malik Monk,malikmonk,,,,,8.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SAC,Daeqwon Plowden,daeqwonplowden,,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SAC,Alex Karaban,alexkaraban,,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SAC,Dylan Cardwell,cardwelldylan,,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,NY,Jalen Brunson,brunsonjalen,,,,,36.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,NY,Mikal Bridges,bridgesmikal,,,,,35.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,NY,OG Anunoby,anunobyog,,,,,34.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,NY,Josh Hart,hartjosh,,,,,34.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,NY,Karl-Anthony Towns,karlanthonytowns,,,,,32.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,NY,Landry Shamet,landryshamet,,,,,30.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,NY,Tyler Kolek,kolektyler,,,,,14.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,NY,Andre Drummond,andredrummond,,,,,13.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,NY,Jose Alvarado,alvaradojose,,,,,12.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,NY,James Wiseman,jameswiseman,,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,NY,Dalton Knecht,daltonknecht,,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,NY,Pacome Dadiet,dadietpacome,,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,NY,Miles McBride,mcbridemiles,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,NY,Jordan Clarkson,clarksonjordan,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,NY,Mohamed Diawara,diawaramohamed,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAL,Luka Doncic,doncicluka,,,,,36.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAL,Austin Reaves,austinreaves,,,,,35.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAL,Walker Kessler,kesslerwalker,,,,,31.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAL,Matisse Thybulle,matissethybulle,,,,,25.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAL,Jake LaRavia,jakelaravia,,,,,21.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAL,Quentin Grimes,grimesquentin,,,,,26.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAL,Ziaire Williams,williamsziaire,,,,,20.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAL,Sandro Mamukelashvili,mamukelashvilisandro,,,,,18.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAL,Collin Sexton,collinsexton,,,,,17.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAL,Jarred Vanderbilt,jarredvanderbilt,,,,,6.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAL,Adou Thiero,adouthiero,,,,,5.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAL,Kevon Looney,kevonlooney,,,,,
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAL,Jaden Hardy,hardyjaden,,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAL,Carson Cooper,carsoncooper,,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAL,Bronny James,bronnyjames,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,LAL,Cameron Carr,cameroncarr,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,DAL,Cooper Flagg,cooperflagg,,,,,36.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,DAL,Kyrie Irving,irvingkyrie,,,,,33.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,DAL,Daniel Gafford,danielgafford,,,,,27.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,DAL,Caleb Martin,calebmartin,,,,,25.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,DAL,Morez Johnson,johnsonmorez,,,,,19.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,DAL,Zaccharie Risacher,risacherzaccharie,,,,,25.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,DAL,Naji Marshall,marshallnaji,,,,,22.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,DAL,Max Christie,christiemax,,,,,18.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,DAL,Walter Clayton,claytonwalter,,,,,17.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,DAL,Santi Aldama,aldamasanti,,,,,14.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,DAL,Marcus Sasser,marcussasser,,,,,4.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,DAL,Moussa Cisse,cissemoussa,,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,DAL,P.J. Washington,pjwashington,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,DAL,Jett Howard,howardjett,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,DAL,Dereck Lively,derecklively,Out,,,,
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,DAL,Tarik Biberovic,biberovictarik,Out,,,,
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,DAL,S. de Larrea,delarreas,Out,,,,
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,DAL,Tobi Lawal,lawaltobi,Out,,,,
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SA,Victor Wembanyama,victorwembanyama,,,,,37.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SA,Stephon Castle,castlestephon,,,,,35.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SA,Devin Vassell,devinvassell,,,,,33.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SA,Julian Champagnie,champagniejulian,,,,,33.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SA,Dylan Harper,dylanharper,,,,,26.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SA,Carter Bryant,bryantcarter,,,,,21.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SA,Jordan McLaughlin,jordanmclaughlin,,,,,19.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SA,Ja'Kobi Gillespie,gillespiejakobi,,,,,15.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SA,Tarris Reed,reedtarris,,,,,11.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SA,Harrison Barnes,barnesharrison,,,,,10.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SA,De'Aaron Fox,deaaronfox,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SA,Keldon Johnson,johnsonkeldon,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SA,Tobias Harris,harristobias,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SA,Luke Kornet,kornetluke,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,SA,J. Quaintance,jquaintance,Out,,,,
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,PHX,Devin Booker,bookerdevin,,,,,37.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,PHX,Dillon Brooks,brooksdillon,,,,,36.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,PHX,Miles Bridges,bridgesmiles,,,,,33.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,PHX,Dejounte Murray,dejountemurray,,,,,27.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,PHX,Khaman Maluach,khamanmaluach,,,,,26.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,PHX,Oso Ighodaro,ighodarooso,,,,,24.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,PHX,Jordan Goodwin,goodwinjordan,,,,,23.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,PHX,Ryan Dunn,dunnryan,,,,,20.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,PHX,Rasheer Fleming,flemingrasheer,,,,,14.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,PHX,Jamaree Bouyea,bouyeajamaree,,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,PHX,C. Gillespie,cgillespie,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,PHX,Luke Kennard,kennardluke,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,PHX,Koa Peat,koapeat,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,PHX,Mark Williams,markwilliams,Out,,,,
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,GS,Brandin Podziemski,brandinpodziemski,,,,,35.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,GS,Yaxel Lendeborg,lendeborgyaxel,,,,,34.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,GS,Draymond Green,draymondgreen,,,,,24.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,GS,Gui Santos,guisantos,,,,,24.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,GS,Charles Bassey,basseycharles,,,,,23.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,GS,Georges Niang,georgesniang,,,,,23.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,GS,Brandon Williams,brandonwilliams,,,,,18.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,GS,Will Richard,richardwill,,,,,18.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,GS,Al Horford,alhorford,,,,,17.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,GS,Gary Payton,garypayton,,,,,15.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,GS,LJ Cryer,cryerlj,,,,,9.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,GS,Stephen Curry,currystephen,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,GS,D. Melton,dmelton,Out,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,GS,Jimmy Butler,butlerjimmy,Out,,,,
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,GS,K. Porzingis,kporzingis,Out,,,,
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,GS,Moses Moody,moodymoses,Out,,,,
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,WSH,Anthony Davis,anthonydavis,,,,,34.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,WSH,AJ Dybantsa,ajdybantsa,,,,,34.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,WSH,Trae Young,traeyoung,,,,,33.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,WSH,Kyshawn George,georgekyshawn,,,,,33.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,WSH,Alex Sarr,alexsarr,,,,,28.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,WSH,Bilal Coulibaly,bilalcoulibaly,,,,,21.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,WSH,Tre Johnson,johnsontre,,,,,19.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,WSH,Will Riley,rileywill,,,,,18.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,WSH,Khris Middleton,khrismiddleton,,,,,16.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,WSH,Deandre Ayton,aytondeandre,,,,,4.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,WSH,Anthony Gill,anthonygill,,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,WSH,Tre Mann,manntre,,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,WSH,Bub Carrington,bubcarrington,,,,,0.0
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,WSH,J. Champagnie,champagniej,Out,,,,
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,WSH,T. Vukcevic,tvukcevic,Out,,,,
+2026-12-17T01:40Z,2026-12-16,minutes,rotowire,,,WSH,Jamir Watkins,jamirwatkins,Out,,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,ATL,Mouhamed Gueye,gueyemouhamed,Out,Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,ATL,CJ McCollum,cjmccollum,Out,The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,ATL,Jalen Johnson,jalenjohnson,Out,"Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,ATL,Asa Newell,asanewell,Out,"Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,ATL,Henri Veesaar,henriveesaar,Out,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,BOS,Payton Pritchard,paytonpritchard,Out,"Pritchard is now out for Wednesday's game against the Wizards due to personal reasons, Zack Cox of the Boston Herald reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,BOS,Paul George,georgepaul,Out,"George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,BOS,Derrick White,derrickwhite,Out,"White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,BKN,Moritz Wagner,moritzwagner,Out,"Wagner (knee) took contact in Wednesday's practice, Erik Slater of ClutchPoints.com reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,BKN,Nolan Traore,nolantraore,Out,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,CHA,Kon Knueppel,knueppelkon,Out,"Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,CHI,Caleb Wilson,calebwilson,Out,"Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,CLE,Nae'Qwan Tomlin,naeqwantomlin,Out,Tomlin (back) has been ruled out for Tuesday's game against the Spurs.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,DAL,P.J. Washington,pjwashington,Out,"Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,DAL,Tobi Lawal,lawaltobi,Out,Lawal (ankle) has been ruled out for Wednesday's game against the Nets.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,DAL,Jett Howard,howardjett,Out,Howard (calf) is available for Saturday's game against the Spurs.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,DAL,Sergio de Larrea,delarreasergio,Out,De Larrea (knee) has been ruled out for Wednesday's game against the Nets.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,DAL,Dereck Lively II,derecklively,Out,Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,DAL,Tarik Biberovic,biberovictarik,Out,Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,DEN,Spencer Jones,jonesspencer,Out,Jones (thumb) has been ruled out for Thursday's game against the Hawks.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,DET,Isaiah Joe,isaiahjoe,Out,Joe (illness) has been ruled out for Wednesday's game against the Suns.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,DET,Paul Reed,paulreed,Out,Reed (ankle) won't play in Wednesday's game against the Suns.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,DET,Javonte Green,greenjavonte,Out,Green (adductor) is out for Wednesday's game versus the Suns.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,DET,Cade Cunningham,cadecunningham,Out,"Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,DET,Taurean Prince,princetaurean,Out,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,GS,De'Anthony Melton,deanthonymelton,Out,Melton (knee) has been ruled out for Wednesday's game at Indiana.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,GS,Stephen Curry,currystephen,Out,"Curry (elbow) won't play in Wednesday's game against the Pacers, Brett Siegel of ClutchPoints.com reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,GS,Moses Moody,moodymoses,Out,Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,GS,Jimmy Butler III,butlerjimmy,Out,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,GS,Kristaps Porzingis,kristapsporzingis,Out,Porzingis announced on his social media that he's stepping away from basketball.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,IND,Johnny Furphy,furphyjohnny,Out,Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,IND,Quenton Jackson,jacksonquenton,Out,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,IND,Ben Sheppard,bensheppard,Out,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,LAC,Yanic Konan Niederhauser,konanniederhauseryanic,Out,The Clippers recalled Niederhauser (toe) from the G League's San Diego Clippers on Tuesday.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,LAC,Bradley Beal,bealbradley,Out,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,LAC,Jordan Miller,jordanmiller,Out,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,LAL,Cameron Carr,cameroncarr,Out,Carr (illness) won't play in Wednesday's game against the Timberwolves.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,LAL,Bronny James,bronnyjames,Out,James (illness) is out for Wednesday's game in Minnesota.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,MEM,Quinten Post,postquinten,Out,Post (ankle) has been ruled out for Wednesday's game against the Heat.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,MEM,Karim Lopez,karimlopez,Out,Lopez (hamstring) has been ruled out for Wednesday's game against the Heat.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,MEM,Lawson Lovering,lawsonlovering,Day-To-Day,Lovering will come off the bench in Tuesday's tilt with the 76ers.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,MEM,Ty Jerome,jeromety,Out,"Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,MEM,Cameron Boozer,boozercameron,Out,"Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,MEM,GG Jackson,ggjackson,Out,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,MEM,Richie Saunders,richiesaunders,Out,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,MIL,Kyle Kuzma,kuzmakyle,Out,Kuzma (groin) has been ruled out for Wednesday's game against the Rockets.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,MIL,Nate Ament,amentnate,Out,Ament (back) is listed as out for Wednesday's game against the Rockets.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,MIL,Kasparas Jakucionis,jakucioniskasparas,Out,Jakucionis was assigned to the G League's Wisconsin Herd on Friday.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,MIL,Jaime Jaquez Jr.,jaimejaquez,Out,Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,MIL,Myles Turner,mylesturner,Out,"The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,MIN,Terrence Shannon Jr.,shannonterrence,Out,Shannon (wrist) has been ruled out for Wednesday's game against the Lakers.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,MIN,Bones Hyland,boneshyland,Day-To-Day,Hyland (shin) is listed as questionable for Wednesday's game against the Lakers.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,MIN,Joan Beringer,beringerjoan,Out,Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,MIN,Donte DiVincenzo,divincenzodonte,Out,DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,MIN,Anthony Edwards,anthonyedwards,Out,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,NO,AJ Johnson,ajjohnson,Day-To-Day,New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,NO,Karlo Matkovic,karlomatkovic,Out,Matkovic (Achilles) won't play in Wednesday's game against the Knicks.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,NO,Bennedict Mathurin,bennedictmathurin,Out,Mathurin (foot) has been ruled out for Wednesday's game against the Knicks.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,NY,Jordan Clarkson,clarksonjordan,Out,"Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,NY,Mohamed Diawara,diawaramohamed,Out,Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,NY,Miles McBride,mcbridemiles,Out,McBride (groin) won't play Wednesday in New Orleans.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,OKC,Isaiah Hartenstein,hartensteinisaiah,Out,Hartenstein (back) has been ruled out for Wednesday's game against Sacramento.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,OKC,Jalen Williams,jalenwilliams,Out,"Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,OKC,Thomas Sorber,sorberthomas,Out,"Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,OKC,Cason Wallace,casonwallace,Out,"Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,OKC,Chet Holmgren,chetholmgren,Out,"Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,ORL,Wendell Carter Jr.,carterwendell,Day-To-Day,"Carter exited to the locker room in the second quarter of Wednesday's game against the Cavaliers due to an apparent left foot/ankle injury, Jason Beede of the Orlando Sentinel reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,ORL,Noah Penda,noahpenda,Out,Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,ORL,Jonathan Isaac,isaacjonathan,Out,Isaac (knee) won't play Wednesday versus the Cavs.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,ORL,Paolo Banchero,bancheropaolo,Out,Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,ORL,Franz Wagner,franzwagner,Out,"Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,ORL,Izaiyah Nelson,izaiyahnelson,Out,"Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,PHI,Jaylen Brown,brownjaylen,Out,"Brown (hamstring) is listed as questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,PHI,Labaron Philon Jr.,labaronphilon,Day-To-Day,"Philon (illness) is questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,PHI,Dean Wade,deanwade,Out,"Wade (hamstring) is questionable for Thursday's game versus the Mavericks, Adam Aaronson of PhillyVoice.com reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,PHI,Ariel Hukporti,arielhukporti,Out,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,PHX,Luke Kennard,kennardluke,Out,"Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,PHX,Koa Peat,koapeat,Out,"Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,PHX,Collin Gillespie,collingillespie,Out,"Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,PHX,Mark Williams,markwilliams,Out,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,POR,Yang Hansen,hansenyang,Out,Hansen (ankle) won't play in Thursday's game against the Pacers.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,POR,Jrue Holiday,holidayjrue,Out,Holiday (shoulder) is doubtful to play Thursday in Indiana.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,POR,Damian Lillard,damianlillard,Out,"Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,POR,Vit Krejci,krejcivit,Out,"Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,POR,Shaedon Sharpe,shaedonsharpe,Out,"Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,SAC,Ben Simmons,bensimmons,Out,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,SA,Luke Kornet,kornetluke,Out,"Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,SA,Tobias Harris,harristobias,Out,"Harris (calf) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,SA,Jayden Quaintance,jaydenquaintance,Out,"Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,SA,De'Aaron Fox,deaaronfox,Out,"Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,SA,Keldon Johnson,johnsonkeldon,Out,"Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,TOR,Jamison Battle,battlejamison,Out,"Battle (back) has been ruled out for Wednesday's game against the Spurs, Zulfi Sheikh reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,TOR,Collin Murray-Boyles,collinmurrayboyles,Out,"Murray-Boyles (leg) won't play Wednesday versus the Spurs, Blake Murphy of Sportsnet.ca reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,TOR,Kawhi Leonard,kawhileonard,Out,Leonard (knee) was recalled from the G League's Raptors 905 on Monday.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,TOR,Trayce Jackson-Davis,jacksondavistrayce,Out,"Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,UTAH,Darryn Peterson,darrynpeterson,Out,"Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,UTAH,Josh Green,greenjosh,Out,"Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,WSH,Tristan Vukcevic,tristanvukcevic,Out,Vukcevic (hip) has been ruled out for Thursday's game at Miami.,,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,WSH,Justin Champagnie,champagniejustin,Out,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,,
+2026-12-17T01:40Z,2026-12-16,espn,espn,,,WSH,Jamir Watkins,jamirwatkins,Out,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,,,

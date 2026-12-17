@@ -590,3 +590,15 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-16,nba,live,SA @ TOR,Stephon Castle,pts,over,26.5,-110.0,0.738,4.0,,,,False,2026-12-17T01:36Z
 2026-12-16,nba,live,SA @ TOR,Immanuel Quickley,reb,over,5.5,105.0,0.731,5.0,,,,False,2026-12-17T01:36Z
 2026-12-16,nba,live,SA @ TOR,Ja'Kobe Walter,pts,over,16.5,-130.0,0.734,2.0,,,,False,2026-12-17T01:36Z
+2026-12-16,nba,live,MIL @ HOU,Tari Eason,reb,over,5.5,114.0,0.682,5.0,,,,False,2026-12-17T01:44Z
+2026-12-16,nba,live,MIL @ HOU,Marcus Smart,reb,over,2.5,150.0,0.648,5.0,,,,False,2026-12-17T01:44Z
+2026-12-16,nba,live,MIL @ HOU,Caris LeVert,pts,under,6.5,100.0,0.8,5.0,,,,False,2026-12-17T01:44Z
+2026-12-16,nba,live,MIL @ HOU,Brayden Burries,reb,over,5.5,110.0,0.803,5.0,,,,False,2026-12-17T01:44Z
+2026-12-16,nba,live,MIL @ HOU,Brayden Burries,pts,over,13.5,-120.0,0.786,5.0,,,,False,2026-12-17T01:44Z
+2026-12-16,nba,live,MIL @ HOU,Tari Eason,pts,over,8.5,-130.0,0.762,3.0,,,,False,2026-12-17T01:44Z
+2026-12-16,nba,pregame,LAL @ MIN,Rudy Gobert,ast,over,1.5,-141.0,0.694,0.0,,,,False,2026-12-17T01:44Z
+2026-12-16,nba,pregame,LAL @ MIN,Walker Kessler,pts,under,11.5,-107.0,0.618,0.0,,,,False,2026-12-17T01:44Z
+2026-12-16,nba,pregame,LAL @ MIN,Austin Reaves,reb,under,4.5,-144.0,0.682,0.0,,,,False,2026-12-17T01:44Z
+2026-12-16,nba,pregame,LAL @ MIN,Quentin Grimes,pts,over,9.5,-102.0,0.626,0.0,,,,False,2026-12-17T01:44Z
+2026-12-16,nba,pregame,LAL @ MIN,Matisse Thybulle,pts,over,5.5,-104.0,0.622,0.0,,,,False,2026-12-17T01:44Z
+2026-12-16,nba,pregame,LAL @ MIN,Jaden McDaniels,reb,over,5.5,-127.0,0.678,0.0,,,,False,2026-12-17T01:44Z
