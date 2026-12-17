@@ -586,3 +586,4 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-16,nba,pregame,MIL @ HOU,Ousmane Dieng,reb,under,3.5,-117.0,0.776,5.0,,,,False,2026-12-16T21:00Z
 2026-12-16,nba,pregame,MIL @ HOU,Alperen Sengun,pts,over,20.5,-102.0,0.694,4.0,,,,False,2026-12-16T21:00Z
 2026-12-16,nba,pregame,LAL @ MIN,Jaden McDaniels,ast,over,3.5,106.0,0.662,3.0,,,,False,2026-12-16T21:00Z
+2026-12-16,nba,live,LAC @ CHA,Max Strus,reb,over,2.5,-130.0,0.812,5.0,,,,False,2026-12-17T01:12Z
