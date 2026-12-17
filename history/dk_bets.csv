@@ -180,7 +180,7 @@ date,bet_id,placed_et,game,bet_type,odds,wager,result,paid,player,prop,leg_resul
 2026-12-15,D413,1:25 AM,SAS@CLE,7-pick SGP,5000,6.0,P,,,"4+, 13+, 3+, 35+, 7+, 3+, 4+ (legs not shown)",P
 2026-12-15,D414,1:46 AM,SAS@CLE,4-pick SGP (DK Crowns),2600,4.0,P,,,"6+, 35+, 3+, 14+ (legs not shown)",P
 2026-12-15,D415,1:49 AM,DEN@POR,12-pick SGP,23000,0.14,P,,,"26+, 12+, 12+, 3+, 25+, 11+, 9+, 12+, 3+, 3+, 7+, 7+ (legs not shown)",P
-2026-12-16,D416,7:56 AM,CLE@ORL,4-pick SGPx (+50% boost),1028,400.0,P,,Desmond Bane,4+ 3pm,P
-2026-12-16,D416,7:56 AM,CLE@ORL,4-pick SGPx (+50% boost),1028,400.0,P,,Anthony Black,5+ ast,P
-2026-12-16,D416,7:56 AM,GS@IND,4-pick SGPx (+50% boost),1028,400.0,P,,Stephen Curry,5+ 3pm,P
-2026-12-16,D416,7:56 AM,GS@IND,4-pick SGPx (+50% boost),1028,400.0,P,,Yaxel Lendeborg,7+ reb,P
+2026-12-16,D416,7:56 AM,CLE@ORL,4-pick SGPx (+50% boost),1028,400.0,L,0.0,Desmond Bane,4+ 3pm,W
+2026-12-16,D416,7:56 AM,CLE@ORL,4-pick SGPx (+50% boost),1028,400.0,L,0.0,Anthony Black,5+ ast,L
+2026-12-16,D416,7:56 AM,GS@IND,4-pick SGPx (+50% boost),1028,400.0,L,0.0,Stephen Curry,5+ 3pm,DNP
+2026-12-16,D416,7:56 AM,GS@IND,4-pick SGPx (+50% boost),1028,400.0,L,0.0,Yaxel Lendeborg,7+ reb,L

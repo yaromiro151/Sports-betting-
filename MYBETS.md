@@ -2,7 +2,7 @@
 
 | | Bets | Won | Staked | Net | Return |
 |---|---|---|---|---|---|
-| **Your bets** | 66 | 20 | $2040 | $+4628.55 | +227% |
+| **Your bets** | 67 | 20 | $2440 | $+4228.55 | +173% |
 | **Challenge** | 14 | 6 | $246 | $-56.66 | -23% |
 
 Challenge bankroll: $443.34 (started $500).
@@ -11,7 +11,7 @@ Challenge bankroll: $443.34 (started $500).
 
 | kind | bets | won | staked | net | roi |
 |---|---|---|---|---|---|
-| parlay/SGP | 45 | 10 | 1796 | 4643.6 | 2.586 |
+| parlay/SGP | 46 | 10 | 2196 | 4243.6 | 1.932 |
 | single | 21 | 10 | 243.5 | -15.05 | -0.062 |
 
 ## Your bets by day
@@ -29,10 +29,10 @@ Challenge bankroll: $443.34 (started $500).
 | 2026-12-12 | 1 | 60 | 1140 |
 | 2026-12-13 | 1 | 120 | 896.71 |
 | 2026-12-14 | 8 | 399 | -277.86 |
+| 2026-12-16 | 1 | 400 | -400 |
 
 ## Still open
 
 - 2026-12-15 7-pick SGP $6 at +5000: 4+, 13+, 3+, 35+, 7+, 3+, 4+ (legs not shown)
 - 2026-12-15 4-pick SGP (DK Crowns) $4 at +2600: 6+, 35+, 3+, 14+ (legs not shown)
 - 2026-12-15 12-pick SGP $0.14 at +23000: 26+, 12+, 12+, 3+, 25+, 11+, 9+, 12+, 3+, 3+, 7+, 7+ (legs not shown)
-- 2026-12-16 4-pick SGPx (+50% boost) $400 at +1028: 4+ 3pm; 5+ ast; 5+ 3pm; 7+ reb
