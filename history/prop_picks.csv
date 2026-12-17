@@ -587,3 +587,6 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-16,nba,pregame,MIL @ HOU,Alperen Sengun,pts,over,20.5,-102.0,0.694,4.0,,,,False,2026-12-16T21:00Z
 2026-12-16,nba,pregame,LAL @ MIN,Jaden McDaniels,ast,over,3.5,106.0,0.662,3.0,,,,False,2026-12-16T21:00Z
 2026-12-16,nba,live,LAC @ CHA,Max Strus,reb,over,2.5,-130.0,0.812,5.0,,,,False,2026-12-17T01:12Z
+2026-12-16,nba,live,SA @ TOR,Stephon Castle,pts,over,26.5,-110.0,0.738,4.0,,,,False,2026-12-17T01:36Z
+2026-12-16,nba,live,SA @ TOR,Immanuel Quickley,reb,over,5.5,105.0,0.731,5.0,,,,False,2026-12-17T01:36Z
+2026-12-16,nba,live,SA @ TOR,Ja'Kobe Walter,pts,over,16.5,-130.0,0.734,2.0,,,,False,2026-12-17T01:36Z
