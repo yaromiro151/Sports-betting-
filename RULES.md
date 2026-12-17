@@ -417,3 +417,16 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 - **Live gate records add up:** a second `preflight --live` run on the same snapshot appends to
   `<date>-live-<snapshot>.csv`, keeping the latest row per pick (`preflight.save_record`), as `tracker.gate_live` already
   did. On Dec 15 the second run had replaced the first, including Castle O29.5's halftime row.
+
+## Dec 17 (learning review: process checks only; nothing loosened; history/reviews/2026-12-17.md)
+- **A sim or hand price states its minutes** (MISTAKES #67). Picks priced outside the board go to preflight with a
+  `proj_min` column. Preflight WARNs when those minutes lean 4+ minutes and 15%+ toward the pick from the player's
+  last-10 average (`preflight.minutes_assumption`). A blowout script adds no minutes for rotation bench players: they
+  played 0.99x their last 10 in 15+ point games (458 player-games this season), and starters 0.97x at 15-19, 0.90x at
+  20+ (897). Checklist 25 also asks a sim to weight a questionable player by his chance to play.
+- **The news shadow is graded at the last snapshot before each tip** (`newsfeed.grade(..., tips=...)`, and the CLI reads
+  the tip times from ESPN). On Dec 16 the day's last snapshot came after 12 of the 13 tips. Rotowire's abbreviated
+  names ("V. Wembanyama") are now matched to the box. Nothing from the shadow prices or gates a pick (unchanged).
+- Unchanged: stakes, the 5% / 20% caps and the live 1% cap, the model weight (0.20), the bet-type switches, the market
+  check, LIVE_MIN_EDGE, the playbook, props anyway, the fresh-absence BLOCK, the minutes blend, the wind rule and the
+  injury re-check.

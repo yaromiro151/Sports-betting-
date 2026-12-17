@@ -271,11 +271,56 @@ def snapshot(day: date | None = None, now: datetime | None = None, save: bool = 
     return out
 
 
+SCOREBOARD_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={d}"
+_INITIAL = re.compile(r"^([A-Za-z])\.\s*(.+)$")
+
+
+def tip_times(day: str) -> dict:
+    """{team: scheduled tip, UTC ISO} from ESPN's scoreboard; {} when it can't be read."""
+    try:
+        j = requests.get(SCOREBOARD_URL.format(d=day.replace("-", "")), headers=UA, timeout=20).json()
+    except Exception:
+        return {}
+    out = {}
+    for e in j.get("events", []):
+        for c in (e.get("competitions") or [{}])[0].get("competitors", []):
+            ab = c.get("team", {}).get("abbreviation")
+            if ab and e.get("date"):
+                out[ab] = e["date"]
+    return out
+
+
+def _resolve_initials(log: pd.DataFrame, box: pd.DataFrame) -> pd.DataFrame:
+    """Rotowire's minutes page shortens some first names ('V. Wembanyama', 'D. Melton'). Match them to the box by team,
+    first initial and last name, so they aren't graded as 'did not play' (Dec 17 review: 11 rows on Dec 16)."""
+    hit = log.player.astype(str).str.match(_INITIAL.pattern)
+    if not hit.any():
+        return log
+    roster = box.drop_duplicates(["team", "player"])[["team", "player", "key"]]
+    keys = log.key.copy()
+    for i in log.index[hit]:
+        ini, last = _INITIAL.match(str(log.at[i, "player"])).groups()
+        want = _SUFFIX.sub("", _letters(last))
+        cand = roster[roster.team == log.at[i, "team"]]
+        cand = cand[[p.split()[0][:1].lower() == ini.lower() and len(p.split()) > 1
+                     and _SUFFIX.sub("", _letters(" ".join(p.split()[1:]))).endswith(want)
+                     for p in cand.player.astype(str)]]
+        if cand.key.nunique() == 1:
+            keys.at[i] = cand.key.iloc[0]
+    return log.assign(key=keys)
+
+
 def grade(day: str, box: pd.DataFrame | None = None, log: pd.DataFrame | None = None,
-          save: bool = True) -> dict:
-    """Score the day's last snapshot per player and source against the box scores."""
+          save: bool = True, tips: dict | None = None) -> dict:
+    """Score the day's last snapshot per player and source against the box scores. With `tips` ({team: tip time,
+    UTC}), only snapshots taken before that team's tip count: what we could have known before the game. Dec 17 review:
+    the day's last snapshot (01:40Z on Dec 16) came after 12 of the 13 tips, which flattered the late sources."""
     log = log if log is not None else pd.read_csv(LOG)
     log = log[log.day == day]
+    if tips:
+        ts = pd.to_datetime(log.ts_utc, utc=True, errors="coerce")
+        tip = pd.to_datetime(log.team.map(tips), utc=True, errors="coerce")
+        log = log[tip.isna() | (ts < tip)]
     if box is None:
         from .props import load_boxscores
         box = load_boxscores(int(day[:4]) + (1 if int(day[5:7]) >= 7 else 0))
@@ -283,6 +328,7 @@ def grade(day: str, box: pd.DataFrame | None = None, log: pd.DataFrame | None = 
     today = box[box.game_date == day]
     if not len(log) or not len(today):
         return {"day": day, "rows": 0}
+    log = _resolve_initials(log, box)
     teams_played = set(today.team)
     hist = box[box.game_date < day].sort_values("game_date")
     l10 = hist.groupby("key")["min"].apply(lambda m: m.tail(10).mean())
@@ -297,7 +343,7 @@ def grade(day: str, box: pd.DataFrame | None = None, log: pd.DataFrame | None = 
         if len(old):
             old = old[old.day != day]
         pd.concat([old, g], ignore_index=True).to_csv(GRADED, index=False)
-    res: dict = {"day": day, "rows": int(len(g))}
+    res: dict = {"day": day, "rows": int(len(g)), "pre_tip": bool(tips)}
     for src in ("official", "espn"):
         s = g[g.source == src]
         res[src] = {st: f"{int(x.played.sum())}/{len(x)} played" for st, x in s.groupby("status")}
@@ -330,4 +376,5 @@ if __name__ == "__main__":
         print(q[["game", "team", "player", "status"]].to_string(index=False))
     elif cmd == "grade":
         import json
-        print(json.dumps(grade(sys.argv[2]), indent=1, default=str))
+        tips = tip_times(sys.argv[2])   # grade what was known before each tip; {} falls back to the day's last snapshot
+        print(json.dumps(grade(sys.argv[2], tips=tips), indent=1, default=str))

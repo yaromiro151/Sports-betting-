@@ -619,3 +619,35 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   (`preflight.save_record`), and Castle's overwritten row is restored. 199 tests pass.
 - **Not changed:** stakes, caps, model weight, bet-type switches, the market check, LIVE_MIN_EDGE, the playbook,
   props anyway, the fresh-absence BLOCK, the minutes blend, the wind rule, the injury re-check.
+
+## Learning coach review 2026-12-17 (Wed Dec 16: 13 NBA games; full write-up: history/reviews/2026-12-17.md)
+- **Night:** no system bet, no Challenge bet (46 of 49 sides BLOCKed pregame, 0 of 56 passed at pre-tip). Bank $443.34.
+  27 logged rows, none confirmed placed: 12-15, -3.77u.
+  - Gate-passing halftime picks: 1-3 (-2.23u). Strus O2.5 reb won. The three SA @ TOR overs lost: Castle 21, Quickley 5
+    (by one), Walter 12.
+  - The user's overrides: 11-12 (-1.54u).
+- **Were the blocks right?** The 14 pregame overrides that carried a BLOCK when logged went 6-8 (-2.55u). The 3 WARNs
+  went 2-1. Every graded pregame pick logged over a BLOCK (Dec 6-16): 13-24, -11.8u (37, 1 placed; about 18.6 wins
+  expected at the prices). "Raw edge too big": 4-7 tonight, 8-12 all time. The market-check BLOCK went 4-0 tonight (4-4 all time).
+- **Losses (15):** 6 bad luck (4 lost by one; George's minutes in a 35-point loss as a 1.5-point dog), 6 model error
+  (Mobley, Wolf, Dieng, Sengun, Reaves, Thybulle) and 3 process mistakes (#67).
+- **Mistake #67 (coded):** the deep-dive sim priced the MIL @ HOU bench overs at 29-34 minutes against 22-25 last-10
+  averages. It applied a 1.20 blowout bench factor on top of projections that already carried the game script. The
+  three rebound overs went 0-3. Rotation bench players play 0.99x their last 10 in 15+ point games (458). Preflight
+  now WARNs on a `proj_min` that leans 4+ minutes and 15%+ toward the pick.
+  - #65 (newsfeed duplicate rows) was coded this morning. #66 (a misnamed data file, a repeat of #33) is checklist 26.
+- **Live:** the model lost to DK on 460 halftime lines: Brier 0.2553 against 0.2434, best weight 0 tonight.
+  - The coded playbook went 3-5. Since the minutes blend started: 15 lines, 5-10, -40%. Watch: 15 of 100.
+  - Props anyway: 11-12 tonight, about +8% on 149 lines.
+  - Fresh-absence unders: 7-5 tonight. All time 41 of 92, about -18%, so the BLOCK holds.
+- **Shadows:**
+  - Gap overs: 99 graded, 44.4% hit against a 56.8% break-even, -21.6%. 63 of the 99 came from Dec 16 alone (41% hit).
+    Recommendation: close the idea.
+  - News, graded pre-tip (385 official + minutes rows):
+    - Official Out: 0 of 128 played. ESPN said Out for 3 players its comment called questionable, and all 3 played.
+    - Rotowire minutes missed by 5.18 against 4.73 for the last-10 average (163 players). Rotowire stays out of the model.
+- **D416 ($400):** Bane 7 threes (won), Black 1 assist (lost), Curry DNP (Out at 6:30 PM; the ticket was placed at
+  7:56 AM), Lendeborg 5 rebounds (lost). Two legs missed either way, and DK's settlement is unknown. Early Exit
+  didn't apply.
+- **Not changed:** stakes, caps, model weight, bet types, the market check, LIVE_MIN_EDGE, the playbook, props
+  anyway, the fresh-absence BLOCK, the minutes blend, the wind rule, the injury re-check.

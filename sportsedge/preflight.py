@@ -1031,6 +1031,52 @@ def parlay_leg_checks(picks: pd.DataFrame) -> dict:
     return out
 
 
+# MISTAKES #67 (Dec 17 review): the Dec 16 deep-dive sim (an untested scratch Monte Carlo) priced MIL @ HOU bench overs
+# at 33.9 (Burries), 29.0 (Eason) and 28.9 (Smart) minutes against last-10 averages of 24.8, 22.5 and 24.0. It took
+# Rotowire's or the last-5 minutes, which already carry the expected game script, and multiplied bench minutes by 1.20
+# in its 15+ point scripts. They played 27, 20 and 19, and the three rebound overs lost. This season rotation bench
+# players (18+ min) played 0.99x their last-10 in 15+ point games (458 player-games), and Rotowire projections 4+ min
+# and 15%+ above the last-10 came in at +1.7 against +5.6 projected (16, Dec 15-16). A pick file can carry the minutes
+# its price assumed (`proj_min`); this WARNs when they lean 4+ minutes and 15%+ toward the pick from the player's
+# last-10 average. Only tightens; rows without `proj_min` are untouched.
+MIN_ASSUME_ABS = 4.0
+MIN_ASSUME_REL = 0.15
+
+
+def minutes_assumption(side: str, proj_min, l10) -> str | None:
+    """The WARN text when a pick's assumed minutes lean toward its side by 4+ minutes and 15%+ vs his last-10."""
+    try:
+        proj_min, l10 = float(proj_min), float(l10)
+    except (TypeError, ValueError):
+        return None
+    if np.isnan(proj_min) or np.isnan(l10) or l10 <= 0:
+        return None
+    d = proj_min - l10
+    up = side == "over" and d >= MIN_ASSUME_ABS and proj_min >= l10 * (1 + MIN_ASSUME_REL)
+    down = side == "under" and -d >= MIN_ASSUME_ABS and proj_min <= l10 * (1 - MIN_ASSUME_REL)
+    if not (up or down):
+        return None
+    return (f"priced at {proj_min:.1f} minutes vs {l10:.1f} his last 10 ({d:+.1f}): the minutes lean toward the "
+            f"{side}. Name the reason (a new starter, a fresh absence) or re-price at his last-10 minutes. Rotation "
+            f"bench players play 0.99x their last-10 in 15+ point games (458), and outside projections 4+ minutes "
+            f"above it came in at a third of the rise (16) (MISTAKES #67)")
+
+
+def minutes_assumption_checks(picks: pd.DataFrame, box: pd.DataFrame) -> dict:
+    """{row index: [("WARN", text)]} for NBA picks whose `proj_min` (the minutes the price assumed) leans toward the
+    pick vs the player's last-10 average in `box` (games before the pick date)."""
+    out: dict = {}
+    if "proj_min" not in picks.columns or box is None or box.empty:
+        return out
+    b = box[box["min"] > 0].sort_values("game_date")
+    l10 = b.groupby(b.player.map(_norm))["min"].apply(lambda m: m.tail(10).mean())
+    for i, r in picks.iterrows():
+        msg = minutes_assumption(r.side, r.get("proj_min"), l10.get(_norm(r.player)))
+        if msg:
+            out.setdefault(i, []).append(("WARN", msg))
+    return out
+
+
 def _nfl_week(date: str, w: pd.DataFrame) -> int:
     """The NFL week of `date` (from the schedule), so a re-run the next morning ignores that day's games.
     Falls back to one past the last week in the data."""
@@ -1065,6 +1111,7 @@ def run(date: str, wx_homes: set | None = None, extra_csv: str | None = None,
     picks = load_picks(date, extra_csv)
     live = pd.read_csv(live_csv) if live_csv else None
     results = []
+    minutes_warn: dict = {}
     nfl = picks[picks.sport == "nfl"]
     if not nfl.empty:
         from . import nflprops
@@ -1086,7 +1133,10 @@ def run(date: str, wx_homes: set | None = None, extra_csv: str | None = None,
         # rosters are today's: only meaningful on the day (a re-run can't see the roster as it was)
         rosters = nba_rosters(teams) if not out_path(date).name.endswith("-rerun.csv") else {}
         results += nba_checks(nba, priced, box, P.load_injuries(), U.NBA_TEAM_NAMES, rosters, live)
+        minutes_warn = minutes_assumption_checks(nba, box)      # MISTAKES #67: a `proj_min` column in --csv
     extra = cross_checks(picks)
+    for i, msgs in minutes_warn.items():
+        extra.setdefault(i, []).extend(msgs)
     rows = []
     for (p, team, out), idx in zip(results, list(nfl.index) + list(nba.index)):
         out = out + extra.get(idx, [])
@@ -1134,8 +1184,9 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("date")
     ap.add_argument("--wx", default="", help="home teams with bad weather, comma separated")
-    ap.add_argument("--csv", default=None, help="extra picks to check (sport,game,player,stat,side,line[,ticket]); "
-                    "a `ticket` column marks parlay legs, tickets separated by ';' (MISTAKES #63)")
+    ap.add_argument("--csv", default=None, help="extra picks to check (sport,game,player,stat,side,line[,ticket]"
+                    "[,proj_min]); a `ticket` column marks parlay legs, tickets separated by ';' (MISTAKES #63); "
+                    "`proj_min` is the minutes a sim or hand price assumed (MISTAKES #67)")
     ap.add_argument("--live", default=None, help="live snapshot CSV: the --csv picks are live picks priced from it")
     a = ap.parse_args(argv)
     df = run(a.date, {t for t in a.wx.split(",") if t}, a.csv, a.live)
