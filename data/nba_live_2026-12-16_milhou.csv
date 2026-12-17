@@ -1,0 +1,19 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,foul3_late,period,starter,team_lead
+False,"MIL @ HOU (2:36 - 2nd, 37-62)",Alperen Sengun,HOU,ast,7.5,-135,105,4.0,16.0,17.1,4.0,3.6,0.448,-0.126,0.064,False,False,1.02,False,0.0,False,2,1,25.0
+True,"MIL @ HOU (2:36 - 2nd, 37-62)",Fred VanVleet,HOU,ast,5.5,100,-130,2.0,13.0,14.2,4.0,2.1,0.192,-0.308,0.242,False,False,2.02,True,1.0,False,2,1,25.0
+False,"MIL @ HOU (2:36 - 2nd, 37-62)",Kevin Durant,HOU,ast,3.5,-140,110,2.0,14.0,16.1,2.0,1.8,0.504,-0.079,0.02,True,False,1.0,False,0.0,False,2,1,25.0
+False,"MIL @ HOU (2:36 - 2nd, 37-62)",Alperen Sengun,HOU,pts,20.5,-110,-120,11.0,16.0,17.1,10.0,11.5,0.623,0.099,-0.168,False,False,1.02,False,0.0,False,2,1,25.0
+False,"MIL @ HOU (2:36 - 2nd, 37-62)",Kevin Durant,HOU,pts,19.5,-105,-125,8.0,14.0,16.1,12.0,10.2,0.345,-0.167,0.099,False,False,1.0,False,0.0,False,2,1,25.0
+False,"MIL @ HOU (2:36 - 2nd, 37-62)",Tyler Herro,MIL,pts,18.5,-130,100,8.0,16.0,16.5,11.0,10.4,0.446,-0.119,0.054,False,False,1.0,False,2.0,False,2,1,-25.0
+False,"MIL @ HOU (2:36 - 2nd, 37-62)",Fred VanVleet,HOU,pts,16.5,-105,-125,11.0,13.0,14.2,6.0,7.0,0.634,0.122,-0.189,False,False,2.02,True,1.0,False,2,1,25.0
+False,"MIL @ HOU (2:36 - 2nd, 37-62)",Jabari Smith Jr,HOU,pts,10.5,-110,-120,4.0,13.0,15.0,7.0,6.7,0.476,-0.047,-0.022,False,False,1.0,False,1.0,False,2,1,25.0
+False,"MIL @ HOU (2:36 - 2nd, 37-62)",Kel'el Ware,MIL,pts,7.5,-125,-105,2.0,13.0,13.3,6.0,5.7,0.473,-0.082,0.014,False,True,1.0,False,1.0,False,2,1,-25.0
+False,"MIL @ HOU (2:36 - 2nd, 37-62)",Alperen Sengun,HOU,reb,9.5,114,-145,5.0,16.0,17.1,5.0,4.6,0.46,-0.007,-0.052,False,False,1.02,False,0.0,False,2,1,25.0
+False,"MIL @ HOU (2:36 - 2nd, 37-62)",Kel'el Ware,MIL,reb,8.5,-140,110,5.0,13.0,13.3,4.0,4.5,0.61,0.026,-0.086,False,True,1.0,False,1.0,False,2,1,-25.0
+False,"MIL @ HOU (2:36 - 2nd, 37-62)",Jabari Smith Jr,HOU,reb,7.5,-130,100,5.0,13.0,15.0,3.0,3.4,0.621,0.055,-0.121,False,False,1.0,False,1.0,False,2,1,25.0
+False,"MIL @ HOU (2:36 - 2nd, 37-62)",Fred VanVleet,HOU,reb,4.5,175,-230,3.0,13.0,14.2,2.0,1.7,0.473,0.109,-0.17,True,False,2.02,True,1.0,False,2,1,25.0
+False,"MIL @ HOU (2:36 - 2nd, 37-62)",Fred VanVleet,HOU,3pm,4.5,145,-188,3.0,13.0,14.2,2.0,1.5,0.398,-0.01,-0.051,True,False,2.02,True,1.0,False,2,1,25.0
+False,"MIL @ HOU (2:36 - 2nd, 37-62)",Tyler Herro,MIL,3pm,3.5,114,-145,2.0,16.0,16.5,2.0,1.5,0.413,-0.055,-0.005,False,False,1.0,False,2.0,False,2,1,-25.0
+False,"MIL @ HOU (2:36 - 2nd, 37-62)",Jabari Smith Jr,HOU,3pm,0.5,-210,160,0.0,13.0,15.0,1.0,0.8,0.504,-0.173,0.111,True,False,1.0,False,1.0,False,2,1,25.0
+False,"MIL @ HOU (2:36 - 2nd, 37-62)",Kevin Durant,HOU,3pm,0.5,-180,140,0.0,14.0,16.1,1.0,0.6,0.431,-0.212,0.152,True,False,1.0,False,0.0,False,2,1,25.0
+False,"MIL @ HOU (2:36 - 2nd, 37-62)",Kel'el Ware,MIL,3pm,0.5,-105,-125,0.0,13.0,13.3,1.0,0.4,0.329,-0.183,0.115,False,True,1.0,False,1.0,False,2,1,-25.0
