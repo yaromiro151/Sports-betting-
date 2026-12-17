@@ -292,8 +292,11 @@ def grade(day: str, box: pd.DataFrame | None = None, log: pd.DataFrame | None = 
     g = last.assign(played=last.key.map(lambda k: bool(mins.get(k, 0) and mins.get(k, 0) > 0)),
                     actual_min=last.key.map(lambda k: float(mins.get(k, 0) or 0)),
                     l10_min=last.key.map(l10))
-    if save:
-        g.to_csv(GRADED, mode="a", header=not GRADED.exists(), index=False)
+    if save:  # re-grading a day replaces its rows (a second run used to append duplicates, Dec 17)
+        old = pd.read_csv(GRADED) if GRADED.exists() else pd.DataFrame()
+        if len(old):
+            old = old[old.day != day]
+        pd.concat([old, g], ignore_index=True).to_csv(GRADED, index=False)
     res: dict = {"day": day, "rows": int(len(g))}
     for src in ("official", "espn"):
         s = g[g.source == src]

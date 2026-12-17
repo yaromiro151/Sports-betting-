@@ -130,3 +130,18 @@ def test_grade_scores_status_minutes_and_disagreements():
     assert r["disagree"][0]["player"] == "Damian Lillard"
     assert r["minutes_mae_rotowire"] == 4.0 and r["minutes_mae_last10"] == 1.0
     assert r["starters_right"] == "1/1"
+
+
+def test_grade_twice_replaces_the_day(tmp_path, monkeypatch):
+    """Dec 17: re-running `newsfeed grade <day>` appended a second copy of the day's rows."""
+    monkeypatch.setattr(N, "GRADED", tmp_path / "graded.csv")
+    day = "2026-12-15"
+    log = pd.DataFrame([dict(ts_utc="2026-12-15T19:30Z", day=day, source="official", team="SA",
+                             player="Dylan Harper", key=N.name_key("Dylan Harper"), status="Available",
+                             proj_min=None, starter=None)])
+    box = pd.DataFrame([dict(game_date=day, team="SA", player="Dylan Harper", min=28, starter=True)])
+    pd.DataFrame([dict(day="2026-12-14", source="official", player="Old Row")]).to_csv(N.GRADED, index=False)
+    N.grade(day, box=box, log=log)
+    N.grade(day, box=box, log=log)
+    g = pd.read_csv(N.GRADED)
+    assert (g.day == day).sum() == 1 and (g.day == "2026-12-14").sum() == 1
