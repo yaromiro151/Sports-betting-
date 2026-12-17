@@ -1,0 +1,45 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,foul3_late,period,starter,team_lead
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Jalen Suggs,ORL,ast,5.5,-115,-115,3.0,12.0,15.5,3.0,2.5,0.44,-0.095,0.025,False,False,1.0,False,1.0,False,2,1,-14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Donovan Mitchell,CLE,ast,5.5,110,-140,3.0,15.0,19.6,3.0,2.9,0.517,0.041,-0.1,False,False,1.0,False,2.0,False,2,1,14.0
+True,"CLE @ ORL (2:40 - 2nd, 52-38)",Kevin Porter Jr.,ORL,ast,4.5,-180,140,2.0,9.0,10.3,3.0,1.2,0.146,-0.497,0.437,False,True,1.0,False,1.0,False,2,0,-14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Jarrett Allen,CLE,ast,2.5,-175,135,2.0,14.0,17.2,1.0,1.3,0.684,0.048,-0.11,True,False,1.0,False,0.0,False,2,1,14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Desmond Bane,ORL,ast,2.5,-154,120,1.0,15.0,19.5,2.0,1.5,0.407,-0.199,0.138,False,False,1.0,False,2.0,False,2,1,-14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Evan Mobley,CLE,ast,2.5,-154,120,1.0,14.0,18.0,2.0,1.6,0.451,-0.156,0.095,True,False,1.0,False,0.0,False,2,1,14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Anthony Black,ORL,ast,2.5,-125,-105,0.0,15.0,17.5,3.0,2.0,0.314,-0.242,0.174,False,True,1.0,False,1.0,False,2,0,-14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Donovan Mitchell,CLE,pts,21.5,-115,-115,7.0,15.0,19.6,15.0,13.7,0.399,-0.136,0.066,False,False,1.0,False,2.0,False,2,1,14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Desmond Bane,ORL,pts,20.5,-115,-115,9.0,15.0,19.5,12.0,10.9,0.405,-0.13,0.06,False,False,1.0,False,2.0,False,2,1,-14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",James Harden,CLE,pts,18.5,-120,-110,9.0,14.0,18.7,10.0,10.8,0.565,0.019,-0.089,False,False,1.0,False,2.0,False,2,1,14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Evan Mobley,CLE,pts,16.5,-110,-120,8.0,14.0,18.0,9.0,9.3,0.532,0.008,-0.077,False,False,1.0,False,0.0,False,2,1,14.0
+True,"CLE @ ORL (2:40 - 2nd, 52-38)",Jalen Suggs,ORL,pts,16.5,100,-130,8.0,12.0,15.5,9.0,6.5,0.249,-0.251,0.186,False,False,1.0,False,1.0,False,2,1,-14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Kevin Porter Jr.,ORL,pts,15.5,100,-130,8.0,9.0,10.3,8.0,6.7,0.358,-0.142,0.077,False,True,1.0,False,1.0,False,2,0,-14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Anthony Black,ORL,pts,12.5,-110,-120,4.0,15.0,17.5,9.0,7.2,0.318,-0.205,0.136,False,True,1.0,False,1.0,False,2,0,-14.0
+True,"CLE @ ORL (2:40 - 2nd, 52-38)",Meleek Thomas,CLE,pts,11.5,-105,-125,8.0,9.0,11.1,4.0,6.5,0.818,0.306,-0.374,False,True,1.0,False,2.0,False,2,0,14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Jarrett Allen,CLE,pts,11.5,100,-130,5.0,14.0,17.2,7.0,7.5,0.567,0.067,-0.132,False,False,1.0,False,0.0,False,2,1,14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Wendell Carter Jr,ORL,pts,10.5,-140,110,5.0,14.0,17.9,6.0,6.8,0.606,0.023,-0.082,False,False,1.0,False,2.0,False,2,1,-14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Peyton Watson,CLE,pts,9.5,-110,-120,4.0,11.0,13.7,6.0,5.4,0.442,-0.082,0.012,False,False,1.0,False,1.0,False,2,0,14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Sam Merrill,CLE,pts,7.5,-120,-110,3.0,13.0,15.4,5.0,4.9,0.514,-0.031,-0.038,False,True,1.0,False,3.0,False,2,1,14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Tristan da Silva,ORL,pts,7.5,-120,-110,0.0,16.0,19.0,8.0,7.2,0.426,-0.12,0.05,False,True,1.0,False,2.0,False,2,1,-14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Goga Bitadze,ORL,pts,6.5,-154,120,3.0,16.0,16.4,4.0,4.6,0.627,0.021,-0.082,False,True,1.0,False,2.0,False,2,1,-14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Wendell Carter Jr,ORL,reb,10.5,-115,-115,6.0,14.0,17.9,5.0,5.4,0.568,0.033,-0.103,False,False,1.0,False,2.0,False,2,1,-14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Jarrett Allen,CLE,reb,8.5,-105,-125,5.0,14.0,17.2,4.0,5.1,0.685,0.173,-0.241,False,False,1.0,False,0.0,False,2,1,14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Evan Mobley,CLE,reb,7.5,-110,-120,3.0,14.0,18.0,5.0,3.9,0.354,-0.17,0.101,False,False,1.0,False,0.0,False,2,1,14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Goga Bitadze,ORL,reb,7.5,110,-140,4.0,16.0,16.4,4.0,4.5,0.607,0.13,-0.19,False,True,1.0,False,2.0,False,2,1,-14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Donovan Mitchell,CLE,reb,4.5,110,-140,2.0,15.0,19.6,3.0,2.5,0.436,-0.04,-0.019,False,False,1.0,False,2.0,False,2,1,14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Desmond Bane,ORL,reb,4.5,135,-175,2.0,15.0,19.5,3.0,2.1,0.344,-0.082,0.02,False,False,1.0,False,2.0,False,2,1,-14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Peyton Watson,CLE,reb,3.5,-145,114,2.0,11.0,13.7,2.0,2.1,0.594,0.002,-0.061,True,False,1.0,False,1.0,False,2,0,14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Tristan da Silva,ORL,reb,3.5,-110,-120,1.0,16.0,19.0,3.0,1.9,0.305,-0.219,0.15,False,True,1.0,False,2.0,False,2,1,-14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Jalen Suggs,ORL,reb,3.5,-105,-125,1.0,12.0,15.5,3.0,2.5,0.442,-0.07,0.002,False,False,1.0,False,1.0,False,2,1,-14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Anthony Black,ORL,reb,3.5,110,-140,1.0,15.0,17.5,3.0,2.3,0.39,-0.086,0.027,False,True,1.0,False,1.0,False,2,0,-14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Kevin Porter Jr.,ORL,reb,3.5,135,-175,1.0,9.0,10.3,3.0,2.0,0.331,-0.095,0.033,False,True,1.0,False,1.0,False,2,0,-14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Sam Merrill,CLE,reb,2.5,140,-180,1.0,13.0,15.4,2.0,1.5,0.433,0.017,-0.076,True,True,1.0,False,3.0,False,2,1,14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Desmond Bane,ORL,3pm,4.5,-145,114,3.0,15.0,19.5,2.0,2.5,0.606,0.014,-0.073,False,False,1.0,False,2.0,False,2,1,-14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",James Harden,CLE,3pm,3.5,135,-175,2.0,14.0,18.7,2.0,1.7,0.443,0.018,-0.08,True,False,1.0,False,2.0,False,2,1,14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Meleek Thomas,CLE,3pm,2.5,-120,-110,2.0,9.0,11.1,1.0,1.2,0.626,0.081,-0.15,True,True,1.0,False,2.0,False,2,0,14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Sam Merrill,CLE,3pm,1.5,-215,165,1.0,13.0,15.4,1.0,1.0,0.583,-0.099,0.039,True,True,1.0,False,3.0,False,2,1,14.0
+True,"CLE @ ORL (2:40 - 2nd, 52-38)",Donovan Mitchell,CLE,3pm,1.5,-120,-110,0.0,15.0,19.6,2.0,1.1,0.293,-0.252,0.183,True,False,1.0,False,2.0,False,2,1,14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Tristan da Silva,ORL,3pm,1.5,100,-130,0.0,16.0,19.0,2.0,1.7,0.444,-0.056,-0.009,False,True,1.0,False,2.0,False,2,1,-14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Kevin Porter Jr.,ORL,3pm,1.5,130,-166,1.0,9.0,10.3,1.0,0.6,0.427,-0.007,-0.051,False,True,1.0,False,1.0,False,2,0,-14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Jalen Suggs,ORL,3pm,1.5,175,-230,0.0,12.0,15.5,2.0,0.7,0.171,-0.193,0.132,False,False,1.0,False,1.0,False,2,1,-14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Anthony Black,ORL,3pm,0.5,-154,120,0.0,15.0,17.5,1.0,0.7,0.475,-0.131,0.07,False,True,1.0,False,1.0,False,2,0,-14.0
+True,"CLE @ ORL (2:40 - 2nd, 52-38)",Peyton Watson,CLE,3pm,0.5,-154,120,0.0,11.0,13.7,1.0,0.5,0.35,-0.257,0.196,True,False,1.0,False,1.0,False,2,0,14.0
+False,"CLE @ ORL (2:40 - 2nd, 52-38)",Evan Mobley,CLE,3pm,0.5,-120,-110,0.0,14.0,18.0,1.0,0.7,0.479,-0.066,-0.003,True,False,1.0,False,0.0,False,2,1,14.0
