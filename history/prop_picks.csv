@@ -602,3 +602,5 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-16,nba,pregame,LAL @ MIN,Quentin Grimes,pts,over,9.5,-102.0,0.626,0.0,W,14.0,0.9803921568627452,False,2026-12-17T01:44Z
 2026-12-16,nba,pregame,LAL @ MIN,Matisse Thybulle,pts,over,5.5,-104.0,0.622,0.0,L,0.0,-1.0,False,2026-12-17T01:44Z
 2026-12-16,nba,pregame,LAL @ MIN,Jaden McDaniels,reb,over,5.5,-127.0,0.678,0.0,L,5.0,-1.0,False,2026-12-17T01:44Z
+2026-12-17,nba,live,DAL @ PHI,Santi Aldama,pts,over,16.5,-130.0,0.781,4.0,,,,False,2026-12-18T01:01Z
+2026-12-17,nba,live,DAL @ PHI,LeBron James,pts,over,20.5,-115.0,0.688,1.0,,,,False,2026-12-18T01:01Z
