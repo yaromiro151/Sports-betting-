@@ -430,3 +430,14 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 - Unchanged: stakes, the 5% / 20% caps and the live 1% cap, the model weight (0.20), the bet-type switches, the market
   check, LIVE_MIN_EDGE, the playbook, props anyway, the fresh-absence BLOCK, the minutes blend, the wind rule and the
   injury re-check.
+
+## Dec 18 (learning review: process checks only; nothing loosened; history/reviews/2026-12-18.md)
+- **The live gate prints each NBA pick's rest** (MISTAKES #68). `preflight.rest_checks` adds `PASS: rest: <team> last
+  played <day> <@/vs opp> (<n> days ...)`, or `... is on the 2nd night of a back-to-back`, read from the box. It is a
+  fact for the audit note, never a verdict. A team's schedule is quoted from that line, not from memory (checklist 8).
+- **Gap-overs shadow judged at 105 graded** (the Dec 14 rule said judge after 100): not a bet. 47-58 (44.8%) against a
+  56.9% break-even, -21.1%; every stat and clean bucket lost (-15.8% to -30.8%). Nothing changes, because it never was
+  a bet type. Whether the daily `shadow log` stops is the user's call (review proposal 1).
+- Unchanged: stakes, the 5% / 20% caps and the live 1% cap, the model weight (0.20), the bet-type switches, the market
+  check, LIVE_MIN_EDGE, the playbook, props anyway, the fresh-absence BLOCK, the minutes blend, the wind rule and the
+  injury re-check.

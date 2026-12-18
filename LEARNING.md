@@ -651,3 +651,35 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   didn't apply.
 - **Not changed:** stakes, caps, model weight, bet types, the market check, LIVE_MIN_EDGE, the playbook, props
   anyway, the fresh-absence BLOCK, the minutes blend, the wind rule, the injury re-check.
+
+## Learning coach review 2026-12-18 (Thu Dec 17: POR @ IND, DAL @ PHI, ATL @ DEN; TNF SF @ LAC; full write-up: history/reviews/2026-12-18.md)
+- **Night:** no system bet and no Challenge bet (pregame 30 BLOCK, 6 WARN; the 49ers props 10 BLOCK, 2 WARN). Bank
+  $443.34. The two DAL @ PHI halftime KEEPs won: Aldama O16.5 (23; 39 minutes with Irving out) and LeBron O20.5 (21,
+  by a half point). +1.64u, +$3.95 at the coded stakes, not confirmed placed.
+- **Blocked-picks record (every Dec 17 BLOCK / WARN side graded as if bet, 1 unit at DK):** 11-24, -8.66u (35 graded,
+  5 VOID). About 16.5 wins were expected at the prices, and the model expected 22.8. NBA 5-9 (-5.05u); NFL 6-15
+  (-3.61u; the 4 graded TD sides netted +4.0u on Juszczyk's +700, so without TDs 5-12, -7.61u). WARN sides 3-5.
+  - The 49ers role BLOCKs were right: Deebo O8.5 rush yds had 1 carry for 4 yards (questionable, shoulder; 1 carry in
+    his previous game), and Keenan Allen O36.5 rec yds had 2-13 on 3 targets (38, 13, 99, 29 yards since Evans returned).
+    The model's 21.6 and 57.1 leaned on old roles: Deebo's 78-yard game, and Allen's Colts and pre-Evans games.
+  - TNF board: model Brier 0.293 against DK 0.248 (44 props). Where the model was 20+ points from DK, its side went 1-7.
+- **Pooled NBA pregame record (Dec 6-17, 256 sides by first verdict):** BLOCK 77-85, -20.5% (118 priced); WARN 31-28,
+  -7.2%; PASS 7-7. The over raw-edge BLOCK: 24-33, -36.5% (57). The line-vs-season WARN: 18-25 (43), but only 6-9 (15)
+  where it was the only flag. Cold-run under WARNs: 11-2 (13). Watch.
+- **Live (2 games, 85 lines):** Brier model 0.2507 against DK 0.2316, best weight 0. The model under-called overs (said
+  45%, DK 50%, hit 52%). Coded playbook 2-0; since the minutes blend 7-10 (17). Props anyway 1-0 (Nesmith O15.5,
+  outside the playbook only because IND was down 9), 88-62 on 150.
+- **Back-to-back halftime overs, now scripted:** 10%+ overs on b2b teams went 12-23 (-36%, 35 lines, 12 games),
+  against 180-144 (+7.2%) for the rest. Inside the coded playbook since Dec 10 there were only 2 (1-1), and 3 in props
+  anyway. Watch, not a filter.
+- **Shadows:**
+  - Gap overs: 105 graded, -21.1%. Recommendation: close it.
+  - News, Dec 15-17 pre-tip: official Out 0 of 156 played, ESPN Out 5 of 119 (all 5 officially Available). Rotowire
+    minutes missed by 5.16 against 4.93 for the last 10 (191); a 50/50 blend 4.77. "PhilonJr." isn't a parser bug: the
+    key matched, and he was a DNP-Coach's Decision (test added).
+- **Mistake #68 (coded):** the halftime note said "PHI played MEM Tuesday"; PHI's last game was Mon Dec 14 @ ORL. The
+  live gate now prints each team's rest from the box (`preflight.rest_checks`, PASS-level). 212 tests pass.
+- **D416 ($400):** settled lost, $0. Curry's DNP (Out at 6:30 PM; the ticket was placed at 7:56 AM) didn't matter,
+  because Black and Lendeborg missed. Early Exit doesn't cover a DNP, so it saved $0.
+- **Not changed:** stakes, caps, model weight, bet types, the market check, LIVE_MIN_EDGE, the playbook, props
+  anyway, the fresh-absence BLOCK, the minutes blend, the wind rule, the injury re-check.

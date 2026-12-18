@@ -1077,6 +1077,42 @@ def minutes_assumption_checks(picks: pd.DataFrame, box: pd.DataFrame) -> dict:
     return out
 
 
+def rest_note(box: pd.DataFrame, team: str, date: str) -> str | None:
+    """The team's last game before `date`, from the box (MISTAKES #68: a halftime KEEP note said "PHI played MEM
+    Tuesday"; PHI's last game was Mon Dec 14 @ ORL). A fact for the auditor to quote, never a verdict: the line is
+    PASS-level. Halftime 10%+ overs on teams on the 2nd night of a back-to-back went 12-23 (35 lines, 12 games,
+    Nov 29-Dec 17; watch, Dec 18 review)."""
+    if box is None or box.empty or not team or team == "?":
+        return None
+    day = pd.Timestamp(date).normalize()
+    tb = box[box.team == team].assign(_d=lambda d: pd.to_datetime(d.game_date))
+    tb = tb[tb._d < day]
+    if tb.empty:
+        return None
+    last = tb.sort_values("_d").iloc[-1]
+    gap = (day - last._d).days
+    where = f"vs {last.opp}" if int(last.get("home", 0) or 0) == 1 else f"@ {last.opp}"
+    when = f"{last._d:%a %b} {last._d.day}"
+    if gap == 1:
+        return (f"rest: {team} is on the 2nd night of a back-to-back (played {when} {where}). Halftime 10%+ overs on "
+                f"back-to-back teams went 12-23 (35 lines, 12 games; watch, Dec 18 review)")
+    return f"rest: {team} last played {when} {where} ({gap} days before this game); not a back-to-back"
+
+
+def rest_checks(picks: pd.DataFrame, box: pd.DataFrame, date: str) -> dict:
+    """{row index: [("PASS", rest note)]} for NBA picks: each pick's team (his last team in `box`) and its last game."""
+    out: dict = {}
+    if box is None or box.empty:
+        return out
+    b = box.sort_values("game_date")
+    team_of = b.groupby(b.player.map(_norm)).team.last()
+    for i, r in picks.iterrows():
+        msg = rest_note(b, team_of.get(_norm(r.player), "?"), date)
+        if msg:
+            out.setdefault(i, []).append(("PASS", msg))
+    return out
+
+
 def _nfl_week(date: str, w: pd.DataFrame) -> int:
     """The NFL week of `date` (from the schedule), so a re-run the next morning ignores that day's games.
     Falls back to one past the last week in the data."""
@@ -1134,6 +1170,9 @@ def run(date: str, wx_homes: set | None = None, extra_csv: str | None = None,
         rosters = nba_rosters(teams) if not out_path(date).name.endswith("-rerun.csv") else {}
         results += nba_checks(nba, priced, box, P.load_injuries(), U.NBA_TEAM_NAMES, rosters, live)
         minutes_warn = minutes_assumption_checks(nba, box)      # MISTAKES #67: a `proj_min` column in --csv
+        if live is not None:     # MISTAKES #68: the team's rest comes from the box, not from memory (PASS-level fact)
+            for i, msgs in rest_checks(nba, box, date).items():
+                minutes_warn.setdefault(i, []).extend(msgs)
     extra = cross_checks(picks)
     for i, msgs in minutes_warn.items():
         extra.setdefault(i, []).extend(msgs)
