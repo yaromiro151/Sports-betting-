@@ -604,3 +604,31 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-16,nba,pregame,LAL @ MIN,Jaden McDaniels,reb,over,5.5,-127.0,0.678,0.0,L,5.0,-1.0,False,2026-12-17T01:44Z
 2026-12-17,nba,live,DAL @ PHI,Santi Aldama,pts,over,16.5,-130.0,0.781,4.0,W,23.0,0.7692307692307692,False,2026-12-18T01:01Z
 2026-12-17,nba,live,DAL @ PHI,LeBron James,pts,over,20.5,-115.0,0.688,1.0,W,21.0,0.8695652173913042,False,2026-12-18T01:01Z
+2026-12-18,nba,pregame,OKC @ CHA,Dennis Schroder,pts,under,10.5,-110.0,0.558,5.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,OKC @ CHA,Christian Anderson,ast,under,2.5,107.0,0.507,5.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,OKC @ CHA,Moussa Diabate,pts,over,8.5,-113.0,0.546,4.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,OKC @ CHA,Bennett Stirtz,pts,over,7.5,-102.0,0.52,4.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,OKC @ CHA,Isaiah Hartenstein,pts,under,7.5,104.0,0.498,2.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,OKC @ CHA,Grant Williams,reb,under,3.5,-135.0,0.581,2.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,GS @ TOR,Allen Graves,pts,under,9.5,-129.0,0.614,5.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,GS @ TOR,Stephen Curry,ast,under,4.5,-146.0,0.599,2.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,LAC @ MIA,Kobe Sanders,pts,under,9.5,-126.0,0.591,5.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,LAC @ MIA,Max Strus,pts,under,8.5,-105.0,0.54,5.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,NY @ WSH,OG Anunoby,reb,over,5.5,-107.0,0.521,1.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,UTAH @ BOS,Sam Hauser,pts,over,5.5,-134.0,0.599,8.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,UTAH @ BOS,Jaxson Hayes,pts,over,6.5,-126.0,0.582,7.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,UTAH @ BOS,Baylor Scheierman,pts,over,7.5,100.0,0.524,6.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,UTAH @ BOS,Brice Sensabaugh,reb,over,3.5,-108.0,0.537,5.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,UTAH @ BOS,Jaren Jackson Jr,pts,over,10.5,-114.0,0.548,4.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,ORL @ BKN,Tristan da Silva,reb,under,3.5,121.0,0.465,3.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,ORL @ BKN,Goga Bitadze,pts,under,8.5,-102.0,0.516,3.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,ORL @ BKN,Kevin Porter Jr.,ast,under,3.5,-107.0,0.524,2.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,CLE @ DET,Meleek Thomas,pts,over,7.5,-111.0,0.541,4.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,CHI @ SA,Julian Champagnie,pts,under,10.5,-123.0,0.567,4.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,HOU @ MEM,Kris Murray,pts,under,6.5,-120.0,0.557,3.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,LAL @ MIN,LaMelo Ball,pts,under,22.5,-123.0,0.561,3.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,PHX @ MIL,Caris LeVert,pts,under,6.5,100.0,0.571,5.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,PHX @ MIL,Kel'el Ware,pts,under,14.5,-121.0,0.575,5.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,PHX @ MIL,Ryan Rollins,pts,under,14.5,-101.0,0.514,3.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,SAC @ NO,Zach LaVine,pts,over,17.5,-111.0,0.534,2.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,SAC @ NO,Maxime Raynaud,reb,under,5.5,107.0,0.493,2.0,,,,False,2026-12-18T16:50Z
