@@ -1,0 +1,107 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,foul3_late,period,starter,team_lead
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Jayson Tatum,BOS,ast,7.5,135,-175,4.0,15.0,17.4,4.0,3.0,0.35,-0.075,0.013,False,False,1.95,True,2.0,False,2,1,23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Jusuf Nurkic,UTAH,ast,6.5,-145,114,4.0,10.0,12.0,3.0,3.7,0.636,0.044,-0.103,False,False,1.0,False,0.0,False,2,0,-23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Derrick White,BOS,ast,4.5,-195,150,3.0,14.0,15.6,2.0,2.5,0.652,-0.009,-0.052,True,False,1.0,False,0.0,False,2,1,23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Keyonte George,UTAH,ast,4.5,-125,-105,2.0,15.0,16.7,3.0,2.6,0.46,-0.096,0.028,False,False,1.0,False,0.0,False,2,1,-23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Payton Pritchard,BOS,ast,2.5,-175,135,1.0,12.0,14.9,2.0,1.8,0.495,-0.141,0.079,True,True,1.0,False,0.0,False,2,0,23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Paul George,BOS,ast,2.5,-130,100,1.0,14.0,15.5,2.0,1.5,0.411,-0.155,0.089,True,False,1.55,True,2.0,False,2,1,23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Jayson Tatum,BOS,pts,35.5,-130,100,22.0,15.0,17.4,14.0,15.6,0.59,0.025,-0.09,False,False,1.95,True,2.0,False,2,1,23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Paul George,BOS,pts,21.5,-115,-115,13.0,14.0,15.5,9.0,10.3,0.614,0.079,-0.149,False,False,1.55,True,2.0,False,2,1,23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Jaren Jackson Jr,UTAH,pts,17.5,105,-135,10.0,9.0,11.4,8.0,8.1,0.521,0.033,-0.095,False,True,1.69,True,1.0,False,2,0,-23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Ace Bailey,UTAH,pts,15.5,100,-130,9.0,13.0,14.6,7.0,7.3,0.548,0.048,-0.113,False,False,1.0,False,2.0,False,2,1,-23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Derrick White,BOS,pts,14.5,-130,100,8.0,14.0,15.6,7.0,7.4,0.559,-0.006,-0.059,False,False,1.0,False,0.0,False,2,1,23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Payton Pritchard,BOS,pts,14.5,-120,-110,7.0,12.0,14.9,8.0,7.4,0.44,-0.105,0.036,False,True,1.0,False,0.0,False,2,0,23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Keyonte George,UTAH,pts,14.5,-105,-125,5.0,15.0,16.7,10.0,9.2,0.431,-0.081,0.013,False,False,1.0,False,0.0,False,2,1,-23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Brice Sensabaugh,UTAH,pts,13.5,-115,-115,8.0,6.0,9.4,6.0,6.1,0.527,-0.008,-0.062,False,True,1.0,False,0.0,False,2,0,-23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Sam Hauser,BOS,pts,10.5,-130,100,6.0,10.0,12.0,5.0,5.0,0.524,-0.041,-0.024,False,True,1.0,False,1.0,False,2,0,23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Lauri Markkanen,UTAH,pts,9.5,-110,-120,2.0,11.0,13.4,8.0,6.9,0.386,-0.138,0.069,False,False,1.0,False,1.0,False,2,1,-23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Mitchell Robinson,BOS,pts,7.5,-120,-110,4.0,9.0,11.1,4.0,3.4,0.42,-0.125,0.056,False,True,1.0,False,1.0,False,2,0,23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Jusuf Nurkic,UTAH,pts,5.5,-140,110,2.0,10.0,12.0,4.0,3.9,0.517,-0.066,0.006,False,False,1.0,False,0.0,False,2,0,-23.0
+True,"UTAH @ BOS (2:48 - 2nd, 44-67)",Neemias Queta,BOS,pts,5.5,-105,-125,0.0,7.0,9.9,6.0,4.1,0.246,-0.266,0.198,False,False,1.0,False,1.0,False,2,1,23.0
+True,"UTAH @ BOS (2:48 - 2nd, 44-67)",Svi Mykhailiuk,UTAH,pts,4.5,-115,-115,0.0,9.0,11.3,5.0,3.4,0.272,-0.263,0.193,False,True,1.0,False,2.0,False,2,0,-23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Jaxson Hayes,UTAH,pts,3.5,100,-130,0.0,11.0,11.5,4.0,4.1,0.549,0.049,-0.114,False,True,1.0,False,2.0,False,2,1,-23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Jusuf Nurkic,UTAH,reb,10.5,-125,-105,6.0,10.0,12.0,5.0,4.9,0.505,-0.051,-0.017,False,False,1.0,False,0.0,False,2,0,-23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Mitchell Robinson,BOS,reb,7.5,114,-145,4.0,9.0,11.1,4.0,3.6,0.459,-0.008,-0.051,False,True,1.0,False,1.0,False,2,0,23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Lauri Markkanen,UTAH,reb,6.5,114,-145,4.0,11.0,13.4,3.0,3.1,0.553,0.086,-0.145,False,False,1.0,False,1.0,False,2,1,-23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Jaxson Hayes,UTAH,reb,6.5,120,-154,4.0,11.0,11.5,3.0,3.2,0.582,0.127,-0.188,False,True,1.0,False,2.0,False,2,1,-23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Neemias Queta,BOS,reb,5.5,105,-135,2.0,7.0,9.9,4.0,2.9,0.325,-0.163,0.1,False,False,1.0,False,1.0,False,2,1,23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Derrick White,BOS,reb,4.5,-105,-125,3.0,14.0,15.6,2.0,2.0,0.556,0.043,-0.111,True,False,1.0,False,0.0,False,2,1,23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Jayson Tatum,BOS,reb,4.5,100,-130,1.0,15.0,17.4,4.0,2.9,0.328,-0.172,0.107,False,False,1.95,True,2.0,False,2,1,23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Jaren Jackson Jr,UTAH,reb,3.5,-160,124,2.0,9.0,11.4,2.0,2.0,0.576,-0.039,-0.023,False,True,1.69,True,1.0,False,2,0,-23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Ace Bailey,UTAH,reb,3.5,110,-140,1.0,13.0,14.6,3.0,2.1,0.357,-0.119,0.06,False,False,1.0,False,2.0,False,2,1,-23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Paul George,BOS,reb,2.5,-180,140,1.0,14.0,15.5,2.0,2.1,0.593,-0.05,-0.01,True,False,1.55,True,2.0,False,2,1,23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Payton Pritchard,BOS,reb,2.5,160,-210,1.0,12.0,14.9,2.0,1.4,0.383,-0.002,-0.06,True,True,1.0,False,0.0,False,2,0,23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Jayson Tatum,BOS,3pm,5.5,105,-135,4.0,15.0,17.4,2.0,1.9,0.5,0.012,-0.074,True,False,1.95,True,2.0,False,2,1,23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Paul George,BOS,3pm,4.5,124,-160,3.0,14.0,15.5,2.0,1.7,0.457,0.011,-0.073,True,False,1.55,True,2.0,False,2,1,23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Sam Hauser,BOS,3pm,3.5,130,-166,2.0,10.0,12.0,2.0,1.3,0.362,-0.073,0.014,True,True,1.0,False,1.0,False,2,0,23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Derrick White,BOS,3pm,2.5,-220,170,2.0,14.0,15.6,1.0,1.2,0.63,-0.058,-0.0,True,False,1.0,False,0.0,False,2,1,23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Brice Sensabaugh,UTAH,3pm,2.5,-154,120,2.0,6.0,9.4,1.0,1.0,0.589,-0.017,-0.044,False,True,1.0,False,0.0,False,2,0,-23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Payton Pritchard,BOS,3pm,1.5,-220,170,1.0,12.0,14.9,1.0,1.1,0.607,-0.08,0.022,True,True,1.0,False,0.0,False,2,0,23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Ace Bailey,UTAH,3pm,1.5,-160,124,1.0,13.0,14.6,1.0,0.8,0.499,-0.116,0.054,False,False,1.0,False,2.0,False,2,1,-23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Lauri Markkanen,UTAH,3pm,1.5,160,-210,0.0,11.0,13.4,2.0,1.1,0.305,-0.08,0.018,False,False,1.0,False,1.0,False,2,1,-23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Svi Mykhailiuk,UTAH,3pm,0.5,-220,170,0.0,9.0,11.3,1.0,0.7,0.475,-0.212,0.154,False,True,1.0,False,2.0,False,2,0,-23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Keyonte George,UTAH,3pm,0.5,-210,160,0.0,15.0,16.7,1.0,0.9,0.532,-0.145,0.083,False,False,1.0,False,0.0,False,2,1,-23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Jaren Jackson Jr,UTAH,3pm,0.5,-110,-120,0.0,9.0,11.4,1.0,0.5,0.352,-0.172,0.103,False,True,1.69,True,1.0,False,2,0,-23.0
+False,"UTAH @ BOS (2:48 - 2nd, 44-67)",Jusuf Nurkic,UTAH,3pm,0.5,230,-315,0.0,10.0,12.0,1.0,0.3,0.213,-0.09,0.028,False,False,1.0,False,0.0,False,2,0,-23.0
+False,"ORL @ BKN (19.6 - 2nd, 51-56)",Jalen Suggs,ORL,pts,26.5,-130,100,19.0,16.0,15.4,8.0,8.4,0.549,-0.016,-0.049,False,False,3.17,True,2.0,False,2,1,-5.0
+False,"ORL @ BKN (19.6 - 2nd, 51-56)",Julius Randle,BKN,pts,24.5,-110,-120,13.0,18.0,18.5,12.0,12.7,0.546,0.022,-0.091,False,False,1.07,False,0.0,False,2,1,5.0
+False,"ORL @ BKN (19.6 - 2nd, 51-56)",Trey Murphy III,BKN,pts,18.5,105,-135,10.0,16.0,17.2,9.0,9.3,0.529,0.041,-0.103,False,False,1.21,False,2.0,False,2,1,5.0
+True,"ORL @ BKN (19.6 - 2nd, 51-56)",Desmond Bane,ORL,pts,16.5,-110,-120,5.0,16.0,17.3,12.0,8.7,0.225,-0.299,0.23,False,False,1.0,False,2.0,False,2,1,-5.0
+False,"ORL @ BKN (19.6 - 2nd, 51-56)",Mikel Brown Jr.,BKN,pts,15.5,-105,-125,7.0,14.0,14.9,9.0,8.2,0.422,-0.09,0.022,False,True,1.0,False,0.0,False,2,1,5.0
+False,"ORL @ BKN (19.6 - 2nd, 51-56)",Anthony Black,ORL,pts,14.5,-110,-120,7.0,15.0,14.8,8.0,6.6,0.346,-0.178,0.109,False,True,1.0,False,0.0,False,2,0,-5.0
+False,"ORL @ BKN (19.6 - 2nd, 51-56)",Tristan da Silva,ORL,pts,12.5,-120,-110,6.0,17.0,16.6,7.0,7.5,0.562,0.016,-0.085,False,True,1.0,False,1.0,False,2,1,-5.0
+False,"ORL @ BKN (19.6 - 2nd, 51-56)",Danny Wolf,BKN,pts,9.5,-115,-115,5.0,13.0,13.7,5.0,5.4,0.575,0.04,-0.11,False,True,1.0,False,1.0,False,2,1,5.0
+True,"ORL @ BKN (19.6 - 2nd, 51-56)",Nikola Vucevic,ORL,pts,8.5,-120,-110,4.0,16.0,10.7,5.0,3.4,0.277,-0.269,0.2,False,True,1.0,False,2.0,False,2,1,-5.0
+False,"ORL @ BKN (19.6 - 2nd, 51-56)",Noah Clowney,BKN,pts,8.5,-110,-120,5.0,13.0,12.7,4.0,4.7,0.632,0.109,-0.178,False,True,1.0,False,0.0,False,2,0,5.0
+False,"ORL @ BKN (19.6 - 2nd, 51-56)",Kevin Porter Jr.,ORL,pts,7.5,-135,105,2.0,10.0,9.5,6.0,5.4,0.437,-0.137,0.075,False,True,1.0,False,1.0,False,2,0,-5.0
+False,"ORL @ BKN (19.6 - 2nd, 51-56)",Jordan Poole,BKN,pts,7.5,-130,100,3.0,9.0,9.0,5.0,4.8,0.494,-0.071,0.006,False,True,1.0,False,2.0,False,2,0,5.0
+False,"ORL @ BKN (19.6 - 2nd, 51-56)",Day'Ron Sharpe,BKN,pts,7.5,110,-140,3.0,14.0,14.7,5.0,4.8,0.49,0.014,-0.074,False,False,1.0,False,2.0,False,2,1,5.0
+False,"ORL @ BKN (19.6 - 2nd, 51-56)",Trey Murphy III,BKN,3pm,3.5,130,-166,2.0,16.0,17.2,2.0,1.4,0.378,-0.057,-0.002,False,False,1.21,False,2.0,False,2,1,5.0
+False,"ORL @ BKN (19.6 - 2nd, 51-56)",Jalen Suggs,ORL,3pm,3.5,175,-230,2.0,16.0,15.4,2.0,1.0,0.274,-0.089,0.029,False,False,3.17,True,2.0,False,2,1,-5.0
+False,"ORL @ BKN (19.6 - 2nd, 51-56)",Desmond Bane,ORL,3pm,2.5,-160,124,1.0,16.0,17.3,2.0,1.8,0.476,-0.139,0.078,False,False,1.0,False,2.0,False,2,1,-5.0
+False,"ORL @ BKN (19.6 - 2nd, 51-56)",Julius Randle,BKN,3pm,2.5,-154,120,2.0,18.0,18.5,1.0,1.1,0.609,0.002,-0.063,False,False,1.07,False,0.0,False,2,1,5.0
+False,"ORL @ BKN (19.6 - 2nd, 51-56)",Tristan da Silva,ORL,3pm,2.5,-105,-125,1.0,17.0,16.6,2.0,1.6,0.429,-0.083,0.016,False,True,1.0,False,1.0,False,2,1,-5.0
+False,"ORL @ BKN (19.6 - 2nd, 51-56)",Mikel Brown Jr.,BKN,3pm,2.5,135,-175,1.0,14.0,14.9,2.0,1.3,0.348,-0.078,0.016,False,True,1.0,False,0.0,False,2,1,5.0
+False,"ORL @ BKN (19.6 - 2nd, 51-56)",Danny Wolf,BKN,3pm,1.5,-166,130,1.0,13.0,13.7,1.0,1.1,0.609,-0.015,-0.044,False,True,1.0,False,1.0,False,2,1,5.0
+False,"ORL @ BKN (19.6 - 2nd, 51-56)",Jordan Poole,BKN,3pm,1.5,-130,100,1.0,9.0,9.0,1.0,0.8,0.491,-0.074,0.009,False,True,1.0,False,2.0,False,2,0,5.0
+False,"ORL @ BKN (19.6 - 2nd, 51-56)",Noah Clowney,BKN,3pm,1.5,-120,-110,1.0,13.0,12.7,1.0,0.7,0.475,-0.071,0.002,False,True,1.0,False,0.0,False,2,0,5.0
+False,"ORL @ BKN (19.6 - 2nd, 51-56)",Nikola Vucevic,ORL,3pm,0.5,160,-210,0.0,16.0,10.7,1.0,0.3,0.259,-0.126,0.064,False,True,1.0,False,2.0,False,2,1,-5.0
+False,"ORL @ BKN (19.6 - 2nd, 51-56)",Kevin Porter Jr.,ORL,3pm,0.5,185,-245,0.0,10.0,9.5,1.0,0.5,0.364,0.013,-0.074,False,True,1.0,False,1.0,False,2,0,-5.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Daniss Jenkins,DET,ast,7.5,120,-154,4.0,16.0,19.5,4.0,2.7,0.295,-0.159,0.098,False,True,1.96,True,0.0,False,2,1,11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Ausar Thompson,DET,ast,6.5,-145,114,3.0,14.0,17.7,4.0,3.1,0.367,-0.224,0.165,False,False,1.0,False,2.0,False,2,1,11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",James Harden,CLE,ast,6.5,-105,-125,3.0,14.0,18.7,4.0,3.3,0.408,-0.104,0.037,False,False,1.0,False,0.0,False,2,1,-11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Kevin Huerter,DET,ast,4.5,114,-145,3.0,15.0,16.6,2.0,2.0,0.557,0.089,-0.148,True,True,1.0,False,1.0,False,2,0,11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Donovan Mitchell,CLE,ast,2.5,-105,-125,0.0,14.0,18.9,3.0,2.0,0.313,-0.199,0.131,False,False,1.15,False,1.0,False,2,1,-11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Donovan Mitchell,CLE,pts,26.5,-120,-110,12.0,14.0,18.9,15.0,14.5,0.457,-0.089,0.019,False,False,1.15,False,1.0,False,2,1,-11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Daniss Jenkins,DET,pts,26.5,100,-130,15.0,16.0,19.5,12.0,11.2,0.432,-0.068,0.003,False,True,1.96,True,0.0,False,2,1,11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Isaiah Joe,DET,pts,16.5,-115,-115,7.0,11.0,15.6,10.0,8.8,0.389,-0.146,0.076,False,True,1.0,False,0.0,False,2,1,11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",James Harden,CLE,pts,15.5,-120,-110,5.0,14.0,18.7,11.0,9.9,0.404,-0.142,0.073,False,False,1.0,False,0.0,False,2,1,-11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Ausar Thompson,DET,pts,14.5,-115,-115,7.0,14.0,17.7,8.0,7.0,0.403,-0.132,0.062,False,False,1.0,False,2.0,False,2,1,11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Evan Mobley,CLE,pts,14.5,-110,-120,5.0,14.0,18.4,10.0,8.9,0.401,-0.122,0.053,False,False,1.0,False,2.0,False,2,1,-11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Duncan Robinson,DET,pts,13.5,105,-135,5.0,13.0,17.1,9.0,8.5,0.457,-0.031,-0.031,False,False,1.0,False,2.0,False,2,1,11.0
+True,"CLE @ DET (2:44 - 2nd, 45-56)",Meleek Thomas,CLE,pts,12.5,-115,-115,9.0,11.0,12.5,4.0,7.2,0.864,0.329,-0.399,False,True,1.0,False,1.0,False,2,0,-11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Kevin Huerter,DET,pts,8.5,-120,-110,4.0,15.0,16.6,5.0,5.7,0.622,0.076,-0.145,False,True,1.0,False,1.0,False,2,0,11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",John Collins,DET,pts,8.5,-105,-125,2.0,14.0,16.5,7.0,6.8,0.494,-0.018,-0.049,False,False,1.0,False,2.0,False,2,1,11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Sam Merrill,CLE,pts,8.5,105,-135,3.0,13.0,15.6,6.0,5.1,0.389,-0.098,0.036,False,True,1.0,False,1.0,False,2,1,-11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Peyton Watson,CLE,pts,7.5,-125,-105,2.0,12.0,14.3,6.0,5.2,0.404,-0.151,0.084,False,False,1.0,False,0.0,False,2,0,-11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Jarrett Allen,CLE,pts,7.5,-105,-125,2.0,13.0,15.3,6.0,6.2,0.538,0.026,-0.093,False,False,1.0,False,3.0,True,2,1,-11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Ausar Thompson,DET,reb,10.5,-145,114,6.0,14.0,17.7,5.0,5.4,0.569,-0.023,-0.037,False,False,1.0,False,2.0,False,2,1,11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",John Collins,DET,reb,10.5,-140,110,8.0,14.0,16.5,3.0,4.7,0.779,0.196,-0.256,False,False,1.0,False,2.0,False,2,1,11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Evan Mobley,CLE,reb,9.5,100,-130,4.0,14.0,18.4,6.0,4.4,0.297,-0.203,0.137,False,False,1.0,False,2.0,False,2,1,-11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Jarrett Allen,CLE,reb,7.5,-115,-115,4.0,13.0,15.3,4.0,4.4,0.585,0.05,-0.12,False,False,1.0,False,3.0,True,2,1,-11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",James Harden,CLE,reb,2.5,-105,-125,0.0,14.0,18.7,3.0,1.8,0.273,-0.239,0.172,False,False,1.0,False,0.0,False,2,1,-11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Duncan Robinson,DET,reb,2.5,105,-135,1.0,13.0,17.1,2.0,1.1,0.3,-0.187,0.125,True,False,1.0,False,2.0,False,2,1,11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Sam Merrill,CLE,reb,2.5,105,-135,1.0,13.0,15.6,2.0,1.5,0.438,-0.049,-0.013,False,True,1.0,False,1.0,False,2,1,-11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Donovan Mitchell,CLE,reb,2.5,120,-154,0.0,14.0,18.9,3.0,1.8,0.263,-0.192,0.131,False,False,1.15,False,1.0,False,2,1,-11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Kevin Huerter,DET,reb,2.5,124,-160,1.0,15.0,16.6,2.0,1.6,0.465,0.019,-0.081,True,True,1.0,False,1.0,False,2,0,11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Daniss Jenkins,DET,3pm,4.5,-115,-115,3.0,16.0,19.5,2.0,1.8,0.474,-0.06,-0.009,True,True,1.96,True,0.0,False,2,1,11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Isaiah Joe,DET,3pm,3.5,-160,124,2.0,11.0,15.6,2.0,1.8,0.471,-0.144,0.082,True,True,1.0,False,0.0,False,2,1,11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Duncan Robinson,DET,3pm,2.5,-125,-105,1.0,13.0,17.1,2.0,1.6,0.436,-0.12,0.052,True,False,1.0,False,2.0,False,2,1,11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Meleek Thomas,CLE,3pm,2.5,100,-130,2.0,11.0,12.5,1.0,1.3,0.654,0.154,-0.219,False,True,1.0,False,1.0,False,2,0,-11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Donovan Mitchell,CLE,3pm,2.5,114,-145,1.0,14.0,18.9,2.0,1.3,0.358,-0.11,0.05,False,False,1.15,False,1.0,False,2,1,-11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",James Harden,CLE,3pm,2.5,130,-166,1.0,14.0,18.7,2.0,1.4,0.389,-0.045,-0.014,False,False,1.0,False,0.0,False,2,1,-11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Sam Merrill,CLE,3pm,2.5,154,-200,1.0,13.0,15.6,2.0,1.1,0.289,-0.105,0.044,False,True,1.0,False,1.0,False,2,1,-11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",John Collins,DET,3pm,0.5,-135,105,0.0,14.0,16.5,1.0,0.8,0.504,-0.071,0.008,True,False,1.0,False,2.0,False,2,1,11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Kevin Huerter,DET,3pm,0.5,-130,100,0.0,15.0,16.6,1.0,0.6,0.415,-0.15,0.085,True,True,1.0,False,1.0,False,2,0,11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Peyton Watson,CLE,3pm,0.5,-125,-105,0.0,12.0,14.3,1.0,0.5,0.358,-0.198,0.13,False,False,1.0,False,0.0,False,2,0,-11.0
+False,"CLE @ DET (2:44 - 2nd, 45-56)",Evan Mobley,CLE,3pm,0.5,105,-135,0.0,14.0,18.4,1.0,0.8,0.497,0.009,-0.071,False,False,1.0,False,2.0,False,2,1,-11.0
