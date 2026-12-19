@@ -632,3 +632,4 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-18,nba,pregame,PHX @ MIL,Ryan Rollins,pts,under,14.5,-101.0,0.514,3.0,,,,False,2026-12-18T16:50Z
 2026-12-18,nba,pregame,SAC @ NO,Zach LaVine,pts,over,17.5,-111.0,0.534,2.0,,,,False,2026-12-18T16:50Z
 2026-12-18,nba,pregame,SAC @ NO,Maxime Raynaud,reb,under,5.5,107.0,0.493,2.0,,,,False,2026-12-18T16:50Z
+2026-12-18,nba,live,OKC @ CHA,Grayson Allen,pts,over,21.5,-130.0,0.736,2.0,,,,False,2026-12-19T01:13Z
