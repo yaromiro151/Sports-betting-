@@ -441,3 +441,27 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 - Unchanged: stakes, the 5% / 20% caps and the live 1% cap, the model weight (0.20), the bet-type switches, the market
   check, LIVE_MIN_EDGE, the playbook, props anyway, the fresh-absence BLOCK, the minutes blend, the wind rule and the
   injury re-check.
+
+## Dec 19 (learning review: process checks only; nothing loosened; history/reviews/2026-12-19.md)
+- **Late line move on a held pick, coded** (MISTAKES #69). `preflight.line_move_checks` compares each unplaced, logged
+  NBA pregame pick with DK's line on the current board. An under whose line rose 1+ since it was logged is BLOCKed: this
+  is the Dec 7 trial rule, which now runs in code instead of by hand. Every other 1+ move is a WARN.
+  - Out of sample (DK snapshots Dec 7-18, 11 slates): after a 1+ rise, the morning under won 40.5% (95% 35-46%)
+    against 46.5% priced (289 props). At the new line it won 52.2% against 53.2%.
+  - The Dec 7 table's other row didn't hold up. After a 1+ fall, the under at the new line won 47.1% against 45.8%
+    (308), about fair; Dec 7 had 37%. So a fall means re-price at DK's line, not drop.
+  - Held cases so far: 4 (Spencer on Dec 8; Bitadze, Rollins and da Silva on Dec 18), 0-4 at the logged line. The rule
+    stays a trial until 20 held cases or the user decides (review proposal 4).
+- **Every non-PASS row says what an override would override** (MISTAKES #70). `preflight.override_kind` adds
+  `PASS: if overridden: INFORMATION BLOCK, not caution (...)` or `... caution only ...`, with news WARNs listed apart.
+  It never changes a verdict. Checklist 22 quotes this line instead of hand labels.
+- **A WAIT is a hold, not a block** (MISTAKES #69, checklists 9 and 22). "No blocks" waives verdicts, not the waitlist.
+  An override with an open WAIT is held until the news, re-checked within 30 minutes of its own tip, and dropped if the
+  news goes against it.
+- **Halftime coverage** (MISTAKES #71). `python -m sportsedge.halftime plan <date>` lists the tip waves with every team
+  in each, and whether a watcher started at the first tip still covers that wave's half (a watcher lasts 2 hours; on
+  Dec 18 the 8:10 PM wave's half came at about 9:20 PM). Run one watcher per wave. The morning grading runs
+  `python -m sportsedge.halftime gaps <yesterday>`: LAC @ MIA (Dec 18) and ATL @ DEN (Dec 17) had no snapshot.
+- Unchanged: stakes, the 5% / 20% caps and the live 1% cap, the model weight (0.20), the bet-type switches, the market
+  check, LIVE_MIN_EDGE, the playbook, props anyway, the fresh-absence BLOCK, the minutes blend, the wind rule and the
+  injury re-check.

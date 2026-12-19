@@ -683,3 +683,47 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   because Black and Lendeborg missed. Early Exit doesn't cover a DNP, so it saved $0.
 - **Not changed:** stakes, caps, model weight, bet types, the market check, LIVE_MIN_EDGE, the playbook, props
   anyway, the fresh-absence BLOCK, the minutes blend, the wind rule, the injury re-check.
+
+## Learning coach review 2026-12-19 (Fri Dec 18: 12 NBA games; full write-up: history/reviews/2026-12-19.md)
+- **Night:** no system bet, no Challenge bet. 11:47: 49 sides, 42 BLOCK. Pre-tip: 0 PASS. Bank $443.34.
+  - The user's 28 "all props, no blocks" overrides went 10-16, 2 VOID: -7.08u, -$23.33 at the coded stakes. DK's prices
+    expected 13.7 wins. None is confirmed placed.
+  - Kept at pre-tip, 7-11; dropped, 3-5. The drops saved $6.02, but the dropped and kept lost at the same rate
+    (about -27%).
+  - Halftime KEEPs 3-0 (Allen, Harris, Achiuwa), +2.26u.
+- **The main session's warning / cleanest labels carried no information:** 6-5 against 2-6 (19 graded; Fisher
+  p = 0.35). The gate's own split gave the same answer: information BLOCK 6-5, policy BLOCK 2-7. Three "cleanest"
+  picks carried information (MISTAKES #70).
+- **Losses (16):** bad luck 5 (3 lost by one; Diabate benched in the 2nd half; Curry's late news, dropped), model
+  error 8, process mistakes 3 (#69: Bitadze, Rollins, Ware).
+- **Late line move, out of sample** (DK snapshots Dec 7-18, 11 slates):
+  - After a 1+ rise by pre-tip, the morning under won 40.5% against 46.5% priced (289; 95% 35-46%). At the new line,
+    52.2% against 53.2%. The Dec 7 finding holds.
+  - After a 1+ fall, the under at the new line won 47.1% against 45.8% (308), about fair. The Dec 7 study's 37% didn't
+    repeat.
+  - Coded: `preflight.late_line_move` BLOCKs a held under whose line rose (#69). Ending the trial and extending it to
+    overs is a proposal.
+- **Gate record, Dec 6-18 (327 NBA pregame sides):**
+  - BLOCK 102-120, -21.1% on 178 priced; Dec 18 alone, 25-35. Jalen Suggs scored 45 against a U14.5 BLOCK.
+  - Fresh-absence WARN unders: 35-48 (83), -21%. Where it decided the verdict, 10-16 (26). Watch until 30.
+  - Hot-run WARN overs: 7-20, all already BLOCKed.
+- **Live (11 games, 379 lines):** Brier model 0.2442 against DK 0.2443, a tie. Pooled Dec 16-18 (924), the best model
+  weight is exactly 0.20.
+  - Coded playbook 4-6 tonight: 3 KEEPs 3-0, the 7 gate stops 1-6, and the role-changed BLOCK 0-3. Since the minutes
+    blend: 11-16 (27).
+  - Props anyway 4-1. Four of the five weren't shown, because the playbook had picks. Watch.
+  - Six in-game exits (Miller, Poeltl, A. Mitchell, Queta, Ingram, Brooks). None was a bet player.
+- **Shadows:**
+  - Gap overs: 148 graded, 47.3% against a 57.1% break-even, -17.3%, every bucket. Close (pending).
+  - News, Dec 15-18:
+    - official Out: 0 of 273 played;
+    - decisive official-vs-ESPN disagreements: official right 24 of 26;
+    - 42 disagreements in all, past the 30 set before pricing.
+  - Rotowire minutes are now a tie with the last 10: 5.08 against 5.06 (312). A 50/50 blend 4.84.
+- **Mistakes #69-#71 (coded, 7 tests, 219 pass):**
+  - #69: held-under rules at pre-tip. `late_line_move`; a WAIT is a hold, not a block.
+  - #70: hand labels. `override_kind` prints "if overridden: INFORMATION BLOCK / caution only".
+  - #71: no LAC @ MIA halftime snapshot (ATL @ DEN, Dec 17). `halftime plan` / `halftime gaps`, and one watcher per
+    tip wave.
+- **Not changed:** stakes, caps, model weight, bet types, the market check, LIVE_MIN_EDGE, the playbook, props
+  anyway, the fresh-absence BLOCK, the minutes blend, the wind rule, the injury re-check.

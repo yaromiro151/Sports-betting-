@@ -68,7 +68,66 @@ def run(teams: list[str], tag: str, date: str | None = None, min_edge: float = L
     return dict(games=games, snapshot=snap, board=board, picks=picks, preflight=pf, credits=credits, anyway=anyway)
 
 
+HALF_AFTER_MIN = 70        # minutes from tip to the late 2nd quarter (Dec 18 snapshots: 01:10Z tips, half ~02:07Z)
+WATCH_LIMIT_MIN = 120      # a background watcher runs at most 2 hours
+
+
+def waves(board: pd.DataFrame) -> pd.DataFrame:
+    """MISTAKES #71: one row per tip time on the day's props board (data/props_<date>.csv: commence, away, home), with
+    every team in that wave, when its late 2nd quarter comes, and when to start a watcher for it. On Dec 18 LAC @ MIA
+    (tip 01:10Z, with four other games) has no halftime snapshot, the second night running a game was missed (ATL @
+    DEN, Dec 17), and a 2-hour watcher started at the 00:10Z first tip ends before the 01:10Z games reach the half.
+    Pass a wave's `teams` straight to `run` so no team is typed from memory."""
+    cols = ["tip_utc", "tip_et", "games", "teams", "half_et", "first_tip_watcher_covers"]
+    if board is None or board.empty or not {"commence", "away", "home"} <= set(board.columns):
+        return pd.DataFrame(columns=cols)
+    g = board.drop_duplicates(["away", "home"]).assign(tip=lambda d: pd.to_datetime(d.commence, utc=True))
+    first = g.tip.min()
+    rows = []
+    for tip, x in g.groupby("tip"):
+        et = tip.tz_convert("America/New_York")
+        half = tip + pd.Timedelta(minutes=HALF_AFTER_MIN)
+        teams = [t for a, h in zip(x.away, x.home) for t in (a, h)]
+        rows.append(dict(tip_utc=tip.strftime("%H:%MZ"), tip_et=et.strftime("%-I:%M %p"),
+                         games=", ".join(f"{a} @ {h}" for a, h in zip(x.away, x.home)), teams=",".join(teams),
+                         half_et=half.tz_convert("America/New_York").strftime("%-I:%M %p"),
+                         first_tip_watcher_covers=bool(half + pd.Timedelta(minutes=15)
+                                                       <= first + pd.Timedelta(minutes=WATCH_LIMIT_MIN))))
+    return pd.DataFrame(rows, columns=cols)
+
+
+def snapshot_gaps(date: str, data_dir: Path | None = None) -> list[str]:
+    """MISTAKES #71: games on the day's props board with no row in any data/nba_live_<date>_*.csv (RULES Dec 6: save
+    every halftime snapshot). The morning grading prints them."""
+    d = Path(data_dir) if data_dir is not None else ROOT / "data"
+    f = d / f"props_{date}.csv"
+    if not f.exists():
+        return []
+    b = pd.read_csv(f, usecols=lambda c: c in ("away", "home"))
+    if not {"away", "home"} <= set(b.columns):
+        return []
+    games = {f"{a} @ {h}" for a, h in zip(b.away, b.home)}
+    seen = set()
+    for s in d.glob(f"nba_live_{date}_*.csv"):
+        x = pd.read_csv(s, usecols=lambda c: c == "game")
+        if "game" in x:
+            seen |= {_game_key(g) for g in x.game.dropna()}
+    return sorted(games - seen)
+
+
 def main(argv=None):
+    import sys
+    argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] in ("plan", "gaps"):     # python -m sportsedge.halftime plan|gaps [YYYY-MM-DD]
+        date = argv[1] if len(argv) > 1 else datetime.now(ZoneInfo("America/New_York")).strftime("%Y-%m-%d")
+        if argv[0] == "plan":
+            f = ROOT / f"data/props_{date}.csv"
+            w = waves(pd.read_csv(f) if f.exists() else pd.DataFrame())
+            print(w.to_string(index=False) if len(w) else f"no props board for {date}")
+        else:
+            gaps = snapshot_gaps(date)
+            print(f"games with no halftime snapshot on {date}: " + (", ".join(gaps) if gaps else "none"))
+        return
     ap = argparse.ArgumentParser()
     ap.add_argument("teams", help="comma separated team abbreviations")
     ap.add_argument("--tag", required=True)

@@ -1113,6 +1113,112 @@ def rest_checks(picks: pd.DataFrame, box: pd.DataFrame, date: str) -> dict:
     return out
 
 
+LATE_MOVE = 1.0     # points: RULES Dec 7 (trial), drop a held under whose line moved 1+ against it by pre-tip
+
+
+def late_line_move(side: str, logged: float, dk_line: float) -> tuple[str, str] | None:
+    """MISTAKES #69 (Dec 18): at the pre-tip review of 28 unplaced overrides, Bitadze U8.5 (DK 8.5 -> 10.5 after
+    Wendell Carter Jr. was ruled out) and Rollins U14.5 (14.5 -> 15.5) were kept, while three unders whose line had
+    fallen were dropped. RULES Dec 7 says to drop a held under whose line rose 1+. The gate showed the moved line only
+    as "line 8.5 isn't on the DK board" (#44), with no direction and no rule. Both lost (11, 19).
+    Out of sample (Dec 19 review, DK snapshots Dec 7-18, 289 props): when the line rose 1+ by pre-tip, the morning under
+    won 40.5% against 46.5% priced, and the under at the new line 52.2% against 53.2%. A fall of 1+ (308): the under at
+    the new line won 47.1% against 45.8%, about fair, so a move toward the pick is a WARN to re-price, not a drop.
+    Overs mirror the unders (a 1+ fall: the morning over won 37% against 46%), but RULES covers unders only: WARN."""
+    if dk_line is None or logged is None or pd.isna(dk_line) or pd.isna(logged):
+        return None
+    move = float(dk_line) - float(logged)
+    if abs(move) < LATE_MOVE:
+        return None
+    against = move if side == "under" else -move
+    way = "rose" if move > 0 else "fell"
+    if against >= LATE_MOVE and side == "under":
+        return ("BLOCK", f"late line move: DK's line {way} {float(logged):g} -> {float(dk_line):g} since this under was "
+                         "logged (1+ against it). RULES Dec 7 (trial): drop a held under whose line moved 1+ against "
+                         "it. Out of sample (Dec 7-18, 289 props) the morning under won 40.5% against 46.5% priced; "
+                         "at the new line 52.2% against 53.2%")
+    if against >= LATE_MOVE:
+        return ("WARN", f"late line move: DK's line {way} {float(logged):g} -> {float(dk_line):g} since this over was "
+                        "logged (1+ against it). The mirror of the Dec 7 under study: the morning over won 37% "
+                        "against 46% priced (308 props, Dec 7-18). Re-price at DK's line or drop it")
+    return ("WARN", f"late line move: DK's line {way} {float(logged):g} -> {float(dk_line):g} since this {side} was "
+                    "logged (toward it): the number left to bet is worse. Re-price at DK's line with staking.single "
+                    "(out of sample the new line was about fair, Dec 7-18)")
+
+
+def line_move_checks(picks: pd.DataFrame, priced: pd.DataFrame, date: str, pp: pd.DataFrame | None = None) -> dict:
+    """{row index: [(level, msg)]} for the day's logged pregame NBA picks ("mine") that aren't placed yet: the logged
+    line against DK's line on today's board (the pre-tip re-price). A placed bet keeps its line (RULES Dec 7)."""
+    out: dict = {}
+    if priced is None or priced.empty or not {"player", "stat", "line"} <= set(priced.columns):
+        return out
+    if pp is None:
+        pp = pd.read_csv(ROOT / "history/prop_picks.csv")
+    pp = pp[(pp.date == date) & (pp.kind != "live")]
+    placed = {(_norm(r.player), r.stat, r.side, float(r.line)) for r in pp.itertuples(index=False)
+              if str(getattr(r, "placed", "")) == "True"}
+    main = {(_norm(p), s): float(ln) for p, s, ln in zip(priced.player, priced.stat, priced.line)}
+    for i, r in picks.iterrows():
+        if r.get("source") != "mine" or pd.isna(r.line):
+            continue
+        if (_norm(r.player), r.stat, r.side, float(r.line)) in placed:
+            continue
+        hit = late_line_move(r.side, float(r.line), main.get((_norm(r.player), r.stat)))
+        if hit:
+            out.setdefault(i, []).append(hit)
+    return out
+
+
+# MISTAKES #70 (Dec 18): the main session labelled the 28 overrides by hand, "warning" for information BLOCKs and
+# "cleanest" for the rest. Three "cleanest" picks carried information: Sensabaugh (model 5.3 vs line 3.5), Rollins (a
+# WAIT on a questionable 34-minute Herro, who was then ruled out) and da Silva (likely replacement starter). Checklist
+# 22 asks the auditor to name information BLOCKs; this prints which kind each non-PASS row is, from the same reasons.
+INFO_FLAGS = [
+    (r"^player is (?:Out|Doubtful|Questionable|Day-To-Day|Suspension|Injured Reserve)", "his own status"),
+    (r"^teammate .* questionable", "a questionable teammate"),
+    (r"^role changed", "role change (minutes)"),
+    (r"^line [\d.]+ vs season avg [\d.]+: role or news changed", "line far from his season"),
+    (r"^model [\d.]+ vs line [\d.]+: data error or news", "model far from the line"),
+    (r"^fresh absence", "a fresh absence"),
+    (r"new starter: started the last game|^likely replacement starter", "replacement starter"),
+    (r"no longer on the roster|^new teammate", "a trade or roster change"),
+    (r"^returning teammate", "a returning teammate"),
+    (r"has no DK props today", "a teammate with no DK props"),
+    (r"^late line move", "late line move"),
+    (r"QB change|stale", "QB change or stale row"),
+    (r"^data says he plays for", "team mismatch"),
+    (r"^in-game exit", "in-game exit"),
+]
+
+
+def _info_tags(out: list, levels: tuple) -> list:
+    tags = []
+    for lvl, msg in out:
+        if lvl in levels:
+            for pat, tag in INFO_FLAGS:
+                if re.search(pat, msg) and tag not in tags:
+                    tags.append(tag)
+    return tags
+
+
+def override_kind(out: list) -> tuple[str, str] | None:
+    """A PASS-level line for any row that isn't PASS: is overriding it overriding news and role (an information BLOCK or
+    WAIT, the ones checklist 22 says to name) or only the system's caution (bet-type switches, the rule, raw edge, the
+    market check, the bar)? News WARNs (a fresh absence or a replacement starter on an under, a returning teammate on
+    an over) are listed apart: they point against the pick but aren't verdicts. Never changes a verdict."""
+    if max((lvl for lvl, _ in out), key=RANK.get, default="PASS") == "PASS":
+        return None
+    hard = _info_tags(out, ("BLOCK", "WAIT"))
+    soft = [t for t in _info_tags(out, ("WARN",)) if t not in hard]
+    news = f" News WARNs against it: {'; '.join(soft)}." if soft else ""
+    if hard:
+        hold = " A WAIT is a hold until the news, not a verdict: \"no blocks\" doesn't waive it." if any(
+            lvl == "WAIT" for lvl, _ in out) else ""
+        return ("PASS", f"if overridden: INFORMATION BLOCK, not caution ({'; '.join(hard)}). Name it to the user that "
+                        f"way (checklist 22, MISTAKES #70).{hold}{news}")
+    return ("PASS", "if overridden: caution only (policy, market or edge-size checks; no news or role verdict)." + news)
+
+
 def _nfl_week(date: str, w: pd.DataFrame) -> int:
     """The NFL week of `date` (from the schedule), so a re-run the next morning ignores that day's games.
     Falls back to one past the last week in the data."""
@@ -1173,12 +1279,18 @@ def run(date: str, wx_homes: set | None = None, extra_csv: str | None = None,
         if live is not None:     # MISTAKES #68: the team's rest comes from the box, not from memory (PASS-level fact)
             for i, msgs in rest_checks(nba, box, date).items():
                 minutes_warn.setdefault(i, []).extend(msgs)
+        else:                    # MISTAKES #69: a held pick's DK line moved since it was logged (the pre-tip check)
+            for i, msgs in line_move_checks(nba, priced, date).items():
+                minutes_warn.setdefault(i, []).extend(msgs)
     extra = cross_checks(picks)
     for i, msgs in minutes_warn.items():
         extra.setdefault(i, []).extend(msgs)
     rows = []
     for (p, team, out), idx in zip(results, list(nfl.index) + list(nba.index)):
         out = out + extra.get(idx, [])
+        kind = override_kind(out)        # MISTAKES #70: information or caution, from the reasons, not by hand
+        if kind:
+            out.append(kind)
         verdict = max((lvl for lvl, _ in out), key=RANK.get, default="PASS")
         rows.append(dict(source=p.source, sport=p.sport, game=p.game, team=team, player=p.player, stat=p.stat,
                          side=p.side, line=p.line, verdict=verdict,

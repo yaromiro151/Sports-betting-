@@ -420,3 +420,32 @@ date,kind,game,player,stat,side,line,final,result,minutes,usual_min,line_vs_avg,
 2026-12-16,pregame,LAL @ MIN,Jaden McDaniels,reb,over,5.5,5.0,L,39.0,34.0,0.83,False,True,Bones Hyland,,,
 2026-12-17,live,DAL @ PHI,Santi Aldama,pts,over,16.5,23.0,W,39.0,15.4,2.56,False,False,Kyrie Irving,,,
 2026-12-17,live,DAL @ PHI,LeBron James,pts,over,20.5,21.0,W,38.0,32.6,1.17,False,False,,Kyrie Irving,,
+2026-12-18,pregame,OKC @ CHA,Dennis Schroder,pts,under,10.5,6.0,W,23.0,22.3,1.23,False,False,Coby White,Alex Caruso,,Ajay Mitchell
+2026-12-18,pregame,OKC @ CHA,Christian Anderson,ast,under,2.5,4.0,L,25.0,18.7,1.09,False,False,Coby White,Alex Caruso,,Ajay Mitchell
+2026-12-18,pregame,OKC @ CHA,Moussa Diabate,pts,over,8.5,7.0,L,16.0,31.2,0.81,True,False,Coby White,Alex Caruso,,Ajay Mitchell
+2026-12-18,pregame,OKC @ CHA,Bennett Stirtz,pts,over,7.5,7.0,L,26.0,22.0,0.86,False,True,Alex Caruso,Coby White,Ajay Mitchell,
+2026-12-18,pregame,OKC @ CHA,Isaiah Hartenstein,pts,under,7.5,11.0,L,30.0,28.9,0.96,False,False,Alex Caruso,Coby White,Ajay Mitchell,
+2026-12-18,pregame,OKC @ CHA,Grant Williams,reb,under,3.5,4.0,L,29.0,21.2,1.35,False,True,Coby White,Alex Caruso,,Ajay Mitchell
+2026-12-18,pregame,GS @ TOR,Allen Graves,pts,under,9.5,12.0,L,27.0,24.9,1.52,False,False,Scottie Barnes,Draymond Green,,
+2026-12-18,pregame,GS @ TOR,Stephen Curry,ast,under,4.5,7.0,L,34.0,27.6,1.19,False,False,Draymond Green,Scottie Barnes,,
+2026-12-18,pregame,LAC @ MIA,Kobe Sanders,pts,under,9.5,6.0,W,26.0,13.4,1.47,False,False,Derrick Jones Jr.; Rui Hachimura,Davion Mitchell,Brandon Ingram,
+2026-12-18,pregame,LAC @ MIA,Max Strus,pts,under,8.5,8.0,W,26.0,24.2,1.17,False,False,Derrick Jones Jr.; Rui Hachimura,Davion Mitchell,Brandon Ingram,
+2026-12-18,pregame,NY @ WSH,OG Anunoby,reb,over,5.5,2.0,L,33.0,34.4,0.95,False,False,Landry Shamet,Anthony Davis,,
+2026-12-18,pregame,UTAH @ BOS,Sam Hauser,pts,over,5.5,14.0,W,24.0,21.2,0.68,False,False,,,Neemias Queta,
+2026-12-18,pregame,UTAH @ BOS,Jaxson Hayes,pts,over,6.5,1.0,L,18.0,21.5,0.67,False,False,,,,Neemias Queta
+2026-12-18,pregame,UTAH @ BOS,Brice Sensabaugh,reb,over,3.5,1.0,L,21.0,26.0,0.87,False,False,,,,Neemias Queta
+2026-12-18,pregame,UTAH @ BOS,Jaren Jackson Jr,pts,over,10.5,17.0,W,17.0,22.8,0.7,False,False,,,,Neemias Queta
+2026-12-18,pregame,ORL @ BKN,Tristan da Silva,reb,under,3.5,4.0,L,33.0,29.5,0.97,False,True,Wendell Carter Jr.,,,
+2026-12-18,pregame,ORL @ BKN,Goga Bitadze,pts,under,8.5,11.0,L,34.0,24.7,1.54,False,False,Wendell Carter Jr.,,,
+2026-12-18,pregame,ORL @ BKN,Kevin Porter Jr.,ast,under,3.5,1.0,W,18.0,18.0,1.31,False,False,Wendell Carter Jr.,,,
+2026-12-18,pregame,CLE @ DET,Meleek Thomas,pts,over,7.5,16.0,W,23.0,20.1,0.63,False,False,,,,
+2026-12-18,pregame,CHI @ SA,Julian Champagnie,pts,under,10.5,14.0,L,31.0,30.0,1.05,False,False,,,,
+2026-12-18,pregame,HOU @ MEM,Kris Murray,pts,under,6.5,0.0,W,23.0,28.9,1.49,False,False,,,,
+2026-12-18,pregame,LAL @ MIN,LaMelo Ball,pts,under,22.5,28.0,L,32.0,30.5,1.24,False,False,,,,
+2026-12-18,pregame,PHX @ MIL,Kel'el Ware,pts,under,14.5,27.0,L,36.0,27.9,1.38,False,False,Tyler Herro,,,Dillon Brooks
+2026-12-18,pregame,PHX @ MIL,Ryan Rollins,pts,under,14.5,19.0,L,33.0,27.5,1.24,False,False,Tyler Herro,,,Dillon Brooks
+2026-12-18,pregame,SAC @ NO,Zach LaVine,pts,over,17.5,24.0,W,27.0,32.1,0.88,False,False,Keegan Murray,,,
+2026-12-18,pregame,SAC @ NO,Maxime Raynaud,reb,under,5.5,4.0,W,11.0,18.4,1.25,False,False,Keegan Murray,,,
+2026-12-18,live,OKC @ CHA,Grayson Allen,pts,over,21.5,28.0,W,36.0,29.1,1.55,False,False,Coby White,Alex Caruso,,Ajay Mitchell
+2026-12-18,live,CHI @ SA,Tobias Harris,reb,over,7.5,12.0,W,23.0,18.5,1.5,False,False,,,,
+2026-12-18,live,SAC @ NO,Precious Achiuwa,pts,over,16.5,21.0,W,37.0,20.3,1.72,False,False,Keegan Murray,,,
