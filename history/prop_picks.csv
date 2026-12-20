@@ -613,7 +613,7 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-18,nba,pregame,GS @ TOR,Allen Graves,pts,under,9.5,-129.0,0.614,5.0,L,12.0,-1.0,False,2026-12-18T16:50Z
 2026-12-18,nba,pregame,GS @ TOR,Stephen Curry,ast,under,4.5,-146.0,0.599,2.0,L,7.0,-1.0,False,2026-12-18T16:50Z
 2026-12-18,nba,pregame,LAC @ MIA,Kobe Sanders,pts,under,9.5,-126.0,0.591,5.0,W,6.0,0.7936507936507935,False,2026-12-18T16:50Z
-2026-12-18,nba,pregame,LAC @ MIA,Max Strus,pts,under,8.5,-105.0,0.54,5.0,W,8.0,0.9523809523809523,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,LAC @ MIA,Max Strus,pts,under,8.5,-105.0,0.54,5.0,W,8.0,0.9523809523809524,False,2026-12-18T16:50Z
 2026-12-18,nba,pregame,NY @ WSH,OG Anunoby,reb,over,5.5,-107.0,0.521,1.0,L,2.0,-1.0,False,2026-12-18T16:50Z
 2026-12-18,nba,pregame,UTAH @ BOS,Sam Hauser,pts,over,5.5,-134.0,0.599,8.0,W,14.0,0.7462686567164178,False,2026-12-18T16:50Z
 2026-12-18,nba,pregame,UTAH @ BOS,Jaxson Hayes,pts,over,6.5,-126.0,0.582,7.0,L,1.0,-1.0,False,2026-12-18T16:50Z
@@ -631,7 +631,8 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-18,nba,pregame,PHX @ MIL,Kel'el Ware,pts,under,14.5,-121.0,0.575,5.0,L,27.0,-1.0,False,2026-12-18T16:50Z
 2026-12-18,nba,pregame,PHX @ MIL,Ryan Rollins,pts,under,14.5,-101.0,0.514,3.0,L,19.0,-1.0,False,2026-12-18T16:50Z
 2026-12-18,nba,pregame,SAC @ NO,Zach LaVine,pts,over,17.5,-111.0,0.534,2.0,W,24.0,0.900900900900901,False,2026-12-18T16:50Z
-2026-12-18,nba,pregame,SAC @ NO,Maxime Raynaud,reb,under,5.5,107.0,0.493,2.0,W,4.0,1.0700000000000003,False,2026-12-18T16:50Z
+2026-12-18,nba,pregame,SAC @ NO,Maxime Raynaud,reb,under,5.5,107.0,0.493,2.0,W,4.0,1.0700000000000005,False,2026-12-18T16:50Z
 2026-12-18,nba,live,OKC @ CHA,Grayson Allen,pts,over,21.5,-130.0,0.736,2.0,W,28.0,0.7692307692307692,False,2026-12-19T01:13Z
 2026-12-18,nba,live,CHI @ SA,Tobias Harris,reb,over,7.5,-160.0,0.832,5.0,W,12.0,0.625,False,2026-12-19T02:11Z
 2026-12-18,nba,live,SAC @ NO,Precious Achiuwa,pts,over,16.5,-115.0,0.698,1.0,W,21.0,0.8695652173913042,False,2026-12-19T02:11Z
+2026-12-19,nba,live,POR @ CHA,Scoot Henderson,pts,over,17.5,-125.0,0.775,4.0,,,,False,2026-12-20T00:01Z
