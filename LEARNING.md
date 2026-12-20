@@ -727,3 +727,38 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
     tip wave.
 - **Not changed:** stakes, caps, model weight, bet types, the market check, LIVE_MIN_EDGE, the playbook, props
   anyway, the fresh-absence BLOCK, the minutes blend, the wind rule, the injury re-check.
+
+## Learning coach review 2026-12-20 (Sat Dec 19: 4 NBA games; NFL SEA @ PHI, CHI @ BUF; full write-up: history/reviews/2026-12-20.md)
+- **No system or Challenge bet** (11:47: 68 sides, 58 BLOCK, 10 WARN; 0 PASS at pre-tip). Bank $443.34 (6-8).
+- **Halftime KEEPs 1-1** (-0.20u, -$0.80 coded; not confirmed placed): Henderson O17.5 W (18, by half a point, all in
+  regulation); Carter Jr. O9.5 L (7). Carter was variance: 35 minutes, 3 fouls, ATL by 8, 1 of 4 on his usual
+  second-half shot rate. KEEPs since Dec 17: 6-1. The gate's one playbook stop (Kispert reb, role changed) lost.
+- **The dropped Challenge unders:** Milton U29.5 att would have won (24) only because he was hurt with 7:15 left and
+  PHI trailing (McKee threw the last 6). Allen U255.5 would have lost (296). Both drops right (N4, N14).
+- **Blocks graded as if bet (92):** 43-49, -3.53u; DK expected 42.9 wins, the model 61.4.
+  - NBA BLOCK 17-9 (+6.08u), the gate's costliest night of 13. 15 of the 17 wins were unders.
+  - NFL BLOCK 19-31 (-7.86u); TDs 2-11.
+  - Dec 6-19 NBA BLOCKs: 119-129, -15.5% (204 priced).
+- **NFL pregame model vs DK (new):** every saved board, Nov 29 - Dec 19, 2,025 two-sided props: Brier 0.2844 against
+  0.2466. Best blend weight 0.00 (8 of 10 slates at 0.05 or less), every stat worse, 10%+ under leans -7.9% (501),
+  QB-stat unders -8.3% (107). Proposal: fit NFL's weight separately at Monday's learn. Not changed.
+- **Live (4 games, 153 lines):** DK better in all 4 (0.2572 against 0.2372). Pooled Dec 16-19 (1,077) best weight 0.10,
+  0.0001 better than 0.20: watch. Playbook since the minutes blend 12-18 (30).
+- **Late line move (DK snapshots, Dec 7-19):**
+  - Unders after a 1+ rise: 42.1% against 46.4% priced (309; Dec 19 went 13 of 20 the other way, mostly a CHI
+    blowout).
+  - Overs after a 1+ fall: 37.0% against 45.9% (335; Dec 19 agreed).
+- **Shadows:**
+  - Gap overs: 156 graded, 47.4% against 57.2%, -17.0%; six of six nights lost.
+  - News, Dec 15-19:
+    - official Out: 0 of 311 played;
+    - decisive disagreements: official right 29 of 32 (the 3 misses were Available players who sat);
+    - 58 in all.
+  - Rotowire minutes: 5.16 against 5.04 for the last 10 (350). Where they differ by 5+: 6.42 against 5.40.
+- **Watch:** the fresh-absence WARN where it decided is 12-17 (29), one short of 30, and Dec 19 went the other way.
+  The season-base WARN where it decided: 5-12 (17).
+- **Mistake #72 (coded, 4 tests, 223 pass):** the morning re-run returned at "No picks to check" before its
+  ungated-live check on live-only days (Dec 17, Dec 19). No cost; `preflight.ungated_report` now always runs and
+  says "all gated".
+- **Not changed:** stakes, caps, model weight, bet types, the market check, LIVE_MIN_EDGE, the playbook, props
+  anyway, the fresh-absence BLOCK, the late-line-move BLOCK, the minutes blend, the wind rule, the injury re-check.

@@ -169,3 +169,15 @@ N19. (Dec 13) Game lines go through `staking.single` at DK's price like props, a
 - Correction (Dec 14 review): Kaleb Johnson O2.5 rush yds was a loss, not a void. He played 2 offensive snaps (nflverse
   snap counts), and DK settles that as action. SNF halftime: 3-1. Dec 13 halftime overrides: 12-8. NFL live model
   calibration and the override record: history/reviews/2026-12-14.md.
+
+### Dec 19 (Sat, week 15): SEA 25 @ PHI 17, CHI 28 @ BUF 34. No card, no Challenge bet (grades: history/reviews/2026-12-20.md)
+| Dropped candidate | Price | Final | Would have | Read right? |
+|---|---|---|---|---|
+| Milton U29.5 att (Challenge) | -119 | 24 | W | Drop right (N4: 25% raw edge; 11:47 market BLOCK). The under came in only because Milton was hurt at 7:15 of the 4th with PHI down 22-17; McKee threw the last 6 (PHI 30) |
+| Allen U255.5 pass yds (Challenge) | -111 | 296 (17/28, 4 TD) | L | Drop right (N14: established elite QB; CHI missing 2 DBs; total 56.5, finished 62) |
+
+- Every NFL BLOCK/WARN side in the two Dec 19 preflight files, graded as if bet: 22-36 (-10.37u); anytime TDs 2-11.
+- **NFL pregame model vs DK, every saved board Nov 29 - Dec 19 (2,025 two-sided props):** Brier 0.2844 against
+  0.2466, best blend weight 0.00, every stat worse than DK. The model's 10%+ under leans won 49.5% (-7.9%, 501), its
+  QB-stat under leans 48.6% (-8.3%, 107). This backs N4 and N14. Fitting NFL's own weight is a proposal (review
+  Dec 20 #5); nothing changed yet. `history/analysis/review-2026-12-20/nfl_calibration.py`.

@@ -1331,6 +1331,28 @@ def save_record(df: pd.DataFrame, out: Path, merge: bool = False) -> pd.DataFram
     return df
 
 
+def ungated_report(date: str) -> list[str]:
+    """The morning re-run's lines for live picks that never went through the live gate (MISTAKES #39, reasons from
+    tracker.log: #48), and one line saying the check ran when every live pick was gated.
+    MISTAKES #72 (Dec 20 review): `main` returned at "No picks to check" before this check, so on a day with live
+    picks and no pregame picks (Dec 17, Dec 19) it never ran."""
+    ug = ungated_live(date)
+    f = ROOT / f"history/preflight/{date}-ungated.csv"
+    why = ({(_norm(r.player), r.stat, float(r.line)): r.reason for r in pd.read_csv(f).itertuples(index=False)}
+           if f.exists() else {})
+    lines = []
+    for r in ug.itertuples(index=False):
+        reason = why.get((_norm(r.player), r.stat, float(r.line)))
+        lines.append(f"UNGATED live pick (MISTAKES #39): {r.player} {r.side} {r.line:g} {r.stat} ({r.game}) has no row "
+                     f"in history/preflight/{date}-live-*.csv" + (f" (logged as: {reason})" if reason else ""))
+    if not lines:
+        picks = pd.read_csv(ROOT / "history/prop_picks.csv")
+        n = int(((picks.date == date) & (picks.kind == "live")).sum())
+        if n:
+            lines.append(f"Live picks for {date}: {n} logged, all gated (MISTAKES #39).")
+    return lines
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("date")
@@ -1341,8 +1363,11 @@ def main(argv=None):
     ap.add_argument("--live", default=None, help="live snapshot CSV: the --csv picks are live picks priced from it")
     a = ap.parse_args(argv)
     df = run(a.date, {t for t in a.wx.split(",") if t}, a.csv, a.live)
-    if df.empty or "verdict" not in df.columns:      # a day with no picks (Dec 9: crashed on the summary line)
+    morning = not a.live and not a.csv      # the morning re-run: also the ungated live check (#39), even with no
+    if df.empty or "verdict" not in df.columns:      # pregame picks (#72); a day with no picks crashed on Dec 9
         print(f"No picks to check for {a.date}.")
+        for line in ungated_report(a.date) if morning else []:
+            print(line)
         return
     pd.set_option("display.width", 250)
     pd.set_option("display.max_colwidth", 140)
@@ -1352,15 +1377,8 @@ def main(argv=None):
     print(df.to_string(index=False))
     print(f"\n{(df.verdict == 'BLOCK').sum()} BLOCK, {(df.verdict == 'WAIT').sum()} WAIT, "
           f"{(df.verdict == 'WARN').sum()} WARN, {(df.verdict == 'PASS').sum()} PASS -> {out}")
-    if not a.live and not a.csv:      # the morning re-run: live picks that never went through the live gate (#39)
-        ug = ungated_live(a.date)
-        why = ROOT / f"history/preflight/{a.date}-ungated.csv"      # reasons given to tracker.log (MISTAKES #48)
-        why = ({(_norm(r.player), r.stat, float(r.line)): r.reason for r in pd.read_csv(why).itertuples(index=False)}
-               if why.exists() else {})
-        for r in ug.itertuples(index=False):
-            reason = why.get((_norm(r.player), r.stat, float(r.line)))
-            print(f"UNGATED live pick (MISTAKES #39): {r.player} {r.side} {r.line:g} {r.stat} ({r.game}) has no row in "
-                  f"history/preflight/{a.date}-live-*.csv" + (f" (logged as: {reason})" if reason else ""))
+    for line in ungated_report(a.date) if morning else []:      # live picks never put through the live gate (#39)
+        print(line)
 
 
 if __name__ == "__main__":
