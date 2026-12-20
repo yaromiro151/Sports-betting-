@@ -1,0 +1,45 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,foul3_late,period,starter,team_lead
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Kingston Flemings,ATL,ast,6.5,100,-130,3.0,13.0,16.9,4.0,3.1,0.373,-0.127,0.062,False,True,1.0,False,2.0,False,2,1,3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Nickeil Alexander-Walker,ATL,ast,5.5,-135,105,4.0,12.0,17.3,2.0,2.3,0.614,0.04,-0.102,False,False,1.0,False,0.0,False,2,1,3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Dyson Daniels,ATL,ast,5.5,-130,100,2.0,13.0,18.1,4.0,2.8,0.316,-0.25,0.184,False,False,1.0,False,0.0,False,2,1,3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Jalen Suggs,ORL,ast,5.5,-105,-125,3.0,14.0,17.4,3.0,2.8,0.497,-0.015,-0.053,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Anthony Black,ORL,ast,4.5,-125,-105,2.0,10.0,13.9,3.0,2.1,0.355,-0.2,0.133,False,True,1.0,False,2.0,False,2,0,-3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Onyeka Okongwu,ATL,ast,3.5,-115,-115,2.0,8.0,14.1,2.0,1.4,0.397,-0.138,0.069,False,False,1.0,False,0.0,False,2,1,3.0
+True,"ORL @ ATL (2:53 - 2nd, 44-47)",Desmond Bane,ORL,ast,2.5,-166,130,1.0,15.0,19.6,2.0,1.3,0.37,-0.254,0.195,False,False,1.84,True,2.0,False,2,1,-3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Desmond Bane,ORL,pts,27.5,100,-130,15.0,15.0,19.6,13.0,12.5,0.453,-0.047,-0.018,False,False,1.84,True,2.0,False,2,1,-3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Tristan da Silva,ORL,pts,18.5,-120,-110,11.0,14.0,17.8,8.0,9.5,0.644,0.099,-0.168,False,True,1.67,True,0.0,False,2,1,-3.0
+True,"ORL @ ATL (2:53 - 2nd, 44-47)",Nickeil Alexander-Walker,ATL,pts,17.5,-120,-110,4.0,12.0,17.3,14.0,10.4,0.229,-0.316,0.247,False,False,1.0,False,0.0,False,2,1,3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Kingston Flemings,ATL,pts,15.5,100,-130,8.0,13.0,16.9,8.0,6.5,0.34,-0.16,0.095,False,True,1.0,False,2.0,False,2,1,3.0
+True,"ORL @ ATL (2:53 - 2nd, 44-47)",Corey Kispert,ATL,pts,15.5,105,-135,9.0,16.0,16.1,7.0,9.7,0.751,0.263,-0.325,False,True,1.0,False,0.0,False,2,0,3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Jalen Suggs,ORL,pts,14.5,-125,-105,7.0,14.0,17.4,8.0,7.8,0.484,-0.072,0.004,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Luguentz Dort,ATL,pts,13.5,-105,-125,6.0,12.0,15.0,8.0,6.1,0.292,-0.221,0.153,False,True,1.0,False,1.0,False,2,1,3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Wendell Carter Jr,ORL,pts,9.5,-125,-105,5.0,17.0,19.5,5.0,7.1,0.761,0.206,-0.273,False,False,1.0,False,2.0,False,2,1,-3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Kevin Porter Jr.,ORL,pts,9.5,105,-135,3.0,10.0,11.5,7.0,6.1,0.408,-0.08,0.017,False,True,1.0,False,1.0,False,2,0,-3.0
+True,"ORL @ ATL (2:53 - 2nd, 44-47)",Onyeka Okongwu,ATL,pts,8.5,-125,-105,0.0,8.0,14.1,9.0,5.8,0.179,-0.377,0.309,False,False,1.0,False,0.0,False,2,1,3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Dyson Daniels,ATL,pts,8.5,110,-140,2.0,13.0,18.1,7.0,4.8,0.242,-0.235,0.175,False,False,1.0,False,0.0,False,2,1,3.0
+True,"ORL @ ATL (2:53 - 2nd, 44-47)",Anthony Black,ORL,pts,7.5,-135,105,0.0,10.0,13.9,8.0,5.1,0.184,-0.391,0.328,False,True,1.0,False,2.0,False,2,0,-3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Zuby Ejiofor,ATL,pts,7.5,-105,-125,5.0,9.0,10.4,3.0,4.0,0.714,0.202,-0.27,False,True,1.0,False,0.0,False,2,0,3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Goga Bitadze,ORL,pts,4.5,-115,-115,0.0,12.0,14.8,5.0,3.8,0.335,-0.2,0.13,False,True,1.0,False,0.0,False,2,1,-3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Goga Bitadze,ORL,reb,8.5,-130,100,4.0,12.0,14.8,5.0,4.4,0.437,-0.129,0.063,False,True,1.0,False,0.0,False,2,1,-3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Jalen Suggs,ORL,reb,8.5,-110,-120,6.0,14.0,17.4,3.0,4.2,0.726,0.203,-0.272,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Dyson Daniels,ATL,reb,7.5,-135,105,3.0,13.0,18.1,5.0,4.3,0.42,-0.155,0.092,False,False,1.0,False,0.0,False,2,1,3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Onyeka Okongwu,ATL,reb,7.5,-105,-125,3.0,8.0,14.1,5.0,3.7,0.32,-0.192,0.124,False,False,1.0,False,0.0,False,2,1,3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Anthony Black,ORL,reb,6.5,-105,-125,4.0,10.0,13.9,3.0,2.8,0.493,-0.019,-0.048,False,True,1.0,False,2.0,False,2,0,-3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Tristan da Silva,ORL,reb,4.5,124,-160,2.0,14.0,17.8,3.0,2.2,0.36,-0.087,0.025,False,True,1.67,True,0.0,False,2,1,-3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Nickeil Alexander-Walker,ATL,reb,3.5,-145,114,2.0,12.0,17.3,2.0,2.0,0.557,-0.035,-0.024,False,False,1.0,False,0.0,False,2,1,3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Corey Kispert,ATL,reb,3.5,-115,-115,2.0,16.0,16.1,2.0,2.6,0.688,0.154,-0.223,False,True,1.0,False,0.0,False,2,0,3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Desmond Bane,ORL,reb,3.5,120,-154,1.0,15.0,19.6,3.0,1.8,0.268,-0.186,0.126,False,False,1.84,True,2.0,False,2,1,-3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Luguentz Dort,ATL,reb,3.5,130,-166,1.0,12.0,15.0,3.0,1.6,0.235,-0.2,0.141,False,True,1.0,False,1.0,False,2,1,3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Zuby Ejiofor,ATL,reb,2.5,-120,-110,1.0,9.0,10.4,2.0,2.2,0.611,0.065,-0.135,False,True,1.0,False,0.0,False,2,0,3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Kingston Flemings,ATL,reb,2.5,130,-166,0.0,13.0,16.9,3.0,1.5,0.194,-0.24,0.181,False,True,1.0,False,2.0,False,2,1,3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Desmond Bane,ORL,3pm,5.5,-175,135,4.0,15.0,19.6,2.0,2.7,0.647,0.011,-0.072,False,False,1.84,True,2.0,False,2,1,-3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Tristan da Silva,ORL,3pm,4.5,-115,-115,3.0,14.0,17.8,2.0,2.2,0.562,0.027,-0.097,False,True,1.67,True,0.0,False,2,1,-3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Luguentz Dort,ATL,3pm,3.5,175,-230,2.0,12.0,15.0,2.0,1.1,0.293,-0.07,0.01,False,True,1.0,False,1.0,False,2,1,3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Kingston Flemings,ATL,3pm,2.5,120,-154,2.0,13.0,16.9,1.0,0.7,0.479,0.025,-0.086,False,True,1.0,False,2.0,False,2,1,3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Corey Kispert,ATL,3pm,1.5,-180,140,1.0,16.0,16.1,1.0,1.6,0.711,0.068,-0.128,False,True,1.0,False,0.0,False,2,0,3.0
+True,"ORL @ ATL (2:53 - 2nd, 44-47)",Nickeil Alexander-Walker,ATL,3pm,1.5,-166,130,0.0,12.0,17.3,2.0,1.3,0.365,-0.259,0.2,False,False,1.0,False,0.0,False,2,1,3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Onyeka Okongwu,ATL,3pm,1.5,150,-195,0.0,8.0,14.1,2.0,0.7,0.168,-0.232,0.171,False,False,1.0,False,0.0,False,2,1,3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Wendell Carter Jr,ORL,3pm,1.5,165,-215,1.0,17.0,19.5,1.0,0.7,0.45,0.073,-0.133,False,False,1.0,False,2.0,False,2,1,-3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Jalen Suggs,ORL,3pm,0.5,-200,154,0.0,14.0,17.4,1.0,0.8,0.501,-0.166,0.105,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Anthony Black,ORL,3pm,0.5,-125,-105,0.0,10.0,13.9,1.0,0.6,0.408,-0.148,0.08,False,True,1.0,False,2.0,False,2,0,-3.0
+False,"ORL @ ATL (2:53 - 2nd, 44-47)",Kevin Porter Jr.,ORL,3pm,0.5,154,-200,0.0,10.0,11.5,1.0,0.5,0.374,-0.02,-0.041,False,True,1.0,False,1.0,False,2,0,-3.0

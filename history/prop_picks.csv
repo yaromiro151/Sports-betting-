@@ -636,3 +636,4 @@ date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,prof
 2026-12-18,nba,live,CHI @ SA,Tobias Harris,reb,over,7.5,-160.0,0.832,5.0,W,12.0,0.625,False,2026-12-19T02:11Z
 2026-12-18,nba,live,SAC @ NO,Precious Achiuwa,pts,over,16.5,-115.0,0.698,1.0,W,21.0,0.8695652173913042,False,2026-12-19T02:11Z
 2026-12-19,nba,live,POR @ CHA,Scoot Henderson,pts,over,17.5,-125.0,0.775,4.0,,,,False,2026-12-20T00:01Z
+2026-12-19,nba,live,ORL @ ATL,Wendell Carter Jr,pts,over,9.5,-125.0,0.761,4.0,,,,False,2026-12-20T01:02Z
