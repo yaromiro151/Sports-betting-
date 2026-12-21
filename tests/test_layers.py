@@ -4,7 +4,9 @@ import pandas as pd
 from sportsedge import staking, usage
 
 
-def test_staking_no_edge_no_stake():
+def test_staking_no_edge_no_stake(monkeypatch):
+    # pin the blend weight these caps were written under; the weekly learn moves the live one (Dec 21)
+    monkeypatch.setattr(staking, "model_weight", lambda: 0.2)
     # model agrees with a fair -110 market -> no stake
     assert staking.single(0.5, -110, 1000)["stake"] == 0
     s = staking.single(0.70, -110, 1000)

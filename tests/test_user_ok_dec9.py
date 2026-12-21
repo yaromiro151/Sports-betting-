@@ -38,7 +38,9 @@ def test_threes_recent_attempts_weighted_point_two():
     assert abs(props.threes_base(g) - (0.8 * 7.0 + 0.2 * 4.0) * pct) < 1e-9
 
 
-def test_live_stakes_capped_at_one_percent():
+def test_live_stakes_capped_at_one_percent(monkeypatch):
+    # pin the blend weight these caps were written under; the weekly learn moves the live one (Dec 21)
+    monkeypatch.setattr(staking, "model_weight", lambda: 0.2)
     assert staking.single(0.90, -110, bankroll=500, side="over", live=True)["stake"] <= 5
     assert staking.single(0.90, -110, bankroll=500, side="over")["stake"] == 10
 

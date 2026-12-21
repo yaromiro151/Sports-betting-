@@ -6,7 +6,9 @@ import pandas as pd
 from sportsedge import props, staking
 
 
-def test_pregame_under_stake_is_capped_at_minimum():
+def test_pregame_under_stake_is_capped_at_minimum(monkeypatch):
+    # pin the blend weight these caps were written under; the weekly learn moves the live one (Dec 21)
+    monkeypatch.setattr(staking, "model_weight", lambda: 0.2)
     under = staking.single(0.80, -110, bankroll=500, side="under")
     over = staking.single(0.80, -110, bankroll=500, side="over")
     live_under = staking.single(0.80, -110, bankroll=500, side="under", live=True)
