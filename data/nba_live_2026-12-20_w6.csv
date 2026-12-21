@@ -1,0 +1,40 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,foul3_late,period,starter,team_lead
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Darius Garland,LAC,ast,7.5,-120,-110,4.0,15.0,18.1,4.0,3.3,0.404,-0.141,0.072,False,False,1.74,True,1.0,False,2,1,-1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",T.J. McConnell,IND,ast,7.5,124,-160,5.0,9.0,9.6,3.0,2.9,0.513,0.066,-0.128,False,True,1.0,False,0.0,False,2,0,1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Pascal Siakam,IND,ast,3.5,-145,114,2.0,14.0,17.1,2.0,1.8,0.511,-0.081,0.022,False,False,1.0,False,0.0,False,2,1,1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Brandon Ingram,LAC,ast,2.5,130,-166,1.0,16.0,16.9,2.0,1.8,0.493,0.058,-0.117,False,False,2.11,True,3.0,True,2,1,-1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Max Strus,LAC,ast,2.5,150,-195,1.0,12.0,13.3,2.0,1.3,0.36,-0.04,-0.021,False,True,1.0,False,0.0,False,2,0,-1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Ivica Zubac,IND,ast,2.5,165,-215,1.0,12.0,15.2,2.0,1.1,0.288,-0.089,0.029,False,False,1.0,False,0.0,False,2,1,1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Brandon Ingram,LAC,pts,27.5,-125,-105,19.0,16.0,16.9,9.0,11.7,0.718,0.163,-0.23,False,False,2.11,True,3.0,True,2,1,-1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Darius Garland,LAC,pts,27.5,-120,-110,16.0,15.0,18.1,12.0,12.7,0.549,0.004,-0.073,False,False,1.74,True,1.0,False,2,1,-1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Pascal Siakam,IND,pts,21.5,-110,-120,8.0,14.0,17.1,14.0,11.5,0.312,-0.211,0.142,False,False,1.0,False,0.0,False,2,1,1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Andrew Nembhard,IND,pts,19.5,-120,-110,11.0,11.0,16.0,9.0,8.0,0.398,-0.147,0.078,False,False,2.48,True,1.0,False,2,1,1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Aaron Nesmith,IND,pts,17.5,100,-130,10.0,13.0,16.4,8.0,8.2,0.523,0.023,-0.088,False,False,1.76,True,0.0,False,2,1,1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Kobe Sanders,LAC,pts,14.5,105,-135,9.0,12.0,12.3,6.0,5.1,0.39,-0.098,0.035,False,True,1.0,False,0.0,False,2,1,-1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Ivica Zubac,IND,pts,12.5,-145,114,5.0,12.0,15.2,8.0,6.8,0.378,-0.214,0.155,False,False,1.0,False,0.0,False,2,1,1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Obi Toppin,IND,pts,12.5,-135,105,8.0,11.0,12.1,5.0,6.9,0.743,0.169,-0.231,False,True,1.0,False,1.0,False,2,0,1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",T.J. McConnell,IND,pts,11.5,-115,-115,8.0,9.0,9.6,4.0,5.2,0.701,0.166,-0.236,False,True,1.0,False,0.0,False,2,0,1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Brook Lopez,LAC,pts,11.5,-105,-125,5.0,13.0,14.6,7.0,7.4,0.555,0.043,-0.111,False,True,1.0,False,0.0,False,2,1,-1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Max Strus,LAC,pts,10.5,105,-135,5.0,12.0,13.3,6.0,4.3,0.276,-0.212,0.149,False,True,1.0,False,0.0,False,2,0,-1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Kelly Oubre Jr.,IND,pts,8.5,-120,-110,2.0,11.0,13.5,7.0,6.2,0.418,-0.127,0.058,False,True,1.0,False,2.0,False,2,0,1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Keaton Wagler,LAC,pts,8.5,-115,-115,2.0,11.0,12.0,7.0,5.9,0.373,-0.162,0.092,False,True,1.0,False,1.0,False,2,0,-1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Ivica Zubac,IND,reb,10.5,100,-130,4.0,12.0,15.2,7.0,5.5,0.324,-0.176,0.111,False,False,1.0,False,0.0,False,2,1,1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Obi Toppin,IND,reb,7.5,-175,135,6.0,11.0,12.1,2.0,3.1,0.761,0.125,-0.187,False,True,1.0,False,1.0,False,2,0,1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Brook Lopez,LAC,reb,6.5,100,-130,4.0,13.0,14.6,3.0,3.2,0.582,0.082,-0.147,False,True,1.0,False,0.0,False,2,1,-1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Max Strus,LAC,reb,5.5,105,-135,3.0,12.0,13.3,3.0,2.4,0.407,-0.081,0.018,False,True,1.0,False,0.0,False,2,0,-1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Darius Garland,LAC,reb,4.5,-105,-125,3.0,15.0,18.1,2.0,1.8,0.501,-0.011,-0.056,False,False,1.74,True,1.0,False,2,1,-1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Brandon Ingram,LAC,reb,4.5,105,-135,2.0,16.0,16.9,3.0,2.6,0.457,-0.031,-0.031,False,False,2.11,True,3.0,True,2,1,-1.0
+True,"IND @ LAC (2:11 - 2nd, 61-60)",Pascal Siakam,IND,reb,4.5,105,-135,1.0,14.0,17.1,4.0,2.3,0.223,-0.265,0.203,False,False,1.0,False,0.0,False,2,1,1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Andrew Nembhard,IND,reb,3.5,-125,-105,2.0,11.0,16.0,2.0,1.5,0.43,-0.125,0.057,False,False,2.48,True,1.0,False,2,1,1.0
+True,"IND @ LAC (2:11 - 2nd, 61-60)",Kelly Oubre Jr.,IND,reb,2.5,114,-145,0.0,11.0,13.5,3.0,1.4,0.173,-0.294,0.235,False,True,1.0,False,2.0,False,2,0,1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Brandon Ingram,LAC,3pm,2.5,-140,110,2.0,16.0,16.9,1.0,0.9,0.547,-0.037,-0.023,False,False,2.11,True,3.0,True,2,1,-1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Obi Toppin,IND,3pm,2.5,-120,-110,2.0,11.0,12.1,1.0,1.0,0.579,0.034,-0.103,False,True,1.0,False,1.0,False,2,0,1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Darius Garland,LAC,3pm,2.5,135,-175,1.0,15.0,18.1,2.0,1.2,0.331,-0.095,0.033,False,False,1.74,True,1.0,False,2,1,-1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Max Strus,LAC,3pm,2.5,154,-200,1.0,12.0,13.3,2.0,0.9,0.242,-0.151,0.091,False,True,1.0,False,0.0,False,2,0,-1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Aaron Nesmith,IND,3pm,1.5,-238,180,1.0,13.0,16.4,1.0,1.0,0.567,-0.137,0.076,False,False,1.76,True,0.0,False,2,1,1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Andrew Nembhard,IND,3pm,1.5,-220,170,1.0,11.0,16.0,1.0,0.9,0.553,-0.135,0.077,False,False,2.48,True,1.0,False,2,1,1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Kobe Sanders,LAC,3pm,1.5,-175,135,1.0,12.0,12.3,1.0,0.8,0.501,-0.136,0.074,False,True,1.0,False,0.0,False,2,1,-1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Brook Lopez,LAC,3pm,1.5,-140,110,1.0,13.0,14.6,1.0,0.9,0.554,-0.029,-0.031,False,True,1.0,False,0.0,False,2,1,-1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Pascal Siakam,IND,3pm,0.5,-180,140,0.0,14.0,17.1,1.0,0.8,0.489,-0.154,0.095,False,False,1.0,False,0.0,False,2,1,1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Kelly Oubre Jr.,IND,3pm,0.5,-154,120,0.0,11.0,13.5,1.0,0.7,0.456,-0.15,0.089,False,True,1.0,False,2.0,False,2,0,1.0
+False,"IND @ LAC (2:11 - 2nd, 61-60)",Keaton Wagler,LAC,3pm,0.5,-110,-120,0.0,11.0,12.0,1.0,0.6,0.421,-0.103,0.034,False,True,1.0,False,1.0,False,2,0,-1.0
