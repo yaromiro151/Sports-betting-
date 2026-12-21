@@ -799,3 +799,8 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 - **Not changed:** stakes, caps, model weight (until the learn runs), bet types, the market check, LIVE_MIN_EDGE, the
   playbook, props anyway, the fresh-absence BLOCK, the late-line-move BLOCK, the minutes blend, the wind rule, the
   injury re-check.
+
+## Review 2026-12-21
+- Graded bets: 613; model weight 0.20 -> 0.10 (best fit 0.10 on 475 bets); bankroll $443 vs peak $500 (89%) -> stakes x1.0
+- OFF nba reb under: 30 bets, return -11%
+- model weight 0.20 -> 0.10 (best fit 0.10 on 475 bets)
