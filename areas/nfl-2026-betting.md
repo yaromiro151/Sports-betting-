@@ -181,3 +181,22 @@ N19. (Dec 13) Game lines go through `staking.single` at DK's price like props, a
   0.2466, best blend weight 0.00, every stat worse than DK. The model's 10%+ under leans won 49.5% (-7.9%, 501), its
   QB-stat under leans 48.6% (-8.3%, 107). This backs N4 and N14. Fitting NFL's own weight is a proposal (review
   Dec 20 #5); nothing changed yet. `history/analysis/review-2026-12-20/nfl_calibration.py`.
+
+### Dec 20 (Sun, week 15): 12 games. No card, no Challenge bet (grades: history/reviews/2026-12-21.md)
+| Dropped candidate | Price | Final | Would have | Read right? |
+|---|---|---|---|---|
+| Sanders U32.5 att (Challenge, `select` $9) | -119 | 25 (15/25, 2 INT) | W (+$7.56) | Rules followed (N4 26% raw edge, N14), result against. NYG -2.5, 41.5: CLE led 10-0 at the half and 10-7 after three and ran 28 times; NYG won 21-13. The N18 "trailing QB" read was thin for a 2.5-point dog |
+| Rudolph U29.5 att | -105 | 43 | L | Drop right: 13-13 after OT, about 10 attempts in OT and over in regulation too |
+
+- The other N14 WARN unders: Daniels U1.5 TD L, Burrow U2.5 TD W, Chase Brown U14.5 att W (13; CAR won 45-20), Sanders
+  U0.5 INT L, Geno Smith U19.5 cmp W (18; NYJ won 35-14) and U0.5 INT L, Higbee U3.5 rec W, Klare U0.5 rec L, Mendoza
+  U0.5 INT L, Aaron Jones U9.5 att W. With Sanders and Rudolph: 6-6, -0.61u. INT unders 0-3.
+- **Rain at GB (--wx flag):** KGRB had light rain until just before the 18:00Z kickoff and again 19:15-19:31Z, 34-37 F,
+  wind 5-9 mph. GB 28, MIA 7 (total 45.5, finished 35). Love 21/31, 215 (U31.5 att, U22.5 cmp, U283.5 yds); Willis 9/15,
+  110. Two-sided passing and receiving overs hit 10 of 28 against DK's 50%. One game, same direction as N20.
+- Every NFL BLOCK side graded as if bet: 64-72 (+16.21u); anytime TDs 7-25 (+11.70u: Love, Prescott, McGowan, Virgil,
+  Tracy, Ayomanor, Bryant); without TDs 57-47 (+4.51u).
+- **NFL pregame model vs DK, every saved board Nov 29 - Dec 20 (2,491 props):** Brier 0.2808 against 0.2461, best
+  weight 0.00 (0.10: 0.2463; 0.20: 0.2472). Dec 20 alone (466) was the model's first good big slate: best weight 0.20,
+  QB-stat under leans 13-9. The weekly learn (Dec 21) fits one weight for all bets with a 0.10 floor.
+  `history/analysis/review-2026-12-21/nfl_calibration.py`.

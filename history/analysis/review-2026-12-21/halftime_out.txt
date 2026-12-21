@@ -1,0 +1,112 @@
+9 games, 373 lines, 352 not stale
+Brier model 0.2604 DK 0.2413; claimed model 0.471 DK 0.499 actual 0.534
+  DET @ BOS  n  38 model 0.2275 DK 0.2345
+  GS @ MIL   n  40 model 0.2733 DK 0.2346
+  HOU @ TOR  n  43 model 0.2482 DK 0.2395
+  IND @ LAC  n  37 model 0.2816 DK 0.2400
+  OKC @ ATL  n  38 model 0.2415 DK 0.2436
+  PHX @ MEM  n  35 model 0.2673 DK 0.2473
+  SA @ NO    n  42 model 0.2433 DK 0.2424
+  SAC @ MIA  n  37 model 0.2643 DK 0.2463
+  UTAH @ CLE n  42 model 0.2962 DK 0.2446
+  model better in 2 of 9 games
+  file w1b   n  43 model 0.2482 DK 0.2395
+  file w2    n  35 model 0.2673 DK 0.2473
+  file w3    n  79 model 0.2813 DK 0.2454
+  file w4    n  80 model 0.2425 DK 0.2429
+  file w5    n  78 model 0.2510 DK 0.2346
+  file w6b   n  37 model 0.2816 DK 0.2400
+  stat 3pm  n  91 model 0.2478 DK 0.2281
+  stat ast  n  56 model 0.2590 DK 0.2323
+  stat pts  n 108 model 0.2627 DK 0.2453
+  stat reb  n  97 model 0.2703 DK 0.2546
+  weight 0.00: Brier 0.2413
+  weight 0.10: Brier 0.2423
+  weight 0.20: Brier 0.2435
+  weight 0.25: Brier 0.2441
+  weight 0.30: Brier 0.2448
+  weight 0.50: Brier 0.2482
+  model 0.00-0.40: n 97, model 0.329, DK 0.444, hit 0.515
+  model 0.40-0.55: n 164, model 0.470, DK 0.508, hit 0.524
+  model 0.55-0.70: n 78, model 0.607, DK 0.541, hit 0.551
+  model 0.70-1.01: n 13, model 0.735, DK 0.556, hit 0.692
+
+10%+ edge overs: 25, 12-13, units -2.53, ROI -0.101
+
+playbook overs (coded filter): 5, 2-3, units -1.46
+    gname         player stat  line  over  now  need  exp_left  final  model_over  dk_over  edge_over  team_lead  ht_tier
+IND @ LAC    Brook Lopez  pts   9.5  -130  5.0   5.0       7.2   21.0       0.770 0.530612      0.204       -0.0        2
+IND @ LAC     Obi Toppin  pts  12.5  -130  8.0   5.0       6.6   16.0       0.713 0.530612      0.147        0.0        2
+IND @ LAC     Obi Toppin  reb   7.5  -160  6.0   2.0       2.9    7.0       0.740 0.579560      0.125        0.0        2
+PHX @ MEM   Jerami Grant  pts  13.5  -120  9.0   5.0       6.0    9.0       0.656 0.510121      0.111        3.0        2
+IND @ LAC Brandon Ingram  pts  27.5  -125 19.0   9.0      11.2   22.0       0.685 0.520305      0.130       -0.0        4
+
+props anyway (coded; fail only the score filter): 11, 5-6, units -2.01, ROI -0.183
+  down 6+: 7, 1-6, units -5.29
+  up 6+: 4, 4-0, units +3.28
+     gname           player stat  line  over  now  need  exp_left  final  model_over  edge_over  team_lead    filt
+UTAH @ CLE Brice Sensabaugh  pts  14.5  -125  9.0   6.0       8.1    9.0       0.730      0.174       -6.0 down 6+
+UTAH @ CLE Jaren Jackson Jr  pts  12.5   105  6.0   7.0       8.4   10.0       0.649      0.162       -6.0 down 6+
+  GS @ MIL Brandon Williams  pts  11.5   100  7.0   5.0       5.8   11.0       0.632      0.132       -6.0 down 6+
+  GS @ MIL Brandon Williams  reb   3.5  -140  3.0   1.0       1.3    3.0       0.698      0.115       -6.0 down 6+
+ DET @ BOS      Paul George  pts  26.5  -125 17.0  10.0      12.7   30.0       0.701      0.145        7.0   up 6+
+ SAC @ MIA      Bam Adebayo  pts  23.5  -120 14.0  10.0      12.1   30.0       0.664      0.118       10.0   up 6+
+   SA @ NO   Stephon Castle  pts  14.5  -105  6.0   9.0      10.4   16.0       0.622      0.110       10.0   up 6+
+   SA @ NO   Jeremiah Fears  pts   4.5  -140  0.0   5.0       7.5   12.0       0.789      0.205      -10.0 down 6+
+   SA @ NO   Jeremiah Fears  reb   4.5  -120  3.0   2.0       2.9    3.0       0.743      0.198      -10.0 down 6+
+   SA @ NO    Devin Vassell  reb   5.5  -145  4.0   2.0       2.9    6.0       0.733      0.141       10.0   up 6+
+ DET @ BOS     John Collins  pts  18.5  -135 12.0   7.0       8.9   16.0       0.698      0.124       -7.0 down 6+
+
+named halftime lines:
+          player stat  line  over  now  final   won  profit  model    dk  lead                                                                                  why  final_min  mins
+      Obi Toppin  pts  12.5  -130  8.0   16.0  True   0.769  0.713 0.531   0.0                                                                                            17.0  11.0
+     Brook Lopez  pts   9.5  -130  5.0   21.0  True   0.769  0.770 0.531  -0.0                                                                                            28.0  14.0
+  Brandon Ingram  pts  27.5  -125 19.0   22.0 False  -1.000  0.685 0.520  -0.0                                                                                            30.0  16.0
+      Obi Toppin  reb   7.5  -160  6.0    7.0 False  -1.000  0.740 0.580   0.0                                                                                            17.0  11.0
+    Jerami Grant  pts  13.5  -120  9.0    9.0 False  -1.000  0.656 0.510   3.0                                                                                            20.0   9.0
+Brice Sensabaugh  pts  14.5  -125  9.0    9.0 False  -1.000  0.730 0.520  -6.0                         team down 6: halftime overs on teams down 6+ broke even (0%)       19.0  11.0
+Jaren Jackson Jr  pts  12.5   105  6.0   10.0 False  -1.000  0.649 0.459  -6.0                         team down 6: halftime overs on teams down 6+ broke even (0%)       21.0  10.0
+     Bam Adebayo  pts  23.5  -120 14.0   30.0  True   0.833  0.664 0.510  10.0 team up 10: halftime overs on teams up 6+ lost 8-10% (starters rest, the pace slows)       34.0  18.0
+  Stephon Castle  pts  14.5  -105  6.0   16.0  True   0.952  0.622 0.480  10.0 team up 10: halftime overs on teams up 6+ lost 8-10% (starters rest, the pace slows)       32.0  16.0
+  Jeremiah Fears  pts   4.5  -140  0.0   12.0  True   0.714  0.789 0.551 -10.0                        team down 10: halftime overs on teams down 6+ broke even (0%)       37.0  18.0
+  Jeremiah Fears  reb   4.5  -120  3.0    3.0 False  -1.000  0.743 0.510 -10.0                        team down 10: halftime overs on teams down 6+ broke even (0%)       37.0  18.0
+   Devin Vassell  reb   5.5  -145  4.0    6.0  True   0.690  0.733 0.559  10.0 team up 10: halftime overs on teams up 6+ lost 8-10% (starters rest, the pace slows)       31.0  15.0
+Brandon Williams  pts  11.5   100  7.0   11.0 False  -1.000  0.632 0.469  -6.0                         team down 6: halftime overs on teams down 6+ broke even (0%)       19.0   9.0
+Brandon Williams  reb   3.5  -140  3.0    3.0 False  -1.000  0.698 0.551  -6.0                         team down 6: halftime overs on teams down 6+ broke even (0%)       19.0   9.0
+     Paul George  pts  26.5  -125 17.0   30.0  True   0.800  0.701 0.520   7.0  team up 7: halftime overs on teams up 6+ lost 8-10% (starters rest, the pace slows)       32.0  13.0
+    John Collins  pts  18.5  -135 12.0   16.0 False  -1.000  0.698 0.541  -7.0                         team down 7: halftime overs on teams down 6+ broke even (0%)       30.0  13.0
+
+10%+ edge unders: 53, 19-34, units -17.80, ROI -0.336
+
+rest of game / projection (not stale, one per player-stat)
+  3pm: n 91, actual 114 / projected 90.7 = 1.26
+  ast: n 56, actual 129 / projected 130.6 = 0.99
+  pts: n 108, actual 863 / projected 819.3 = 1.05
+  reb: n 97, actual 307 / projected 274.5 = 1.12
+minutes left, starter=0: n 35, bias +1.4, MAE 3.1
+minutes left, starter=1: n 86, bias +1.4, MAE 2.6
+     gname           player team  mins  mins_left  starter  pf  team_lead  final_min  act_left  err
+UTAH @ CLE     Jusuf Nurkic UTAH  12.0       14.1        1 2.0       -6.0       20.0       8.0 -6.1
+   SA @ NO       Saddiq Bey   NO  10.0       12.8        0 2.0      -10.0       17.0       7.0 -5.8
+ IND @ LAC       Obi Toppin  IND  11.0       11.5        0 1.0        0.0       17.0       6.0 -5.5
+UTAH @ CLE      Sam Merrill  CLE  12.0       15.2        1 2.0        6.0       22.0      10.0 -5.2
+UTAH @ CLE Brice Sensabaugh UTAH  11.0       12.9        0 1.0       -6.0       19.0       8.0 -4.9
+   SA @ NO       Yves Missi   NO  11.0       12.7        1 0.0      -10.0       19.0       8.0 -4.7
+     gname        player team  mins  mins_left  starter  pf  team_lead  final_min  act_left  err
+ HOU @ TOR    Tari Eason  HOU   9.0       11.6        0 2.0        6.0       28.0      19.0  7.4
+ DET @ BOS Kevin Huerter  DET   9.0       12.2        0 1.0       -7.0       29.0      20.0  7.8
+UTAH @ CLE  Jaxson Hayes UTAH   9.0       11.1        0 0.0       -6.0       28.0      19.0  7.9
+ PHX @ MEM   Kris Murray  MEM  10.0       12.9        1 2.0        3.0       31.0      21.0  8.1
+ PHX @ MEM Cedric Coward  MEM  11.0       15.8        1 0.0        3.0       36.0      25.0  9.2
+ IND @ LAC     Max Strus  LAC  13.0       13.4        0 0.0       -0.0       36.0      23.0  9.6
+
+pooled Dec 16-20: 1429 lines
+  weight 0.00: Brier 0.24177
+  weight 0.10: Brier 0.24193
+  weight 0.15: Brier 0.24209
+  weight 0.20: Brier 0.24231
+  weight 0.25: Brier 0.24259
+  weight 0.30: Brier 0.24292
+  weight 0.50: Brier 0.24482
+  best weight (0.05 grid): 0.00 (0.24177)
+  model under 40%: n 442, model 0.331, DK 0.449, hit 0.425

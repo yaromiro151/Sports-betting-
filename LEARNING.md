@@ -762,3 +762,40 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   says "all gated".
 - **Not changed:** stakes, caps, model weight, bet types, the market check, LIVE_MIN_EDGE, the playbook, props
   anyway, the fresh-absence BLOCK, the late-line-move BLOCK, the minutes blend, the wind rule, the injury re-check.
+
+## Learning coach review 2026-12-21 (Sun Dec 20: 10 NBA games, 12 NFL games; full write-up: history/reviews/2026-12-21.md)
+- **No system or Challenge bet** (11:47: 203 sides, 188 BLOCK, 2 WAIT, 13 WARN; pre-tip 96 BLOCK, 8 WARN, 0 PASS).
+  Bank $443.34 (6-8).
+- **Halftime KEEPs 2-0** (+1.54u, +$3.85 coded; not confirmed placed): Toppin O12.5 (16), Lopez O9.5 (21). KEEPs
+  since Dec 17: 8-1. The three $0-stake playbook drops (Ingram, Toppin reb, Grant) all lost.
+- **The dropped Challenge under would have won:** Sanders U32.5 att, 25 (+$7.56 at $9). CLE led for three quarters,
+  so the trailing-QB script never came until the 4th. The drop followed N4 and N14: bad luck for the drop, not a
+  mistake. The other N14 drops: 6-6 with Sanders, -0.61u; INT unders 0-3.
+- **Blocks graded as if bet (216):** 101-115, +6.94u; DK expected 101.0 wins, the model 153.6.
+  - NBA BLOCK 30-35 (-7.89u), a save night; pregame points unders (off) 12-20.
+  - NFL BLOCK 64-72 (+16.21u), but long-shot TDs 7-25 for +11.70u; without TDs 57-47.
+  - Dec 6-20 NBA BLOCKs: 149-164, -14.7% (269 priced).
+- **Rain at GB** (light, before kickoff and in the 2nd quarter): 35 points against 45.5; every QB volume and yardage
+  line under; pass and receiving overs 10 of 28 (DK 50%). One game, same direction as N20.
+- **NFL pregame model vs DK, 11 slates (2,491 props):** 0.2808 against 0.2461, best weight still 0.00. Dec 20 (466)
+  was the first big slate where 0.20 helped (0.2425 against 0.2437).
+- **Live (9 of 10 games, 352 lines):** DK better in 7 of 9 (0.2604 against 0.2413). Pooled Dec 16-20 (1,429) best weight
+  0.00; 0.20 costs 0.0005. 10%+ halftime unders 19-34. Playbook since the minutes blend 14-21 (35).
+- **Late line move (Dec 7-20):** unders after a 1+ rise 41.1% against 46.4% (343); overs after a 1+ fall 37.5% against
+  45.9% (376). Both held.
+- **Shadows:**
+  - Gap overs: 182 graded, 47.3% against 57.0%, -17.0%; seven of seven nights lost.
+  - News, Dec 15-20: official Out 0 of 403 played; decisive disagreements official right 34 of 38 (all 4 misses
+    Available players who sat; Andrew Wiggins tonight, personal reasons).
+  - Rotowire minutes 4.79 against 4.76 for the last 10 (452), a tie; Rotowire won Dec 20.
+- **Late scratch nobody listed:** Herro (MIL) had DK props past 20:10Z and no listing in any read, and sat. No pick.
+- **Weekly learn due today:** a dry run moves the weight 0.20 to 0.10 (best fit on 475 bets, the floor) and turns NBA
+  pregame rebound unders off (30 bets, -11%).
+- **Watch:** the fresh-absence WARN where it decided reached 31: 13-18, -10.8% (proposal, low-medium). Halftime
+  score-filter overs up 6+ went 4-0.
+- **Mistake #73 (coded, 5 tests, 228 pass):** one watcher for two tip waves 30 minutes apart; WSH @ BKN has no
+  halftime snapshot. `halftime due` is the coded trigger, `run` names games past the half, and `plan` says one watcher
+  per row.
+- **Not changed:** stakes, caps, model weight (until the learn runs), bet types, the market check, LIVE_MIN_EDGE, the
+  playbook, props anyway, the fresh-absence BLOCK, the late-line-move BLOCK, the minutes blend, the wind rule, the
+  injury re-check.

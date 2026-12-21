@@ -465,3 +465,17 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 - Unchanged: stakes, the 5% / 20% caps and the live 1% cap, the model weight (0.20), the bet-type switches, the market
   check, LIVE_MIN_EDGE, the playbook, props anyway, the fresh-absence BLOCK, the minutes blend, the wind rule and the
   injury re-check.
+
+## Dec 21 (learning review: process checks only; nothing loosened; history/reviews/2026-12-21.md)
+- **One watcher per plan row, with a coded trigger** (MISTAKES #73). On Dec 20 one watcher covered WSH @ BKN (20:10Z)
+  and HOU @ TOR (20:40Z) because the plan said `first_tip_watcher_covers` True for both. That column only says a
+  first-tip watcher is still running at that row's half; a watcher fires once. It fired at HOU @ TOR's half, with WSH @
+  BKN in the 3rd, and WSH @ BKN has no halftime snapshot.
+  - `python -m sportsedge.halftime due <teams>` is the watcher's trigger: exit 0 from the last 4 minutes of the 2nd
+    quarter through halftime, or once a listed game is past the half. It says so when two waves share one watcher.
+  - `python -m sportsedge.halftime <teams> --tag <tag>` now prints "NO HALFTIME SNAPSHOT: <game>" for a listed game that
+    is already past the half, instead of leaving it out silently.
+  - `plan` prints "One watcher per row" under the table.
+- Unchanged: stakes, the 5% / 20% caps and the live 1% cap, the model weight (0.20, until today's weekly learn), the
+  bet-type switches, the market check, LIVE_MIN_EDGE, the playbook, props anyway, the fresh-absence BLOCK, the minutes
+  blend, the late-line-move BLOCK, the wind rule and the injury re-check.

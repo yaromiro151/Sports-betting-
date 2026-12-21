@@ -6,6 +6,10 @@
 5. `preflight --live` on the playbook overs; the pick-auditor runs after this, before anything reaches the user
 
     python -m sportsedge.halftime NY,CHA,CHI,ORL --tag 7pm
+
+Coverage (MISTAKES #71, #73): `plan <date>` lists the tip waves (one watcher per row), `due <teams>` is a watcher's
+trigger (exit 0 from the last 4 minutes of the 2nd quarter through halftime, or once a listed game is past the half),
+and `gaps <date>` lists games with no snapshot the next morning.
 """
 from __future__ import annotations
 
@@ -37,17 +41,47 @@ def stakes(picks: pd.DataFrame) -> pd.DataFrame:
                         stake=[s["stake"] for s in out])
 
 
+HALF_DUE_MIN = 4.0        # MISTAKES #73: a game is due from the last 4 minutes of the 2nd quarter through halftime
+
+
+def half_state(g: dict, due_min: float = HALF_DUE_MIN) -> str:
+    """MISTAKES #73. Where a live game (a `live.live_games()` row: period, played minutes) stands against its half:
+    'early' before the last `due_min` minutes of the 2nd quarter, 'due' from then through the halftime break (ESPN
+    keeps period 2 and 24 minutes played at the break), 'past' from the 3rd quarter on."""
+    period = int(g.get("period", 0) or 0)
+    played = float(g.get("played", 0) or 0)
+    if period >= 3:
+        return "past"
+    if period == 2 and played >= 24 - due_min:
+        return "due"
+    return "early"
+
+
+def wave_status(games: list[dict] | None, teams: list[str], due_min: float = HALF_DUE_MIN) -> dict[str, list[str]]:
+    """MISTAKES #73: the listed teams' live games by `half_state`, each as 'AWAY @ HOME (detail)'. On Dec 20 the wave 1
+    snapshot was taken with HOU @ TOR at 2:35 of the 2nd and WSH @ BKN (tipped 30 minutes earlier) at 9:01 of the 3rd.
+    `run` keeps period <= 2 only, so WSH @ BKN dropped out of the snapshot without a word."""
+    want = {t.upper() for t in teams}
+    out: dict[str, list[str]] = {"early": [], "due": [], "past": []}
+    for g in games or []:
+        if g.get("away") in want or g.get("home") in want:
+            out[half_state(g, due_min)].append(f"{g.get('away')} @ {g.get('home')} ({g.get('detail', '')})")
+    return out
+
+
 def run(teams: list[str], tag: str, date: str | None = None, min_edge: float = L.LIVE_MIN_EDGE,
-        priced: pd.DataFrame | None = None) -> dict:
+        priced: pd.DataFrame | None = None, games: list[dict] | None = None) -> dict:
     date = date or datetime.now(ZoneInfo("America/New_York")).strftime("%Y-%m-%d")
     teams = [t.upper() for t in teams]
-    games, credits = [], None
+    games, credits = list(games or []), None
     if priced is None:
         if not os.environ.get("ODDS_API_KEY"):
             raise SystemExit("ODDS_API_KEY not set")
         games, priced, credits = L.check(force=teams)
+    missed = wave_status(games, teams)["past"]     # listed games already in the 3rd: no halftime rows (MISTAKES #73)
     if priced.empty:
-        return dict(games=games, snapshot=None, board=priced, picks=priced, preflight=pd.DataFrame(), credits=credits)
+        return dict(games=games, snapshot=None, board=priced, picks=priced, preflight=pd.DataFrame(), credits=credits,
+                    missed=missed)
     priced = priced[priced.team.isin(teams)]
     if "period" in priced:
         priced = priced[priced.period <= 2]
@@ -65,7 +99,8 @@ def run(teams: list[str], tag: str, date: str | None = None, min_edge: float = L
         pf = pf[pf.source == "extra"]
         pf.to_csv(ROOT / f"history/preflight/{date}-live-{snap.stem}.csv", index=False)
     anyway = L.props_anyway(board, min_edge=min_edge) if not len(picks) else board.iloc[0:0]
-    return dict(games=games, snapshot=snap, board=board, picks=picks, preflight=pf, credits=credits, anyway=anyway)
+    return dict(games=games, snapshot=snap, board=board, picks=picks, preflight=pf, credits=credits, anyway=anyway,
+                missed=missed)
 
 
 HALF_AFTER_MIN = 70        # minutes from tip to the late 2nd quarter (Dec 18 snapshots: 01:10Z tips, half ~02:07Z)
@@ -115,15 +150,47 @@ def snapshot_gaps(date: str, data_dir: Path | None = None) -> list[str]:
     return sorted(games - seen)
 
 
+WATCHER_NOTE = ("One watcher per row: a watcher fires once and takes one snapshot, so every tip time needs its own, even "
+                "when first_tip_watcher_covers is True (that only says a watcher started at the first tip is still "
+                "running at that row's half). Dec 20: one watcher for WSH @ BKN and HOU @ TOR, 30 minutes apart, "
+                "missed WSH @ BKN's half (MISTAKES #73).\nWatcher for a row: until python -m sportsedge.halftime due "
+                "<teams>; do sleep 60; done; then python -m sportsedge.halftime <teams> --tag <tag>")
+
+
+def plan_text(board: pd.DataFrame, date: str = "") -> str:
+    """MISTAKES #71 / #73: the `plan` printout, the waves table and the one-watcher-per-row note."""
+    w = waves(board)
+    if not len(w):
+        return f"no props board for {date}".strip()
+    return w.to_string(index=False) + "\n\n" + WATCHER_NOTE
+
+
+def due_report(games: list[dict] | None, teams: list[str]) -> tuple[int, list[str]]:
+    """MISTAKES #73: the watcher's trigger. Exit code 0 when a listed game is due (last minutes of the 2nd quarter or
+    halftime) or already past the half (snapshot at once; the miss is printed), 1 while all are early or not live.
+    A listed game still early while another is due means two waves were put on one watcher: say so."""
+    st = wave_status(games, teams)
+    lines = [f"{k}: {g}" for k in ("due", "past", "early") for g in st[k]] or ["no listed game is live yet"]
+    if st["past"]:
+        lines.append("past the half: no halftime snapshot for " + ", ".join(st["past"]) + " (MISTAKES #73)")
+    if st["early"] and (st["due"] or st["past"]):
+        lines.append("not at the half yet: " + ", ".join(st["early"]) + ": a separate wave, keep a watcher on it "
+                     "(one watcher per wave, MISTAKES #73)")
+    return (0 if st["due"] or st["past"] else 1), lines
+
+
 def main(argv=None):
     import sys
     argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] == "due":                # python -m sportsedge.halftime due WSH,BKN (exit 0 = snapshot now)
+        code, lines = due_report(L.live_games(), [t for t in (argv[1] if len(argv) > 1 else "").split(",") if t])
+        print("\n".join(lines))
+        raise SystemExit(code)
     if argv and argv[0] in ("plan", "gaps"):     # python -m sportsedge.halftime plan|gaps [YYYY-MM-DD]
         date = argv[1] if len(argv) > 1 else datetime.now(ZoneInfo("America/New_York")).strftime("%Y-%m-%d")
         if argv[0] == "plan":
             f = ROOT / f"data/props_{date}.csv"
-            w = waves(pd.read_csv(f) if f.exists() else pd.DataFrame())
-            print(w.to_string(index=False) if len(w) else f"no props board for {date}")
+            print(plan_text(pd.read_csv(f) if f.exists() else pd.DataFrame(), date))
         else:
             gaps = snapshot_gaps(date)
             print(f"games with no halftime snapshot on {date}: " + (", ".join(gaps) if gaps else "none"))
@@ -138,6 +205,9 @@ def main(argv=None):
     pd.set_option("display.max_colwidth", 160)
     for g in res["games"]:
         print(f"{g['away']} {g['away_score']:.0f} @ {g['home']} {g['home_score']:.0f} | {g['detail']} | period {g['period']}")
+    for m in res.get("missed", []):
+        print(f"NO HALFTIME SNAPSHOT: {m} is past the half, so it isn't in this snapshot (MISTAKES #73). Name it in "
+              "the commit; the morning `halftime gaps` lists it.")
     b = res["board"]
     if b is None or b.empty:
         print("No first-half live board for these teams.")
