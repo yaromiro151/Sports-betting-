@@ -479,3 +479,20 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 - Unchanged: stakes, the 5% / 20% caps and the live 1% cap, the model weight (0.20, until today's weekly learn), the
   bet-type switches, the market check, LIVE_MIN_EDGE, the playbook, props anyway, the fresh-absence BLOCK, the minutes
   blend, the late-line-move BLOCK, the wind rule and the injury re-check.
+
+## Dec 22 (learning review: process checks only; nothing loosened; history/reviews/2026-12-22.md)
+- **The pre-tip gate reads the pre-tip board** (MISTAKES #74). On Dec 20 and 21 the re-priced board was saved as
+  `data/priced_<date>-pretip.csv` and preflight kept reading the 11:47 `priced_<date>.csv`. `preflight.board_path` now
+  takes the `-pretip` board when it exists (NBA and NFL). `--board` / `--nfl-board` override it, and every gate row
+  records the board it was judged on ("board read: ..."). The late-line-move BLOCK (#69) depends on this.
+- **Halftime trigger waits for its row** (follow-up to MISTAKES #73). `python -m sportsedge.halftime due <teams>` exits 0
+  once every listed game is in the last 4 minutes of the 2nd quarter or at halftime, or as soon as one reaches halftime
+  or the 3rd. On Dec 21 it fired on the first game of each row, with the same-tip games 0.4-1.3 game minutes short of
+  the window. It called them "a separate wave", wrongly. That warning now needs a game more than 3 game minutes short
+  of its window when the row fires (`halftime.WAVE_GAP_MIN`). One watcher per row stays.
+- **Noted, not changed:** at the learned weight 0.10, an NBA side at -110 needs about a 26% raw edge for a $1 stake,
+  above the raw-edge BLOCKs (15% overs, 20% NBA unders). So NBA pregame picks and most halftime stakes are effectively
+  paused until the weight moves. The raw-edge BLOCKs stay (review proposal 7).
+- Unchanged: stakes, the 5% / 20% caps and the live 1% cap, the model weight (0.10), the bet-type switches, the market
+  check, LIVE_MIN_EDGE, the playbook, props anyway, the fresh-absence BLOCK, the minutes blend, the late-line-move
+  BLOCK, the wind rule and the injury re-check.

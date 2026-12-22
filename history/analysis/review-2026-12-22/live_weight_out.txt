@@ -1,0 +1,18 @@
+Grayson Allen pts o15.5 (-125/-105, model 0.754): $ at 0.20 3, at 0.10 0
+LeBron James 3pm o4.5 (-166/+130, model 0.738): $ at 0.20 0, at 0.10 0
+LeBron James pts o23.5 (-130/+100, model 0.666): $ at 0.20 0, at 0.10 0
+Walker Kessler reb o13.5 (-140/+110, model 0.693): $ at 0.20 0, at 0.10 0
+
+logged NBA live overs since Dec 10 with a model_p: 20-13, +2.33u (n 33); DK other side found for 25
+  staked at 0.20: 17-12, +1.28u (n 29) | staked at 0.10: 1-3, -2.17u (n 4) | $0 at 0.10: 19-10, +4.50u (n 29)
+  Dec 17 on: 8-1, +5.24u (n 9) | staked at 0.10: 0-0, +0.00u (n 0)
+      date            player stat  line  price  model_p  other  s20  s10 result    profit
+2026-12-17      Santi Aldama  pts  16.5 -130.0    0.781  100.0    4    0      W  0.769231
+2026-12-17      LeBron James  pts  20.5 -115.0    0.688 -115.0    1    0      W  0.869565
+2026-12-18     Grayson Allen  pts  21.5 -130.0    0.736  100.0    2    0      W  0.769231
+2026-12-18     Tobias Harris  reb   7.5 -160.0    0.832  124.0    5    0      W  0.625000
+2026-12-18  Precious Achiuwa  pts  16.5 -115.0    0.698 -115.0    1    0      W  0.869565
+2026-12-19   Scoot Henderson  pts  17.5 -125.0    0.775 -105.0    4    0      W  0.800000
+2026-12-19 Wendell Carter Jr  pts   9.5 -125.0    0.761 -105.0    4    0      L -1.000000
+2026-12-20        Obi Toppin  pts  12.5 -130.0    0.713  100.0    1    0      W  0.769231
+2026-12-20       Brook Lopez  pts   9.5 -130.0    0.770  100.0    4    0      W  0.769231

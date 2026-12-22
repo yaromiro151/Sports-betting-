@@ -1148,7 +1148,8 @@ def late_line_move(side: str, logged: float, dk_line: float) -> tuple[str, str] 
 
 def line_move_checks(picks: pd.DataFrame, priced: pd.DataFrame, date: str, pp: pd.DataFrame | None = None) -> dict:
     """{row index: [(level, msg)]} for the day's logged pregame NBA picks ("mine") that aren't placed yet: the logged
-    line against DK's line on today's board (the pre-tip re-price). A placed bet keeps its line (RULES Dec 7)."""
+    line against DK's line on today's board (the pre-tip re-price: `run` passes `board_path`, which picks
+    data/priced_<date>-pretip.csv when it exists, MISTAKES #74). A placed bet keeps its line (RULES Dec 7)."""
     out: dict = {}
     if priced is None or priced.empty or not {"player", "stat", "line"} <= set(priced.columns):
         return out
@@ -1249,15 +1250,17 @@ def load_picks(date: str, extra_csv: str | None = None) -> pd.DataFrame:
 
 
 def run(date: str, wx_homes: set | None = None, extra_csv: str | None = None,
-        live_csv: str | None = None) -> pd.DataFrame:
+        live_csv: str | None = None, board: str | None = None, nfl_board: str | None = None) -> pd.DataFrame:
     picks = load_picks(date, extra_csv)
     live = pd.read_csv(live_csv) if live_csv else None
     results = []
     minutes_warn: dict = {}
+    used = {}       # MISTAKES #74: the board each sport's rows were judged on, written to the record
     nfl = picks[picks.sport == "nfl"]
     if not nfl.empty:
         from . import nflprops
-        f = ROOT / f"data/nfl_priced_{date}.csv"
+        f = board_path(date, "nfl", board=nfl_board)
+        used["nfl"] = f.name if f.exists() else f"{f.name} (missing)"
         priced = pd.read_csv(f) if f.exists() else pd.DataFrame(columns=["player", "stat", "line"])
         season = int(date[:4]) if date[5:7] >= "08" else int(date[:4]) - 1
         w = nflprops.offense_only(nflprops.weekly(season))   # MISTAKES #25: one player per name
@@ -1266,7 +1269,8 @@ def run(date: str, wx_homes: set | None = None, extra_csv: str | None = None,
     nba = picks[picks.sport == "nba"]
     if not nba.empty:
         from . import props as P, usage as U
-        f = ROOT / f"data/priced_{date}.csv"
+        f = board_path(date, "nba", board=board)      # the pre-tip board when there is one (MISTAKES #74)
+        used["nba"] = f.name if f.exists() else f"{f.name} (missing)"
         priced = pd.read_csv(f) if f.exists() else pd.DataFrame(columns=["player", "stat", "line"])
         season = int(date[:4]) + 1 if date[5:7] >= "08" else int(date[:4])
         box = P.load_boxscores(season)
@@ -1294,8 +1298,25 @@ def run(date: str, wx_homes: set | None = None, extra_csv: str | None = None,
         verdict = max((lvl for lvl, _ in out), key=RANK.get, default="PASS")
         rows.append(dict(source=p.source, sport=p.sport, game=p.game, team=team, player=p.player, stat=p.stat,
                          side=p.side, line=p.line, verdict=verdict,
-                         reasons=" | ".join(f"{lvl}: {msg}" for lvl, msg in sorted(out, key=lambda x: -RANK[x[0]]))))
+                         reasons=" | ".join(f"{lvl}: {msg}" for lvl, msg in sorted(out, key=lambda x: -RANK[x[0]])),
+                         board=used.get(p.sport, "")))
     return pd.DataFrame(rows)
+
+
+def board_path(date: str, sport: str = "nba", data_dir: Path | None = None, board: str | None = None) -> Path:
+    """MISTAKES #74 (Dec 22 review): the priced board a gate run reads. Since Dec 20 the pre-tip re-price is saved as
+    data/priced_<date>-pretip.csv (the 11:47 board stays at data/priced_<date>.csv for CLV and grading), but `run` read
+    data/priced_<date>.csv only. So on Dec 20 and 21 every board check at the pre-tip gate (model, raw edge, market
+    check, the 1.5% bar and stake, and the #69 late-line-move BLOCK, which compares a held pick with "today's board")
+    used prices about 7 hours old; on Dec 21, 8 of 15 NBA pre-tip sides came out "not on today's priced board" while all
+    8 were on the pre-tip board, and Poole U2.5 ast got a WAIT instead of the raw-edge BLOCK. The pre-tip board wins
+    when it exists (NFL: nfl_priced_<date>-pretip.csv); `board` (the --board / --nfl-board option) overrides."""
+    if board:
+        return Path(board)
+    d = Path(data_dir) if data_dir is not None else ROOT / "data"
+    stem = "nfl_priced" if sport == "nfl" else "priced"
+    pre = d / f"{stem}_{date}-pretip.csv"
+    return pre if pre.exists() else d / f"{stem}_{date}.csv"
 
 
 def out_path(date: str, today: str | None = None, extra_csv: str | None = None, live_csv: str | None = None) -> Path:
@@ -1361,8 +1382,11 @@ def main(argv=None):
                     "[,proj_min]); a `ticket` column marks parlay legs, tickets separated by ';' (MISTAKES #63); "
                     "`proj_min` is the minutes a sim or hand price assumed (MISTAKES #67)")
     ap.add_argument("--live", default=None, help="live snapshot CSV: the --csv picks are live picks priced from it")
+    ap.add_argument("--board", default=None, help="NBA priced board to judge against (default: data/priced_<date>"
+                    "-pretip.csv when it exists, else data/priced_<date>.csv; MISTAKES #74)")
+    ap.add_argument("--nfl-board", default=None, help="NFL priced board (default: the -pretip board when it exists)")
     a = ap.parse_args(argv)
-    df = run(a.date, {t for t in a.wx.split(",") if t}, a.csv, a.live)
+    df = run(a.date, {t for t in a.wx.split(",") if t}, a.csv, a.live, board=a.board, nfl_board=a.nfl_board)
     morning = not a.live and not a.csv      # the morning re-run: also the ungated live check (#39), even with no
     if df.empty or "verdict" not in df.columns:      # pregame picks (#72); a day with no picks crashed on Dec 9
         print(f"No picks to check for {a.date}.")
@@ -1374,7 +1398,9 @@ def main(argv=None):
     # neither a live run nor a run with extra picks overwrites the day's pre-game record (MISTAKES #20, #30)
     out = out_path(a.date, extra_csv=a.csv, live_csv=a.live)
     save_record(df, out, merge=bool(a.live))      # a 2nd live run on a snapshot adds to its record (Dec 16 review)
-    print(df.to_string(index=False))
+    print(df.drop(columns=["board"], errors="ignore").to_string(index=False))
+    if "board" in df.columns:      # MISTAKES #74: say which board the board checks read
+        print("\nboard read: " + ", ".join(f"{s} {b}" for s, b in df.groupby("sport").board.first().items()))
     print(f"\n{(df.verdict == 'BLOCK').sum()} BLOCK, {(df.verdict == 'WAIT').sum()} WAIT, "
           f"{(df.verdict == 'WARN').sum()} WARN, {(df.verdict == 'PASS').sum()} PASS -> {out}")
     for line in ungated_report(a.date) if morning else []:      # live picks never put through the live gate (#39)

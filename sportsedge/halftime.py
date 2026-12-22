@@ -8,8 +8,8 @@
     python -m sportsedge.halftime NY,CHA,CHI,ORL --tag 7pm
 
 Coverage (MISTAKES #71, #73): `plan <date>` lists the tip waves (one watcher per row), `due <teams>` is a watcher's
-trigger (exit 0 from the last 4 minutes of the 2nd quarter through halftime, or once a listed game is past the half),
-and `gaps <date>` lists games with no snapshot the next morning.
+trigger (exit 0 once every listed game is in the last 4 minutes of the 2nd quarter or at halftime, or as soon as one
+reaches halftime or the 3rd; Dec 22 review), and `gaps <date>` lists games with no snapshot the next morning.
 """
 from __future__ import annotations
 
@@ -165,18 +165,43 @@ def plan_text(board: pd.DataFrame, date: str = "") -> str:
     return w.to_string(index=False) + "\n\n" + WATCHER_NOTE
 
 
-def due_report(games: list[dict] | None, teams: list[str]) -> tuple[int, list[str]]:
-    """MISTAKES #73: the watcher's trigger. Exit code 0 when a listed game is due (last minutes of the 2nd quarter or
-    halftime) or already past the half (snapshot at once; the miss is printed), 1 while all are early or not live.
-    A listed game still early while another is due means two waves were put on one watcher: say so."""
-    st = wave_status(games, teams)
+WAVE_GAP_MIN = 3.0    # Dec 22 review: a listed game more than this many game minutes short of its due window when the
+#                      row fires is another tip wave. Games of one tip were 0.4-1.3 minutes short when the first was due
+#                      (Dec 21); a tip 30 minutes later is about 6-8 short at the first game's halftime (Dec 20)
+
+
+def at_half(g: dict) -> bool:
+    """The halftime break (ESPN: period 2, 24 minutes played) or later."""
+    period = int(g.get("period", 0) or 0)
+    return period >= 3 or (period == 2 and float(g.get("played", 0) or 0) >= 24)
+
+
+def due_report(games: list[dict] | None, teams: list[str], due_min: float = HALF_DUE_MIN) -> tuple[int, list[str]]:
+    """MISTAKES #73: the watcher's trigger. Exit code 0 when every listed live game is due (last `due_min` minutes of
+    the 2nd quarter or halftime), or as soon as one listed game reaches halftime or the 3rd (snapshot at once; a game
+    past the half is printed as a miss); 1 otherwise.
+    Dec 22 review: on Dec 21 the trigger fired when the first game of each multi-game row was due, so the other games
+    of the same tip were snapshotted 0.4-1.3 game minutes before their own window (4:21-5:17 of the 2nd), and each was
+    called "a separate wave". Now the row waits for its slower games, but never past the first game's halftime, and only
+    a game more than WAVE_GAP_MIN game minutes short of its window when the row fires is called a separate wave."""
+    want = {t.upper() for t in teams}
+    listed = [g for g in games or [] if g.get("away") in want or g.get("home") in want]
+    st = wave_status(listed, teams, due_min)
     lines = [f"{k}: {g}" for k in ("due", "past", "early") for g in st[k]] or ["no listed game is live yet"]
     if st["past"]:
         lines.append("past the half: no halftime snapshot for " + ", ".join(st["past"]) + " (MISTAKES #73)")
-    if st["early"] and (st["due"] or st["past"]):
-        lines.append("not at the half yet: " + ", ".join(st["early"]) + ": a separate wave, keep a watcher on it "
-                     "(one watcher per wave, MISTAKES #73)")
-    return (0 if st["due"] or st["past"] else 1), lines
+    fire = bool(listed) and (any(at_half(g) for g in listed) or not st["early"])
+    early = [g for g in listed if half_state(g, due_min) == "early"]
+    name = lambda g: f"{g.get('away')} @ {g.get('home')} ({g.get('detail', '')})"
+    if fire:
+        far = [name(g) for g in early if (24 - due_min) - float(g.get("played", 0) or 0) > WAVE_GAP_MIN]
+        if far:
+            lines.append("not at the half yet: " + ", ".join(far) + ": a separate wave, keep a watcher on it "
+                         "(one watcher per wave, MISTAKES #73)")
+    elif st["due"]:
+        lines.append("waiting for " + ", ".join(name(g) for g in early) + ": the row fires when every listed game is "
+                     "due or one reaches halftime")
+    return (0 if fire else 1), lines
 
 
 def main(argv=None):

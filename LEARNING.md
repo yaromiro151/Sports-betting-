@@ -804,3 +804,37 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 - Graded bets: 613; model weight 0.20 -> 0.10 (best fit 0.10 on 475 bets); bankroll $443 vs peak $500 (89%) -> stakes x1.0
 - OFF nba reb under: 30 bets, return -11%
 - model weight 0.20 -> 0.10 (best fit 0.10 on 475 bets)
+
+## Learning coach review 2026-12-22 (Mon Dec 21: 10 NBA games, NE @ KC; full write-up: history/reviews/2026-12-22.md)
+- **No bet of any kind.** Bank $443.34 (6-8).
+- **First day at the learned weight 0.10.** Staked sides at 11:47 went from 57 (what 0.20 would have staked) to 9. NBA
+  pre-tip went from 77 to 15. Graded as if bet, all 20 gate sides went 6-14, -8.11u (DK expected 8.7 wins, the model
+  15.0): saves.
+  - The cut is structural. At 0.10 a -110 side needs about a 26% raw edge for a $1 stake, above the raw-edge BLOCKs
+    (15% / 20%), so 0 of 16 NBA sides staked on the Dec 16-21 boards could pass.
+  - Halftime stakes: 4 of 33 halftime-era overs keep a stake (29 at 0.20). All nine Dec 17-20 KEEPs (8-1) would have
+    been $0.
+  - The learn is right on calibration (live best weight 0.00 on 1,796 lines; NFL board 0.00 on 2,532; NBA BLOCKs -15.5%
+    on 283), but it didn't weigh the gate's BLOCKs. Put to the user (proposal 7). Nothing changed.
+- **Bench unders after a fresh absence:** the model said 78-99% (average 90%), DK 41-55%, and 6 of 15 won. The switches
+  and the role and raw-edge BLOCKs caught all 15.
+- **Halftime:** the 4 playbook overs at $0 went 3-1 (+1.12u). Score-filter BLOCKs 12-7 (+3.27u): up 6+ 10-4 (14-4 over
+  Dec 20-21, 18 lines), down 6+ 2-3 (3-9). Playbook since the minutes blend: 17-22, -8.78u (39).
+- **Live:** DK better in 6 of 10 games (0.2583 against 0.2486). Pooled Dec 16-21 best weight 0.00.
+- **The `due` trigger covered all 10 games**, but fired with same-tip games 0.4-1.3 game minutes short of the window
+  (snapshots at 3:29-5:17 of the 2nd) and called them separate waves. Tweaked: the row waits, but not past the first
+  game's halftime.
+- **Wind at KC (17-20 mph, gusts to 32):** Mahomes went under all three lines (109 yards); DeVito went over all three
+  (255) in a 23-20 comeback. Passing and receiving overs hit 16 of 34 (DK 49%). The Gray O10.5 weather BLOCK was right
+  (10). One game.
+- **NFL board, 12 slates (2,532):** best weight 0.00; NE @ KC was the model's worst slate (0.3095 against 0.2487).
+- **Late line move (Dec 7-21):** unders after a 1+ rise 42.1% against 46.5% (387; Dec 21 went 22 of 44 the other way);
+  overs after a 1+ fall 37.0% against 46.0% (413).
+- **Shadows:**
+  - Gap overs: 210 graded, 47.6% against 56.9%, -16.4%; eight of eight nights lost.
+  - News: official Out 0 of 495; decisive disagreements official right 40 of 44 (Wiggins: Available, played).
+  - Rotowire minutes 4.83 against 4.76 (551); it lost Dec 21.
+- **Mistake #74 (coded, 3 tests):** the Dec 20-21 pre-tip gates read the 11:47 board. One verdict changed (Poole WAIT,
+  should have been BLOCK); no money. Trigger tweak, 2 tests; 235 pass.
+- **Not changed:** stakes, caps, the model weight (0.10), bet types, the market check, LIVE_MIN_EDGE, the playbook,
+  props anyway, the fresh-absence BLOCK, the late-line-move BLOCK, the minutes blend, the wind rule, the injury re-check.

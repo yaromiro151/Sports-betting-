@@ -1,0 +1,53 @@
+rows by date: {'2026-12-14': 31, '2026-12-15': 5, '2026-12-16': 64, '2026-12-17': 6, '2026-12-18': 46, '2026-12-19': 8, '2026-12-20': 26, '2026-12-21': 31} | ungraded: 7 ['Terrence Shannon Jr.', 'Landry Shamet', 'Landry Shamet', 'Baylor Scheierman', 'Victor Wembanyama', 'Dillon Brooks', 'Bones Hyland']
+             n   W    hit        ci95  break_even    roi  units  model  books
+date                                                                         
+2026-12-14  31  16  0.516   0.34-0.69       0.574 -0.084  -2.60  0.621  0.537
+2026-12-15   5   2  0.400  -0.03-0.83       0.586 -0.324  -1.62  0.614  0.553
+2026-12-16  63  26  0.413   0.29-0.53       0.564 -0.273 -17.20  0.622  0.530
+2026-12-17   6   3  0.500   0.10-0.90       0.583 -0.121  -0.73  0.590  0.549
+2026-12-18  43  23  0.535   0.39-0.68       0.576 -0.082  -3.51  0.623  0.538
+2026-12-19   8   4  0.500   0.15-0.85       0.583 -0.113  -0.90  0.645  0.547
+2026-12-20  26  12  0.462   0.27-0.65       0.561 -0.171  -4.45  0.599  0.524
+2026-12-21  28  14  0.500   0.31-0.69       0.562 -0.119  -3.34  0.620  0.531
+             n   W    hit       ci95  break_even    roi  units  model  books
+stat clean                                                                  
+ast  False  51  25  0.490  0.35-0.63       0.581 -0.154  -7.83  0.620  0.547
+     True   73  34  0.466  0.35-0.58       0.575 -0.195 -14.24  0.603  0.540
+reb  False  30  15  0.500  0.32-0.68       0.557 -0.100  -2.99  0.636  0.516
+     True   56  26  0.464  0.33-0.59       0.558 -0.166  -9.29  0.629  0.523
+        n   W    hit       ci95  break_even    roi  units  model  books
+stat                                                                   
+ast   124  59  0.476  0.39-0.56       0.577 -0.178 -22.07  0.610  0.543
+reb    86  41  0.477  0.37-0.58       0.557 -0.143 -12.28  0.632  0.520
+all {'n': 210, 'W': 100, 'hit': 0.476, 'ci95': '0.41-0.54', 'break_even': 0.569, 'roi': -0.164, 'units': -34.35, 'model': 0.619, 'books': 0.534}
+     game             player stat  line  over  mu  model_over  cons_over  clean  actual result  profit
+PHI @ CHA       LeBron James  ast   5.5  -149 7.0       0.633        NaN  False     9.0      W   0.671
+PHI @ CHA       VJ Edgecombe  ast   3.5  -125 4.8       0.655   0.538225  False     5.0      W   0.800
+PHI @ CHA       Jaylen Brown  ast   2.5  -134 3.1       0.572   0.525240  False     2.0      L  -1.000
+PHI @ CHA       LeBron James  reb   5.5  -147 6.6       0.610   0.557782  False     5.0      L  -1.000
+PHI @ CHA     Brandon Miller  reb   4.5  -130 5.7       0.639   0.520991  False     5.0      W   0.769
+PHI @ CHA          Dean Wade  reb   3.5  -132 4.5       0.635   0.559053  False     1.0      L  -1.000
+ NY @ CLE Karl-Anthony Towns  ast   3.5  -119 4.8       0.651   0.513479  False     6.0      W   0.840
+SAC @ ORL      Anthony Black  ast   4.5   104 5.5       0.593   0.479706  False     4.0      L  -1.000
+SAC @ ORL      Anthony Black  reb   4.5  -134 5.6       0.617   0.511728  False     5.0      W   0.746
+POR @ BKN        Deni Avdija  ast   5.5  -152 6.9       0.623   0.563179   True     6.0      W   0.658
+POR @ BKN       Jrue Holiday  ast   3.5  -138 4.7       0.642   0.553816   True     6.0      W   0.725
+CHI @ MIA          Tre Jones  ast   4.5   106 5.5       0.601   0.480259  False     4.0      L  -1.000
+CHI @ MIA      Matas Buzelis  ast   1.5  -130 1.8       0.509   0.542783   True     4.0      W   0.769
+CHI @ MIA        Isaac Okoro  ast   1.5  -127 2.0       0.569   0.571647   True     1.0      L  -1.000
+ MEM @ NO         Yves Missi  reb   5.5  -132 6.6       0.607   0.527931   True     6.0      W   0.758
+ MEM @ NO       Jaylen Wells  reb   2.5  -153 3.6       0.663   0.560424   True     2.0      L  -1.000
+PHX @ MIN    Jaden McDaniels  ast   3.5  -115 4.4       0.604   0.522412  False     0.0      L  -1.000
+PHX @ MIN        Rudy Gobert  ast   1.5  -175 2.3       0.640   0.580160  False     6.0      W   0.571
+PHX @ MIN    Jaden McDaniels  reb   5.5  -132 6.9       0.644   0.527314   True     4.0      L  -1.000
+PHX @ MIN        Ayo Dosunmu  reb   3.5  -167 4.8       0.665   0.584777   True     2.0      L  -1.000
+IND @ LAL     Quentin Grimes  ast   2.5  -121 3.4       0.620   0.524954   True     0.0      L  -1.000
+IND @ LAL     Walker Kessler  ast   1.5  -152 2.3       0.631   0.563554  False     3.0      W   0.658
+IND @ LAL       Jake LaRavia  ast   1.5  -116 2.3       0.648   0.501795  False     1.0      L  -1.000
+IND @ LAL     Quentin Grimes  reb   2.5  -148 3.4       0.643   0.574092  False     3.0      W   0.676
+DEN @ LAC     Brandon Ingram  ast   3.5  -118 4.4       0.604   0.544141   True     0.0      L  -1.000
+DEN @ LAC          Kris Dunn  ast   2.5  -121 3.2       0.592   0.512906   True     7.0      W   0.826
+DEN @ LAC      Rui Hachimura  reb   5.5  -104 6.7       0.621   0.481158   True     4.0      L  -1.000
+DEN @ LAC          Kris Dunn  reb   2.5   119 3.4       0.631   0.417828   True     3.0      W   1.190
+nights: 8 lost: 8
+before Dec 21: {'n': 182, 'W': 86, 'hit': 0.473, 'ci95': '0.40-0.55', 'break_even': 0.57, 'roi': -0.17, 'units': -31.01, 'model': 0.619, 'books': 0.534}

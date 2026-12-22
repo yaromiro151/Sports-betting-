@@ -1,0 +1,47 @@
+== Dec 21: {'rec': '0-0', 'units': 0.0, 'usd_at_stake': 0.0}
+Empty DataFrame
+Columns: [kind, player, stat, side, line, price, stake, result, final, profit]
+Index: []
+
+== All time
+nba {'rec': '231-223', 'units': -21.84, 'usd_at_stake': -47.78} placed {'rec': '173-161', 'units': -9.56, 'usd_at_stake': 10.2}
+nfl {'rec': '79-66', 'units': 1.35, 'usd_at_stake': 15.56} placed {'rec': '63-51', 'units': 1.46, 'usd_at_stake': 13.62}
+
+nba by kind
+             rec  units  usd_at_stake
+kind                                 
+card        9-14  -6.43         20.94
+live     126-111  -1.69        -18.62
+pregame    42-55 -16.86        -74.61
+single     17-14  -0.26         15.26
+under      37-29   3.41          9.24
+nba by stat/side
+              rec  units  usd_at_stake
+stat side                             
+3pm  over     3-7  -3.87         -1.88
+     under   9-12  -4.14        -21.64
+ast  over   53-37   8.00         67.11
+     under   19-8  11.08         64.46
+pts  over   55-48  -2.53          2.30
+     under  33-42 -12.49        -36.41
+reb  over   38-43 -10.66        -55.87
+     under  21-26  -7.22        -65.85
+
+NBA live: {'rec': '126-111', 'units': -1.69, 'usd_at_stake': -18.62}  since Dec 10: {'rec': '21-13', 'units': 3.33, 'usd_at_stake': 0.38}
+nfl by kind
+           rec  units  usd_at_stake
+kind                               
+card     18-11   4.75         23.49
+live     38-28   3.97         14.78
+pregame   4-11  -6.44        -27.57
+single     9-7   0.48         18.82
+under     10-9  -1.41        -13.96
+
+challenge columns: ['id', 'date', 'sport', 'game', 'player', 'stat', 'side', 'line', 'price', 'stake', 'model_p', 'why', 'status', 'final', 'profit']
+Challenge: 14 bets 6 - 8 net -56.66
+              id        date sport       game             player      stat  side   line  price  stake  model_p                                                               why status  final  profit
+11  2026-12-06-3  2026-12-06   nfl    GB @ NO        Chris Olave       rec  over    5.5 -105.0    9.0    0.624                          Model 62% vs DK 51%; hit 73% this season   lost    1.0   -9.00
+12  2026-12-13-5  2026-12-13   nfl   NO @ CAR        Bryce Young  pass_yds  over  249.5 -112.0    9.0    0.675                          Model 68% vs DK 53%; hit 75% this season    won  312.0    8.04
+13  2026-12-14-1  2026-12-14   nba  PHI @ ORL  Wendell Carter Jr       reb  over    7.5 -129.0    9.0    0.725  Model 72% vs DK 58%; hit 70% of last 10; usage +7% from injuries   lost    7.0   -9.00
+
+NBA live Dec 10 on (incl. MIL @ HOU early-Q1 overrides): {'rec': '21-13', 'units': 3.33, 'usd_at_stake': 0.38}

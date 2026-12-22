@@ -51,8 +51,12 @@ def test_due_trigger_exit_codes_and_the_shared_watcher_warning(monkeypatch, caps
     code, lines = H.due_report([PHX_MEM_Q1], ["PHX", "MEM"])
     assert code == 1
     assert H.due_report([], ["PHX", "MEM"]) == (1, ["no listed game is live yet"])
-    # two tip waves on one watcher: the earlier game is due, the later one isn't: say it needs its own watcher
+    # two tip waves on one watcher: the earlier game is due, the later one isn't. Since the Dec 22 review the row waits
+    # (it fires when every listed game is due or one reaches halftime), then says the later game needs its own watcher
     code, lines = H.due_report([_g("WSH", "BKN", 2, 22.0, "2:00 - 2nd"), _g("HOU", "TOR", 2, 14.0, "10:00 - 2nd")],
+                               ["WSH", "BKN", "HOU", "TOR"])
+    assert code == 1 and any("waiting for" in ln and "HOU @ TOR" in ln for ln in lines)
+    code, lines = H.due_report([_g("WSH", "BKN", 2, 24.0, "Halftime"), _g("HOU", "TOR", 2, 14.0, "10:00 - 2nd")],
                                ["WSH", "BKN", "HOU", "TOR"])
     assert code == 0 and any("HOU @ TOR" in ln and "keep a watcher" in ln for ln in lines)
     monkeypatch.setattr(H.L, "live_games", lambda: [HOU_TOR_LATE_Q2])
