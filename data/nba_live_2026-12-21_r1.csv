@@ -1,0 +1,113 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,foul3_late,period,starter,team_lead
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",LeBron James,PHI,ast,7.5,-110,-120,4.0,13.0,19.1,4.0,3.5,0.428,-0.096,0.027,False,False,2.0,True,2.0,False,2,1,2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",VJ Edgecombe,PHI,ast,6.5,130,-166,4.0,18.0,23.2,3.0,3.3,0.588,0.153,-0.212,False,False,1.0,False,2.0,False,2,1,2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Coby White,CHA,ast,4.5,100,-130,2.0,11.0,16.5,3.0,2.5,0.431,-0.069,0.004,False,False,1.0,False,2.0,False,2,1,-2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Moussa Diabate,CHA,ast,4.5,175,-230,3.0,12.0,16.9,2.0,1.7,0.485,0.122,-0.182,False,False,1.0,False,1.0,False,2,1,-2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Tyrese Maxey,PHI,ast,3.5,-140,110,1.0,13.0,19.6,3.0,2.3,0.394,-0.189,0.13,False,False,1.0,False,1.0,False,2,1,2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Jaylen Brown,PHI,ast,3.5,-110,-120,2.0,12.0,17.5,2.0,1.7,0.466,-0.058,-0.011,False,False,2.27,True,0.0,False,2,1,2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Grayson Allen,CHA,ast,2.5,-135,105,1.0,13.0,18.2,2.0,1.6,0.462,-0.112,0.05,False,True,1.0,False,0.0,False,2,1,-2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Jaylen Brown,PHI,pts,29.5,-110,-120,17.0,12.0,17.5,13.0,13.2,0.508,-0.016,-0.053,False,False,2.27,True,0.0,False,2,1,2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",LeBron James,PHI,pts,23.5,-130,100,14.0,13.0,19.1,10.0,12.1,0.666,0.1,-0.166,False,False,2.0,True,2.0,False,2,1,2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Brandon Miller,CHA,pts,20.5,-130,100,9.0,12.0,17.8,12.0,11.3,0.439,-0.127,0.061,False,False,1.0,False,1.0,False,2,1,-2.0
+True,"PHI @ CHA (3:45 - 2nd, 49-47)",Tyrese Maxey,PHI,pts,17.5,-120,-110,2.0,13.0,19.6,16.0,11.8,0.214,-0.331,0.262,False,False,1.0,False,1.0,False,2,1,2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Grayson Allen,CHA,pts,15.5,-125,-105,9.0,13.0,18.2,7.0,9.7,0.754,0.198,-0.266,False,True,1.0,False,0.0,False,2,1,-2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Naz Reid,CHA,pts,15.5,-120,-110,6.0,13.0,19.4,10.0,9.8,0.484,-0.061,-0.008,False,False,1.0,False,1.0,False,2,1,-2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Coby White,CHA,pts,15.5,100,-130,3.0,11.0,16.5,13.0,10.6,0.311,-0.189,0.124,False,False,1.0,False,2.0,False,2,1,-2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",VJ Edgecombe,PHI,pts,11.5,-125,-105,4.0,18.0,23.2,8.0,8.2,0.523,-0.032,-0.035,False,False,1.0,False,2.0,False,2,1,2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Moussa Diabate,CHA,pts,7.5,-110,-120,3.0,12.0,16.9,5.0,5.5,0.589,0.066,-0.135,False,False,1.0,False,1.0,False,2,1,-2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Moussa Diabate,CHA,reb,12.5,-115,-115,7.0,12.0,16.9,6.0,6.4,0.561,0.026,-0.096,False,False,1.0,False,1.0,False,2,1,-2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Naz Reid,CHA,reb,10.5,100,-130,5.0,13.0,19.4,6.0,5.2,0.415,-0.085,0.02,False,False,1.0,False,1.0,False,2,1,-2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",VJ Edgecombe,PHI,reb,6.5,110,-140,3.0,18.0,23.2,4.0,3.7,0.473,-0.004,-0.056,False,False,1.0,False,2.0,False,2,1,2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Grayson Allen,CHA,reb,5.5,-166,130,4.0,13.0,18.2,2.0,2.7,0.713,0.088,-0.147,False,True,1.0,False,0.0,False,2,1,-2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",LeBron James,PHI,reb,5.5,-115,-115,2.0,13.0,19.1,4.0,3.4,0.423,-0.112,0.042,False,False,2.0,True,2.0,False,2,1,2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Brandon Miller,CHA,reb,4.5,-160,124,2.0,12.0,17.8,3.0,2.6,0.46,-0.155,0.093,False,False,1.0,False,1.0,False,2,1,-2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Jaylen Brown,PHI,reb,3.5,-140,110,1.0,12.0,17.5,3.0,2.6,0.458,-0.125,0.066,False,False,2.27,True,0.0,False,2,1,2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",LeBron James,PHI,3pm,4.5,-166,130,4.0,13.0,19.1,1.0,1.7,0.738,0.114,-0.173,False,False,2.0,True,2.0,False,2,1,2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Grayson Allen,CHA,3pm,3.5,135,-175,2.0,13.0,18.2,2.0,1.9,0.495,0.07,-0.132,False,True,1.0,False,0.0,False,2,1,-2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Brandon Miller,CHA,3pm,2.5,-130,100,1.0,12.0,17.8,2.0,1.4,0.372,-0.193,0.128,False,False,1.0,False,1.0,False,2,1,-2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Coby White,CHA,3pm,2.5,110,-140,1.0,11.0,16.5,2.0,1.5,0.403,-0.074,0.014,False,False,1.0,False,2.0,False,2,1,-2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Jaylen Brown,PHI,3pm,1.5,-166,130,1.0,12.0,17.5,1.0,0.9,0.543,-0.081,0.022,False,False,2.27,True,0.0,False,2,1,2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Christian Anderson,CHA,3pm,1.5,-135,105,1.0,11.0,12.9,1.0,1.1,0.607,0.032,-0.094,False,True,1.0,False,0.0,False,2,0,-2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Naz Reid,CHA,3pm,1.5,150,-195,0.0,13.0,19.4,2.0,1.0,0.266,-0.134,0.073,False,False,1.0,False,1.0,False,2,1,-2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",Tyrese Maxey,PHI,3pm,1.5,154,-200,0.0,13.0,19.6,2.0,0.9,0.23,-0.164,0.104,False,False,1.0,False,1.0,False,2,1,2.0
+False,"PHI @ CHA (3:45 - 2nd, 49-47)",VJ Edgecombe,PHI,3pm,0.5,-160,124,0.0,18.0,23.2,1.0,0.8,0.5,-0.115,0.053,False,False,1.0,False,2.0,False,2,1,2.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",James Harden,CLE,ast,6.5,130,-166,2.0,13.0,21.0,5.0,3.5,0.289,-0.146,0.087,False,False,1.0,False,1.0,False,2,1,7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Jose Alvarado,NY,ast,5.5,-166,130,4.0,9.0,10.8,2.0,2.0,0.543,-0.081,0.022,False,True,1.0,False,0.0,False,2,0,-7.0
+True,"NY @ CLE (5:06 - 2nd, 35-42)",Tyler Kolek,NY,ast,5.5,-110,-120,1.0,10.0,12.1,5.0,2.5,0.138,-0.385,0.316,False,True,3.24,True,1.0,False,2,1,-7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Donovan Mitchell,CLE,ast,5.5,-105,-125,3.0,14.0,22.0,3.0,3.3,0.583,0.071,-0.139,False,False,1.05,False,1.0,False,2,1,7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Mikal Bridges,NY,ast,4.5,-175,135,3.0,12.0,19.7,2.0,2.3,0.62,-0.016,-0.046,False,False,1.0,False,0.0,False,2,1,-7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Josh Hart,NY,ast,3.5,-166,130,1.0,12.0,19.2,3.0,2.3,0.389,-0.235,0.176,False,False,1.0,False,2.0,False,2,1,-7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Meleek Thomas,CLE,ast,3.5,-166,130,3.0,8.0,12.0,1.0,1.3,0.699,0.075,-0.134,False,True,1.0,False,0.0,False,2,0,7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Jarrett Allen,CLE,ast,2.5,-145,114,2.0,10.0,16.6,1.0,1.3,0.698,0.106,-0.165,False,False,1.0,False,0.0,False,2,1,7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Evan Mobley,CLE,ast,2.5,-130,100,1.0,14.0,21.5,2.0,1.6,0.459,-0.106,0.041,False,False,1.71,True,0.0,False,2,1,7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",OG Anunoby,NY,ast,2.5,135,-175,1.0,13.0,20.6,2.0,1.2,0.342,-0.084,0.022,False,False,1.0,False,0.0,False,2,1,-7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Donovan Mitchell,CLE,pts,26.5,-120,-110,11.0,14.0,22.0,16.0,16.6,0.522,-0.023,-0.046,False,False,1.05,False,1.0,False,2,1,7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Evan Mobley,CLE,pts,20.5,-115,-115,12.0,14.0,21.5,9.0,12.2,0.746,0.212,-0.281,False,False,1.71,True,0.0,False,2,1,7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Karl-Anthony Towns,NY,pts,18.5,-105,-125,5.0,12.0,19.8,14.0,12.1,0.354,-0.158,0.091,False,False,1.0,False,0.0,False,2,1,-7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",OG Anunoby,NY,pts,16.5,-105,-125,5.0,13.0,20.6,12.0,9.6,0.3,-0.212,0.144,False,False,1.0,False,0.0,False,2,1,-7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Tyler Kolek,NY,pts,15.5,-115,-115,10.0,10.0,12.1,6.0,4.9,0.369,-0.166,0.096,False,True,3.24,True,1.0,False,2,1,-7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Sam Merrill,CLE,pts,14.5,-125,-105,9.0,14.0,19.4,6.0,7.6,0.691,0.135,-0.203,False,True,1.0,False,0.0,False,2,1,7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Mikal Bridges,NY,pts,13.5,-125,-105,5.0,12.0,19.7,9.0,7.5,0.354,-0.202,0.134,False,False,1.0,False,0.0,False,2,1,-7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Jarrett Allen,CLE,pts,13.5,-105,-125,6.0,10.0,16.6,8.0,7.9,0.495,-0.017,-0.051,False,False,1.0,False,0.0,False,2,1,7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",James Harden,CLE,pts,13.5,100,-130,2.0,13.0,21.0,12.0,10.3,0.36,-0.14,0.074,False,False,1.0,False,1.0,False,2,1,7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Josh Hart,NY,pts,11.5,-105,-125,5.0,12.0,19.2,7.0,5.4,0.318,-0.194,0.127,False,False,1.0,False,2.0,False,2,1,-7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Meleek Thomas,CLE,pts,6.5,-110,-120,0.0,8.0,12.0,7.0,5.6,0.341,-0.182,0.113,False,True,1.0,False,0.0,False,2,0,7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Jose Alvarado,NY,pts,4.5,100,-130,0.0,9.0,10.8,5.0,3.5,0.287,-0.213,0.148,False,True,1.0,False,0.0,False,2,0,-7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Karl-Anthony Towns,NY,reb,13.5,100,-130,6.0,12.0,19.8,8.0,8.0,0.5,-0.0,-0.065,False,False,1.0,False,0.0,False,2,1,-7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Evan Mobley,CLE,reb,8.5,-135,105,4.0,14.0,21.5,5.0,5.1,0.537,-0.038,-0.024,False,False,1.71,True,0.0,False,2,1,7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Jarrett Allen,CLE,reb,7.5,-135,105,3.0,10.0,16.6,5.0,4.6,0.467,-0.108,0.045,False,False,1.0,False,0.0,False,2,1,7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",OG Anunoby,NY,reb,5.5,-166,130,3.0,13.0,20.6,3.0,3.6,0.643,0.019,-0.078,False,False,1.0,False,0.0,False,2,1,-7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Josh Hart,NY,reb,5.5,105,-135,1.0,12.0,19.2,5.0,3.2,0.243,-0.244,0.182,False,False,1.0,False,2.0,False,2,1,-7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Mikal Bridges,NY,reb,4.5,145,-188,2.0,12.0,19.7,3.0,2.5,0.44,0.031,-0.092,False,False,1.0,False,0.0,False,2,1,-7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Meleek Thomas,CLE,reb,3.5,-125,-105,2.0,8.0,12.0,2.0,1.6,0.449,-0.106,0.039,False,True,1.0,False,0.0,False,2,0,7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Sam Merrill,CLE,reb,3.5,-120,-110,2.0,14.0,19.4,2.0,2.2,0.614,0.069,-0.138,False,True,1.0,False,0.0,False,2,1,7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Donovan Mitchell,CLE,reb,3.5,-105,-125,1.0,14.0,22.0,3.0,2.4,0.406,-0.106,0.038,False,False,1.05,False,1.0,False,2,1,7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",James Harden,CLE,reb,2.5,-135,105,0.0,13.0,21.0,3.0,2.1,0.342,-0.232,0.17,False,False,1.0,False,1.0,False,2,1,7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Jose Alvarado,NY,reb,2.5,140,-180,1.0,9.0,10.8,2.0,1.0,0.248,-0.169,0.109,False,True,1.0,False,0.0,False,2,0,-7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Sam Merrill,CLE,3pm,4.5,120,-154,3.0,14.0,19.4,2.0,1.8,0.484,0.029,-0.09,False,True,1.0,False,0.0,False,2,1,7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Evan Mobley,CLE,3pm,2.5,-140,110,2.0,14.0,21.5,1.0,1.4,0.679,0.096,-0.155,False,False,1.71,True,0.0,False,2,1,7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Donovan Mitchell,CLE,3pm,2.5,-125,-105,1.0,14.0,22.0,2.0,1.6,0.422,-0.133,0.066,False,False,1.05,False,1.0,False,2,1,7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Tyler Kolek,NY,3pm,2.5,-115,-115,2.0,10.0,12.1,1.0,0.7,0.459,-0.076,0.006,False,True,3.24,True,1.0,False,2,1,-7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",OG Anunoby,NY,3pm,2.5,135,-175,1.0,13.0,20.6,2.0,1.3,0.346,-0.079,0.017,False,False,1.0,False,0.0,False,2,1,-7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Mikal Bridges,NY,3pm,2.5,150,-195,1.0,12.0,19.7,2.0,1.1,0.286,-0.114,0.053,False,False,1.0,False,0.0,False,2,1,-7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Josh Hart,NY,3pm,1.5,-188,145,1.0,12.0,19.2,1.0,0.9,0.558,-0.095,0.034,False,False,1.0,False,2.0,False,2,1,-7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Karl-Anthony Towns,NY,3pm,1.5,-166,130,1.0,12.0,19.8,1.0,1.1,0.604,-0.02,-0.039,False,False,1.0,False,0.0,False,2,1,-7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",James Harden,CLE,3pm,1.5,-115,-115,0.0,13.0,21.0,2.0,1.4,0.367,-0.168,0.098,False,False,1.0,False,1.0,False,2,1,7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Meleek Thomas,CLE,3pm,1.5,160,-210,0.0,8.0,12.0,2.0,1.0,0.251,-0.134,0.072,False,True,1.0,False,0.0,False,2,0,7.0
+False,"NY @ CLE (5:06 - 2nd, 35-42)",Jose Alvarado,NY,3pm,0.5,-120,-110,0.0,9.0,10.8,1.0,0.7,0.464,-0.082,0.013,False,True,1.0,False,0.0,False,2,0,-7.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Jalen Suggs,ORL,ast,9.5,-175,135,7.0,14.0,17.1,3.0,3.5,0.609,-0.027,-0.035,False,False,1.91,True,0.0,False,2,1,24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Darius Acuff Jr.,SAC,ast,6.5,-110,-120,3.0,13.0,18.2,4.0,3.4,0.413,-0.111,0.042,False,False,1.0,False,0.0,False,2,1,-24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Anthony Black,ORL,ast,4.5,-140,110,2.0,13.0,18.6,3.0,2.7,0.475,-0.108,0.049,False,True,1.0,False,1.0,False,2,0,24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Domantas Sabonis,SAC,ast,2.5,-188,145,1.0,13.0,16.5,2.0,1.9,0.53,-0.122,0.061,False,False,1.0,False,2.0,False,2,1,-24.0
+True,"SAC @ ORL (4:51 - 2nd, 34-58)",Desmond Bane,ORL,ast,2.5,-160,124,1.0,13.0,17.5,2.0,1.2,0.343,-0.273,0.211,True,False,1.97,True,1.0,False,2,1,24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Wendell Carter Jr,ORL,ast,2.5,-125,-105,2.0,14.0,17.3,1.0,1.0,0.596,0.04,-0.108,True,False,1.89,True,0.0,False,2,1,24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Kevin Porter Jr.,ORL,ast,2.5,-105,-125,1.0,7.0,9.8,2.0,1.1,0.297,-0.216,0.148,True,True,1.0,False,3.0,True,2,0,24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Nikola Vucevic,ORL,ast,2.5,124,-160,1.0,9.0,10.5,2.0,0.9,0.245,-0.202,0.14,True,True,1.0,False,2.0,False,2,1,24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Desmond Bane,ORL,pts,24.5,-125,-105,14.0,13.0,17.5,11.0,11.2,0.516,-0.039,-0.029,False,False,1.97,True,1.0,False,2,1,24.0
+True,"SAC @ ORL (4:51 - 2nd, 34-58)",Jalen Suggs,ORL,pts,23.5,-110,-120,12.0,14.0,17.1,12.0,9.0,0.248,-0.276,0.207,False,False,1.91,True,0.0,False,2,1,24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Darius Acuff Jr.,SAC,pts,17.5,-110,-120,6.0,13.0,18.2,12.0,11.6,0.463,-0.061,-0.008,False,False,1.0,False,0.0,False,2,1,-24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Wendell Carter Jr,ORL,pts,14.5,-135,105,10.0,14.0,17.3,5.0,7.6,0.797,0.222,-0.285,False,False,1.89,True,0.0,False,2,1,24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",De'Andre Hunter,SAC,pts,14.5,-105,-125,7.0,13.0,17.8,8.0,8.0,0.511,-0.001,-0.066,False,False,1.0,False,1.0,False,2,1,-24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Tristan da Silva,ORL,pts,14.5,100,-130,8.0,13.0,16.8,7.0,8.3,0.647,0.147,-0.213,False,True,1.0,False,0.0,False,2,1,24.0
+True,"SAC @ ORL (4:51 - 2nd, 34-58)",Nikola Vucevic,ORL,pts,13.5,-130,100,8.0,9.0,10.5,6.0,4.0,0.233,-0.332,0.267,False,True,1.0,False,2.0,False,2,1,24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Domantas Sabonis,SAC,pts,13.5,-110,-120,7.0,13.0,16.5,7.0,7.8,0.593,0.069,-0.138,False,False,1.0,False,2.0,False,2,1,-24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Zach LaVine,SAC,pts,10.5,-110,-120,2.0,11.0,15.5,9.0,8.6,0.461,-0.063,-0.006,False,False,1.0,False,2.0,False,2,1,-24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Precious Achiuwa,SAC,pts,10.5,-105,-125,4.0,14.0,16.0,7.0,6.3,0.429,-0.084,0.016,False,True,1.0,False,0.0,False,2,1,-24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Anthony Black,ORL,pts,9.5,-130,100,2.0,13.0,18.6,8.0,6.9,0.39,-0.175,0.11,False,True,1.0,False,1.0,False,2,0,24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Kevin Porter Jr.,ORL,pts,8.5,-110,-120,3.0,7.0,9.8,6.0,5.5,0.447,-0.076,0.007,False,True,1.0,False,3.0,True,2,0,24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Domantas Sabonis,SAC,reb,10.5,-145,114,5.0,13.0,16.5,6.0,6.4,0.557,-0.035,-0.025,False,False,1.0,False,2.0,False,2,1,-24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Wendell Carter Jr,ORL,reb,7.5,-130,100,4.0,14.0,17.3,4.0,4.6,0.617,0.052,-0.117,False,False,1.89,True,0.0,False,2,1,24.0
+True,"SAC @ ORL (4:51 - 2nd, 34-58)",Nikola Vucevic,ORL,reb,7.5,-105,-125,3.0,9.0,10.5,5.0,3.0,0.214,-0.298,0.231,False,True,1.0,False,2.0,False,2,1,24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Precious Achiuwa,SAC,reb,4.5,-145,114,1.0,14.0,16.0,4.0,3.0,0.358,-0.234,0.175,False,True,1.0,False,0.0,False,2,1,-24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Jalen Suggs,ORL,reb,4.5,-140,110,2.0,14.0,17.1,3.0,3.0,0.539,-0.044,-0.015,False,False,1.91,True,0.0,False,2,1,24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Anthony Black,ORL,reb,4.5,-110,-120,2.0,13.0,18.6,3.0,2.8,0.509,-0.015,-0.054,False,True,1.0,False,1.0,False,2,0,24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Desmond Bane,ORL,reb,3.5,-175,135,2.0,13.0,17.5,2.0,1.9,0.549,-0.087,0.025,True,False,1.97,True,1.0,False,2,1,24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Tristan da Silva,ORL,reb,3.5,-166,130,2.0,13.0,16.8,2.0,2.1,0.578,-0.046,-0.013,True,True,1.0,False,0.0,False,2,1,24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",De'Andre Hunter,SAC,reb,3.5,130,-166,1.0,13.0,17.8,3.0,2.0,0.331,-0.104,0.045,False,False,1.0,False,1.0,False,2,1,-24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Desmond Bane,ORL,3pm,6.5,150,-195,4.0,13.0,17.5,3.0,2.5,0.418,0.018,-0.079,False,False,1.97,True,1.0,False,2,1,24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Tristan da Silva,ORL,3pm,3.5,114,-145,2.0,13.0,16.8,2.0,1.9,0.495,0.027,-0.086,True,True,1.0,False,0.0,False,2,1,24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Jalen Suggs,ORL,3pm,3.5,130,-166,2.0,14.0,17.1,2.0,1.2,0.325,-0.11,0.051,True,False,1.91,True,0.0,False,2,1,24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",De'Andre Hunter,SAC,3pm,1.5,-195,150,1.0,13.0,17.8,1.0,1.1,0.598,-0.063,0.002,False,False,1.0,False,1.0,False,2,1,-24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Darius Acuff Jr.,SAC,3pm,1.5,120,-154,0.0,13.0,18.2,2.0,1.1,0.287,-0.168,0.107,False,False,1.0,False,0.0,False,2,1,-24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Zach LaVine,SAC,3pm,1.5,160,-210,0.0,11.0,15.5,2.0,1.1,0.284,-0.101,0.039,False,False,1.0,False,2.0,False,2,1,-24.0
+False,"SAC @ ORL (4:51 - 2nd, 34-58)",Anthony Black,ORL,3pm,0.5,-154,120,0.0,13.0,18.6,1.0,0.7,0.471,-0.136,0.075,True,True,1.0,False,1.0,False,2,0,24.0
