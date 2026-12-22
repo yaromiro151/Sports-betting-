@@ -302,9 +302,10 @@ def _resolve_initials(log: pd.DataFrame, box: pd.DataFrame) -> pd.DataFrame:
         ini, last = _INITIAL.match(str(log.at[i, "player"])).groups()
         want = _SUFFIX.sub("", _letters(last))
         cand = roster[roster.team == log.at[i, "team"]]
-        cand = cand[[p.split()[0][:1].lower() == ini.lower() and len(p.split()) > 1
-                     and _SUFFIX.sub("", _letters(" ".join(p.split()[1:]))).endswith(want)
-                     for p in cand.player.astype(str)]]
+        # a boolean Series, not a bare list: an empty list would select zero *columns* and drop `key` (Dec 22 crash)
+        cand = cand[pd.Series([p.split()[0][:1].lower() == ini.lower() and len(p.split()) > 1
+                               and _SUFFIX.sub("", _letters(" ".join(p.split()[1:]))).endswith(want)
+                               for p in cand.player.astype(str)], index=cand.index, dtype=bool)]
         if cand.key.nunique() == 1:
             keys.at[i] = cand.key.iloc[0]
     return log.assign(key=keys)
