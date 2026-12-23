@@ -1,0 +1,49 @@
+
+data/priced_2026-12-22.csv: 136 props, 272 sides; staked at 0.20: 18, at 0.10: 0
+  0.20-staked sides as if bet (1u each): 13-5, +6.11u; raw-edge BLOCKed anyway: 7 of 18
+  of those, not raw-edge BLOCKed: 11, 7-4, +2.43u
+  clear both the raw-edge BLOCK and the bet-type switches ([['nba', 'pts', 'over'], ['nba', '3pm', 'over'], ['nba', 'pts', 'under'], ['nba', 'reb', 'under']]): 2, 1-1, +0.03u: [('Bennett Stirtz', 'ast', 'under', 2.5), ('Isaiah Hartenstein', 'ast', 'under', 3.5)]
+              player stat  side  line  price  model_p  raw_edge  raw_block  s20  s10  final   won  units
+        Nikola Topic  ast under   3.5   -167    0.952     0.366       True    5    0    3.0  True  0.599
+        Allen Graves  pts under   9.5   -128    0.842     0.313       True    5    0    2.0  True  0.781
+      Jamison Battle  pts  over   8.5   -110    0.792     0.298       True    8    0   11.0  True  0.909
+   Morez Johnson Jr.  pts under  10.5   -132    0.831     0.295       True    5    0   16.0 False -1.000
+        Santi Aldama  pts under  11.5   -118    0.774     0.264       True    5    0    6.0  True  0.847
+        Nikola Topic  pts under   6.5   -130    0.786     0.253       True    5    0    5.0  True  0.769
+          Gui Santos  reb under   4.5   -128    0.763     0.238       True    3    0    3.0  True  0.781
+          Gui Santos  pts under  10.5   -116    0.736     0.230      False    4    0   18.0 False -1.000
+        Santi Aldama  reb under   4.5    117    0.655     0.223      False    4    0    3.0  True  1.170
+          Isaiah Joe  pts under  14.5   -116    0.728     0.222      False    4    0   14.0  True  0.862
+      Bennett Stirtz  ast under   2.5   -129    0.747     0.220      False    2    0    3.0 False -1.000
+         Jamal Shead  pts under   9.5   -121    0.723     0.207      False    3    0    8.0  True  0.826
+        Nikola Topic  reb under   2.5   -158    0.774     0.200      False    1    0    2.0  True  0.633
+  Isaiah Hartenstein  ast under   3.5    103    0.655     0.193      False    2    0    2.0  True  1.030
+Collin Murray-Boyles  pts under  14.5   -126    0.719     0.193      False    2    0   22.0 False -1.000
+        R.J. Barrett  pts under  22.5   -117    0.690     0.182      False    1    0    9.0  True  0.855
+          Will Riley  pts under   6.5    104    0.639     0.176      False    2    0   13.0 False -1.000
+        Allen Graves  reb under   5.5    105    0.624     0.167      False    1    0    4.0  True  1.050
+
+data/priced_2026-12-22-pretip.csv: 140 props, 280 sides; staked at 0.20: 19, at 0.10: 1
+  0.20-staked sides as if bet (1u each): 10-9, -0.62u; raw-edge BLOCKed anyway: 8 of 19
+  of those, not raw-edge BLOCKed: 11, 5-6, -1.66u
+  clear both the raw-edge BLOCK and the bet-type switches ([['nba', 'pts', 'over'], ['nba', '3pm', 'over'], ['nba', 'pts', 'under'], ['nba', 'reb', 'under']]): 4, 2-2, -0.03u: [('Isaiah Hartenstein', 'ast', 'under', 3.5), ('Brandin Podziemski', 'ast', 'under', 4.5), ('Jared McCain', '3pm', 'under', 2.5), ('Gui Santos', 'ast', 'under', 2.5)]
+              player stat  side  line  price  model_p  raw_edge  raw_block  s20  s10  final   won  units
+        Nikola Topic  ast under   2.5    111    0.858     0.414       True    5    3    3.0 False -1.000
+        Allen Graves  pts under   9.5   -118    0.819     0.309       True    5    0    2.0  True  0.847
+    Brandon Williams  ast under   3.5   -154    0.870     0.302       True    5    0    3.0  True  0.649
+   Morez Johnson Jr.  pts under   9.5   -101    0.753     0.279       True    5    0   16.0 False -1.000
+        Nikola Topic  pts under   6.5   -121    0.786     0.269       True    5    0    5.0  True  0.826
+        Santi Aldama  pts under  11.5   -117    0.774     0.266       True    5    0    6.0  True  0.855
+Collin Murray-Boyles  pts under  14.5   -115    0.747     0.243       True    5    0   22.0 False -1.000
+          Isaiah Joe  pts under  14.5   -116    0.728     0.222      False    4    0   14.0  True  0.862
+         Jamal Shead  pts under   9.5   -123    0.736     0.216      False    3    0    8.0  True  0.813
+      Charles Bassey  reb under   8.5   -105    0.692     0.213      False    2    0   13.0 False -1.000
+          Gui Santos  pts under  10.5   -112    0.695     0.197      False    2    0   18.0 False -1.000
+        Allen Graves  reb under   6.5   -145    0.751     0.197      False    1    0    4.0  True  0.690
+Collin Murray-Boyles  reb under   6.5    112    0.624     0.182      False    2    0   11.0 False -1.000
+  Isaiah Hartenstein  ast under   3.5   -101    0.645     0.175      False    1    0    2.0  True  0.990
+  Brandin Podziemski  ast under   4.5    114    0.612     0.174      False    1    0   11.0 False -1.000
+        Jared McCain  3pm under   2.5   -102    0.646     0.173      False    1    0    2.0  True  0.980
+          Gui Santos  ast under   2.5    129    0.582     0.173      False    2    0    3.0 False -1.000
+      Jamison Battle  pts  over   9.5   -115    0.669     0.164       True    1    0   11.0  True  0.870
+          Will Riley  pts under   6.5   -103    0.639     0.161      False    1    0   13.0 False -1.000

@@ -838,3 +838,27 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   should have been BLOCK); no money. Trigger tweak, 2 tests; 235 pass.
 - **Not changed:** stakes, caps, the model weight (0.10), bet types, the market check, LIVE_MIN_EDGE, the playbook,
   props anyway, the fresh-absence BLOCK, the late-line-move BLOCK, the minutes blend, the wind rule, the injury re-check.
+
+## Learning coach review 2026-12-23 (Tue Dec 22: TOR @ WSH, DET @ OKC, DAL @ GS; full write-up: history/reviews/2026-12-23.md)
+- **No bet of any kind.** Bank $443.34 (Challenge 6-8). Second day at 0.10: no 11:47 side staked. One pre-tip side,
+  Topic U2.5 ast (+111, $3), was BLOCKed (role, model far from line, raw edge 38%); he had 3, so the BLOCK was right. The
+  gate read the `-pretip` board (the #74 fix's first clean night).
+- **The b2b list (20 Dec 21 teams, none on the slate) was harmless:** `price_board` only tests each player's own team;
+  all 276 rows match an empty-list re-price.
+- **Halftime (one game per row, snapshots at 3:51-4:01 of the 2nd):** the 3 playbook overs at $0 went 2-1, +1.10u (the
+  $0 drops are 5-5 over Dec 20-22). Score-filter BLOCKs 2-0 (DAL up 8); up 6+ is 16-4 at the gate over Dec 20-22 (20
+  lines; test at 30). Playbook since the minutes blend 19-23, -7.68u (42).
+- **Live:** the model beat DK (0.2402 against 0.2519, 2 of 3 games). The pooled best weight (Dec 16-22, 1,906) moved
+  from 0.00 to about 0.08, flat from 0.00 to 0.15.
+- **What 0.10 dropped:** of the 0.20-staked pregame sides a 0.20 gate could pass, 1-1 at 11:47 and 2-2 at pre-tip. The
+  GS bench unders with Curry newly out went 0-3 at 0.20 (the Dec 21 pattern again).
+- **Late line move (Dec 7-22):** unders after a 1+ rise 42.8% against 46.5% (411; 95% 38.0-47.6%, two nights against
+  it); overs after a 1+ fall 37.6% against 46.0% (428).
+- **Shadows:**
+  - Gap overs: 222 graded, 48.6% against 57.1%, -14.9%. Dec 22 was the first winning night of nine.
+  - News: official Out 0 of 526. Coded decisive disagreements, official right 42 of 46. But ESPN was right on both
+    conflicting Outs tonight (de Larrea Probable, Melton Questionable; both sat). An ESPN Out the official report didn't
+    share has played 16 of 20.
+  - Rotowire minutes: 4.78 against 4.73 (581); Rotowire won Dec 22 (3.77 against 4.05).
+- **No new mistakes, no code changes, 235 tests pass. Nothing changed** (stakes, caps, weight, bet types and every
+  BLOCK as on Dec 22).

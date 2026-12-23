@@ -1,0 +1,45 @@
+r1 TOR @ WSH (3:51 - 2nd, 41-41) 3.85 min left
+r2 DET @ OKC (3:59 - 2nd, 53-49) 3.98 min left
+r3 DAL @ GS (4:01 - 2nd, 52-44) 4.02 min left
+
+3 games, 121 lines, 110 not stale
+Brier model 0.2402 DK 0.2519; claimed model 0.449 DK 0.494 actual 0.518
+  DAL @ GS   n  39 model 0.2567 DK 0.2482 DK better
+  DET @ OKC  n  36 model 0.2476 DK 0.2581 model better
+  TOR @ WSH  n  35 model 0.2145 DK 0.2497 model better
+  weight 0.00: Brier 0.2519
+  weight 0.10: Brier 0.2496
+  weight 0.20: Brier 0.2476
+  weight 0.30: Brier 0.2458
+  weight 0.50: Brier 0.2429
+  model under 40%: n 45, model 0.324, DK 0.447, hit 0.333
+
+10%+ edge overs: 7, 6-1, units +4.12
+10%+ edge unders: 22, 15-7, units +6.77
+
+playbook overs (coded): 3, 2-1, units +1.10
+file     gname             player stat  line  over  under  now  need  exp_left  final  model_over  dk_over  edge_over  team_lead  mins  final_min  stake_010  stake_020
+  r1 TOR @ WSH          Alex Sarr  pts  12.5  -105   -125  7.0   6.0       7.4   12.0       0.677 0.479695      0.165       -0.0  14.0       27.0          0          2
+  r2 DET @ OKC    Duncan Robinson  pts  14.5   100   -130  7.0   8.0       9.4   22.0       0.635 0.469388      0.135        4.0  12.0       33.0          0          1
+  r2 DET @ OKC Isaiah Hartenstein  pts   9.5   110   -140  5.0   5.0       5.9   19.0       0.637 0.449438      0.161       -4.0  15.0       34.0          0          3
+
+props anyway (fail only the score filter): 2, 2-0, units +1.86
+file    gname             player stat  line  over  now  need  exp_left  final  model_over  edge_over  team_lead  filt
+  r3 DAL @ GS Zaccharie Risacher  pts  15.5  -105 10.0   6.0       7.1   20.0       0.642      0.130        8.0 up 6+
+  r3 DAL @ GS       Caleb Martin  pts  14.5  -110 10.0   5.0       6.0   16.0       0.650      0.126        8.0 up 6+
+
+rest of game / projection (not stale, one per player-stat)
+  3pm: n 27, actual 35 / projected 24.2 = 1.45
+  ast: n 17, actual 44 / projected 40.1 = 1.10
+  pts: n 35, actual 313 / projected 267.8 = 1.17
+  reb: n 31, actual 93 / projected 100.1 = 0.93
+minutes left, starter=0: n 10, bias -0.4, MAE 4.1
+minutes left, starter=1: n 29, bias +2.1, MAE 3.1
+
+pooled Dec 16-22: 1906 lines
+  weight 0.00: Brier 0.24366
+  weight 0.10: Brier 0.24359
+  weight 0.20: Brier 0.24376
+  weight 0.30: Brier 0.24416
+  best weight (0.05 grid): 0.10 (0.24359)
+  model under 40%: n 615, model 0.330, DK 0.452, hit 0.428
