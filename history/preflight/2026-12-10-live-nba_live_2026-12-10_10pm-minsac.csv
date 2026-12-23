@@ -1,0 +1,3 @@
+source,sport,game,team,player,stat,side,line,verdict,reasons
+extra,nba,MIN @ SAC,SAC,Keegan Murray,reb,over,4.5,WARN,WARN: pregame rule: wing/guard reb (waived for halftime playbook overs: 166 such lines went +10.6%) | WARN: stacked on one player: counts as one bet | PASS: live edge +13.4% at live DK -140 (live model 71.7%; minimum 10%). Live edges of 10%+ won 43% at halftime since Dec 3 (46 sides)
+extra,nba,MIN @ SAC,SAC,Keegan Murray,pts,over,8.5,WARN,WARN: pregame rule: not a star (waived for halftime playbook overs: 166 such lines went +10.6%) | WARN: stacked on one player: counts as one bet | PASS: live edge +10.5% at live DK -125 (live model 66.1%; minimum 10%). Live edges of 10%+ won 43% at halftime since Dec 3 (46 sides)

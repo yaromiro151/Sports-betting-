@@ -1,0 +1,9 @@
+source,sport,game,team,player,stat,side,line,verdict,reasons
+mine,nfl,MIN @ NE,MIN,Justin Jefferson,rec,over,7.5,WARN,WARN: receiver room: Jordan Addison (5.1 targets a game) missed 3 of the 4 games in his Kirk Cousins history and is back today: his targets there may run high
+mine,nba,NO @ BKN,NO,Zion Williamson,pts,over,21.5,WARN,"WARN: shrunk edge +1.0% at DK -124 is under the 1.5% bar (staking.single: p 0.563, stake $3); quote these, not a blend toward another book | WARN: stacked on one player: counts as one bet"
+mine,nba,HOU @ LAC,HOU,Alperen Sengun,pts,over,20.5,WARN,WARN: stacked on one player: counts as one bet
+mine,nba,DET @ PHI,DET,Duncan Robinson,reb,under,2.5,WARN,"WARN: fresh absence: Paul Reed (25 min) just went out; usage may rise | WARN: raw edge 17%: too big, find the reason before betting"
+mine,nba,CLE @ MIA,MIA,Bam Adebayo,reb,under,9.5,WARN,"WARN: shrunk edge +1.1% at DK -123 is under the 1.5% bar (staking.single: p 0.562, stake $3); quote these, not a blend toward another book"
+mine,nba,POR @ DAL,DAL,P.J. Washington,ast,under,1.5,WARN,"WARN: raw edge 16%: too big, find the reason before betting"
+mine,nba,NO @ BKN,NO,Zion Williamson,pts,over,21.5,WARN,"WARN: shrunk edge +1.0% at DK -124 is under the 1.5% bar (staking.single: p 0.563, stake $3); quote these, not a blend toward another book | WARN: stacked on one player: counts as one bet"
+mine,nba,HOU @ LAC,HOU,Alperen Sengun,pts,over,20.5,WARN,WARN: stacked on one player: counts as one bet

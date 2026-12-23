@@ -1,0 +1,8 @@
+source,sport,game,team,player,stat,side,line,verdict,reasons
+extra,nfl,BUF @ GB,BUF,James Cook,rush_att,over,20.5,BLOCK,"BLOCK: rule: edge too big: check role/news | BLOCK: raw edge 22%: too big, find the reason before betting"
+extra,nfl,TB @ BAL,TB,Baker Mayfield,pass_att,over,29.5,WARN,"WARN: shrunk edge +0.8% at DK -102 is under the 1.5% bar (staking.single: p 0.513, stake $2); quote these, not a blend toward another book"
+extra,nfl,IND @ PHI,PHI,Joe Milton,pass_cmp,under,17.5,WARN,"WARN: only 4 games of history | WARN: raw edge 30%: too big, find the reason before betting"
+extra,nfl,LAC @ LV,LV,Fernando Mendoza,pass_cmp,under,18.5,WARN,"WARN: only 4 games of history | WARN: line 18.5 vs season avg 15.3: check role | WARN: raw edge 31%: too big, find the reason before betting"
+extra,nfl,TB @ BAL,TB,Chris Godwin,rec,over,2.5,BLOCK,"BLOCK: rule: low volume; QUESTIONABLE (swap) | BLOCK: model 3.4 vs line 2.5: data error or news the model doesn't know (weather, QB, role) | WAIT: player is questionable"
+extra,nfl,BUF @ GB,GB,Jordan Love,pass_att,over,35.5,WARN,"WARN: shrunk edge -1.4% at DK -106 is under the 1.5% bar (staking.single: p 0.500, stake $0); quote these, not a blend toward another book"
+extra,nfl,KC @ CIN,KC,Kenneth Walker III,rush_att,over,18.5,WARN,"WARN: shrunk edge +0.1% at DK -103 is under the 1.5% bar (staking.single: p 0.508, stake $0); quote these, not a blend toward another book"

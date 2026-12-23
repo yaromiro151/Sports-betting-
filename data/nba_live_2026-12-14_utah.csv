@@ -1,0 +1,39 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,foul3_late,period,starter,team_lead
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Jaden McDaniels,MIN,ast,5.5,-125,-105,4.0,16.0,20.1,2.0,2.8,0.699,0.143,-0.211,True,False,1.0,False,1.0,False,2,1,17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Jusuf Nurkic,UTAH,ast,4.5,-140,110,2.0,11.0,13.3,3.0,3.9,0.671,0.088,-0.147,False,False,1.0,False,1.0,False,2,1,-17.0
+True,"MIN @ UTAH (2:53 - 2nd, 57-40)",Keyonte George,UTAH,ast,4.5,-120,-110,0.0,14.0,19.5,5.0,2.5,0.147,-0.398,0.329,False,False,1.29,False,0.0,False,2,1,-17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Bones Hyland,MIN,ast,4.5,124,-160,2.0,11.0,13.0,3.0,2.0,0.311,-0.136,0.074,False,True,1.9,True,0.0,False,2,0,17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Ayo Dosunmu,MIN,ast,2.5,-145,114,1.0,13.0,18.3,2.0,1.7,0.48,-0.112,0.053,True,False,1.0,False,1.0,False,2,1,17.0
+True,"MIN @ UTAH (2:53 - 2nd, 57-40)",LaMelo Ball,MIN,pts,27.5,-110,-120,19.0,14.0,17.8,9.0,13.4,0.804,0.28,-0.35,False,False,2.24,True,2.0,False,2,1,17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Bones Hyland,MIN,pts,23.5,-115,-115,15.0,11.0,13.0,9.0,10.6,0.64,0.105,-0.175,False,True,1.9,True,0.0,False,2,0,17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Keyonte George,UTAH,pts,21.5,-110,-120,11.0,14.0,19.5,11.0,12.5,0.613,0.089,-0.158,False,False,1.29,False,0.0,False,2,1,-17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Jaden McDaniels,MIN,pts,18.5,-110,-120,9.0,16.0,20.1,10.0,10.5,0.54,0.016,-0.086,False,False,1.0,False,1.0,False,2,1,17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Lauri Markkanen,UTAH,pts,15.5,-130,100,6.0,14.0,18.0,10.0,10.1,0.509,-0.056,-0.009,False,False,1.0,False,1.0,False,2,1,-17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Ayo Dosunmu,MIN,pts,14.5,-105,-125,5.0,13.0,18.3,10.0,9.6,0.465,-0.047,-0.02,False,False,1.0,False,1.0,False,2,1,17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Jaren Jackson Jr,UTAH,pts,11.5,-130,100,6.0,10.0,12.9,6.0,8.0,0.728,0.163,-0.228,False,False,1.0,False,1.0,False,2,0,-17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Ace Bailey,UTAH,pts,11.5,-120,-110,6.0,15.0,18.8,6.0,8.4,0.755,0.209,-0.279,False,False,1.0,False,1.0,False,2,1,-17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Brice Sensabaugh,UTAH,pts,10.5,-110,-120,3.0,8.0,11.3,8.0,6.4,0.329,-0.195,0.126,False,True,1.0,False,1.0,False,2,0,-17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Rudy Gobert,MIN,pts,8.5,105,-135,4.0,16.0,19.4,5.0,5.5,0.59,0.102,-0.165,False,False,1.0,False,1.0,False,2,1,17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Jonathan Kuminga,MIN,pts,7.5,-110,-120,2.0,12.0,17.5,6.0,7.0,0.635,0.111,-0.181,False,False,1.0,False,3.0,False,2,1,17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Jusuf Nurkic,UTAH,pts,3.5,100,-130,0.0,11.0,13.3,4.0,4.4,0.604,0.104,-0.169,False,False,1.0,False,1.0,False,2,1,-17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Rudy Gobert,MIN,reb,10.5,-140,110,6.0,16.0,19.4,5.0,6.4,0.685,0.102,-0.161,False,False,1.0,False,1.0,False,2,1,17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Jusuf Nurkic,UTAH,reb,8.5,-115,-115,5.0,11.0,13.3,4.0,5.3,0.703,0.168,-0.238,False,False,1.0,False,1.0,False,2,1,-17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Bones Hyland,MIN,reb,7.5,-105,-125,6.0,11.0,13.0,2.0,2.6,0.683,0.171,-0.239,True,True,1.9,True,0.0,False,2,0,17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Jaden McDaniels,MIN,reb,6.5,-135,105,4.0,16.0,20.1,3.0,4.0,0.697,0.123,-0.185,False,False,1.0,False,1.0,False,2,1,17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Lauri Markkanen,UTAH,reb,5.5,-140,110,3.0,14.0,18.0,3.0,3.6,0.65,0.066,-0.126,False,False,1.0,False,1.0,False,2,1,-17.0
+True,"MIN @ UTAH (2:53 - 2nd, 57-40)",Joan Beringer,MIN,reb,4.5,105,-135,1.0,4.0,7.1,4.0,2.3,0.22,-0.268,0.206,False,True,1.0,False,1.0,False,2,0,17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Jonathan Kuminga,MIN,reb,4.5,145,-188,2.0,12.0,17.5,3.0,2.9,0.516,0.108,-0.169,False,False,1.0,False,3.0,False,2,1,17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",LaMelo Ball,MIN,reb,3.5,-130,100,2.0,14.0,17.8,2.0,2.6,0.681,0.116,-0.181,True,False,2.24,True,2.0,False,2,1,17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Ayo Dosunmu,MIN,reb,2.5,-180,140,1.0,13.0,18.3,2.0,2.0,0.555,-0.088,0.029,True,False,1.0,False,1.0,False,2,1,17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Ace Bailey,UTAH,reb,2.5,-166,130,1.0,15.0,18.8,2.0,2.8,0.72,0.096,-0.155,False,False,1.0,False,1.0,False,2,1,-17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Jaren Jackson Jr,UTAH,reb,2.5,-135,105,1.0,10.0,12.9,2.0,2.1,0.597,0.023,-0.085,False,False,1.0,False,1.0,False,2,0,-17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",LaMelo Ball,MIN,3pm,6.5,114,-145,5.0,14.0,17.8,2.0,2.7,0.639,0.171,-0.23,True,False,2.24,True,2.0,False,2,1,17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Bones Hyland,MIN,3pm,4.5,-110,-120,3.0,11.0,13.0,2.0,2.0,0.524,0.001,-0.07,True,True,1.9,True,0.0,False,2,0,17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Lauri Markkanen,UTAH,3pm,2.5,114,-145,1.0,14.0,18.0,2.0,1.7,0.45,-0.017,-0.042,False,False,1.0,False,1.0,False,2,1,-17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Brice Sensabaugh,UTAH,3pm,2.5,165,-215,1.0,8.0,11.3,2.0,1.1,0.296,-0.081,0.022,False,True,1.0,False,1.0,False,2,0,-17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Keyonte George,UTAH,3pm,1.5,-230,175,1.0,14.0,19.5,1.0,1.2,0.642,-0.055,-0.005,False,False,1.29,False,0.0,False,2,1,-17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Ayo Dosunmu,MIN,3pm,1.5,-215,165,1.0,13.0,18.3,1.0,1.2,0.627,-0.056,-0.004,True,False,1.0,False,1.0,False,2,1,17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Jaden McDaniels,MIN,3pm,1.5,-166,130,1.0,16.0,20.1,1.0,0.9,0.552,-0.072,0.014,True,False,1.0,False,1.0,False,2,1,17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Ace Bailey,UTAH,3pm,0.5,-135,105,0.0,15.0,18.8,1.0,0.7,0.481,-0.093,0.031,False,False,1.0,False,1.0,False,2,1,-17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Jonathan Kuminga,MIN,3pm,0.5,114,-145,0.0,12.0,17.5,1.0,0.7,0.463,-0.004,-0.055,True,False,1.0,False,3.0,False,2,1,17.0
+False,"MIN @ UTAH (2:53 - 2nd, 57-40)",Jaren Jackson Jr,UTAH,3pm,0.5,135,-175,0.0,10.0,12.9,1.0,0.5,0.366,-0.059,-0.003,False,False,1.0,False,1.0,False,2,0,-17.0

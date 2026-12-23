@@ -1,0 +1,3 @@
+source,sport,game,team,player,stat,side,line,verdict,reasons
+extra,nfl,IND @ PHI,PHI,Joe Milton,pass_cmp,under,17.5,WARN,"WARN: only 4 games of history | WARN: raw edge 30%: too big, find the reason before betting"
+extra,nfl,LAC @ LV,LV,Fernando Mendoza,pass_cmp,under,18.5,WARN,"WARN: only 4 games of history | WARN: line 18.5 vs season avg 15.3: check role | WARN: raw edge 31%: too big, find the reason before betting"

@@ -1,0 +1,3119 @@
+{
+ "Real Betis v Como": {
+  "kick": "2026-12-09T17:45:00Z",
+  "goal": [
+   {
+    "player": "Anastasios Douvikas",
+    "team": null,
+    "p": 0.358,
+    "books": 1
+   },
+   {
+    "player": "Troy Parrott",
+    "team": "BET",
+    "p": 0.303,
+    "books": 5
+   },
+   {
+    "player": "Antony Matheus dos Santos",
+    "team": null,
+    "p": 0.252,
+    "books": 5
+   },
+   {
+    "player": "Isco",
+    "team": "BET",
+    "p": 0.224,
+    "books": 5
+   },
+   {
+    "player": "Martin Baturina",
+    "team": "COMO",
+    "p": 0.215,
+    "books": 1
+   },
+   {
+    "player": "Mattia Liberali",
+    "team": "COMO",
+    "p": 0.206,
+    "books": 1
+   },
+   {
+    "player": "Rodrigo Riquelme Reche",
+    "team": null,
+    "p": 0.195,
+    "books": 1
+   },
+   {
+    "player": "Lucas Da Cunha",
+    "team": "COMO",
+    "p": 0.195,
+    "books": 5
+   },
+   {
+    "player": "Aitor Ruibal Garcia",
+    "team": null,
+    "p": 0.154,
+    "books": 5
+   },
+   {
+    "player": "Nelson Deossa",
+    "team": "BET",
+    "p": 0.151,
+    "books": 1
+   },
+   {
+    "player": "Pablo Fornals",
+    "team": "BET",
+    "p": 0.148,
+    "books": 1
+   },
+   {
+    "player": "Matteo Oliveira Papaccioli",
+    "team": null,
+    "p": 0.148,
+    "books": 1
+   },
+   {
+    "player": "Maxence Caqueret",
+    "team": "COMO",
+    "p": 0.145,
+    "books": 5
+   },
+   {
+    "player": "Alvaro Fidalgo",
+    "team": "BET",
+    "p": 0.13,
+    "books": 1
+   },
+   {
+    "player": "Kaiki Bruno da Silva",
+    "team": null,
+    "p": 0.106,
+    "books": 1
+   },
+   {
+    "player": "Federico Grilli",
+    "team": "COMO",
+    "p": 0.092,
+    "books": 1
+   },
+   {
+    "player": "Samuele Ricci",
+    "team": "COMO",
+    "p": 0.09,
+    "books": 1
+   },
+   {
+    "player": "Facundo Bernal Cruz",
+    "team": null,
+    "p": 0.09,
+    "books": 5
+   },
+   {
+    "player": "Yan Couto",
+    "team": "COMO",
+    "p": 0.08,
+    "books": 5
+   },
+   {
+    "player": "Trevoh Chalobah",
+    "team": "COMO",
+    "p": 0.076,
+    "books": 5
+   },
+   {
+    "player": "Maximo Perrone",
+    "team": "COMO",
+    "p": 0.076,
+    "books": 3
+   },
+   {
+    "player": "Marc Bartra",
+    "team": "BET",
+    "p": 0.076,
+    "books": 1
+   },
+   {
+    "player": "Marc Roca",
+    "team": "BET",
+    "p": 0.071,
+    "books": 1
+   },
+   {
+    "player": "Junior Firpo",
+    "team": "BET",
+    "p": 0.07,
+    "books": 1
+   },
+   {
+    "player": "Marcoliver Kempf",
+    "team": null,
+    "p": 0.062,
+    "books": 4
+   },
+   {
+    "player": "Angel Ortiz",
+    "team": "BET",
+    "p": 0.062,
+    "books": 1
+   },
+   {
+    "player": "Diego Llorente",
+    "team": "BET",
+    "p": 0.059,
+    "books": 5
+   },
+   {
+    "player": "Alberto Dossena",
+    "team": "COMO",
+    "p": 0.057,
+    "books": 1
+   },
+   {
+    "player": "Alex Valle",
+    "team": "COMO",
+    "p": 0.045,
+    "books": 3
+   },
+   {
+    "player": "Ivan Smolcic",
+    "team": "COMO",
+    "p": 0.044,
+    "books": 1
+   },
+   {
+    "player": "Natan Bernardo De Souza",
+    "team": null,
+    "p": 0.043,
+    "books": 5
+   },
+   {
+    "player": "Fran Garcia",
+    "team": "BET",
+    "p": 0.023,
+    "books": 2
+   }
+  ],
+  "assist": [
+   {
+    "player": "Antony Matheus dos Santos",
+    "team": null,
+    "p": 0.224,
+    "books": 1
+   },
+   {
+    "player": "Maxence Caqueret",
+    "team": "COMO",
+    "p": 0.206,
+    "books": 1
+   },
+   {
+    "player": "Isco",
+    "team": "BET",
+    "p": 0.206,
+    "books": 1
+   },
+   {
+    "player": "Aitor Ruibal Garcia",
+    "team": null,
+    "p": 0.181,
+    "books": 1
+   },
+   {
+    "player": "Lucas Da Cunha",
+    "team": "COMO",
+    "p": 0.173,
+    "books": 1
+   },
+   {
+    "player": "Maximo Perrone",
+    "team": "COMO",
+    "p": 0.137,
+    "books": 1
+   },
+   {
+    "player": "Yan Couto",
+    "team": "COMO",
+    "p": 0.134,
+    "books": 1
+   },
+   {
+    "player": "Alex Valle",
+    "team": "COMO",
+    "p": 0.134,
+    "books": 1
+   },
+   {
+    "player": "Troy Parrott",
+    "team": "BET",
+    "p": 0.123,
+    "books": 1
+   },
+   {
+    "player": "Fran Garcia",
+    "team": "BET",
+    "p": 0.105,
+    "books": 1
+   },
+   {
+    "player": "Facundo Bernal Cruz",
+    "team": null,
+    "p": 0.091,
+    "books": 1
+   },
+   {
+    "player": "Trevoh Chalobah",
+    "team": "COMO",
+    "p": 0.062,
+    "books": 1
+   },
+   {
+    "player": "Marcoliver Kempf",
+    "team": null,
+    "p": 0.062,
+    "books": 1
+   },
+   {
+    "player": "Diego Llorente",
+    "team": "BET",
+    "p": 0.042,
+    "books": 1
+   },
+   {
+    "player": "Natan Bernardo De Souza",
+    "team": null,
+    "p": 0.03,
+    "books": 1
+   }
+  ]
+ },
+ "ŠK Slovan Bratislava v Shakhtar Donetsk": {
+  "kick": "2026-12-09T17:45:00Z",
+  "goal": [
+   {
+    "player": "Lucas Meirelles",
+    "team": null,
+    "p": 0.363,
+    "books": 4
+   },
+   {
+    "player": "Alisson Santana",
+    "team": "SHK",
+    "p": 0.267,
+    "books": 4
+   },
+   {
+    "player": "Gleiker Mendoza",
+    "team": "SHK",
+    "p": 0.228,
+    "books": 4
+   },
+   {
+    "player": "Oleg Ocheretko",
+    "team": null,
+    "p": 0.165,
+    "books": 1
+   },
+   {
+    "player": "Marlon Gomes",
+    "team": "SHK",
+    "p": 0.16,
+    "books": 4
+   },
+   {
+    "player": "Mykola Matviyenko",
+    "team": "SHK",
+    "p": 0.105,
+    "books": 3
+   },
+   {
+    "player": "Alaa Ghram",
+    "team": "SHK",
+    "p": 0.087,
+    "books": 4
+   },
+   {
+    "player": "Vinicius Tobias",
+    "team": "SHK",
+    "p": 0.062,
+    "books": 4
+   },
+   {
+    "player": "Pedro Henrique Azevedo Pereira",
+    "team": null,
+    "p": 0.062,
+    "books": 4
+   }
+  ],
+  "assist": [
+   {
+    "player": "Alisson Santana",
+    "team": "SHK",
+    "p": 0.231,
+    "books": 1
+   },
+   {
+    "player": "Pedro Henrique Azevedo Pereira",
+    "team": null,
+    "p": 0.195,
+    "books": 1
+   },
+   {
+    "player": "Gleiker Mendoza",
+    "team": "SHK",
+    "p": 0.195,
+    "books": 1
+   },
+   {
+    "player": "Lucas Meirelles",
+    "team": null,
+    "p": 0.181,
+    "books": 1
+   },
+   {
+    "player": "Vinicius Tobias",
+    "team": "SHK",
+    "p": 0.161,
+    "books": 1
+   },
+   {
+    "player": "Marlon Gomes",
+    "team": "SHK",
+    "p": 0.161,
+    "books": 1
+   },
+   {
+    "player": "Alaa Ghram",
+    "team": "SHK",
+    "p": 0.134,
+    "books": 1
+   }
+  ]
+ },
+ "Arsenal v Real Madrid": {
+  "kick": "2026-12-09T20:00:00Z",
+  "goal": [
+   {
+    "player": "Kylian Mbappé",
+    "team": "RMA",
+    "p": 0.431,
+    "books": 5
+   },
+   {
+    "player": "Viktor Gyokeres",
+    "team": "ARS",
+    "p": 0.352,
+    "books": 5
+   },
+   {
+    "player": "Carlos Espi",
+    "team": "RMA",
+    "p": 0.32,
+    "books": 2
+   },
+   {
+    "player": "Kai Havertz",
+    "team": "ARS",
+    "p": 0.305,
+    "books": 5
+   },
+   {
+    "player": "Vinícius Júnior",
+    "team": "RMA",
+    "p": 0.231,
+    "books": 5
+   },
+   {
+    "player": "Endrick",
+    "team": "RMA",
+    "p": 0.217,
+    "books": 2
+   },
+   {
+    "player": "Eberechi Eze",
+    "team": "ARS",
+    "p": 0.212,
+    "books": 5
+   },
+   {
+    "player": "Christos Tzolis",
+    "team": "ARS",
+    "p": 0.212,
+    "books": 5
+   },
+   {
+    "player": "Yan Diomande",
+    "team": "RMA",
+    "p": 0.2,
+    "books": 5
+   },
+   {
+    "player": "Martin Ødegaard",
+    "team": "ARS",
+    "p": 0.2,
+    "books": 5
+   },
+   {
+    "player": "Noni Madueke",
+    "team": "ARS",
+    "p": 0.195,
+    "books": 5
+   },
+   {
+    "player": "Max Dowman",
+    "team": "ARS",
+    "p": 0.195,
+    "books": 3
+   },
+   {
+    "player": "Mikel Merino",
+    "team": "ARS",
+    "p": 0.186,
+    "books": 5
+   },
+   {
+    "player": "Jude Bellingham",
+    "team": "RMA",
+    "p": 0.181,
+    "books": 5
+   },
+   {
+    "player": "Arda Güler",
+    "team": "RMA",
+    "p": 0.148,
+    "books": 5
+   },
+   {
+    "player": "Brahim Díaz",
+    "team": "RMA",
+    "p": 0.134,
+    "books": 2
+   },
+   {
+    "player": "Bruno Guimaraes",
+    "team": "ARS",
+    "p": 0.132,
+    "books": 3
+   },
+   {
+    "player": "Declan Rice",
+    "team": "ARS",
+    "p": 0.106,
+    "books": 5
+   },
+   {
+    "player": "Gabriel Magalhães",
+    "team": "ARS",
+    "p": 0.085,
+    "books": 5
+   },
+   {
+    "player": "Martin Zubimendi Ibanez",
+    "team": null,
+    "p": 0.08,
+    "books": 1
+   },
+   {
+    "player": "Federico Valverde",
+    "team": "RMA",
+    "p": 0.075,
+    "books": 5
+   },
+   {
+    "player": "Thiago Pitarch Pinar",
+    "team": null,
+    "p": 0.073,
+    "books": 2
+   },
+   {
+    "player": "Jurriën Timber",
+    "team": "ARS",
+    "p": 0.07,
+    "books": 5
+   },
+   {
+    "player": "Myles Lewis-Skelly",
+    "team": "ARS",
+    "p": 0.068,
+    "books": 5
+   },
+   {
+    "player": "Marli Salmon",
+    "team": "ARS",
+    "p": 0.066,
+    "books": 1
+   },
+   {
+    "player": "Bernardo Silva",
+    "team": "RMA",
+    "p": 0.063,
+    "books": 5
+   },
+   {
+    "player": "Riccardo Calafiori",
+    "team": "ARS",
+    "p": 0.059,
+    "books": 5
+   },
+   {
+    "player": "Aurélien Tchouaméni",
+    "team": "RMA",
+    "p": 0.055,
+    "books": 5
+   },
+   {
+    "player": "Ben White",
+    "team": "ARS",
+    "p": 0.053,
+    "books": 5
+   },
+   {
+    "player": "Eder Militao",
+    "team": "RMA",
+    "p": 0.052,
+    "books": 5
+   },
+   {
+    "player": "Eduardo Camavinga",
+    "team": "RMA",
+    "p": 0.051,
+    "books": 5
+   },
+   {
+    "player": "Piero Hincapie",
+    "team": "ARS",
+    "p": 0.05,
+    "books": 5
+   },
+   {
+    "player": "Ezri Konsa",
+    "team": "ARS",
+    "p": 0.05,
+    "books": 5
+   },
+   {
+    "player": "Dean Huijsen",
+    "team": "RMA",
+    "p": 0.048,
+    "books": 5
+   },
+   {
+    "player": "William Saliba",
+    "team": "ARS",
+    "p": 0.047,
+    "books": 5
+   },
+   {
+    "player": "Denzel Dumfries",
+    "team": "RMA",
+    "p": 0.045,
+    "books": 3
+   },
+   {
+    "player": "Trent Alexander-Arnold",
+    "team": "RMA",
+    "p": 0.042,
+    "books": 3
+   },
+   {
+    "player": "Cristhian Mosquera",
+    "team": "ARS",
+    "p": 0.041,
+    "books": 2
+   },
+   {
+    "player": "Antonio Rüdiger",
+    "team": "RMA",
+    "p": 0.041,
+    "books": 5
+   },
+   {
+    "player": "Alvaro Fernandez Carreras",
+    "team": null,
+    "p": 0.037,
+    "books": 2
+   },
+   {
+    "player": "Marc Cucurella",
+    "team": "RMA",
+    "p": 0.034,
+    "books": 5
+   },
+   {
+    "player": "Ibrahima Konate",
+    "team": "RMA",
+    "p": 0.03,
+    "books": 3
+   },
+   {
+    "player": "Raúl Asencio",
+    "team": "RMA",
+    "p": 0.026,
+    "books": 1
+   },
+   {
+    "player": "Mario Rivas",
+    "team": "RMA",
+    "p": 0.018,
+    "books": 1
+   }
+  ],
+  "assist": [
+   {
+    "player": "Arda Güler",
+    "team": "RMA",
+    "p": 0.246,
+    "books": 1
+   },
+   {
+    "player": "Martin Ødegaard",
+    "team": "ARS",
+    "p": 0.238,
+    "books": 1
+   },
+   {
+    "player": "Christos Tzolis",
+    "team": "ARS",
+    "p": 0.231,
+    "books": 1
+   },
+   {
+    "player": "Noni Madueke",
+    "team": "ARS",
+    "p": 0.224,
+    "books": 1
+   },
+   {
+    "player": "Max Dowman",
+    "team": "ARS",
+    "p": 0.218,
+    "books": 1
+   },
+   {
+    "player": "Mikel Merino",
+    "team": "ARS",
+    "p": 0.212,
+    "books": 1
+   },
+   {
+    "player": "Declan Rice",
+    "team": "ARS",
+    "p": 0.2,
+    "books": 1
+   },
+   {
+    "player": "Yan Diomande",
+    "team": "RMA",
+    "p": 0.195,
+    "books": 1
+   },
+   {
+    "player": "Vinícius Júnior",
+    "team": "RMA",
+    "p": 0.195,
+    "books": 1
+   },
+   {
+    "player": "Viktor Gyokeres",
+    "team": "ARS",
+    "p": 0.195,
+    "books": 1
+   },
+   {
+    "player": "Jude Bellingham",
+    "team": "RMA",
+    "p": 0.195,
+    "books": 1
+   },
+   {
+    "player": "Eberechi Eze",
+    "team": "ARS",
+    "p": 0.177,
+    "books": 1
+   },
+   {
+    "player": "Kylian Mbappé",
+    "team": "RMA",
+    "p": 0.161,
+    "books": 1
+   },
+   {
+    "player": "Riccardo Calafiori",
+    "team": "ARS",
+    "p": 0.151,
+    "books": 1
+   },
+   {
+    "player": "Kai Havertz",
+    "team": "ARS",
+    "p": 0.151,
+    "books": 1
+   },
+   {
+    "player": "Trent Alexander-Arnold",
+    "team": "RMA",
+    "p": 0.14,
+    "books": 1
+   },
+   {
+    "player": "Bruno Guimaraes",
+    "team": "ARS",
+    "p": 0.134,
+    "books": 1
+   },
+   {
+    "player": "Ben White",
+    "team": "ARS",
+    "p": 0.134,
+    "books": 1
+   },
+   {
+    "player": "Federico Valverde",
+    "team": "RMA",
+    "p": 0.123,
+    "books": 1
+   },
+   {
+    "player": "Jurriën Timber",
+    "team": "ARS",
+    "p": 0.113,
+    "books": 1
+   },
+   {
+    "player": "Piero Hincapie",
+    "team": "ARS",
+    "p": 0.097,
+    "books": 1
+   },
+   {
+    "player": "Denzel Dumfries",
+    "team": "RMA",
+    "p": 0.097,
+    "books": 1
+   },
+   {
+    "player": "Bernardo Silva",
+    "team": "RMA",
+    "p": 0.097,
+    "books": 1
+   },
+   {
+    "player": "Aurélien Tchouaméni",
+    "team": "RMA",
+    "p": 0.091,
+    "books": 1
+   },
+   {
+    "player": "Myles Lewis-Skelly",
+    "team": "ARS",
+    "p": 0.085,
+    "books": 1
+   },
+   {
+    "player": "Marc Cucurella",
+    "team": "RMA",
+    "p": 0.085,
+    "books": 1
+   },
+   {
+    "player": "Gabriel Magalhães",
+    "team": "ARS",
+    "p": 0.076,
+    "books": 1
+   },
+   {
+    "player": "William Saliba",
+    "team": "ARS",
+    "p": 0.062,
+    "books": 1
+   },
+   {
+    "player": "Eduardo Camavinga",
+    "team": "RMA",
+    "p": 0.062,
+    "books": 1
+   },
+   {
+    "player": "Dean Huijsen",
+    "team": "RMA",
+    "p": 0.057,
+    "books": 1
+   },
+   {
+    "player": "Ibrahima Konate",
+    "team": "RMA",
+    "p": 0.052,
+    "books": 1
+   },
+   {
+    "player": "Ezri Konsa",
+    "team": "ARS",
+    "p": 0.052,
+    "books": 1
+   },
+   {
+    "player": "Eder Militao",
+    "team": "RMA",
+    "p": 0.045,
+    "books": 1
+   },
+   {
+    "player": "Antonio Rüdiger",
+    "team": "RMA",
+    "p": 0.045,
+    "books": 1
+   }
+  ]
+ },
+ "PSV Eindhoven v Atlético Madrid": {
+  "kick": "2026-12-09T20:00:00Z",
+  "goal": [
+   {
+    "player": "Julián Álvarez",
+    "team": "ATM",
+    "p": 0.455,
+    "books": 4
+   },
+   {
+    "player": "Jonathan David",
+    "team": "ATM",
+    "p": 0.367,
+    "books": 2
+   },
+   {
+    "player": "Arnau Ortiz",
+    "team": "ATM",
+    "p": 0.282,
+    "books": 2
+   },
+   {
+    "player": "Kangin Lee",
+    "team": null,
+    "p": 0.277,
+    "books": 4
+   },
+   {
+    "player": "Ricardo Pepi",
+    "team": "PSV",
+    "p": 0.275,
+    "books": 4
+   },
+   {
+    "player": "Guus Til",
+    "team": "PSV",
+    "p": 0.27,
+    "books": 4
+   },
+   {
+    "player": "Mikkel Bro Hansen",
+    "team": null,
+    "p": 0.218,
+    "books": 2
+   },
+   {
+    "player": "Giuliano Simeone",
+    "team": "ATM",
+    "p": 0.212,
+    "books": 4
+   },
+   {
+    "player": "Rodrigo Mendoza Martinez Moya",
+    "team": null,
+    "p": 0.203,
+    "books": 2
+   },
+   {
+    "player": "Ruben Van Bommel",
+    "team": "PSV",
+    "p": 0.2,
+    "books": 4
+   },
+   {
+    "player": "Ivan Perisic",
+    "team": "PSV",
+    "p": 0.196,
+    "books": 4
+   },
+   {
+    "player": "Esmir Bajraktarevic",
+    "team": "PSV",
+    "p": 0.154,
+    "books": 4
+   },
+   {
+    "player": "Dennis Man",
+    "team": "PSV",
+    "p": 0.145,
+    "books": 2
+   },
+   {
+    "player": "Paul Wanner",
+    "team": "PSV",
+    "p": 0.119,
+    "books": 4
+   },
+   {
+    "player": "Jorge Castillo",
+    "team": "ATM",
+    "p": 0.101,
+    "books": 2
+   },
+   {
+    "player": "Ayoni Santos",
+    "team": "PSV",
+    "p": 0.097,
+    "books": 2
+   },
+   {
+    "player": "Kodai Sano",
+    "team": "PSV",
+    "p": 0.095,
+    "books": 4
+   },
+   {
+    "player": "Cristian Romero",
+    "team": "ATM",
+    "p": 0.085,
+    "books": 2
+   },
+   {
+    "player": "Pablo Barrios",
+    "team": "ATM",
+    "p": 0.084,
+    "books": 4
+   },
+   {
+    "player": "Filip Kostic",
+    "team": "PSV",
+    "p": 0.084,
+    "books": 4
+   },
+   {
+    "player": "Marcos Llorente",
+    "team": "ATM",
+    "p": 0.083,
+    "books": 4
+   },
+   {
+    "player": "Noah Fernandez",
+    "team": "PSV",
+    "p": 0.08,
+    "books": 2
+   },
+   {
+    "player": "Koke",
+    "team": "ATM",
+    "p": 0.077,
+    "books": 4
+   },
+   {
+    "player": "Johnny Cardoso",
+    "team": "ATM",
+    "p": 0.077,
+    "books": 4
+   },
+   {
+    "player": "Obed Vargas",
+    "team": "ATM",
+    "p": 0.068,
+    "books": 2
+   },
+   {
+    "player": "David Hancko",
+    "team": "ATM",
+    "p": 0.067,
+    "books": 4
+   },
+   {
+    "player": "Marc Pubill",
+    "team": "ATM",
+    "p": 0.065,
+    "books": 4
+   },
+   {
+    "player": "Sergino Dest",
+    "team": "PSV",
+    "p": 0.064,
+    "books": 4
+   },
+   {
+    "player": "Robin Le Normand",
+    "team": "ATM",
+    "p": 0.062,
+    "books": 4
+   },
+   {
+    "player": "Morten Hjulmand",
+    "team": "ATM",
+    "p": 0.062,
+    "books": 2
+   },
+   {
+    "player": "Lutsharel Geertruida",
+    "team": "PSV",
+    "p": 0.056,
+    "books": 4
+   },
+   {
+    "player": "Armando Obispo",
+    "team": "PSV",
+    "p": 0.051,
+    "books": 4
+   },
+   {
+    "player": "Yarek Gasiorowski Hernandis",
+    "team": null,
+    "p": 0.039,
+    "books": 2
+   },
+   {
+    "player": "Jorge Dominguez Lituba",
+    "team": null,
+    "p": 0.039,
+    "books": 2
+   },
+   {
+    "player": "Daniel Martinez Moreno",
+    "team": null,
+    "p": 0.035,
+    "books": 1
+   },
+   {
+    "player": "Fabian Merien",
+    "team": "PSV",
+    "p": 0.033,
+    "books": 2
+   },
+   {
+    "player": "Ryan Flamingo",
+    "team": "PSV",
+    "p": 0.03,
+    "books": 2
+   },
+   {
+    "player": "Kiliann Sildillia",
+    "team": "PSV",
+    "p": 0.03,
+    "books": 2
+   }
+  ],
+  "assist": [
+   {
+    "player": "Julián Álvarez",
+    "team": "ATM",
+    "p": 0.254,
+    "books": 1
+   },
+   {
+    "player": "Ivan Perisic",
+    "team": "PSV",
+    "p": 0.254,
+    "books": 1
+   },
+   {
+    "player": "Kangin Lee",
+    "team": null,
+    "p": 0.224,
+    "books": 1
+   },
+   {
+    "player": "Jonathan David",
+    "team": "ATM",
+    "p": 0.224,
+    "books": 1
+   },
+   {
+    "player": "Guus Til",
+    "team": "PSV",
+    "p": 0.206,
+    "books": 1
+   },
+   {
+    "player": "Jorge Dominguez Lituba",
+    "team": null,
+    "p": 0.19,
+    "books": 1
+   },
+   {
+    "player": "Giuliano Simeone",
+    "team": "ATM",
+    "p": 0.186,
+    "books": 1
+   },
+   {
+    "player": "Ruben Van Bommel",
+    "team": "PSV",
+    "p": 0.177,
+    "books": 1
+   },
+   {
+    "player": "Esmir Bajraktarevic",
+    "team": "PSV",
+    "p": 0.177,
+    "books": 1
+   },
+   {
+    "player": "Arnau Ortiz",
+    "team": "ATM",
+    "p": 0.177,
+    "books": 1
+   },
+   {
+    "player": "Dennis Man",
+    "team": "PSV",
+    "p": 0.169,
+    "books": 1
+   },
+   {
+    "player": "Obed Vargas",
+    "team": "ATM",
+    "p": 0.165,
+    "books": 1
+   },
+   {
+    "player": "Marcos Llorente",
+    "team": "ATM",
+    "p": 0.154,
+    "books": 1
+   },
+   {
+    "player": "Filip Kostic",
+    "team": "PSV",
+    "p": 0.154,
+    "books": 1
+   },
+   {
+    "player": "Sergino Dest",
+    "team": "PSV",
+    "p": 0.145,
+    "books": 1
+   },
+   {
+    "player": "Pablo Barrios",
+    "team": "ATM",
+    "p": 0.142,
+    "books": 1
+   },
+   {
+    "player": "Rodrigo Mendoza Martinez Moya",
+    "team": null,
+    "p": 0.14,
+    "books": 1
+   },
+   {
+    "player": "Ricardo Pepi",
+    "team": "PSV",
+    "p": 0.134,
+    "books": 1
+   },
+   {
+    "player": "Paul Wanner",
+    "team": "PSV",
+    "p": 0.134,
+    "books": 1
+   },
+   {
+    "player": "Morten Hjulmand",
+    "team": "ATM",
+    "p": 0.134,
+    "books": 1
+   },
+   {
+    "player": "Mikkel Bro Hansen",
+    "team": null,
+    "p": 0.134,
+    "books": 1
+   },
+   {
+    "player": "Koke",
+    "team": "ATM",
+    "p": 0.123,
+    "books": 1
+   },
+   {
+    "player": "Marc Pubill",
+    "team": "ATM",
+    "p": 0.113,
+    "books": 1
+   },
+   {
+    "player": "Johnny Cardoso",
+    "team": "ATM",
+    "p": 0.113,
+    "books": 1
+   },
+   {
+    "player": "Kodai Sano",
+    "team": "PSV",
+    "p": 0.105,
+    "books": 1
+   },
+   {
+    "player": "Kiliann Sildillia",
+    "team": "PSV",
+    "p": 0.105,
+    "books": 1
+   },
+   {
+    "player": "Robin Le Normand",
+    "team": "ATM",
+    "p": 0.085,
+    "books": 1
+   },
+   {
+    "player": "Lutsharel Geertruida",
+    "team": "PSV",
+    "p": 0.085,
+    "books": 1
+   },
+   {
+    "player": "David Hancko",
+    "team": "ATM",
+    "p": 0.08,
+    "books": 1
+   },
+   {
+    "player": "Cristian Romero",
+    "team": "ATM",
+    "p": 0.076,
+    "books": 1
+   },
+   {
+    "player": "Yarek Gasiorowski Hernandis",
+    "team": null,
+    "p": 0.052,
+    "books": 1
+   },
+   {
+    "player": "Ryan Flamingo",
+    "team": "PSV",
+    "p": 0.052,
+    "books": 1
+   },
+   {
+    "player": "Armando Obispo",
+    "team": "PSV",
+    "p": 0.052,
+    "books": 1
+   }
+  ]
+ },
+ "RC Lens v Bodø/Glimt": {
+  "kick": "2026-12-09T20:00:00Z",
+  "goal": [
+   {
+    "player": "Andreas Helmersen",
+    "team": "BODO",
+    "p": 0.375,
+    "books": 5
+   },
+   {
+    "player": "Florian Thauvin",
+    "team": "RCL",
+    "p": 0.34,
+    "books": 5
+   },
+   {
+    "player": "Franjo Ivanovic",
+    "team": "RCL",
+    "p": 0.316,
+    "books": 3
+   },
+   {
+    "player": "Ole Didrik Blomberg",
+    "team": "BODO",
+    "p": 0.282,
+    "books": 5
+   },
+   {
+    "player": "Ola Brynhildsen",
+    "team": "BODO",
+    "p": 0.272,
+    "books": 3
+   },
+   {
+    "player": "Thorgan Hazard",
+    "team": "RCL",
+    "p": 0.263,
+    "books": 5
+   },
+   {
+    "player": "Jens Petter Hauge",
+    "team": "BODO",
+    "p": 0.242,
+    "books": 5
+   },
+   {
+    "player": "Florian Sotoca",
+    "team": "RCL",
+    "p": 0.238,
+    "books": 5
+   },
+   {
+    "player": "Junior Kadile",
+    "team": "RCL",
+    "p": 0.206,
+    "books": 3
+   },
+   {
+    "player": "Mezian Soares",
+    "team": "RCL",
+    "p": 0.187,
+    "books": 2
+   },
+   {
+    "player": "Joel Mvuka",
+    "team": "BODO",
+    "p": 0.181,
+    "books": 3
+   },
+   {
+    "player": "Kasper Johansen Solhaug",
+    "team": "BODO",
+    "p": 0.177,
+    "books": 1
+   },
+   {
+    "player": "Michael Cuisance",
+    "team": "RCL",
+    "p": 0.173,
+    "books": 3
+   },
+   {
+    "player": "Ulrik Saltnes",
+    "team": "BODO",
+    "p": 0.169,
+    "books": 5
+   },
+   {
+    "player": "Sondre Auklend",
+    "team": "BODO",
+    "p": 0.148,
+    "books": 5
+   },
+   {
+    "player": "Isak Dybvik Määttä",
+    "team": "BODO",
+    "p": 0.142,
+    "books": 5
+   },
+   {
+    "player": "Sondre Brunstad Fet",
+    "team": "BODO",
+    "p": 0.14,
+    "books": 5
+   },
+   {
+    "player": "Patrick Berg",
+    "team": "BODO",
+    "p": 0.134,
+    "books": 5
+   },
+   {
+    "player": "Michal Skoras",
+    "team": "RCL",
+    "p": 0.134,
+    "books": 3
+   },
+   {
+    "player": "Joshua Kitolano",
+    "team": "BODO",
+    "p": 0.134,
+    "books": 3
+   },
+   {
+    "player": "Yassine Titraoui",
+    "team": "RCL",
+    "p": 0.123,
+    "books": 1
+   },
+   {
+    "player": "Matthieu Udol",
+    "team": "RCL",
+    "p": 0.113,
+    "books": 5
+   },
+   {
+    "player": "Amadou Haidara",
+    "team": "RCL",
+    "p": 0.097,
+    "books": 5
+   },
+   {
+    "player": "Saud Abdulhamid",
+    "team": "RCL",
+    "p": 0.095,
+    "books": 5
+   },
+   {
+    "player": "Magnus Rissnaes",
+    "team": null,
+    "p": 0.091,
+    "books": 3
+   },
+   {
+    "player": "Andrija Bulatovic",
+    "team": "RCL",
+    "p": 0.091,
+    "books": 3
+   },
+   {
+    "player": "Assan Sanyang",
+    "team": "BODO",
+    "p": 0.085,
+    "books": 3
+   },
+   {
+    "player": "Ruben Aguilar",
+    "team": "RCL",
+    "p": 0.08,
+    "books": 5
+   },
+   {
+    "player": "Fredrik Sjøvold",
+    "team": "BODO",
+    "p": 0.076,
+    "books": 5
+   },
+   {
+    "player": "Samson Baidoo",
+    "team": "RCL",
+    "p": 0.072,
+    "books": 5
+   },
+   {
+    "player": "Souleymane Sagnan",
+    "team": "RCL",
+    "p": 0.065,
+    "books": 1
+   },
+   {
+    "player": "Jonathan Gradit",
+    "team": "RCL",
+    "p": 0.065,
+    "books": 5
+   },
+   {
+    "player": "Nidal Celik",
+    "team": "RCL",
+    "p": 0.063,
+    "books": 1
+   },
+   {
+    "player": "Fredrik Andre Bjørkan",
+    "team": "BODO",
+    "p": 0.06,
+    "books": 5
+   },
+   {
+    "player": "Odin Bjortuft",
+    "team": null,
+    "p": 0.057,
+    "books": 5
+   },
+   {
+    "player": "Jeanclair Todibo",
+    "team": null,
+    "p": 0.055,
+    "books": 5
+   },
+   {
+    "player": "Jostein Gundersen",
+    "team": "BODO",
+    "p": 0.048,
+    "books": 5
+   },
+   {
+    "player": "Kyllian Anderson Antonio",
+    "team": null,
+    "p": 0.045,
+    "books": 3
+   },
+   {
+    "player": "Haitam Aleesami",
+    "team": "BODO",
+    "p": 0.045,
+    "books": 3
+   },
+   {
+    "player": "Villads Nielsen",
+    "team": "BODO",
+    "p": 0.035,
+    "books": 3
+   }
+  ],
+  "assist": [
+   {
+    "player": "Florian Thauvin",
+    "team": "RCL",
+    "p": 0.358,
+    "books": 1
+   },
+   {
+    "player": "Jens Petter Hauge",
+    "team": "BODO",
+    "p": 0.329,
+    "books": 1
+   },
+   {
+    "player": "Ulrik Saltnes",
+    "team": "BODO",
+    "p": 0.246,
+    "books": 1
+   },
+   {
+    "player": "Ole Didrik Blomberg",
+    "team": "BODO",
+    "p": 0.238,
+    "books": 1
+   },
+   {
+    "player": "Michal Skoras",
+    "team": "RCL",
+    "p": 0.212,
+    "books": 1
+   },
+   {
+    "player": "Junior Kadile",
+    "team": "RCL",
+    "p": 0.2,
+    "books": 1
+   },
+   {
+    "player": "Thorgan Hazard",
+    "team": "RCL",
+    "p": 0.195,
+    "books": 1
+   },
+   {
+    "player": "Matthieu Udol",
+    "team": "RCL",
+    "p": 0.195,
+    "books": 1
+   },
+   {
+    "player": "Isak Dybvik Määttä",
+    "team": "BODO",
+    "p": 0.195,
+    "books": 1
+   },
+   {
+    "player": "Florian Sotoca",
+    "team": "RCL",
+    "p": 0.195,
+    "books": 1
+   },
+   {
+    "player": "Saud Abdulhamid",
+    "team": "RCL",
+    "p": 0.19,
+    "books": 1
+   },
+   {
+    "player": "Ruben Aguilar",
+    "team": "RCL",
+    "p": 0.165,
+    "books": 1
+   },
+   {
+    "player": "Kyllian Anderson Antonio",
+    "team": null,
+    "p": 0.165,
+    "books": 1
+   },
+   {
+    "player": "Andrija Bulatovic",
+    "team": "RCL",
+    "p": 0.165,
+    "books": 1
+   },
+   {
+    "player": "Sondre Auklend",
+    "team": "BODO",
+    "p": 0.161,
+    "books": 1
+   },
+   {
+    "player": "Fredrik Sjøvold",
+    "team": "BODO",
+    "p": 0.161,
+    "books": 1
+   },
+   {
+    "player": "Franjo Ivanovic",
+    "team": "RCL",
+    "p": 0.161,
+    "books": 1
+   },
+   {
+    "player": "Patrick Berg",
+    "team": "BODO",
+    "p": 0.158,
+    "books": 1
+   },
+   {
+    "player": "Andreas Helmersen",
+    "team": "BODO",
+    "p": 0.154,
+    "books": 1
+   },
+   {
+    "player": "Amadou Haidara",
+    "team": "RCL",
+    "p": 0.151,
+    "books": 1
+   },
+   {
+    "player": "Michael Cuisance",
+    "team": "RCL",
+    "p": 0.148,
+    "books": 1
+   },
+   {
+    "player": "Joel Mvuka",
+    "team": "BODO",
+    "p": 0.148,
+    "books": 1
+   },
+   {
+    "player": "Fredrik Andre Bjørkan",
+    "team": "BODO",
+    "p": 0.145,
+    "books": 1
+   },
+   {
+    "player": "Ola Brynhildsen",
+    "team": "BODO",
+    "p": 0.137,
+    "books": 1
+   },
+   {
+    "player": "Sondre Brunstad Fet",
+    "team": "BODO",
+    "p": 0.123,
+    "books": 1
+   },
+   {
+    "player": "Joshua Kitolano",
+    "team": "BODO",
+    "p": 0.123,
+    "books": 1
+   },
+   {
+    "player": "Haitam Aleesami",
+    "team": "BODO",
+    "p": 0.123,
+    "books": 1
+   },
+   {
+    "player": "Assan Sanyang",
+    "team": "BODO",
+    "p": 0.123,
+    "books": 1
+   },
+   {
+    "player": "Samson Baidoo",
+    "team": "RCL",
+    "p": 0.076,
+    "books": 1
+   },
+   {
+    "player": "Jeanclair Todibo",
+    "team": null,
+    "p": 0.068,
+    "books": 1
+   },
+   {
+    "player": "Villads Nielsen",
+    "team": "BODO",
+    "p": 0.062,
+    "books": 1
+   },
+   {
+    "player": "Odin Bjortuft",
+    "team": null,
+    "p": 0.062,
+    "books": 1
+   },
+   {
+    "player": "Jostein Gundersen",
+    "team": "BODO",
+    "p": 0.062,
+    "books": 1
+   },
+   {
+    "player": "Jonathan Gradit",
+    "team": "RCL",
+    "p": 0.045,
+    "books": 1
+   }
+  ]
+ },
+ "Borussia Dortmund v Inter Milan": {
+  "kick": "2026-12-09T20:00:00Z",
+  "goal": [
+   {
+    "player": "Serhou Guirassy",
+    "team": "DOR",
+    "p": 0.414,
+    "books": 4
+   },
+   {
+    "player": "Lautaro Martinez",
+    "team": "INT",
+    "p": 0.369,
+    "books": 4
+   },
+   {
+    "player": "Marcus Thuram",
+    "team": "INT",
+    "p": 0.35,
+    "books": 4
+   },
+   {
+    "player": "Ange-Yoan Bonny",
+    "team": "INT",
+    "p": 0.332,
+    "books": 2
+   },
+   {
+    "player": "Francesco Pio Esposito",
+    "team": null,
+    "p": 0.323,
+    "books": 4
+   },
+   {
+    "player": "Fabio Silva",
+    "team": "DOR",
+    "p": 0.298,
+    "books": 4
+   },
+   {
+    "player": "Maximilian Beier",
+    "team": "DOR",
+    "p": 0.254,
+    "books": 4
+   },
+   {
+    "player": "Felix Nmecha",
+    "team": "DOR",
+    "p": 0.186,
+    "books": 4
+   },
+   {
+    "player": "Ethan Nwaneri",
+    "team": "DOR",
+    "p": 0.186,
+    "books": 2
+   },
+   {
+    "player": "Petar Sucic",
+    "team": "INT",
+    "p": 0.162,
+    "books": 4
+   },
+   {
+    "player": "Jobe Bellingham",
+    "team": "DOR",
+    "p": 0.157,
+    "books": 4
+   },
+   {
+    "player": "Henrikh Mkhitaryan",
+    "team": "INT",
+    "p": 0.148,
+    "books": 4
+   },
+   {
+    "player": "Carney Chukwuemeka",
+    "team": "DOR",
+    "p": 0.148,
+    "books": 4
+   },
+   {
+    "player": "Mathis Albert",
+    "team": "DOR",
+    "p": 0.146,
+    "books": 2
+   },
+   {
+    "player": "Federico Dimarco",
+    "team": "INT",
+    "p": 0.137,
+    "books": 4
+   },
+   {
+    "player": "Piotr Zielinski",
+    "team": "INT",
+    "p": 0.135,
+    "books": 4
+   },
+   {
+    "player": "Nicolo Barella",
+    "team": "INT",
+    "p": 0.129,
+    "books": 4
+   },
+   {
+    "player": "Marcel Sabitzer",
+    "team": "DOR",
+    "p": 0.126,
+    "books": 4
+   },
+   {
+    "player": "Joey Veerman",
+    "team": "DOR",
+    "p": 0.121,
+    "books": 4
+   },
+   {
+    "player": "Andy Diouf",
+    "team": "INT",
+    "p": 0.105,
+    "books": 2
+   },
+   {
+    "player": "Ramy Bensebaini",
+    "team": "DOR",
+    "p": 0.094,
+    "books": 4
+   },
+   {
+    "player": "Enzo Duarte",
+    "team": null,
+    "p": 0.08,
+    "books": 1
+   },
+   {
+    "player": "Nico Schlotterbeck",
+    "team": "DOR",
+    "p": 0.077,
+    "books": 4
+   },
+   {
+    "player": "Aleksandar Stankovic",
+    "team": "INT",
+    "p": 0.072,
+    "books": 2
+   },
+   {
+    "player": "Julian Ryerson",
+    "team": "DOR",
+    "p": 0.069,
+    "books": 4
+   },
+   {
+    "player": "Djed Spence",
+    "team": "INT",
+    "p": 0.066,
+    "books": 4
+   },
+   {
+    "player": "Daniel Svensson",
+    "team": "DOR",
+    "p": 0.066,
+    "books": 4
+   },
+   {
+    "player": "Yann Aurel Bisseck",
+    "team": null,
+    "p": 0.06,
+    "books": 4
+   },
+   {
+    "player": "Waldemar Anton",
+    "team": "DOR",
+    "p": 0.055,
+    "books": 4
+   },
+   {
+    "player": "Manuel Akanji",
+    "team": "INT",
+    "p": 0.052,
+    "books": 4
+   },
+   {
+    "player": "Kaua Prates De Almeida",
+    "team": null,
+    "p": 0.039,
+    "books": 2
+   },
+   {
+    "player": "Joane Gadou",
+    "team": null,
+    "p": 0.035,
+    "books": 2
+   },
+   {
+    "player": "Filippo Calixte Mane",
+    "team": null,
+    "p": 0.034,
+    "books": 2
+   }
+  ],
+  "assist": [
+   {
+    "player": "Marcel Sabitzer",
+    "team": "DOR",
+    "p": 0.272,
+    "books": 1
+   },
+   {
+    "player": "Federico Dimarco",
+    "team": "INT",
+    "p": 0.263,
+    "books": 1
+   },
+   {
+    "player": "Julian Ryerson",
+    "team": "DOR",
+    "p": 0.246,
+    "books": 1
+   },
+   {
+    "player": "Mathis Albert",
+    "team": "DOR",
+    "p": 0.212,
+    "books": 1
+   },
+   {
+    "player": "Maximilian Beier",
+    "team": "DOR",
+    "p": 0.186,
+    "books": 1
+   },
+   {
+    "player": "Ethan Nwaneri",
+    "team": "DOR",
+    "p": 0.186,
+    "books": 1
+   },
+   {
+    "player": "Carney Chukwuemeka",
+    "team": "DOR",
+    "p": 0.177,
+    "books": 1
+   },
+   {
+    "player": "Serhou Guirassy",
+    "team": "DOR",
+    "p": 0.173,
+    "books": 1
+   },
+   {
+    "player": "Nicolo Barella",
+    "team": "INT",
+    "p": 0.173,
+    "books": 1
+   },
+   {
+    "player": "Ange-Yoan Bonny",
+    "team": "INT",
+    "p": 0.173,
+    "books": 1
+   },
+   {
+    "player": "Jobe Bellingham",
+    "team": "DOR",
+    "p": 0.165,
+    "books": 1
+   },
+   {
+    "player": "Petar Sucic",
+    "team": "INT",
+    "p": 0.161,
+    "books": 1
+   },
+   {
+    "player": "Joey Veerman",
+    "team": "DOR",
+    "p": 0.161,
+    "books": 1
+   },
+   {
+    "player": "Henrikh Mkhitaryan",
+    "team": "INT",
+    "p": 0.161,
+    "books": 1
+   },
+   {
+    "player": "Francesco Pio Esposito",
+    "team": null,
+    "p": 0.161,
+    "books": 1
+   },
+   {
+    "player": "Daniel Svensson",
+    "team": "DOR",
+    "p": 0.161,
+    "books": 1
+   },
+   {
+    "player": "Marcus Thuram",
+    "team": "INT",
+    "p": 0.158,
+    "books": 1
+   },
+   {
+    "player": "Lautaro Martinez",
+    "team": "INT",
+    "p": 0.148,
+    "books": 1
+   },
+   {
+    "player": "Piotr Zielinski",
+    "team": "INT",
+    "p": 0.134,
+    "books": 1
+   },
+   {
+    "player": "Fabio Silva",
+    "team": "DOR",
+    "p": 0.134,
+    "books": 1
+   },
+   {
+    "player": "Djed Spence",
+    "team": "INT",
+    "p": 0.134,
+    "books": 1
+   },
+   {
+    "player": "Andy Diouf",
+    "team": "INT",
+    "p": 0.134,
+    "books": 1
+   },
+   {
+    "player": "Aleksandar Stankovic",
+    "team": "INT",
+    "p": 0.134,
+    "books": 1
+   },
+   {
+    "player": "Felix Nmecha",
+    "team": "DOR",
+    "p": 0.113,
+    "books": 1
+   },
+   {
+    "player": "Kaua Prates De Almeida",
+    "team": null,
+    "p": 0.097,
+    "books": 1
+   },
+   {
+    "player": "Nico Schlotterbeck",
+    "team": "DOR",
+    "p": 0.076,
+    "books": 1
+   },
+   {
+    "player": "Yann Aurel Bisseck",
+    "team": null,
+    "p": 0.068,
+    "books": 1
+   },
+   {
+    "player": "Waldemar Anton",
+    "team": "DOR",
+    "p": 0.068,
+    "books": 1
+   },
+   {
+    "player": "Manuel Akanji",
+    "team": "INT",
+    "p": 0.068,
+    "books": 1
+   },
+   {
+    "player": "Joane Gadou",
+    "team": null,
+    "p": 0.068,
+    "books": 1
+   },
+   {
+    "player": "Ramy Bensebaini",
+    "team": "DOR",
+    "p": 0.062,
+    "books": 1
+   },
+   {
+    "player": "Filippo Calixte Mane",
+    "team": null,
+    "p": 0.062,
+    "books": 1
+   }
+  ]
+ },
+ "LASK v Fenerbahce": {
+  "kick": "2026-12-09T20:00:00Z",
+  "goal": [
+   {
+    "player": "Samuel Adeniran",
+    "team": "LAS",
+    "p": 0.34,
+    "books": 4
+   },
+   {
+    "player": "Christoph Lang",
+    "team": "LAS",
+    "p": 0.321,
+    "books": 4
+   },
+   {
+    "player": "Moses Usor",
+    "team": "LAS",
+    "p": 0.307,
+    "books": 4
+   },
+   {
+    "player": "Sasa Kalajdzic",
+    "team": "LAS",
+    "p": 0.303,
+    "books": 4
+   },
+   {
+    "player": "Nael Kane",
+    "team": "LAS",
+    "p": 0.181,
+    "books": 2
+   },
+   {
+    "player": "Kasper Jorgensen",
+    "team": null,
+    "p": 0.161,
+    "books": 2
+   },
+   {
+    "player": "Irfan Can Kahveci",
+    "team": "FEN",
+    "p": 0.16,
+    "books": 4
+   },
+   {
+    "player": "Alessandro Schopf",
+    "team": "LAS",
+    "p": 0.147,
+    "books": 2
+   },
+   {
+    "player": "Krystof Danek",
+    "team": "LAS",
+    "p": 0.139,
+    "books": 4
+   },
+   {
+    "player": "Robert Ljubicic",
+    "team": "LAS",
+    "p": 0.123,
+    "books": 4
+   },
+   {
+    "player": "Florian Flecker",
+    "team": "LAS",
+    "p": 0.123,
+    "books": 2
+   },
+   {
+    "player": "Joao Victor Tornich",
+    "team": null,
+    "p": 0.118,
+    "books": 2
+   },
+   {
+    "player": "Sascha Horvath",
+    "team": "LAS",
+    "p": 0.112,
+    "books": 4
+   },
+   {
+    "player": "Andres Andrade",
+    "team": "LAS",
+    "p": 0.083,
+    "books": 2
+   },
+   {
+    "player": "Xavier Mbuyamba",
+    "team": "LAS",
+    "p": 0.08,
+    "books": 4
+   },
+   {
+    "player": "Ismail Yüksek",
+    "team": "FEN",
+    "p": 0.067,
+    "books": 4
+   },
+   {
+    "player": "Miguel Freckleton",
+    "team": "LAS",
+    "p": 0.062,
+    "books": 4
+   },
+   {
+    "player": "Melayro Bogarde",
+    "team": "LAS",
+    "p": 0.055,
+    "books": 4
+   },
+   {
+    "player": "Yvan Dibango",
+    "team": "LAS",
+    "p": 0.053,
+    "books": 4
+   },
+   {
+    "player": "Milan Skriniar",
+    "team": "FEN",
+    "p": 0.052,
+    "books": 4
+   },
+   {
+    "player": "Mert Müldür",
+    "team": "FEN",
+    "p": 0.045,
+    "books": 2
+   },
+   {
+    "player": "Jonas Ilk",
+    "team": "LAS",
+    "p": 0.045,
+    "books": 2
+   },
+   {
+    "player": "George Bello",
+    "team": "LAS",
+    "p": 0.043,
+    "books": 2
+   },
+   {
+    "player": "Daniel Elfadli",
+    "team": "LAS",
+    "p": 0.041,
+    "books": 2
+   },
+   {
+    "player": "Manoel Verhaeghe",
+    "team": null,
+    "p": 0.031,
+    "books": 2
+   }
+  ],
+  "assist": [
+   {
+    "player": "Irfan Can Kahveci",
+    "team": "FEN",
+    "p": 0.218,
+    "books": 1
+   },
+   {
+    "player": "Sascha Horvath",
+    "team": "LAS",
+    "p": 0.195,
+    "books": 1
+   },
+   {
+    "player": "Krystof Danek",
+    "team": "LAS",
+    "p": 0.195,
+    "books": 1
+   },
+   {
+    "player": "Kasper Jorgensen",
+    "team": null,
+    "p": 0.195,
+    "books": 1
+   },
+   {
+    "player": "Sasa Kalajdzic",
+    "team": "LAS",
+    "p": 0.19,
+    "books": 1
+   },
+   {
+    "player": "Florian Flecker",
+    "team": "LAS",
+    "p": 0.19,
+    "books": 1
+   },
+   {
+    "player": "Alessandro Schopf",
+    "team": "LAS",
+    "p": 0.177,
+    "books": 1
+   },
+   {
+    "player": "Christoph Lang",
+    "team": "LAS",
+    "p": 0.158,
+    "books": 1
+   },
+   {
+    "player": "Robert Ljubicic",
+    "team": "LAS",
+    "p": 0.148,
+    "books": 1
+   },
+   {
+    "player": "Moses Usor",
+    "team": "LAS",
+    "p": 0.142,
+    "books": 1
+   },
+   {
+    "player": "Samuel Adeniran",
+    "team": "LAS",
+    "p": 0.134,
+    "books": 1
+   },
+   {
+    "player": "Ismail Yüksek",
+    "team": "FEN",
+    "p": 0.134,
+    "books": 1
+   },
+   {
+    "player": "George Bello",
+    "team": "LAS",
+    "p": 0.123,
+    "books": 1
+   },
+   {
+    "player": "Yvan Dibango",
+    "team": "LAS",
+    "p": 0.113,
+    "books": 1
+   },
+   {
+    "player": "Mert Müldür",
+    "team": "FEN",
+    "p": 0.113,
+    "books": 1
+   },
+   {
+    "player": "Melayro Bogarde",
+    "team": "LAS",
+    "p": 0.097,
+    "books": 1
+   },
+   {
+    "player": "Xavier Mbuyamba",
+    "team": "LAS",
+    "p": 0.062,
+    "books": 1
+   },
+   {
+    "player": "Milan Skriniar",
+    "team": "FEN",
+    "p": 0.062,
+    "books": 1
+   },
+   {
+    "player": "Miguel Freckleton",
+    "team": "LAS",
+    "p": 0.062,
+    "books": 1
+   },
+   {
+    "player": "Manoel Verhaeghe",
+    "team": null,
+    "p": 0.062,
+    "books": 1
+   },
+   {
+    "player": "Andres Andrade",
+    "team": "LAS",
+    "p": 0.062,
+    "books": 1
+   }
+  ]
+ },
+ "VfB Stuttgart v Lille": {
+  "kick": "2026-12-09T20:00:00Z",
+  "goal": [
+   {
+    "player": "Deniz Undav",
+    "team": "VFB",
+    "p": 0.422,
+    "books": 4
+   },
+   {
+    "player": "Ermedin Demirovic",
+    "team": "VFB",
+    "p": 0.371,
+    "books": 4
+   },
+   {
+    "player": "Ayase Ueda",
+    "team": "LILL",
+    "p": 0.339,
+    "books": 4
+   },
+   {
+    "player": "Dzenan Pejcinovic",
+    "team": "VFB",
+    "p": 0.326,
+    "books": 2
+   },
+   {
+    "player": "Olivier Giroud",
+    "team": "LILL",
+    "p": 0.298,
+    "books": 2
+   },
+   {
+    "player": "Bilal El Khannous",
+    "team": null,
+    "p": 0.254,
+    "books": 4
+   },
+   {
+    "player": "Soriba Diaoune",
+    "team": "LILL",
+    "p": 0.249,
+    "books": 4
+   },
+   {
+    "player": "Gaetan Perrin",
+    "team": "LILL",
+    "p": 0.233,
+    "books": 2
+   },
+   {
+    "player": "Leo Sauer",
+    "team": "VFB",
+    "p": 0.203,
+    "books": 2
+   },
+   {
+    "player": "Chris Fuhrich",
+    "team": "VFB",
+    "p": 0.203,
+    "books": 2
+   },
+   {
+    "player": "Jamie Leweling",
+    "team": "VFB",
+    "p": 0.193,
+    "books": 4
+   },
+   {
+    "player": "Hakon Arnar Haraldsson",
+    "team": null,
+    "p": 0.188,
+    "books": 2
+   },
+   {
+    "player": "Dilane Bakwa",
+    "team": "LILL",
+    "p": 0.181,
+    "books": 2
+   },
+   {
+    "player": "Nikolas Nartey",
+    "team": "VFB",
+    "p": 0.16,
+    "books": 4
+   },
+   {
+    "player": "Basar Onal",
+    "team": "LILL",
+    "p": 0.154,
+    "books": 2
+   },
+   {
+    "player": "Ngalayel Mukau",
+    "team": null,
+    "p": 0.147,
+    "books": 2
+   },
+   {
+    "player": "Osame Sahraoui",
+    "team": "LILL",
+    "p": 0.145,
+    "books": 2
+   },
+   {
+    "player": "Grischa Promel",
+    "team": "VFB",
+    "p": 0.143,
+    "books": 2
+   },
+   {
+    "player": "Josha Mamadou Vagnoman",
+    "team": null,
+    "p": 0.142,
+    "books": 4
+   },
+   {
+    "player": "Maximilian Mittelstadt",
+    "team": "VFB",
+    "p": 0.141,
+    "books": 4
+   },
+   {
+    "player": "Maurits Kjaegaard",
+    "team": null,
+    "p": 0.113,
+    "books": 2
+   },
+   {
+    "player": "Nabil Bentaleb",
+    "team": "LILL",
+    "p": 0.112,
+    "books": 4
+   },
+   {
+    "player": "Luca Jaquez",
+    "team": "VFB",
+    "p": 0.092,
+    "books": 4
+   },
+   {
+    "player": "Romain Perraud",
+    "team": "LILL",
+    "p": 0.084,
+    "books": 4
+   },
+   {
+    "player": "Benjamin Andre",
+    "team": "LILL",
+    "p": 0.076,
+    "books": 4
+   },
+   {
+    "player": "Angelo Stiller",
+    "team": "VFB",
+    "p": 0.072,
+    "books": 4
+   },
+   {
+    "player": "Lorenz Assignon",
+    "team": "VFB",
+    "p": 0.065,
+    "books": 2
+   },
+   {
+    "player": "Calvin Verdonk",
+    "team": "LILL",
+    "p": 0.062,
+    "books": 4
+   },
+   {
+    "player": "Ramon Hendriks",
+    "team": "VFB",
+    "p": 0.061,
+    "books": 4
+   },
+   {
+    "player": "Alexsandro Victor De Souza Ribeiro",
+    "team": null,
+    "p": 0.054,
+    "books": 4
+   },
+   {
+    "player": "Nathan Ngoy",
+    "team": "LILL",
+    "p": 0.048,
+    "books": 4
+   },
+   {
+    "player": "Ameen Al Dakhil",
+    "team": "VFB",
+    "p": 0.048,
+    "books": 2
+   },
+   {
+    "player": "Maxima Goffi",
+    "team": "LILL",
+    "p": 0.047,
+    "books": 4
+   },
+   {
+    "player": "Maximilian Tobias Herwerth",
+    "team": null,
+    "p": 0.039,
+    "books": 2
+   },
+   {
+    "player": "Atakan Karazor",
+    "team": "VFB",
+    "p": 0.039,
+    "books": 2
+   },
+   {
+    "player": "Isaac Cossier",
+    "team": "LILL",
+    "p": 0.037,
+    "books": 2
+   },
+   {
+    "player": "Finn Jeltsch",
+    "team": "VFB",
+    "p": 0.033,
+    "books": 2
+   },
+   {
+    "player": "Loun Srdanovic",
+    "team": "LILL",
+    "p": 0.025,
+    "books": 2
+   }
+  ],
+  "assist": [
+   {
+    "player": "Chris Fuhrich",
+    "team": "VFB",
+    "p": 0.292,
+    "books": 1
+   },
+   {
+    "player": "Dilane Bakwa",
+    "team": "LILL",
+    "p": 0.263,
+    "books": 1
+   },
+   {
+    "player": "Bilal El Khannous",
+    "team": null,
+    "p": 0.263,
+    "books": 1
+   },
+   {
+    "player": "Deniz Undav",
+    "team": "VFB",
+    "p": 0.246,
+    "books": 1
+   },
+   {
+    "player": "Leo Sauer",
+    "team": "VFB",
+    "p": 0.231,
+    "books": 1
+   },
+   {
+    "player": "Hakon Arnar Haraldsson",
+    "team": null,
+    "p": 0.231,
+    "books": 1
+   },
+   {
+    "player": "Angelo Stiller",
+    "team": "VFB",
+    "p": 0.231,
+    "books": 1
+   },
+   {
+    "player": "Maurits Kjaegaard",
+    "team": null,
+    "p": 0.224,
+    "books": 1
+   },
+   {
+    "player": "Grischa Promel",
+    "team": "VFB",
+    "p": 0.218,
+    "books": 1
+   },
+   {
+    "player": "Jamie Leweling",
+    "team": "VFB",
+    "p": 0.206,
+    "books": 1
+   },
+   {
+    "player": "Olivier Giroud",
+    "team": "LILL",
+    "p": 0.195,
+    "books": 1
+   },
+   {
+    "player": "Maximilian Mittelstadt",
+    "team": "VFB",
+    "p": 0.19,
+    "books": 1
+   },
+   {
+    "player": "Romain Perraud",
+    "team": "LILL",
+    "p": 0.186,
+    "books": 1
+   },
+   {
+    "player": "Josha Mamadou Vagnoman",
+    "team": null,
+    "p": 0.181,
+    "books": 1
+   },
+   {
+    "player": "Soriba Diaoune",
+    "team": "LILL",
+    "p": 0.173,
+    "books": 1
+   },
+   {
+    "player": "Nikolas Nartey",
+    "team": "VFB",
+    "p": 0.161,
+    "books": 1
+   },
+   {
+    "player": "Gaetan Perrin",
+    "team": "LILL",
+    "p": 0.161,
+    "books": 1
+   },
+   {
+    "player": "Ermedin Demirovic",
+    "team": "VFB",
+    "p": 0.161,
+    "books": 1
+   },
+   {
+    "player": "Basar Onal",
+    "team": "LILL",
+    "p": 0.158,
+    "books": 1
+   },
+   {
+    "player": "Ayase Ueda",
+    "team": "LILL",
+    "p": 0.151,
+    "books": 1
+   },
+   {
+    "player": "Lorenz Assignon",
+    "team": "VFB",
+    "p": 0.145,
+    "books": 1
+   },
+   {
+    "player": "Osame Sahraoui",
+    "team": "LILL",
+    "p": 0.142,
+    "books": 1
+   },
+   {
+    "player": "Isaac Cossier",
+    "team": "LILL",
+    "p": 0.123,
+    "books": 1
+   },
+   {
+    "player": "Atakan Karazor",
+    "team": "VFB",
+    "p": 0.113,
+    "books": 1
+   },
+   {
+    "player": "Nabil Bentaleb",
+    "team": "LILL",
+    "p": 0.105,
+    "books": 1
+   },
+   {
+    "player": "Ngalayel Mukau",
+    "team": null,
+    "p": 0.097,
+    "books": 1
+   },
+   {
+    "player": "Loun Srdanovic",
+    "team": "LILL",
+    "p": 0.097,
+    "books": 1
+   },
+   {
+    "player": "Benjamin Andre",
+    "team": "LILL",
+    "p": 0.097,
+    "books": 1
+   },
+   {
+    "player": "Calvin Verdonk",
+    "team": "LILL",
+    "p": 0.091,
+    "books": 1
+   },
+   {
+    "player": "Finn Jeltsch",
+    "team": "VFB",
+    "p": 0.076,
+    "books": 1
+   },
+   {
+    "player": "Luca Jaquez",
+    "team": "VFB",
+    "p": 0.072,
+    "books": 1
+   },
+   {
+    "player": "Maxima Goffi",
+    "team": "LILL",
+    "p": 0.068,
+    "books": 1
+   },
+   {
+    "player": "Ramon Hendriks",
+    "team": "VFB",
+    "p": 0.062,
+    "books": 1
+   },
+   {
+    "player": "Nathan Ngoy",
+    "team": "LILL",
+    "p": 0.062,
+    "books": 1
+   },
+   {
+    "player": "Ameen Al Dakhil",
+    "team": "VFB",
+    "p": 0.052,
+    "books": 1
+   },
+   {
+    "player": "Alexsandro Victor De Souza Ribeiro",
+    "team": null,
+    "p": 0.033,
+    "books": 1
+   }
+  ]
+ },
+ "Liverpool v Porto": {
+  "kick": "2026-12-09T20:00:00Z",
+  "goal": [
+   {
+    "player": "Alexander Isak",
+    "team": "LIV",
+    "p": 0.44,
+    "books": 5
+   },
+   {
+    "player": "Lewis Koumas",
+    "team": "LIV",
+    "p": 0.334,
+    "books": 5
+   },
+   {
+    "player": "Federico Chiesa",
+    "team": "LIV",
+    "p": 0.327,
+    "books": 1
+   },
+   {
+    "player": "Bradley Barcola",
+    "team": "LIV",
+    "p": 0.308,
+    "books": 5
+   },
+   {
+    "player": "Jayden Danns",
+    "team": "LIV",
+    "p": 0.299,
+    "books": 2
+   },
+   {
+    "player": "Cody Gakpo",
+    "team": "LIV",
+    "p": 0.25,
+    "books": 1
+   },
+   {
+    "player": "Rio Ngumoha",
+    "team": "LIV",
+    "p": 0.246,
+    "books": 5
+   },
+   {
+    "player": "Dominik Szoboszlai",
+    "team": "LIV",
+    "p": 0.242,
+    "books": 5
+   },
+   {
+    "player": "Victor Munoz",
+    "team": "LIV",
+    "p": 0.231,
+    "books": 3
+   },
+   {
+    "player": "Florian Wirtz",
+    "team": "LIV",
+    "p": 0.231,
+    "books": 5
+   },
+   {
+    "player": "Alexis Mac Allister",
+    "team": "LIV",
+    "p": 0.169,
+    "books": 5
+   },
+   {
+    "player": "Trey Nyoni",
+    "team": "LIV",
+    "p": 0.134,
+    "books": 2
+   },
+   {
+    "player": "James McConnell",
+    "team": "LIV",
+    "p": 0.122,
+    "books": 2
+   },
+   {
+    "player": "Jeremie Frimpong",
+    "team": "LIV",
+    "p": 0.111,
+    "books": 5
+   },
+   {
+    "player": "Wataru Endo",
+    "team": "LIV",
+    "p": 0.106,
+    "books": 1
+   },
+   {
+    "player": "Virgil van Dijk",
+    "team": "LIV",
+    "p": 0.091,
+    "books": 5
+   },
+   {
+    "player": "Ronald Araujo",
+    "team": "LIV",
+    "p": 0.078,
+    "books": 5
+   },
+   {
+    "player": "Kostas Tsimikas",
+    "team": "LIV",
+    "p": 0.07,
+    "books": 5
+   },
+   {
+    "player": "Milos Kerkez",
+    "team": "LIV",
+    "p": 0.066,
+    "books": 5
+   },
+   {
+    "player": "Joe Gomez",
+    "team": "LIV",
+    "p": 0.066,
+    "books": 5
+   },
+   {
+    "player": "Luke Chambers",
+    "team": "LIV",
+    "p": 0.059,
+    "books": 2
+   },
+   {
+    "player": "Jeremy Jacquet",
+    "team": "LIV",
+    "p": 0.039,
+    "books": 3
+   }
+  ],
+  "assist": [
+   {
+    "player": "Florian Wirtz",
+    "team": "LIV",
+    "p": 0.329,
+    "books": 1
+   },
+   {
+    "player": "Rio Ngumoha",
+    "team": "LIV",
+    "p": 0.272,
+    "books": 1
+   },
+   {
+    "player": "Bradley Barcola",
+    "team": "LIV",
+    "p": 0.272,
+    "books": 1
+   },
+   {
+    "player": "Dominik Szoboszlai",
+    "team": "LIV",
+    "p": 0.263,
+    "books": 1
+   },
+   {
+    "player": "Kostas Tsimikas",
+    "team": "LIV",
+    "p": 0.246,
+    "books": 1
+   },
+   {
+    "player": "Lewis Koumas",
+    "team": "LIV",
+    "p": 0.224,
+    "books": 1
+   },
+   {
+    "player": "Victor Munoz",
+    "team": "LIV",
+    "p": 0.212,
+    "books": 1
+   },
+   {
+    "player": "Alexis Mac Allister",
+    "team": "LIV",
+    "p": 0.195,
+    "books": 1
+   },
+   {
+    "player": "Alexander Isak",
+    "team": "LIV",
+    "p": 0.195,
+    "books": 1
+   },
+   {
+    "player": "Joe Gomez",
+    "team": "LIV",
+    "p": 0.181,
+    "books": 1
+   },
+   {
+    "player": "Jeremie Frimpong",
+    "team": "LIV",
+    "p": 0.181,
+    "books": 1
+   },
+   {
+    "player": "Trey Nyoni",
+    "team": "LIV",
+    "p": 0.158,
+    "books": 1
+   },
+   {
+    "player": "Ronald Araujo",
+    "team": "LIV",
+    "p": 0.134,
+    "books": 1
+   },
+   {
+    "player": "Milos Kerkez",
+    "team": "LIV",
+    "p": 0.134,
+    "books": 1
+   },
+   {
+    "player": "Jeremy Jacquet",
+    "team": "LIV",
+    "p": 0.085,
+    "books": 1
+   },
+   {
+    "player": "Virgil van Dijk",
+    "team": "LIV",
+    "p": 0.068,
+    "books": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,196 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,foul3_late,period,starter,team_lead
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Alperen Sengun,HOU,ast,7.5,130,-166,4.0,15.0,16.7,4.0,3.5,0.442,0.007,-0.066,False,False,1.5,False,0.0,False,2,1,21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Fred VanVleet,HOU,ast,5.5,-110,-120,3.0,11.0,13.4,3.0,2.6,0.449,-0.075,0.006,False,False,1.0,False,2.0,False,2,1,21.0
+True,"HOU @ MEM (3:02 - 2nd, 62-41)",Cam Spencer,MEM,ast,3.5,-154,120,0.0,12.0,14.0,4.0,2.0,0.176,-0.431,0.37,False,True,2.34,True,1.0,False,2,1,-21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Marcus Smart,HOU,ast,2.5,105,-135,1.0,12.0,14.0,2.0,1.5,0.429,-0.059,-0.003,True,True,1.0,False,0.0,False,2,0,21.0
+True,"HOU @ MEM (3:02 - 2nd, 62-41)",Cedric Coward,MEM,ast,2.5,135,-175,0.0,12.0,14.4,3.0,1.2,0.133,-0.293,0.231,False,False,1.0,False,1.0,False,2,1,-21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Cam Spencer,MEM,pts,25.5,-110,-120,15.0,12.0,14.0,11.0,9.1,0.333,-0.191,0.122,False,True,2.34,True,1.0,False,2,1,-21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Alperen Sengun,HOU,pts,24.5,-110,-120,15.0,15.0,16.7,10.0,12.2,0.672,0.148,-0.217,False,False,1.5,False,0.0,False,2,1,21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Kevin Durant,HOU,pts,20.5,-110,-120,10.0,13.0,15.6,11.0,10.5,0.454,-0.07,0.001,False,False,1.19,False,0.0,False,2,1,21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Amen Thompson,HOU,pts,18.5,-105,-125,10.0,13.0,15.3,9.0,8.7,0.475,-0.037,-0.03,False,False,1.46,False,0.0,False,2,1,21.0
+True,"HOU @ MEM (3:02 - 2nd, 62-41)",Cedric Coward,MEM,pts,16.5,-105,-125,5.0,12.0,14.4,12.0,8.1,0.177,-0.335,0.268,False,False,1.0,False,1.0,False,2,1,-21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Marcus Smart,HOU,pts,11.5,-130,100,8.0,12.0,14.0,4.0,5.0,0.683,0.117,-0.183,False,True,1.0,False,0.0,False,2,0,21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Jabari Smith Jr,HOU,pts,11.5,-115,-115,5.0,12.0,14.8,7.0,6.9,0.502,-0.032,-0.037,False,False,1.0,False,3.0,False,2,1,21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Jerami Grant,MEM,pts,11.5,-115,-115,6.0,11.0,12.6,6.0,6.3,0.555,0.02,-0.09,False,True,1.0,False,1.0,False,2,0,-21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Tari Eason,HOU,pts,8.5,100,-130,4.0,12.0,14.2,5.0,6.0,0.651,0.151,-0.217,False,True,1.0,False,1.0,False,2,0,21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Fred VanVleet,HOU,pts,8.5,105,-135,2.0,11.0,13.4,7.0,5.1,0.28,-0.207,0.145,False,False,1.0,False,2.0,False,2,1,21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Isaiah Stewart,MEM,pts,7.5,-135,105,2.0,7.0,9.4,6.0,5.0,0.383,-0.192,0.129,False,True,1.0,False,1.0,False,2,0,-21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Zach Edey,MEM,pts,6.5,-115,-115,2.0,10.0,11.0,5.0,4.4,0.429,-0.106,0.036,False,False,1.0,False,2.0,False,2,1,-21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Jaylen Wells,MEM,pts,4.5,-140,110,0.0,8.0,10.7,5.0,3.9,0.349,-0.235,0.175,False,False,1.0,False,1.0,False,2,1,-21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Tari Eason,HOU,reb,7.5,110,-140,5.0,12.0,14.2,3.0,3.8,0.68,0.204,-0.263,False,True,1.0,False,1.0,False,2,0,21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Alperen Sengun,HOU,reb,7.5,120,-154,3.0,15.0,16.7,5.0,4.0,0.364,-0.091,0.03,False,False,1.5,False,0.0,False,2,1,21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Zach Edey,MEM,reb,6.5,-125,-105,3.0,10.0,11.0,4.0,3.5,0.441,-0.114,0.046,False,False,1.0,False,2.0,False,2,1,-21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Cedric Coward,MEM,reb,5.5,-140,110,2.0,12.0,14.4,4.0,3.4,0.429,-0.155,0.095,False,False,1.0,False,1.0,False,2,1,-21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Amen Thompson,HOU,reb,5.5,100,-130,2.0,13.0,15.3,4.0,2.9,0.335,-0.165,0.1,False,False,1.46,False,0.0,False,2,1,21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Isaiah Stewart,MEM,reb,4.5,-140,110,2.0,7.0,9.4,3.0,2.1,0.349,-0.234,0.174,False,True,1.0,False,1.0,False,2,0,-21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Cam Spencer,MEM,reb,4.5,-130,100,3.0,12.0,14.0,2.0,2.1,0.579,0.014,-0.079,False,True,2.34,True,1.0,False,2,1,-21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Jabari Smith Jr,HOU,reb,3.5,-140,110,1.0,12.0,14.8,3.0,2.4,0.424,-0.159,0.1,False,False,1.0,False,3.0,False,2,1,21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Kris Murray,MEM,reb,3.5,130,-166,1.0,11.0,11.8,3.0,1.6,0.234,-0.201,0.142,False,True,1.0,False,2.0,False,2,1,-21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Kevin Durant,HOU,reb,2.5,114,-145,0.0,13.0,15.6,3.0,1.7,0.247,-0.221,0.161,False,False,1.19,False,0.0,False,2,1,21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Fred VanVleet,HOU,reb,2.5,135,-175,1.0,11.0,13.4,2.0,1.1,0.311,-0.114,0.052,True,False,1.0,False,2.0,False,2,1,21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Cedric Coward,MEM,3pm,2.5,120,-154,1.0,12.0,14.4,2.0,1.1,0.299,-0.155,0.094,False,False,1.0,False,1.0,False,2,1,-21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Cam Spencer,MEM,3pm,2.5,124,-160,1.0,12.0,14.0,2.0,1.1,0.296,-0.151,0.089,False,True,2.34,True,1.0,False,2,1,-21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Jabari Smith Jr,HOU,3pm,1.5,-180,140,1.0,12.0,14.8,1.0,1.0,0.563,-0.08,0.02,True,False,1.0,False,3.0,False,2,1,21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Fred VanVleet,HOU,3pm,1.5,124,-160,0.0,11.0,13.4,2.0,0.9,0.236,-0.21,0.148,True,False,1.0,False,2.0,False,2,1,21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Kevin Durant,HOU,3pm,0.5,-195,150,0.0,13.0,15.6,1.0,0.6,0.417,-0.244,0.183,True,False,1.19,False,0.0,False,2,1,21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Jaylen Wells,MEM,3pm,0.5,-166,130,0.0,8.0,10.7,1.0,0.7,0.445,-0.179,0.121,False,False,1.0,False,1.0,False,2,1,-21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Jerami Grant,MEM,3pm,0.5,-160,124,0.0,11.0,12.6,1.0,0.8,0.505,-0.11,0.049,False,True,1.0,False,1.0,False,2,0,-21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Marcus Smart,HOU,3pm,0.5,-130,100,0.0,12.0,14.0,1.0,0.6,0.397,-0.168,0.103,True,True,1.0,False,0.0,False,2,0,21.0
+False,"HOU @ MEM (3:02 - 2nd, 62-41)",Tari Eason,HOU,3pm,0.5,110,-140,0.0,12.0,14.2,1.0,0.5,0.375,-0.101,0.041,True,True,1.0,False,1.0,False,2,0,21.0
+False,"PHX @ MIL (Halftime, 60-45)",Devin Booker,PHX,ast,6.5,140,-180,4.0,19.0,18.9,3.0,2.8,0.491,0.075,-0.134,False,False,0.87,False,0.0,False,2,1,15.0
+False,"PHX @ MIL (Halftime, 60-45)",Ryan Rollins,MIL,ast,4.5,130,-166,2.0,14.0,13.5,3.0,1.9,0.305,-0.129,0.07,False,True,1.0,False,2.0,False,2,1,-15.0
+False,"PHX @ MIL (Halftime, 60-45)",Kyle Kuzma,MIL,ast,4.5,165,-215,3.0,15.0,14.5,2.0,1.5,0.424,0.047,-0.106,False,False,1.0,False,0.0,False,2,1,-15.0
+False,"PHX @ MIL (Halftime, 60-45)",Dejounte Murray,PHX,ast,3.5,-180,140,2.0,15.0,14.0,2.0,1.7,0.469,-0.174,0.115,True,True,1.0,False,1.0,False,2,1,15.0
+False,"PHX @ MIL (Halftime, 60-45)",Brayden Burries,MIL,ast,2.5,-125,-105,1.0,17.0,14.7,2.0,1.3,0.374,-0.182,0.114,False,True,1.0,False,0.0,False,2,1,-15.0
+False,"PHX @ MIL (Halftime, 60-45)",Ousmane Dieng,MIL,ast,2.5,124,-160,1.0,12.0,9.9,2.0,1.3,0.363,-0.083,0.021,False,True,1.0,False,3.0,True,2,1,-15.0
+False,"PHX @ MIL (Halftime, 60-45)",Miles Bridges,PHX,ast,2.5,165,-215,1.0,14.0,14.6,2.0,1.2,0.342,-0.036,-0.024,True,False,1.0,False,1.0,False,2,1,15.0
+False,"PHX @ MIL (Halftime, 60-45)",Devin Booker,PHX,pts,24.5,-120,-110,12.0,19.0,18.9,13.0,13.3,0.512,-0.033,-0.036,False,False,0.87,False,0.0,False,2,1,15.0
+False,"PHX @ MIL (Halftime, 60-45)",Kel'el Ware,MIL,pts,19.5,-120,-110,13.0,16.0,14.7,7.0,8.0,0.617,0.071,-0.141,False,True,1.72,True,0.0,False,2,1,-15.0
+False,"PHX @ MIL (Halftime, 60-45)",Khaman Maluach,PHX,pts,16.5,-125,-105,12.0,16.0,13.4,5.0,6.4,0.692,0.136,-0.204,False,True,1.87,True,1.0,False,2,1,15.0
+False,"PHX @ MIL (Halftime, 60-45)",Miles Bridges,PHX,pts,15.5,-125,-105,9.0,14.0,14.6,7.0,7.7,0.587,0.031,-0.099,False,False,1.0,False,1.0,False,2,1,15.0
+False,"PHX @ MIL (Halftime, 60-45)",Brayden Burries,MIL,pts,14.5,-130,100,7.0,17.0,14.7,8.0,7.3,0.427,-0.139,0.073,False,True,1.0,False,0.0,False,2,1,-15.0
+False,"PHX @ MIL (Halftime, 60-45)",Dejounte Murray,PHX,pts,11.5,100,-130,5.0,15.0,14.0,7.0,5.8,0.368,-0.132,0.067,False,True,1.0,False,1.0,False,2,1,15.0
+False,"PHX @ MIL (Halftime, 60-45)",Kyle Kuzma,MIL,pts,10.5,-105,-125,4.0,15.0,14.5,7.0,6.2,0.41,-0.102,0.035,False,False,1.0,False,0.0,False,2,1,-15.0
+False,"PHX @ MIL (Halftime, 60-45)",Ryan Rollins,MIL,pts,9.5,-125,-105,3.0,14.0,13.5,7.0,5.6,0.34,-0.215,0.148,False,True,1.0,False,2.0,False,2,1,-15.0
+True,"PHX @ MIL (Halftime, 60-45)",Jordan Goodwin,PHX,pts,6.5,-105,-125,2.0,8.0,8.8,5.0,3.1,0.215,-0.298,0.23,False,True,1.0,False,0.0,False,2,0,15.0
+False,"PHX @ MIL (Halftime, 60-45)",Ousmane Dieng,MIL,pts,3.5,-125,-105,0.0,12.0,9.9,4.0,2.9,0.336,-0.219,0.151,False,True,1.0,False,3.0,True,2,1,-15.0
+False,"PHX @ MIL (Halftime, 60-45)",Khaman Maluach,PHX,reb,11.5,-110,-120,8.0,16.0,13.4,4.0,4.8,0.639,0.115,-0.184,False,True,1.87,True,1.0,False,2,1,15.0
+False,"PHX @ MIL (Halftime, 60-45)",Kel'el Ware,MIL,reb,10.5,105,-135,5.0,16.0,14.7,6.0,4.7,0.343,-0.145,0.083,False,True,1.72,True,0.0,False,2,1,-15.0
+False,"PHX @ MIL (Halftime, 60-45)",Brayden Burries,MIL,reb,7.5,-105,-125,5.0,17.0,14.7,3.0,3.5,0.631,0.119,-0.187,False,True,1.0,False,0.0,False,2,1,-15.0
+False,"PHX @ MIL (Halftime, 60-45)",Devin Booker,PHX,reb,6.5,124,-160,5.0,19.0,18.9,2.0,2.4,0.661,0.214,-0.276,True,False,0.87,False,0.0,False,2,1,15.0
+False,"PHX @ MIL (Halftime, 60-45)",Miles Bridges,PHX,reb,5.5,-125,-105,3.0,14.0,14.6,3.0,3.2,0.577,0.021,-0.089,False,False,1.0,False,1.0,False,2,1,15.0
+False,"PHX @ MIL (Halftime, 60-45)",Ryan Rollins,MIL,reb,4.5,-145,114,3.0,14.0,13.5,2.0,2.3,0.625,0.033,-0.092,False,True,1.0,False,2.0,False,2,1,-15.0
+False,"PHX @ MIL (Halftime, 60-45)",Jordan Goodwin,PHX,reb,4.5,114,-145,2.0,8.0,8.8,3.0,1.9,0.288,-0.179,0.12,False,True,1.0,False,0.0,False,2,0,15.0
+False,"PHX @ MIL (Halftime, 60-45)",Kyle Kuzma,MIL,reb,4.5,130,-166,2.0,15.0,14.5,3.0,2.3,0.395,-0.039,-0.019,False,False,1.0,False,0.0,False,2,1,-15.0
+False,"PHX @ MIL (Halftime, 60-45)",Dejounte Murray,PHX,reb,3.5,-145,114,2.0,15.0,14.0,2.0,1.9,0.551,-0.041,-0.019,True,True,1.0,False,1.0,False,2,1,15.0
+False,"PHX @ MIL (Halftime, 60-45)",Oso Ighodaro,PHX,reb,2.5,-154,120,1.0,8.0,8.7,2.0,1.6,0.466,-0.14,0.08,True,True,1.0,False,0.0,False,2,0,15.0
+False,"PHX @ MIL (Halftime, 60-45)",Ousmane Dieng,MIL,reb,2.5,-135,105,1.0,12.0,9.9,2.0,1.3,0.36,-0.215,0.153,False,True,1.0,False,3.0,True,2,1,-15.0
+False,"PHX @ MIL (Halftime, 60-45)",Devin Booker,PHX,3pm,1.5,-220,170,1.0,19.0,18.9,1.0,1.0,0.574,-0.113,0.056,True,False,0.87,False,0.0,False,2,1,15.0
+False,"PHX @ MIL (Halftime, 60-45)",Ryan Rollins,MIL,3pm,1.5,-145,114,1.0,14.0,13.5,1.0,0.9,0.525,-0.067,0.008,False,True,1.0,False,2.0,False,2,1,-15.0
+False,"PHX @ MIL (Halftime, 60-45)",Miles Bridges,PHX,3pm,1.5,-140,110,1.0,14.0,14.6,1.0,0.8,0.515,-0.069,0.009,True,False,1.0,False,1.0,False,2,1,15.0
+False,"PHX @ MIL (Halftime, 60-45)",Kel'el Ware,MIL,3pm,1.5,124,-160,1.0,16.0,14.7,1.0,0.6,0.426,-0.021,-0.041,False,True,1.72,True,0.0,False,2,1,-15.0
+False,"PHX @ MIL (Halftime, 60-45)",Dejounte Murray,PHX,3pm,1.5,130,-166,1.0,15.0,14.0,1.0,0.5,0.362,-0.073,0.014,True,True,1.0,False,1.0,False,2,1,15.0
+False,"PHX @ MIL (Halftime, 60-45)",Jordan Goodwin,PHX,3pm,0.5,-145,114,0.0,8.0,8.8,1.0,0.6,0.399,-0.193,0.134,True,True,1.0,False,0.0,False,2,0,15.0
+False,"PHX @ MIL (Halftime, 60-45)",Kyle Kuzma,MIL,3pm,0.5,-130,100,0.0,15.0,14.5,1.0,0.7,0.464,-0.101,0.036,False,False,1.0,False,0.0,False,2,1,-15.0
+False,"PHX @ MIL (Halftime, 60-45)",Brayden Burries,MIL,3pm,0.5,-125,-105,0.0,17.0,14.7,1.0,0.5,0.385,-0.171,0.103,False,True,1.0,False,0.0,False,2,1,-15.0
+False,"PHX @ MIL (Halftime, 60-45)",Ousmane Dieng,MIL,3pm,0.5,135,-175,0.0,12.0,9.9,1.0,0.5,0.345,-0.08,0.018,False,True,1.0,False,3.0,True,2,1,-15.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Luka Doncic,LAL,ast,8.5,-125,-105,5.0,16.0,20.5,4.0,4.4,0.574,0.018,-0.086,False,False,0.88,False,2.0,False,2,1,-1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Bones Hyland,MIN,ast,7.5,110,-140,5.0,12.0,13.3,3.0,2.9,0.509,0.032,-0.092,False,True,1.0,False,1.0,False,2,0,1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",LaMelo Ball,MIN,ast,5.5,124,-160,2.0,11.0,15.7,4.0,3.0,0.343,-0.103,0.041,False,False,1.0,False,3.0,False,2,1,1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Austin Reaves,LAL,ast,4.5,-130,100,2.0,16.0,20.5,3.0,2.5,0.421,-0.144,0.079,False,False,1.43,False,0.0,False,2,1,-1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Ayo Dosunmu,MIN,ast,4.5,130,-166,2.0,14.0,18.8,3.0,2.0,0.318,-0.116,0.057,False,False,1.4,False,1.0,False,2,1,1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Jaden McDaniels,MIN,ast,3.5,-154,120,2.0,16.0,20.1,2.0,2.2,0.586,-0.02,-0.041,False,False,1.0,False,2.0,False,2,1,1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Walker Kessler,LAL,ast,2.5,-160,124,2.0,11.0,16.4,1.0,1.3,0.697,0.081,-0.143,False,False,1.0,False,2.0,False,2,1,-1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Luka Doncic,LAL,pts,31.5,-115,-115,14.0,16.0,20.5,18.0,19.8,0.58,0.045,-0.115,False,False,0.88,False,2.0,False,2,1,-1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Austin Reaves,LAL,pts,29.5,-115,-115,16.0,16.0,20.5,14.0,15.7,0.599,0.064,-0.133,False,False,1.43,False,0.0,False,2,1,-1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Ayo Dosunmu,MIN,pts,22.5,-110,-120,11.0,14.0,18.8,12.0,11.3,0.441,-0.083,0.013,False,False,1.4,False,1.0,False,2,1,1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Jonathan Kuminga,MIN,pts,20.5,-120,-110,13.0,14.0,18.0,8.0,9.7,0.66,0.115,-0.184,False,False,2.09,True,1.0,False,2,1,1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Jaden McDaniels,MIN,pts,17.5,-115,-115,8.0,16.0,20.1,10.0,10.2,0.513,-0.022,-0.048,False,False,1.0,False,2.0,False,2,1,1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",LaMelo Ball,MIN,pts,15.5,-120,-110,6.0,11.0,15.7,10.0,9.6,0.462,-0.083,0.014,False,False,1.0,False,3.0,False,2,1,1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Bones Hyland,MIN,pts,14.5,-110,-120,6.0,12.0,13.3,9.0,9.1,0.515,-0.009,-0.06,False,True,1.0,False,1.0,False,2,0,1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Quentin Grimes,LAL,pts,10.5,-120,-110,6.0,12.0,15.0,5.0,6.7,0.724,0.178,-0.248,False,True,1.0,False,0.0,False,2,0,-1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Rudy Gobert,MIN,pts,10.5,-110,-120,6.0,18.0,19.9,5.0,6.0,0.648,0.124,-0.193,False,False,1.0,False,2.0,False,2,1,1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Walker Kessler,LAL,pts,9.5,-120,-110,4.0,11.0,16.4,6.0,6.4,0.564,0.018,-0.087,False,False,1.0,False,2.0,False,2,1,-1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Jake LaRavia,LAL,pts,7.5,100,-130,5.0,13.0,15.2,3.0,4.2,0.74,0.24,-0.305,False,False,1.0,False,3.0,False,2,1,-1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Trey Lyles,MIN,pts,3.5,-105,-125,0.0,7.0,9.9,4.0,3.2,0.399,-0.113,0.046,False,True,1.0,False,2.0,False,2,0,1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Rudy Gobert,MIN,reb,12.5,-154,120,8.0,18.0,19.9,5.0,7.0,0.737,0.131,-0.192,False,False,1.0,False,2.0,False,2,1,1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Jonathan Kuminga,MIN,reb,8.5,-145,114,6.0,14.0,18.0,3.0,4.1,0.712,0.12,-0.179,False,False,2.09,True,1.0,False,2,1,1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Luka Doncic,LAL,reb,8.5,-130,100,5.0,16.0,20.5,4.0,4.3,0.57,0.005,-0.07,False,False,0.88,False,2.0,False,2,1,-1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Walker Kessler,LAL,reb,7.5,-110,-120,2.0,11.0,16.4,6.0,4.9,0.363,-0.161,0.092,False,False,1.0,False,2.0,False,2,1,-1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Ayo Dosunmu,MIN,reb,6.5,-105,-125,4.0,14.0,18.8,3.0,3.0,0.548,0.036,-0.104,False,False,1.4,False,1.0,False,2,1,1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Jaden McDaniels,MIN,reb,6.5,105,-135,3.0,16.0,20.1,4.0,3.7,0.473,-0.014,-0.048,False,False,1.0,False,2.0,False,2,1,1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Austin Reaves,LAL,reb,5.5,105,-135,3.0,16.0,20.5,3.0,2.6,0.463,-0.025,-0.037,False,False,1.43,False,0.0,False,2,1,-1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Trey Lyles,MIN,reb,3.5,110,-140,1.0,7.0,9.9,3.0,2.0,0.33,-0.146,0.086,False,True,1.0,False,2.0,False,2,0,1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",LaMelo Ball,MIN,reb,3.5,124,-160,1.0,11.0,15.7,3.0,2.1,0.335,-0.111,0.049,False,False,1.0,False,3.0,False,2,1,1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Luka Doncic,LAL,3pm,2.5,-166,130,1.0,16.0,20.5,2.0,2.2,0.56,-0.064,0.005,False,False,0.88,False,2.0,False,2,1,-1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Jonathan Kuminga,MIN,3pm,2.5,-135,105,2.0,14.0,18.0,1.0,1.2,0.622,0.047,-0.11,False,False,2.09,True,1.0,False,2,1,1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Quentin Grimes,LAL,3pm,2.5,-110,-120,2.0,12.0,15.0,1.0,1.2,0.622,0.099,-0.168,False,True,1.0,False,0.0,False,2,0,-1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Bones Hyland,MIN,3pm,2.5,100,-130,1.0,12.0,13.3,2.0,1.7,0.457,-0.043,-0.022,False,True,1.0,False,1.0,False,2,0,1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Austin Reaves,LAL,3pm,2.5,114,-145,1.0,16.0,20.5,2.0,1.3,0.337,-0.13,0.071,False,False,1.43,False,0.0,False,2,1,-1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Ayo Dosunmu,MIN,3pm,2.5,160,-210,1.0,14.0,18.8,2.0,1.2,0.312,-0.072,0.01,False,False,1.4,False,1.0,False,2,1,1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",LaMelo Ball,MIN,3pm,1.5,-115,-115,0.0,11.0,15.7,2.0,1.5,0.409,-0.126,0.056,False,False,1.0,False,3.0,False,2,1,1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Jaden McDaniels,MIN,3pm,0.5,-140,110,0.0,16.0,20.1,1.0,0.7,0.453,-0.13,0.07,False,False,1.0,False,2.0,False,2,1,1.0
+False,"LAL @ MIN (2:23 - 2nd, 52-53)",Trey Lyles,MIN,3pm,0.5,105,-135,0.0,7.0,9.9,1.0,0.5,0.387,-0.101,0.038,False,True,1.0,False,2.0,False,2,0,1.0
+False,"SAC @ NO (Halftime, 59-57)",Darius Acuff Jr.,SAC,ast,10.5,110,-140,7.0,18.0,18.9,4.0,4.2,0.547,0.071,-0.13,False,False,1.0,False,1.0,False,2,1,2.0
+False,"SAC @ NO (Halftime, 59-57)",Michael Porter Jr.,NO,ast,3.5,-188,145,3.0,17.0,17.6,1.0,1.4,0.716,0.064,-0.125,False,False,1.18,False,2.0,False,2,1,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Domantas Sabonis,SAC,ast,3.5,-160,124,2.0,17.0,16.0,2.0,1.8,0.512,-0.103,0.042,False,False,2.39,True,0.0,False,2,1,2.0
+False,"SAC @ NO (Halftime, 59-57)",Zion Williamson,NO,ast,3.5,-135,105,2.0,16.0,17.3,2.0,1.6,0.443,-0.131,0.069,False,False,1.0,False,1.0,False,2,1,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Jeremiah Fears,NO,ast,3.5,-120,-110,1.0,20.0,17.2,3.0,2.1,0.341,-0.204,0.135,False,False,1.0,False,1.0,False,2,1,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Jalen Green,NO,ast,3.5,100,-130,2.0,15.0,15.0,2.0,1.4,0.4,-0.1,0.035,False,False,1.65,True,1.0,False,2,1,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Yves Missi,NO,ast,3.5,124,-160,3.0,12.0,11.0,1.0,1.0,0.596,0.15,-0.212,False,False,1.0,False,1.0,False,2,1,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Derik Queen,NO,ast,2.5,154,-200,1.0,11.0,10.5,2.0,0.9,0.225,-0.169,0.109,False,True,1.0,False,0.0,False,2,0,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Domantas Sabonis,SAC,pts,24.5,-105,-125,18.0,17.0,16.0,7.0,9.3,0.724,0.212,-0.28,False,False,2.39,True,0.0,False,2,1,2.0
+False,"SAC @ NO (Halftime, 59-57)",Michael Porter Jr.,NO,pts,21.5,-110,-120,12.0,17.0,17.6,10.0,10.9,0.578,0.054,-0.124,False,False,1.18,False,2.0,False,2,1,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Darius Acuff Jr.,SAC,pts,20.5,-110,-120,7.0,18.0,18.9,14.0,11.5,0.311,-0.212,0.143,False,False,1.0,False,1.0,False,2,1,2.0
+False,"SAC @ NO (Halftime, 59-57)",Zion Williamson,NO,pts,19.5,-105,-125,6.0,16.0,17.3,14.0,10.9,0.263,-0.249,0.182,False,False,1.0,False,1.0,False,2,1,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Jalen Green,NO,pts,18.5,-130,100,12.0,15.0,15.0,7.0,8.2,0.637,0.072,-0.137,False,False,1.65,True,1.0,False,2,1,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Precious Achiuwa,SAC,pts,16.5,-115,-115,12.0,19.0,13.6,5.0,6.4,0.698,0.163,-0.233,False,True,1.5,False,3.0,True,2,1,2.0
+False,"SAC @ NO (Halftime, 59-57)",Jeremiah Fears,NO,pts,13.5,-120,-110,6.0,20.0,17.2,8.0,7.7,0.479,-0.066,-0.003,False,False,1.0,False,1.0,False,2,1,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Zach LaVine,SAC,pts,10.5,-125,-105,3.0,12.0,14.9,8.0,8.2,0.529,-0.027,-0.041,False,False,1.0,False,1.0,False,2,1,2.0
+False,"SAC @ NO (Halftime, 59-57)",Saddiq Bey,NO,pts,9.5,-130,100,5.0,9.0,10.4,5.0,5.2,0.546,-0.019,-0.046,False,True,1.0,False,0.0,False,2,0,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Derik Queen,NO,pts,9.5,-125,-105,4.0,11.0,10.5,6.0,5.5,0.445,-0.111,0.043,False,True,1.0,False,0.0,False,2,0,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Maxime Raynaud,SAC,pts,9.5,-115,-115,6.0,7.0,7.6,4.0,4.2,0.559,0.025,-0.094,False,True,1.0,False,1.0,False,2,0,2.0
+False,"SAC @ NO (Halftime, 59-57)",De'Andre Hunter,SAC,pts,9.5,-110,-120,2.0,17.0,17.8,8.0,6.5,0.34,-0.184,0.114,False,False,1.0,False,1.0,False,2,1,2.0
+False,"SAC @ NO (Halftime, 59-57)",Yves Missi,NO,pts,7.5,135,-175,5.0,12.0,11.0,3.0,3.0,0.555,0.129,-0.191,False,False,1.0,False,1.0,False,2,1,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Domantas Sabonis,SAC,reb,14.5,-135,105,9.0,17.0,16.0,6.0,6.8,0.6,0.026,-0.088,False,False,2.39,True,0.0,False,2,1,2.0
+False,"SAC @ NO (Halftime, 59-57)",Precious Achiuwa,SAC,reb,8.5,-166,130,6.0,19.0,13.6,3.0,3.5,0.629,0.005,-0.063,False,True,1.5,False,3.0,True,2,1,2.0
+False,"SAC @ NO (Halftime, 59-57)",Jeremiah Fears,NO,reb,8.5,145,-188,6.0,20.0,17.2,3.0,3.2,0.587,0.179,-0.24,False,False,1.0,False,1.0,False,2,1,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Derik Queen,NO,reb,6.5,-160,124,4.0,11.0,10.5,3.0,3.3,0.599,-0.017,-0.045,False,True,1.0,False,0.0,False,2,0,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Zion Williamson,NO,reb,5.5,-140,110,3.0,16.0,17.3,3.0,2.9,0.516,-0.068,0.008,False,False,1.0,False,1.0,False,2,1,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Maxime Raynaud,SAC,reb,5.5,100,-130,3.0,7.0,7.6,3.0,1.9,0.305,-0.195,0.129,False,True,1.0,False,1.0,False,2,0,2.0
+False,"SAC @ NO (Halftime, 59-57)",De'Andre Hunter,SAC,reb,5.5,110,-140,3.0,17.0,17.8,3.0,2.5,0.436,-0.04,-0.02,False,False,1.0,False,1.0,False,2,1,2.0
+False,"SAC @ NO (Halftime, 59-57)",Yves Missi,NO,reb,4.5,-120,-110,2.0,12.0,11.0,3.0,3.5,0.625,0.08,-0.149,False,False,1.0,False,1.0,False,2,1,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Jalen Green,NO,reb,4.5,-115,-115,3.0,15.0,15.0,2.0,2.1,0.591,0.056,-0.126,False,False,1.65,True,1.0,False,2,1,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Michael Porter Jr.,NO,reb,4.5,120,-154,1.0,17.0,17.6,4.0,2.7,0.285,-0.169,0.108,False,False,1.18,False,2.0,False,2,1,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Darius Acuff Jr.,SAC,reb,3.5,-154,120,2.0,18.0,18.9,2.0,1.9,0.528,-0.078,0.017,False,False,1.0,False,1.0,False,2,1,2.0
+False,"SAC @ NO (Halftime, 59-57)",Saddiq Bey,NO,reb,2.5,120,-154,1.0,9.0,10.4,2.0,1.4,0.404,-0.051,-0.01,False,True,1.0,False,0.0,False,2,0,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Jalen Green,NO,3pm,2.5,-140,110,2.0,15.0,15.0,1.0,0.9,0.537,-0.046,-0.014,False,False,1.65,True,1.0,False,2,1,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Darius Acuff Jr.,SAC,3pm,2.5,100,-130,1.0,18.0,18.9,2.0,1.3,0.354,-0.146,0.081,False,False,1.0,False,1.0,False,2,1,2.0
+False,"SAC @ NO (Halftime, 59-57)",Michael Porter Jr.,NO,3pm,2.5,100,-130,1.0,17.0,17.6,2.0,1.5,0.397,-0.103,0.038,False,False,1.18,False,2.0,False,2,1,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Zach LaVine,SAC,3pm,1.5,154,-200,0.0,12.0,14.9,2.0,1.0,0.25,-0.144,0.083,False,False,1.0,False,1.0,False,2,1,2.0
+False,"SAC @ NO (Halftime, 59-57)",De'Andre Hunter,SAC,3pm,0.5,-195,150,0.0,17.0,17.8,1.0,0.8,0.506,-0.155,0.094,False,False,1.0,False,1.0,False,2,1,2.0
+False,"SAC @ NO (Halftime, 59-57)",Saddiq Bey,NO,3pm,0.5,-135,105,0.0,9.0,10.4,1.0,0.6,0.412,-0.163,0.1,False,True,1.0,False,0.0,False,2,0,-2.0
+False,"SAC @ NO (Halftime, 59-57)",Jeremiah Fears,NO,3pm,0.5,-110,-120,0.0,20.0,17.2,1.0,0.4,0.333,-0.191,0.121,False,False,1.0,False,1.0,False,2,1,-2.0
+True,"CHI @ SA (2:25 - 2nd, 41-41)",Stephon Castle,SA,ast,9.5,-115,-115,4.0,14.0,18.2,6.0,3.8,0.22,-0.314,0.245,False,False,1.39,False,1.0,False,2,1,-0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Josh Giddey,CHI,ast,6.5,-105,-125,2.0,13.0,16.2,5.0,3.9,0.358,-0.154,0.087,False,False,1.0,False,0.0,False,2,1,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Isaac Okoro,CHI,ast,2.5,-154,120,2.0,14.0,16.1,1.0,1.3,0.692,0.085,-0.146,False,True,1.0,False,0.0,False,2,1,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Tre Jones,CHI,ast,2.5,-140,110,1.0,8.0,10.0,2.0,1.9,0.522,-0.061,0.002,False,True,1.0,False,0.0,False,2,0,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Devin Vassell,SA,ast,2.5,-125,-105,1.0,13.0,17.5,2.0,1.4,0.393,-0.163,0.095,False,False,1.0,False,0.0,False,2,1,-0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Norman Powell,CHI,ast,2.5,160,-210,1.0,11.0,15.3,2.0,1.1,0.303,-0.082,0.019,False,False,1.0,False,0.0,False,2,1,0.0
+True,"CHI @ SA (2:25 - 2nd, 41-41)",Victor Wembanyama,SA,pts,30.5,-120,-110,9.0,13.0,17.6,22.0,16.8,0.224,-0.321,0.252,False,False,1.0,False,0.0,False,2,1,-0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Stephon Castle,SA,pts,22.5,-105,-125,11.0,14.0,18.2,12.0,11.0,0.419,-0.093,0.025,False,False,1.39,False,1.0,False,2,1,-0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Norman Powell,CHI,pts,21.5,-115,-115,9.0,11.0,15.3,13.0,11.1,0.347,-0.188,0.118,False,False,1.0,False,0.0,False,2,1,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Josh Giddey,CHI,pts,12.5,-120,-110,6.0,13.0,16.2,7.0,6.3,0.43,-0.116,0.047,False,False,1.0,False,0.0,False,2,1,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Julian Champagnie,SA,pts,11.5,-130,100,6.0,13.0,16.6,6.0,6.2,0.542,-0.023,-0.042,False,True,1.0,False,2.0,False,2,1,-0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Tre Jones,CHI,pts,11.5,-115,-115,6.0,8.0,10.0,6.0,6.1,0.526,-0.009,-0.06,False,True,1.0,False,0.0,False,2,0,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Devin Vassell,SA,pts,11.5,-105,-125,4.0,13.0,17.5,8.0,6.5,0.339,-0.173,0.105,False,False,1.0,False,0.0,False,2,1,-0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Isaac Okoro,CHI,pts,9.5,-135,105,6.0,14.0,16.1,4.0,5.5,0.733,0.158,-0.221,False,True,1.0,False,0.0,False,2,1,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Matas Buzelis,CHI,pts,8.5,-110,-120,1.0,12.0,15.4,8.0,7.4,0.441,-0.083,0.014,False,False,1.0,False,3.0,False,2,1,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Jalen Smith,CHI,pts,8.5,-105,-125,2.0,12.0,14.5,7.0,6.5,0.453,-0.059,-0.009,False,False,1.0,False,2.0,False,2,1,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Nic Claxton,CHI,pts,7.5,-120,-110,4.0,9.0,10.9,4.0,4.3,0.579,0.033,-0.103,False,True,1.0,False,1.0,False,2,0,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Carter Bryant,SA,pts,6.5,105,-135,3.0,9.0,10.6,4.0,3.0,0.356,-0.132,0.07,False,True,1.0,False,1.0,False,2,0,-0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Patrick Williams,CHI,pts,5.5,-140,110,3.0,12.0,12.7,3.0,4.0,0.713,0.13,-0.19,False,True,1.0,False,2.0,False,2,0,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Tobias Harris,SA,pts,5.5,-110,-120,0.0,11.0,11.8,6.0,4.6,0.319,-0.204,0.135,False,True,1.0,False,2.0,False,2,0,-0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Victor Wembanyama,SA,reb,16.5,-105,-125,9.0,13.0,17.6,8.0,7.8,0.485,-0.027,-0.04,False,False,1.0,False,0.0,False,2,1,-0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Tobias Harris,SA,reb,7.5,-160,124,6.0,11.0,11.8,2.0,3.7,0.832,0.216,-0.278,False,True,1.0,False,2.0,False,2,0,-0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Julian Champagnie,SA,reb,7.5,-135,105,5.0,13.0,16.6,3.0,3.4,0.621,0.047,-0.109,False,True,1.0,False,2.0,False,2,1,-0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Jalen Smith,CHI,reb,6.5,114,-145,2.0,12.0,14.5,5.0,3.7,0.321,-0.146,0.087,False,False,1.0,False,2.0,False,2,1,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Stephon Castle,SA,reb,5.5,-166,130,3.0,14.0,18.2,3.0,3.2,0.574,-0.05,-0.009,False,False,1.39,False,1.0,False,2,1,-0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Josh Giddey,CHI,reb,4.5,-140,110,1.0,13.0,16.2,4.0,2.9,0.336,-0.248,0.188,False,False,1.0,False,0.0,False,2,1,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Nic Claxton,CHI,reb,4.5,-115,-115,2.0,9.0,10.9,3.0,2.2,0.376,-0.159,0.089,False,True,1.0,False,1.0,False,2,0,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Matas Buzelis,CHI,reb,4.5,110,-140,2.0,12.0,15.4,3.0,2.5,0.432,-0.044,-0.016,False,False,1.0,False,3.0,False,2,1,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Devin Vassell,SA,reb,3.5,-175,135,2.0,13.0,17.5,2.0,2.1,0.593,-0.044,-0.018,False,False,1.0,False,0.0,False,2,1,-0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Patrick Williams,CHI,reb,3.5,110,-140,2.0,12.0,12.7,2.0,1.8,0.502,0.026,-0.085,False,True,1.0,False,2.0,False,2,0,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Norman Powell,CHI,reb,2.5,-105,-125,1.0,11.0,15.3,2.0,1.3,0.374,-0.138,0.071,False,False,1.0,False,0.0,False,2,1,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Isaac Okoro,CHI,reb,2.5,105,-135,1.0,14.0,16.1,2.0,1.6,0.454,-0.034,-0.029,False,True,1.0,False,0.0,False,2,1,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Norman Powell,CHI,3pm,3.5,135,-175,2.0,11.0,15.3,2.0,1.4,0.371,-0.055,-0.007,False,False,1.0,False,0.0,False,2,1,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Julian Champagnie,SA,3pm,3.5,140,-180,2.0,13.0,16.6,2.0,1.5,0.416,-0.0,-0.059,False,True,1.0,False,2.0,False,2,1,-0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Stephon Castle,SA,3pm,3.5,160,-210,2.0,14.0,18.2,2.0,1.5,0.405,0.021,-0.083,False,False,1.39,False,1.0,False,2,1,-0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Carter Bryant,SA,3pm,1.5,-105,-125,1.0,9.0,10.6,1.0,0.7,0.466,-0.046,-0.021,False,True,1.0,False,1.0,False,2,0,-0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Isaac Okoro,CHI,3pm,1.5,105,-135,1.0,14.0,16.1,1.0,0.7,0.459,-0.029,-0.033,False,True,1.0,False,0.0,False,2,1,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Victor Wembanyama,SA,3pm,1.5,154,-200,0.0,13.0,17.6,2.0,0.9,0.238,-0.156,0.095,False,False,1.0,False,0.0,False,2,1,-0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Devin Vassell,SA,3pm,1.5,165,-215,0.0,13.0,17.5,2.0,0.8,0.198,-0.179,0.119,False,False,1.0,False,0.0,False,2,1,-0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Matas Buzelis,CHI,3pm,0.5,-180,140,0.0,12.0,15.4,1.0,0.9,0.532,-0.111,0.051,False,False,1.0,False,3.0,False,2,1,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Jalen Smith,CHI,3pm,0.5,-160,124,0.0,12.0,14.5,1.0,0.9,0.543,-0.073,0.011,False,False,1.0,False,2.0,False,2,1,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Josh Giddey,CHI,3pm,0.5,-145,114,0.0,13.0,16.2,1.0,0.5,0.372,-0.22,0.161,False,False,1.0,False,0.0,False,2,1,0.0
+False,"CHI @ SA (2:25 - 2nd, 41-41)",Tobias Harris,SA,3pm,0.5,135,-175,0.0,11.0,11.8,1.0,0.5,0.368,-0.057,-0.005,False,True,1.0,False,2.0,False,2,0,-0.0

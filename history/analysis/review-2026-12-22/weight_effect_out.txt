@@ -1,0 +1,57 @@
+Dec 21 staked at 0.10:
+sport           player       stat  side  line  price  model_p  raw_edge  s10  s20
+  nba      Tyler Kolek        ast under   7.5 -123.0    0.927  0.410780    2    5
+  nba      Tyler Kolek        pts under   9.5 -114.0    0.973  0.470923    4    5
+  nba    Jose Alvarado        pts under   8.5 -121.0    0.977  0.461489    4    5
+  nba   Nikola Vucevic        pts under  11.5 -120.0    0.987  0.473565    4    5
+  nfl   Emmett Johnson anytime_td  over   0.5  500.0    0.315  0.155510    1    4
+  nfl Andrew Armstrong anytime_td  over   0.5 2200.0    0.106  0.064394    1    1
+  nfl        Jaydn Ott anytime_td  over   0.5 3500.0    0.089  0.062418    1    1
+  nfl   Reggie Gilliam anytime_td  over   0.5 6000.0    0.066  0.050312    1    1
+  nfl        Noah Gray    rec_yds  over  10.5 -117.0    0.842  0.331460    1   10
+Dec 21 staked at 0.20 but not 0.10: 48
+sport  stat        side 
+nba    3pm         under    2
+       ast         under    3
+       pts         over     4
+                   under    8
+       reb         over     1
+                   under    7
+nfl    anytime_td  over     7
+       pass_att    under    1
+       pass_yds    over     1
+       rec         over     2
+                   under    1
+       rec_yds     over     8
+                   under    1
+       rush_yds    over     1
+                   under    1
+      date sport  sides  staked_020  staked_010  gate_rows
+2026-12-16   nba   1222          56           0         49
+2026-12-17   nba    298          16           1         14
+2026-12-17   nfl    114          18           4         22
+2026-12-18   nba   1068          49           3         49
+2026-12-19   nba    310          17           1         17
+2026-12-19   nfl    244          51          12         51
+2026-12-20   nba    836          52           7         52
+2026-12-20   nfl   1311         281          95        151
+2026-12-21   nba    784          29           4          4
+2026-12-21   nfl    115          28           5          5
+       sides  staked_020  staked_010
+date                                
+False   5403         540         123
+True     899          57           9
+2026-12-16 staked share at 0.20 4.6%, at 0.10 0.0%, cut 100%
+2026-12-17 staked share at 0.20 8.3%, at 0.10 1.2%, cut 85%
+2026-12-18 staked share at 0.20 4.6%, at 0.10 0.3%, cut 94%
+2026-12-19 staked share at 0.20 12.3%, at 0.10 2.3%, cut 81%
+2026-12-20 staked share at 0.20 15.5%, at 0.10 4.8%, cut 69%
+2026-12-21 staked share at 0.20 6.3%, at 0.10 1.0%, cut 84%
+over at -110/-110, weight 0.20: $1 stake needs raw edge 12.9% (no-vig), the 1.5% bar 19.5%
+over at -110/-110, weight 0.10: $1 stake needs raw edge 25.8% (no-vig), the 1.5% bar 38.9%
+over at -125/-105, weight 0.20: $1 stake needs raw edge 18.6% (no-vig), the 1.5% bar 25.2%
+over at -125/-105, weight 0.10: $1 stake needs raw edge 37.1% (no-vig), the 1.5% bar 50.3%
+over at +120/-150, weight 0.20: $1 stake needs raw edge 12.9% (no-vig), the 1.5% bar 19.3%
+over at +120/-150, weight 0.10: $1 stake needs raw edge 25.7% (no-vig), the 1.5% bar 38.6%
+NBA sides staked at 0.20, Dec 16-21: 219; raw-edge BLOCKed 128; under the raw-edge BLOCKs 91
+NBA sides staked at 0.10, Dec 16-21: 16; raw-edge BLOCKed 16; under the raw-edge BLOCKs 0

@@ -1,0 +1,42 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot
+False,"BOS @ DET (Halftime, 51-59)",Ausar Thompson,DET,ast,7.5,-105,-125,5.0,16.0,14.4,3.0,2.9,0.503,-0.009,-0.059,False,False,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Derrick White,BOS,ast,7.5,130,-166,5.0,12.0,17.3,3.0,3.4,0.603,0.168,-0.227,False,False,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Jayson Tatum,BOS,ast,7.5,135,-175,4.0,17.0,18.0,4.0,3.4,0.42,-0.006,-0.056,False,False,0.94,False
+False,"BOS @ DET (Halftime, 51-59)",Payton Pritchard,BOS,ast,4.5,-188,145,3.0,19.0,15.2,2.0,2.1,0.569,-0.084,0.023,False,True,1.13,False
+True,"BOS @ DET (Halftime, 51-59)",Daniss Jenkins,DET,ast,4.5,-115,-115,2.0,18.0,14.4,3.0,1.5,0.215,-0.319,0.25,False,True,2.0,True
+False,"BOS @ DET (Halftime, 51-59)",Paul Reed Jr,DET,ast,2.5,-135,105,2.0,10.0,15.4,1.0,1.4,0.724,0.15,-0.212,False,True,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Paul George,BOS,ast,2.5,-125,-105,1.0,13.0,17.9,2.0,1.9,0.532,-0.023,-0.044,False,False,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Kevin Huerter,DET,ast,2.5,110,-140,1.0,15.0,12.4,2.0,1.1,0.298,-0.178,0.118,False,True,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Jayson Tatum,BOS,pts,25.5,-115,-115,12.0,17.0,18.0,14.0,13.3,0.444,-0.091,0.021,False,False,0.94,False
+False,"BOS @ DET (Halftime, 51-59)",Daniss Jenkins,DET,pts,24.5,-105,-125,16.0,18.0,14.4,9.0,7.9,0.391,-0.121,0.053,False,True,2.0,True
+False,"BOS @ DET (Halftime, 51-59)",Isaiah Joe,DET,pts,18.5,-120,-110,11.0,16.0,12.8,8.0,8.1,0.519,-0.026,-0.043,False,True,1.11,False
+False,"BOS @ DET (Halftime, 51-59)",Paul George,BOS,pts,16.5,-130,100,8.0,13.0,17.9,9.0,11.4,0.694,0.129,-0.194,False,False,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Payton Pritchard,BOS,pts,16.5,-120,-110,10.0,19.0,15.2,7.0,7.3,0.546,0.001,-0.07,False,True,1.13,False
+False,"BOS @ DET (Halftime, 51-59)",John Collins,DET,pts,15.5,-140,110,11.0,14.0,11.6,5.0,6.0,0.658,0.074,-0.134,False,False,1.71,True
+False,"BOS @ DET (Halftime, 51-59)",Ausar Thompson,DET,pts,12.5,-125,-105,8.0,16.0,14.4,5.0,5.6,0.609,0.053,-0.121,False,False,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Duncan Robinson,DET,pts,10.5,-120,-110,5.0,15.0,13.8,6.0,7.0,0.629,0.084,-0.153,False,False,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Kevin Huerter,DET,pts,6.5,-105,-125,2.0,15.0,12.4,5.0,4.0,0.364,-0.148,0.08,False,True,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Paul Reed Jr,DET,pts,6.5,110,-140,2.0,10.0,15.4,5.0,6.4,0.696,0.22,-0.279,False,True,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Mitchell Robinson,BOS,pts,6.5,150,-195,4.0,9.0,8.5,3.0,2.6,0.457,0.057,-0.118,False,True,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Derrick White,BOS,pts,5.5,-110,-120,0.0,12.0,17.3,6.0,6.2,0.536,0.013,-0.082,False,False,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Neemias Queta,BOS,pts,5.5,-110,-120,2.0,11.0,13.2,4.0,5.4,0.725,0.201,-0.27,False,True,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Sam Hauser,BOS,pts,5.5,145,-188,2.0,11.0,10.3,4.0,3.6,0.467,0.059,-0.12,False,True,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Ausar Thompson,DET,reb,9.5,114,-145,5.0,16.0,14.4,5.0,3.8,0.338,-0.13,0.071,False,False,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Paul George,BOS,reb,6.5,105,-135,4.0,13.0,17.9,3.0,3.4,0.615,0.128,-0.19,False,False,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Jayson Tatum,BOS,reb,6.5,124,-160,2.0,17.0,18.0,5.0,3.1,0.22,-0.227,0.165,False,False,0.94,False
+False,"BOS @ DET (Halftime, 51-59)",John Collins,DET,reb,5.5,-145,114,3.0,14.0,11.6,3.0,2.3,0.404,-0.188,0.129,False,False,1.71,True
+False,"BOS @ DET (Halftime, 51-59)",Mitchell Robinson,BOS,reb,4.5,-135,105,2.0,9.0,8.5,3.0,2.4,0.415,-0.16,0.098,False,True,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Neemias Queta,BOS,reb,4.5,-130,100,2.0,11.0,13.2,3.0,3.6,0.644,0.079,-0.144,False,True,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Paul Reed Jr,DET,reb,4.5,130,-166,1.0,10.0,15.4,4.0,3.5,0.446,0.011,-0.07,False,True,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Daniss Jenkins,DET,reb,3.5,-166,130,2.0,18.0,14.4,2.0,1.6,0.454,-0.17,0.111,False,True,2.0,True
+False,"BOS @ DET (Halftime, 51-59)",Derrick White,BOS,reb,3.5,110,-140,2.0,12.0,17.3,2.0,2.0,0.561,0.085,-0.144,False,False,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Isaiah Joe,DET,3pm,4.5,-105,-125,3.0,16.0,12.8,2.0,1.6,0.439,-0.073,0.005,False,True,1.11,False
+False,"BOS @ DET (Halftime, 51-59)",Jayson Tatum,BOS,3pm,3.5,140,-180,2.0,17.0,18.0,2.0,1.4,0.378,-0.039,-0.02,False,False,0.94,False
+False,"BOS @ DET (Halftime, 51-59)",Daniss Jenkins,DET,3pm,2.5,-175,135,2.0,18.0,14.4,1.0,1.0,0.572,-0.065,0.003,False,True,2.0,True
+False,"BOS @ DET (Halftime, 51-59)",John Collins,DET,3pm,2.5,-105,-125,2.0,14.0,11.6,1.0,0.8,0.51,-0.003,-0.065,False,False,1.71,True
+False,"BOS @ DET (Halftime, 51-59)",Duncan Robinson,DET,3pm,2.5,135,-175,1.0,15.0,13.8,2.0,1.4,0.381,-0.044,-0.018,False,False,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Paul George,BOS,3pm,1.5,120,-154,0.0,13.0,17.9,2.0,1.5,0.395,-0.06,-0.001,False,False,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Payton Pritchard,BOS,3pm,1.5,160,-210,0.0,19.0,15.2,2.0,0.9,0.233,-0.151,0.089,False,True,1.13,False
+False,"BOS @ DET (Halftime, 51-59)",Sam Hauser,BOS,3pm,0.5,-180,140,0.0,11.0,10.3,1.0,0.9,0.536,-0.107,0.047,False,True,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Derrick White,BOS,3pm,0.5,-145,114,0.0,12.0,17.3,1.0,0.9,0.526,-0.066,0.006,False,False,1.0,False
+False,"BOS @ DET (Halftime, 51-59)",Kevin Huerter,DET,3pm,0.5,100,-130,0.0,15.0,12.4,1.0,0.5,0.347,-0.153,0.087,False,True,1.0,False

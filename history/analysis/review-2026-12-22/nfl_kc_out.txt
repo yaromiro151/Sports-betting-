@@ -1,0 +1,92 @@
+station               ts                   text  temp_f  wind_mph  gust_mph precip_1h_mm
+   KMCI 2026-12-22T00:53                 Cloudy      55       NaN      34.0         None
+   KMCI 2026-12-22T01:53                             55       NaN      39.0         None
+   KMCI 2026-12-22T02:53                             57       NaN       NaN         None
+   KMCI 2026-12-22T03:53                             57       NaN      30.0         None
+   KMCI 2026-12-22T04:53                             59       NaN      40.0         None
+   KMKC 2026-12-22T00:30                  Clear      57      17.0       NaN         None
+   KMKC 2026-12-22T00:50                  Clear      57      17.0      25.0         None
+   KMKC 2026-12-22T00:54                  Clear      57       NaN      30.0         None
+   KMKC 2026-12-22T01:00                  Clear      57       NaN      30.0         None
+   KMKC 2026-12-22T01:05                  Clear      57       NaN      25.0         None
+   KMKC 2026-12-22T01:10 Mostly Clear and Windy      57      20.0      29.0         None
+   KMKC 2026-12-22T01:15           Mostly Clear      57       NaN      29.0         None
+   KMKC 2026-12-22T01:20           Mostly Clear      57       NaN       NaN         None
+   KMKC 2026-12-22T01:25 Mostly Clear and Windy      57      20.0      29.0         None
+   KMKC 2026-12-22T01:45           Mostly Clear      57      18.0      24.0         None
+   KMKC 2026-12-22T01:50          Partly Cloudy      57      18.0      31.0         None
+   KMKC 2026-12-22T01:54                             57      17.0      32.0         None
+   KMKC 2026-12-22T01:55          Mostly Cloudy      57      17.0      24.0         None
+   KMKC 2026-12-22T02:00          Mostly Cloudy      57      18.0      26.0         None
+   KMKC 2026-12-22T02:05          Mostly Cloudy      57       NaN       NaN         None
+   KMKC 2026-12-22T02:10          Mostly Cloudy      57       NaN       NaN         None
+   KMKC 2026-12-22T02:15          Mostly Cloudy      57       NaN      29.0         None
+   KMKC 2026-12-22T02:20          Mostly Cloudy      57       NaN       NaN         None
+   KMKC 2026-12-22T02:35          Mostly Cloudy      57       NaN       NaN         None
+   KMKC 2026-12-22T02:45          Mostly Cloudy      57       NaN       NaN         None
+   KMKC 2026-12-22T02:50                 Cloudy      57      13.0       NaN         None
+   KMKC 2026-12-22T02:54                             58       NaN       NaN         None
+   KMKC 2026-12-22T02:55          Mostly Cloudy      57      15.0      22.0         None
+   KMKC 2026-12-22T03:10                 Cloudy      57      13.0       NaN         None
+   KMKC 2026-12-22T03:15                 Cloudy      57      15.0       NaN         None
+   KMKC 2026-12-22T03:30                 Cloudy      57      16.0       NaN         None
+   KMKC 2026-12-22T03:40                 Cloudy      59       NaN       NaN         None
+   KMKC 2026-12-22T03:54                             59       NaN      28.0         None
+   KMKC 2026-12-22T04:25                 Cloudy      59       NaN       NaN         None
+   KMKC 2026-12-22T04:30                 Cloudy      59      17.0       NaN         None
+   KMKC 2026-12-22T04:45                 Cloudy      61       NaN      31.0         None
+   KMKC 2026-12-22T04:50                 Cloudy      61       NaN      29.0         None
+   KMKC 2026-12-22T04:54                             60       NaN      32.0         None
+   KMKC 2026-12-22T04:55                 Cloudy      61       NaN      28.0         None
+
+score: [('KC', ['7', '7', '6', '0'], '20'), ('NE', ['7', '6', '0', '10'], '23')]
+DK: KC -11.5 total 37.5
+gameInfo weather: None venue: Arrowhead Stadium
+
+              player team  attempts  completions  pass_yds  pass_tds  ints  carries  rush_yds  targets  rec  rec_yds  tds
+       Tommy DeVito   NE      36.0         23.0     255.0       2.0   0.0      2.0       2.0      0.0  0.0      0.0  0.0
+Rhamondre Stevenson   NE       0.0          0.0       0.0       0.0   0.0     23.0      81.0      7.0  4.0     43.0  0.0
+        Corey Kiner   NE       0.0          0.0       0.0       0.0   0.0      5.0      22.0      0.0  0.0      0.0  0.0
+      Kyle Williams   NE       0.0          0.0       0.0       0.0   0.0      1.0      11.0      3.0  1.0     12.0  0.0
+        Lan Larison   NE       0.0          0.0       0.0       0.0   0.0      1.0       2.0      0.0  0.0      0.0  0.0
+       Mack Hollins   NE       0.0          0.0       0.0       0.0   0.0      1.0      -1.0      7.0  5.0     33.0  0.0
+        Eli Raridon   NE       0.0          0.0       0.0       0.0   0.0      0.0       0.0      7.0  3.0     75.0  1.0
+       Hunter Henry   NE       0.0          0.0       0.0       0.0   0.0      0.0       0.0      6.0  5.0     40.0  1.0
+        Romeo Doubs   NE       0.0          0.0       0.0       0.0   0.0      0.0       0.0      3.0  3.0     27.0  0.0
+    DeMario Douglas   NE       0.0          0.0       0.0       0.0   0.0      0.0       0.0      2.0  2.0     25.0  0.0
+    Patrick Mahomes   KC      27.0         13.0     109.0       0.0   0.0      3.0      21.0      0.0  0.0      0.0  0.0
+ Kenneth Walker III   KC       0.0          0.0       0.0       0.0   0.0     25.0     113.0      3.0  1.0      5.0  2.0
+     Emmett Johnson   KC       0.0          0.0       0.0       0.0   0.0      4.0      19.0      1.0  0.0      0.0  0.0
+        Cyrus Allen   KC       0.0          0.0       0.0       0.0   0.0      1.0       6.0      2.0  1.0      9.0  0.0
+      Xavier Worthy   KC       0.0          0.0       0.0       0.0   0.0      1.0       2.0      2.0  1.0     10.0  0.0
+       Travis Kelce   KC       0.0          0.0       0.0       0.0   0.0      0.0       0.0      8.0  5.0     62.0  0.0
+          Noah Gray   KC       0.0          0.0       0.0       0.0   0.0      0.0       0.0      3.0  2.0     10.0  0.0
+        Rashee Rice   KC       0.0          0.0       0.0       0.0   0.0      0.0       0.0      4.0  2.0      7.0  0.0
+         Josh Downs   KC       0.0          0.0       0.0       0.0   0.0      0.0       0.0      2.0  1.0      6.0  0.0
+NE 23/36 net pass yds 219 rush att 33 by quarter: [((1, 'att'), 7), ((1, 'rush'), 10), ((2, 'att'), 10), ((2, 'rush'), 9), ((2, 'sack'), 1), ((3, 'att'), 4), ((3, 'rush'), 7), ((3, 'sack'), 2), ((4, 'att'), 16), ((4, 'rush'), 6), ((4, 'sack'), 2)]
+KC 13/27 net pass yds 104 rush att 34 by quarter: [((1, 'att'), 6), ((1, 'rush'), 9), ((2, 'att'), 8), ((2, 'rush'), 9), ((2, 'sack'), 1), ((3, 'att'), 6), ((3, 'rush'), 10), ((4, 'att'), 8), ((4, 'rush'), 6), ((4, 'sack'), 1)]
+
+two-sided props (no TDs) by group: over hit vs DK no-vig, model
+  QB volume / yards: n 6, overs hit 3 of 6 (0.500), DK said 0.490, model said 0.538
+  TD / INT: n 4, overs hit 1 of 4 (0.250), DK said 0.515, model said 0.516
+  receiving: n 28, overs hit 13 of 28 (0.464), DK said 0.494, model said 0.583
+  rushing: n 7, overs hit 6 of 7 (0.857), DK said 0.495, model said 0.489
+  passing + receiving: overs 16 of 34, DK 0.493, model 0.575
+board              player     stat  line  over  under  model_over  dk_over  final  over_won               grp
+11:47     Patrick Mahomes pass_att  32.5  -112 -113.0       0.617 0.498954   27.0       0.0 QB volume / yards
+11:47        Tommy DeVito pass_att  29.5  -109 -117.0       0.297 0.491685   36.0       1.0 QB volume / yards
+11:47     Patrick Mahomes pass_cmp  20.5  -102 -125.0       0.608 0.476141   13.0       0.0 QB volume / yards
+11:47        Tommy DeVito pass_cmp  16.5   101 -129.0       0.420 0.468984   23.0       1.0 QB volume / yards
+11:47     Patrick Mahomes pass_int   0.5  -114 -112.0       0.618 0.502077    0.0       0.0          TD / INT
+11:47        Tommy DeVito pass_int   0.5  -175  137.0       0.618 0.601305    0.0       0.0          TD / INT
+11:47     Patrick Mahomes pass_tds   1.5   105 -133.0       0.385 0.460793    0.0       0.0          TD / INT
+11:47        Tommy DeVito pass_tds   0.5  -111 -115.0       0.445 0.495845    2.0       1.0          TD / INT
+11:47     Patrick Mahomes pass_yds 225.5  -113 -111.0       0.743 0.502106  109.0       0.0 QB volume / yards
+11:47        Tommy DeVito pass_yds 155.5  -113 -111.0       0.541 0.502106  255.0       1.0 QB volume / yards
+11:47  Kenneth Walker III rush_att  19.5  -105 -122.0       0.463 0.482409   25.0       1.0           rushing
+11:47 Rhamondre Stevenson rush_att  14.5   103 -131.0       0.424 0.464854   23.0       1.0           rushing
+11:47  Kenneth Walker III rush_yds  86.5  -114 -110.0       0.474 0.504212  113.0       1.0           rushing
+11:47 Rhamondre Stevenson rush_yds  52.5  -109 -115.0       0.569 0.493680   81.0       1.0           rushing
+11:47      Emmett Johnson rush_yds  14.5  -117 -107.0       0.336 0.510540   19.0       1.0           rushing
+11:47        Tommy DeVito rush_yds  14.5  -114 -110.0       0.385 0.504212    2.0       0.0           rushing
+11:47     Patrick Mahomes rush_yds   7.5  -116 -108.0       0.772 0.508429   21.0       1.0           rushing

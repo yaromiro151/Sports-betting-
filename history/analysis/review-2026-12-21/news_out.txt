@@ -1,0 +1,239 @@
+rows by day: {'2026-12-15': 95, '2026-12-16': 646, '2026-12-17': 176, '2026-12-18': 607, '2026-12-19': 234, '2026-12-20': 526} total 2284
+rows by source: source      espn  lineups  minutes  official
+day                                         
+2026-12-15    14       32       29        20
+2026-12-16    97      213      200       136
+2026-12-17    30       60       50        36
+2026-12-18    88      201      182       136
+2026-12-19    40       74       63        57
+2026-12-20    84      173      153       116
+
+==== Dec 20
+official: {'Available': '4/5', 'Doubtful': '0/2', 'Out': '0/92', 'Probable': '2/2', 'Questionable': '7/15'}
+espn: {'Day-To-Day': '9/20', 'Out': '4/64'}
+disagreements (both listed): 22
+                                                   player        status status_espn  played  actual_min    l10_min
+day        key                                                                                                    
+2026-12-20 anthonydavis                     Anthony Davis     Available  Day-To-Day    True        35.0  35.500000
+           battlejamison                   Jamison Battle     Available  Day-To-Day    True        22.0  22.600000
+           jamalshead                         Jamal Shead     Available  Day-To-Day    True        27.0  23.000000
+           brooksdillon                     Dillon Brooks      Doubtful  Day-To-Day   False         0.0  28.900000
+           kennardluke                       Luke Kennard  Questionable         Out    True        14.0  16.800000
+           oliviermaxenceprosper  Olivier-Maxence Prosper  Questionable  Day-To-Day   False         0.0  12.500000
+           davionmitchell                 Davion Mitchell     Available  Day-To-Day    True        32.0  35.500000
+           andrewwiggins                   Andrew Wiggins     Available  Day-To-Day   False         0.0  20.700000
+           jaylinwilliams                 Jaylin Williams  Questionable  Day-To-Day   False         0.0  17.500000
+           ajjohnson                           AJ Johnson           Out  Day-To-Day   False         0.0   6.142857
+           brycemcgowens                   Bryce McGowens      Probable  Day-To-Day    True        23.0  18.500000
+           trendonwatford                 Trendon Watford  Questionable  Day-To-Day   False         0.0  16.900000
+           greenjavonte                     Javonte Green  Questionable         Out    True         7.0  20.300000
+           paulreed                             Paul Reed  Questionable         Out    True        18.0  23.200000
+           neemiasqueta                     Neemias Queta  Questionable  Day-To-Day   False         0.0  23.400000
+           currystephen                     Stephen Curry  Questionable  Day-To-Day    True        31.0  27.900000
+           deanthonymelton              De'Anthony Melton  Questionable  Day-To-Day   False         0.0  25.000000
+           guisantos                           Gui Santos      Probable  Day-To-Day    True        24.0  21.900000
+           furphyjohnny                     Johnny Furphy  Questionable         Out    True         7.0        NaN
+           bradensmith                       Braden Smith  Questionable  Day-To-Day   False         0.0  14.700000
+           brandoningram                   Brandon Ingram  Questionable  Day-To-Day    True        30.0  29.700000
+           isaiahjackson                   Isaiah Jackson  Questionable  Day-To-Day    True         8.0  14.300000
+  official Available / ESPN Out: 0/0 played
+  official Available / ESPN Day-To-Day: 4/5 played
+  official Out / ESPN Day-To-Day: 0/1 played
+  official Questionable / ESPN Out: 4/4 played
+  official Questionable / ESPN Day-To-Day: 3/9 played
+minutes: n 102  MAE rotowire 3.51  last-10 3.79  blend 3.39  rw closer 53%
+  where they differ by 5+: n 15  MAE rotowire 3.80  last-10 4.89
+rotowire starters: 92/101
+      team          player            key
+1758   TOR  Ja'Kobe Walter   jakobewalter
+1916   PHX  Jordan Goodwin  goodwinjordan
+1936  UTAH  Svi Mykhailiuk  mykhailiuksvi
+1963   OKC       Aday Mara       adaymara
+2015   BOS   Neemias Queta   neemiasqueta
+2027   MIL     Tyler Herro     herrotyler
+2028   MIL   Ousmane Dieng   diengousmane
+2035   IND    Braden Smith    bradensmith
+2046   LAC       Max Strus       maxstrus
+
+==== Dec 15-20
+official: {'Available': '42/50', 'Doubtful': '0/7', 'Out': '0/403', 'Probable': '5/5', 'Questionable': '16/36'}
+espn: {'Day-To-Day': '36/68', 'Out': '13/285'}
+disagreements (both listed): 80
+                                                   player        status status_espn  played  actual_min    l10_min
+day        key                                                                                                    
+2026-12-15 evanmobley                         Evan Mobley  Questionable  Day-To-Day    True        35.0  30.700000
+           camaratoumani                   Toumani Camara     Available  Day-To-Day    True        35.0  33.700000
+2026-12-16 draymondgreen                   Draymond Green     Available  Day-To-Day    True        25.0  25.200000
+           deanthonymelton              De'Anthony Melton           Out  Day-To-Day   False         0.0  25.000000
+           haliburtontyrese             Tyrese Haliburton     Available  Day-To-Day    True        19.0  27.857143
+           durenjalen                         Jalen Duren     Available         Out    True        17.0  19.000000
+           alexsarr                             Alex Sarr     Available  Day-To-Day    True        18.0  25.500000
+           paytonpritchard               Payton Pritchard     Available  Day-To-Day   False         0.0  29.800000
+           irvingkyrie                       Kyrie Irving     Available  Day-To-Day    True        20.0  32.000000
+           dayronsharpe                    Day'Ron Sharpe     Available  Day-To-Day    True        34.0  27.800000
+           dylanharper                       Dylan Harper  Questionable  Day-To-Day    True        32.0  28.700000
+           victorwembanyama             Victor Wembanyama  Questionable  Day-To-Day    True        27.0  34.800000
+           jovicnikola                       Nikola Jovic     Available  Day-To-Day    True         9.0  14.700000
+           postquinten                       Quinten Post  Questionable  Day-To-Day   False         0.0   6.500000
+           ajjohnson                           AJ Johnson           Out  Day-To-Day   False         0.0   6.142857
+           keeganmurray                     Keegan Murray     Available  Day-To-Day    True        12.0  34.800000
+           hartensteinisaiah           Isaiah Hartenstein  Questionable  Day-To-Day   False         0.0  28.900000
+           leonardmiller                   Leonard Miller     Available         Out    True         7.0  10.400000
+           kuzmakyle                           Kyle Kuzma  Questionable  Day-To-Day   False         0.0  27.600000
+           alperensengun                   Alperen Sengun  Questionable  Day-To-Day    True        26.0  32.200000
+           doncicluka                         Luka Doncic     Available  Day-To-Day    True        35.0  37.100000
+           clarkjaylen                       Jaylen Clark     Available         Out    True        17.0  15.700000
+           boneshyland                       Bones Hyland  Questionable  Day-To-Day   False         0.0  24.400000
+2026-12-17 brownjaylen                       Jaylen Brown     Available         Out    True        25.0  31.200000
+           labaronphilon                Labaron PhilonJr.     Available  Day-To-Day   False         0.0  10.300000
+           deanwade                             Dean Wade     Available         Out    True        23.0  26.200000
+2026-12-18 currystephen                     Stephen Curry     Available  Day-To-Day    True        34.0  27.600000
+           kevinmccullar                Kevin McCullarJr.           Out  Day-To-Day   False         0.0        NaN
+           collinmurrayboyles        Collin Murray-Boyles     Available         Out    True        28.0  25.000000
+           isaiahjoe                           Isaiah Joe  Questionable  Day-To-Day    True        31.0  31.300000
+           paytonpritchard               Payton Pritchard     Available         Out    True        31.0  29.800000
+           essenguenoa                       Noa Essengue  Questionable  Day-To-Day   False         0.0  14.500000
+           adamssteven                       Steven Adams  Questionable  Day-To-Day   False         0.0  13.900000
+           postquinten                       Quinten Post      Doubtful  Day-To-Day   False         0.0   6.500000
+           doncicluka                         Luka Doncic  Questionable  Day-To-Day    True        37.0  37.000000
+           boneshyland                       Bones Hyland     Available  Day-To-Day    True        19.0  24.400000
+           jonathankuminga               Jonathan Kuminga     Available  Day-To-Day    True        37.0  33.700000
+           kennardluke                       Luke Kennard  Questionable         Out   False         0.0  16.800000
+           herrotyler                         Tyler Herro  Questionable  Day-To-Day   False         0.0  33.100000
+           kuzmakyle                           Kyle Kuzma     Available         Out    True        34.0  27.600000
+           carislevert                       Caris LeVert  Questionable  Day-To-Day   False         0.0  11.300000
+           ajjohnson                           AJ Johnson           Out  Day-To-Day   False         0.0   6.142857
+2026-12-19 holidayjrue                       Jrue Holiday     Available         Out    True        34.0  30.300000
+           hansenyang                         Hansen Yang     Available         Out   False         0.0   8.100000
+           brandonmiller                   Brandon Miller     Available  Day-To-Day    True        38.0  31.300000
+           carterwendell                Wendell CarterJr.  Questionable  Day-To-Day    True        35.0  30.000000
+           essenguenoa                       Noa Essengue  Questionable  Day-To-Day   False         0.0  14.500000
+           giddeyjosh                         Josh Giddey      Probable  Day-To-Day    True        24.0  30.100000
+           jonestre                             Tre Jones  Questionable  Day-To-Day    True        21.0  21.800000
+           normanpowell                     Norman Powell  Questionable  Day-To-Day    True        26.0  29.100000
+           jalensmith                         Jalen Smith      Doubtful  Day-To-Day   False         0.0  25.900000
+           patrickwilliams               Patrick Williams      Probable  Day-To-Day    True        27.0  19.000000
+           delarreasergio                 Sergio deLarrea      Doubtful         Out   False         0.0  11.750000
+           adouthiero                         Adou Thiero  Questionable  Day-To-Day   False         0.0   9.000000
+           matissethybulle               Matisse Thybulle  Questionable  Day-To-Day   False         0.0  21.300000
+           dunnkris                             Kris Dunn     Available  Day-To-Day    True        16.0  20.600000
+           hachimurarui                     Rui Hachimura     Available  Day-To-Day    True        33.0  30.400000
+           derrickjones                  Derrick JonesJr.     Available  Day-To-Day    True        21.0  26.900000
+2026-12-20 anthonydavis                     Anthony Davis     Available  Day-To-Day    True        35.0  35.500000
+           battlejamison                   Jamison Battle     Available  Day-To-Day    True        22.0  22.600000
+           jamalshead                         Jamal Shead     Available  Day-To-Day    True        27.0  23.000000
+           brooksdillon                     Dillon Brooks      Doubtful  Day-To-Day   False         0.0  28.900000
+           kennardluke                       Luke Kennard  Questionable         Out    True        14.0  16.800000
+           oliviermaxenceprosper  Olivier-Maxence Prosper  Questionable  Day-To-Day   False         0.0  12.500000
+           davionmitchell                 Davion Mitchell     Available  Day-To-Day    True        32.0  35.500000
+           andrewwiggins                   Andrew Wiggins     Available  Day-To-Day   False         0.0  20.700000
+           jaylinwilliams                 Jaylin Williams  Questionable  Day-To-Day   False         0.0  17.500000
+           ajjohnson                           AJ Johnson           Out  Day-To-Day   False         0.0   6.142857
+           brycemcgowens                   Bryce McGowens      Probable  Day-To-Day    True        23.0  18.500000
+           trendonwatford                 Trendon Watford  Questionable  Day-To-Day   False         0.0  16.900000
+           greenjavonte                     Javonte Green  Questionable         Out    True         7.0  20.300000
+           paulreed                             Paul Reed  Questionable         Out    True        18.0  23.200000
+           neemiasqueta                     Neemias Queta  Questionable  Day-To-Day   False         0.0  23.400000
+           currystephen                     Stephen Curry  Questionable  Day-To-Day    True        31.0  27.900000
+           deanthonymelton              De'Anthony Melton  Questionable  Day-To-Day   False         0.0  25.000000
+           guisantos                           Gui Santos      Probable  Day-To-Day    True        24.0  21.900000
+           furphyjohnny                     Johnny Furphy  Questionable         Out    True         7.0        NaN
+           bradensmith                       Braden Smith  Questionable  Day-To-Day   False         0.0  14.700000
+           brandoningram                   Brandon Ingram  Questionable  Day-To-Day    True        30.0  29.700000
+           isaiahjackson                   Isaiah Jackson  Questionable  Day-To-Day    True         8.0  14.300000
+  official Available / ESPN Out: 9/10 played
+  official Available / ESPN Day-To-Day: 20/23 played
+  official Out / ESPN Day-To-Day: 0/5 played
+  official Questionable / ESPN Out: 4/5 played
+  official Questionable / ESPN Day-To-Day: 12/29 played
+minutes: n 452  MAE rotowire 4.79  last-10 4.76  blend 4.52  rw closer 50%
+  where they differ by 5+: n 77  MAE rotowire 5.91  last-10 5.30
+rotowire starters: 409/448
+
+all disagreements Dec 15-20: 80  by day {'2026-12-15': 2, '2026-12-16': 21, '2026-12-17': 3, '2026-12-18': 16, '2026-12-19': 16, '2026-12-20': 22}
+decisive (official Out or Available): 38, official right 34
+                           day                player     status status_espn  played  actual_min
+key                                                                                            
+camaratoumani       2026-12-15        Toumani Camara  Available  Day-To-Day    True        35.0
+draymondgreen       2026-12-16        Draymond Green  Available  Day-To-Day    True        25.0
+deanthonymelton     2026-12-16     De'Anthony Melton        Out  Day-To-Day   False         0.0
+haliburtontyrese    2026-12-16     Tyrese Haliburton  Available  Day-To-Day    True        19.0
+durenjalen          2026-12-16           Jalen Duren  Available         Out    True        17.0
+alexsarr            2026-12-16             Alex Sarr  Available  Day-To-Day    True        18.0
+paytonpritchard     2026-12-16      Payton Pritchard  Available  Day-To-Day   False         0.0
+irvingkyrie         2026-12-16          Kyrie Irving  Available  Day-To-Day    True        20.0
+dayronsharpe        2026-12-16        Day'Ron Sharpe  Available  Day-To-Day    True        34.0
+jovicnikola         2026-12-16          Nikola Jovic  Available  Day-To-Day    True         9.0
+ajjohnson           2026-12-16            AJ Johnson        Out  Day-To-Day   False         0.0
+keeganmurray        2026-12-16         Keegan Murray  Available  Day-To-Day    True        12.0
+leonardmiller       2026-12-16        Leonard Miller  Available         Out    True         7.0
+doncicluka          2026-12-16           Luka Doncic  Available  Day-To-Day    True        35.0
+clarkjaylen         2026-12-16          Jaylen Clark  Available         Out    True        17.0
+brownjaylen         2026-12-17          Jaylen Brown  Available         Out    True        25.0
+labaronphilon       2026-12-17     Labaron PhilonJr.  Available  Day-To-Day   False         0.0
+deanwade            2026-12-17             Dean Wade  Available         Out    True        23.0
+currystephen        2026-12-18         Stephen Curry  Available  Day-To-Day    True        34.0
+kevinmccullar       2026-12-18     Kevin McCullarJr.        Out  Day-To-Day   False         0.0
+collinmurrayboyles  2026-12-18  Collin Murray-Boyles  Available         Out    True        28.0
+paytonpritchard     2026-12-18      Payton Pritchard  Available         Out    True        31.0
+boneshyland         2026-12-18          Bones Hyland  Available  Day-To-Day    True        19.0
+jonathankuminga     2026-12-18      Jonathan Kuminga  Available  Day-To-Day    True        37.0
+kuzmakyle           2026-12-18            Kyle Kuzma  Available         Out    True        34.0
+ajjohnson           2026-12-18            AJ Johnson        Out  Day-To-Day   False         0.0
+holidayjrue         2026-12-19          Jrue Holiday  Available         Out    True        34.0
+hansenyang          2026-12-19           Hansen Yang  Available         Out   False         0.0
+brandonmiller       2026-12-19        Brandon Miller  Available  Day-To-Day    True        38.0
+dunnkris            2026-12-19             Kris Dunn  Available  Day-To-Day    True        16.0
+hachimurarui        2026-12-19         Rui Hachimura  Available  Day-To-Day    True        33.0
+derrickjones        2026-12-19      Derrick JonesJr.  Available  Day-To-Day    True        21.0
+anthonydavis        2026-12-20         Anthony Davis  Available  Day-To-Day    True        35.0
+battlejamison       2026-12-20        Jamison Battle  Available  Day-To-Day    True        22.0
+jamalshead          2026-12-20           Jamal Shead  Available  Day-To-Day    True        27.0
+davionmitchell      2026-12-20       Davion Mitchell  Available  Day-To-Day    True        32.0
+andrewwiggins       2026-12-20        Andrew Wiggins  Available  Day-To-Day   False         0.0
+ajjohnson           2026-12-20            AJ Johnson        Out  Day-To-Day   False         0.0
+other disagreements (official Questionable/Doubtful/Probable):
+                              day                   player        status status_espn  played  actual_min
+key                                                                                                     
+evanmobley             2026-12-15              Evan Mobley  Questionable  Day-To-Day    True        35.0
+dylanharper            2026-12-16             Dylan Harper  Questionable  Day-To-Day    True        32.0
+victorwembanyama       2026-12-16        Victor Wembanyama  Questionable  Day-To-Day    True        27.0
+postquinten            2026-12-16             Quinten Post  Questionable  Day-To-Day   False         0.0
+hartensteinisaiah      2026-12-16       Isaiah Hartenstein  Questionable  Day-To-Day   False         0.0
+kuzmakyle              2026-12-16               Kyle Kuzma  Questionable  Day-To-Day   False         0.0
+alperensengun          2026-12-16           Alperen Sengun  Questionable  Day-To-Day    True        26.0
+boneshyland            2026-12-16             Bones Hyland  Questionable  Day-To-Day   False         0.0
+isaiahjoe              2026-12-18               Isaiah Joe  Questionable  Day-To-Day    True        31.0
+essenguenoa            2026-12-18             Noa Essengue  Questionable  Day-To-Day   False         0.0
+adamssteven            2026-12-18             Steven Adams  Questionable  Day-To-Day   False         0.0
+postquinten            2026-12-18             Quinten Post      Doubtful  Day-To-Day   False         0.0
+doncicluka             2026-12-18              Luka Doncic  Questionable  Day-To-Day    True        37.0
+kennardluke            2026-12-18             Luke Kennard  Questionable         Out   False         0.0
+herrotyler             2026-12-18              Tyler Herro  Questionable  Day-To-Day   False         0.0
+carislevert            2026-12-18             Caris LeVert  Questionable  Day-To-Day   False         0.0
+carterwendell          2026-12-19        Wendell CarterJr.  Questionable  Day-To-Day    True        35.0
+essenguenoa            2026-12-19             Noa Essengue  Questionable  Day-To-Day   False         0.0
+giddeyjosh             2026-12-19              Josh Giddey      Probable  Day-To-Day    True        24.0
+jonestre               2026-12-19                Tre Jones  Questionable  Day-To-Day    True        21.0
+normanpowell           2026-12-19            Norman Powell  Questionable  Day-To-Day    True        26.0
+jalensmith             2026-12-19              Jalen Smith      Doubtful  Day-To-Day   False         0.0
+patrickwilliams        2026-12-19         Patrick Williams      Probable  Day-To-Day    True        27.0
+delarreasergio         2026-12-19          Sergio deLarrea      Doubtful         Out   False         0.0
+adouthiero             2026-12-19              Adou Thiero  Questionable  Day-To-Day   False         0.0
+matissethybulle        2026-12-19         Matisse Thybulle  Questionable  Day-To-Day   False         0.0
+brooksdillon           2026-12-20            Dillon Brooks      Doubtful  Day-To-Day   False         0.0
+kennardluke            2026-12-20             Luke Kennard  Questionable         Out    True        14.0
+oliviermaxenceprosper  2026-12-20  Olivier-Maxence Prosper  Questionable  Day-To-Day   False         0.0
+jaylinwilliams         2026-12-20          Jaylin Williams  Questionable  Day-To-Day   False         0.0
+brycemcgowens          2026-12-20           Bryce McGowens      Probable  Day-To-Day    True        23.0
+trendonwatford         2026-12-20          Trendon Watford  Questionable  Day-To-Day   False         0.0
+greenjavonte           2026-12-20            Javonte Green  Questionable         Out    True         7.0
+paulreed               2026-12-20                Paul Reed  Questionable         Out    True        18.0
+neemiasqueta           2026-12-20            Neemias Queta  Questionable  Day-To-Day   False         0.0
+currystephen           2026-12-20            Stephen Curry  Questionable  Day-To-Day    True        31.0
+deanthonymelton        2026-12-20        De'Anthony Melton  Questionable  Day-To-Day   False         0.0
+guisantos              2026-12-20               Gui Santos      Probable  Day-To-Day    True        24.0
+furphyjohnny           2026-12-20            Johnny Furphy  Questionable         Out    True         7.0
+bradensmith            2026-12-20             Braden Smith  Questionable  Day-To-Day   False         0.0
+brandoningram          2026-12-20           Brandon Ingram  Questionable  Day-To-Day    True        30.0
+isaiahjackson          2026-12-20           Isaiah Jackson  Questionable  Day-To-Day    True         8.0

@@ -1,0 +1,3 @@
+source,sport,game,team,player,stat,side,line,verdict,reasons
+mine,nba,SA @ BOS,BOS,Payton Pritchard,reb,under,2.5,WARN,"WARN: cold run (rebounds): 1.8 a game last 5 vs 2.9 season; after cold runs rebounds came in 17% above the model's base (212 player-games), so the under edge is mostly the cold run"
+mine,nba,SA @ BOS,BOS,Mitchell Robinson,pts,under,5.5,PASS,

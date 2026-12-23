@@ -1,0 +1,42 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,foul3_late,period,starter,team_lead
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Josh Hart,NY,ast,5.5,100,-130,3.0,15.0,18.7,3.0,2.6,0.461,-0.039,-0.027,False,False,1.0,False,2.0,False,2,1,10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Amen Thompson,HOU,ast,5.5,105,-135,3.0,18.0,21.1,3.0,2.2,0.368,-0.12,0.058,False,False,1.17,False,0.0,False,2,1,-10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Jalen Brunson,NY,ast,4.5,-105,-125,1.0,16.0,20.7,4.0,2.6,0.278,-0.234,0.166,False,False,1.0,False,0.0,False,2,1,10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Marcus Smart,HOU,ast,3.5,-140,110,2.0,13.0,14.9,2.0,1.8,0.502,-0.081,0.022,False,True,1.0,False,2.0,False,2,1,-10.0
+True,"NY @ HOU (2:42 - 2nd, 53-43)",Kevin Durant,HOU,ast,3.5,-130,100,1.0,15.0,19.5,3.0,1.8,0.285,-0.281,0.215,False,False,1.14,False,1.0,False,2,1,-10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Mikal Bridges,NY,ast,2.5,130,-166,1.0,14.0,18.2,2.0,1.3,0.366,-0.069,0.01,True,False,1.99,True,1.0,False,2,1,10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Kevin Durant,HOU,pts,24.5,100,-130,11.0,15.0,19.5,14.0,12.9,0.411,-0.089,0.024,False,False,1.14,False,1.0,False,2,1,-10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Jalen Brunson,NY,pts,22.5,-120,-110,9.0,16.0,20.7,14.0,14.4,0.517,-0.028,-0.041,False,False,1.0,False,0.0,False,2,1,10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Amen Thompson,HOU,pts,21.5,-120,-110,11.0,18.0,21.1,11.0,11.5,0.536,-0.01,-0.06,False,False,1.17,False,0.0,False,2,1,-10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Landry Shamet,NY,pts,18.5,-110,-120,13.0,14.0,16.4,6.0,8.1,0.735,0.211,-0.281,False,True,2.36,True,1.0,False,2,0,10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Jabari Smith Jr,HOU,pts,17.5,-115,-115,8.0,18.0,20.8,10.0,9.7,0.478,-0.057,-0.012,False,False,1.0,False,0.0,False,2,1,-10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",OG Anunoby,NY,pts,17.5,-110,-120,10.0,12.0,17.4,8.0,9.5,0.647,0.123,-0.192,False,False,1.71,True,1.0,False,2,1,10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Mikal Bridges,NY,pts,15.5,-130,100,10.0,14.0,18.2,6.0,7.7,0.703,0.138,-0.203,False,False,1.99,True,1.0,False,2,1,10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Karl-Anthony Towns,NY,pts,11.5,-130,100,4.0,10.0,16.1,8.0,10.0,0.688,0.123,-0.188,False,False,1.0,False,3.0,False,2,1,10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Tari Eason,HOU,pts,9.5,-120,-110,3.0,15.0,15.9,7.0,6.1,0.403,-0.142,0.073,False,True,1.0,False,0.0,False,2,1,-10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Marcus Smart,HOU,pts,7.5,-130,100,3.0,13.0,14.9,5.0,4.3,0.411,-0.154,0.089,False,True,1.0,False,2.0,False,2,1,-10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Josh Hart,NY,pts,7.5,100,-130,2.0,15.0,18.7,6.0,4.3,0.278,-0.222,0.156,False,False,1.0,False,2.0,False,2,1,10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Steven Adams,HOU,pts,6.5,120,-154,4.0,9.0,9.6,3.0,3.1,0.559,0.104,-0.165,False,True,1.0,False,1.0,False,2,0,-10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Reed Sheppard,HOU,pts,5.5,-105,-125,0.0,10.0,10.6,6.0,4.3,0.287,-0.225,0.157,False,True,1.0,False,3.0,True,2,0,-10.0
+True,"NY @ HOU (2:42 - 2nd, 53-43)",Amen Thompson,HOU,reb,12.5,100,-130,9.0,18.0,21.1,4.0,6.0,0.768,0.268,-0.333,False,False,1.17,False,0.0,False,2,1,-10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Karl-Anthony Towns,NY,reb,10.5,-140,110,6.0,10.0,16.1,5.0,6.8,0.718,0.135,-0.195,False,False,1.0,False,3.0,False,2,1,10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Jabari Smith Jr,HOU,reb,9.5,-160,124,7.0,18.0,20.8,3.0,5.0,0.81,0.195,-0.257,False,False,1.0,False,0.0,False,2,1,-10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Josh Hart,NY,reb,8.5,-140,110,5.0,15.0,18.7,4.0,4.3,0.576,-0.007,-0.052,False,False,1.0,False,2.0,False,2,1,10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Kevin Durant,HOU,reb,7.5,-160,124,5.0,15.0,19.5,3.0,3.7,0.662,0.047,-0.109,False,False,1.14,False,1.0,False,2,1,-10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Steven Adams,HOU,reb,7.5,-120,-110,4.0,9.0,9.6,4.0,3.2,0.393,-0.152,0.083,False,True,1.0,False,1.0,False,2,0,-10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Marcus Smart,HOU,reb,5.5,124,-160,4.0,13.0,14.9,2.0,2.3,0.638,0.191,-0.253,False,True,1.0,False,2.0,False,2,1,-10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Tari Eason,HOU,reb,4.5,-110,-120,1.0,15.0,15.9,4.0,3.0,0.349,-0.175,0.106,False,True,1.0,False,0.0,False,2,1,-10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Mikal Bridges,NY,reb,3.5,-130,100,2.0,14.0,18.2,2.0,2.3,0.633,0.068,-0.133,True,False,1.99,True,1.0,False,2,1,10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Jalen Brunson,NY,reb,3.5,-115,-115,2.0,16.0,20.7,2.0,1.9,0.541,0.006,-0.076,True,False,1.0,False,0.0,False,2,1,10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",OG Anunoby,NY,reb,3.5,-115,-115,1.0,12.0,17.4,3.0,2.4,0.428,-0.107,0.038,False,False,1.71,True,1.0,False,2,1,10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Landry Shamet,NY,3pm,4.5,165,-215,3.0,14.0,16.4,2.0,1.7,0.449,0.071,-0.131,True,True,2.36,True,1.0,False,2,0,10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",OG Anunoby,NY,3pm,3.5,-180,140,3.0,12.0,17.4,1.0,1.5,0.707,0.064,-0.123,True,False,1.71,True,1.0,False,2,1,10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Mikal Bridges,NY,3pm,2.5,-145,114,2.0,14.0,18.2,1.0,1.1,0.605,0.013,-0.072,True,False,1.99,True,1.0,False,2,1,10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Kevin Durant,HOU,3pm,1.5,-230,175,1.0,15.0,19.5,1.0,1.0,0.57,-0.127,0.066,False,False,1.14,False,1.0,False,2,1,-10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Tari Eason,HOU,3pm,1.5,-135,105,1.0,15.0,15.9,1.0,0.7,0.482,-0.093,0.03,False,True,1.0,False,0.0,False,2,1,-10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Jabari Smith Jr,HOU,3pm,1.5,130,-166,0.0,18.0,20.8,2.0,1.1,0.28,-0.154,0.095,False,False,1.0,False,0.0,False,2,1,-10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Jalen Brunson,NY,3pm,1.5,175,-230,0.0,16.0,20.7,2.0,1.1,0.296,-0.068,0.007,True,False,1.0,False,0.0,False,2,1,10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Reed Sheppard,HOU,3pm,0.5,-220,170,0.0,10.0,10.6,1.0,0.9,0.557,-0.13,0.072,False,True,1.0,False,3.0,True,2,0,-10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Marcus Smart,HOU,3pm,0.5,-140,110,0.0,13.0,14.9,1.0,0.6,0.407,-0.177,0.117,False,True,1.0,False,2.0,False,2,1,-10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Josh Hart,NY,3pm,0.5,-130,100,0.0,15.0,18.7,1.0,0.6,0.43,-0.135,0.07,True,False,1.0,False,2.0,False,2,1,10.0
+False,"NY @ HOU (2:42 - 2nd, 53-43)",Karl-Anthony Towns,NY,3pm,0.5,-125,-105,0.0,10.0,16.1,1.0,0.7,0.485,-0.071,0.003,True,False,1.0,False,3.0,False,2,1,10.0

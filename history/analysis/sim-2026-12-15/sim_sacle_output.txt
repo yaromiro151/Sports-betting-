@@ -1,0 +1,89 @@
+boosts {('devin vassell', 'pts'): 1.055, ('dylan harper', 'pts'): 1.063, ('julian champagnie', 'pts'): 1.052, ('stephon castle', 'pts'): 1.064, ('devin vassell', 'reb'): 1.071, ('dylan harper', 'reb'): 1.072, ('julian champagnie', 'reb'): 1.078, ('victor wembanyama', 'reb'): 1.102, ('devin vassell', 'ast'): 1.107, ('dylan harper', 'ast'): 1.115, ('julian champagnie', 'ast'): 1.093, ('stephon castle', 'ast'): 1.141, ('victor wembanyama', 'ast'): 1.112, ('devin vassell', '3pm'): 1.039, ('dylan harper', '3pm'): 1.03, ('julian champagnie', '3pm'): 1.041, ('stephon castle', '3pm'): 1.043, ('victor wembanyama', '3pm'): 1.041}
+margin sd 14.0 team sd 11.0
+
+=== Harper plays: SA 115.6 - CLE 109.5 | SA win 67% | SA -4.5 covers 55% | margin p10/50/p90 -12/6/24 | total o224.5 51% | SA 3PM 15.0, CLE 3PM 13.3 | SA by 15+ 26%, CLE win by 10+ 13%
+           player stat  line  over  under  sim_mean  p10  p90  sim_over  dk_over    gap
+    Devin Vassell  3pm   2.5   124   -164       2.1    0    4     0.359    0.418 -0.059
+    Devin Vassell  ast   2.5  -157    119       3.2    1    6     0.583    0.572  0.011
+    Devin Vassell  pts  12.5  -110   -115      12.7    6   20     0.486    0.495 -0.008
+    Devin Vassell  reb   3.5  -162    122       4.0    1    7     0.539    0.579 -0.040
+ Donovan Mitchell  3pm   2.5   110   -145       2.6    1    5     0.483    0.446  0.037
+ Donovan Mitchell  ast   4.5  -111   -119       4.3    1    8     0.420    0.492 -0.072
+ Donovan Mitchell  pts  24.5  -112   -114      24.4   16   33     0.472    0.498 -0.026
+ Donovan Mitchell  reb   4.5   102   -134       4.6    2    8     0.474    0.464  0.010
+     Dylan Harper  3pm   1.5   160   -213       1.3    0    3     0.372    0.361  0.011
+     Dylan Harper  ast   4.5  -121   -108       4.9    2    9     0.507    0.513 -0.006
+     Dylan Harper  pts  17.5  -121   -106      20.7   13   28     0.694    0.516  0.178
+     Dylan Harper  reb   4.5  -112   -117       4.6    2    8     0.467    0.495 -0.028
+      Evan Mobley  3pm   1.5   148   -197       1.5    0    3     0.444    0.378  0.066
+      Evan Mobley  ast   3.5   123   -163       3.8    1    7     0.499    0.420  0.080
+      Evan Mobley  pts  14.5  -118   -108      14.7    8   22     0.483    0.510 -0.027
+      Evan Mobley  reb   7.5  -139    105       6.8    3   11     0.378    0.544 -0.165
+     James Harden  3pm   2.5   115   -151       2.7    1    5     0.512    0.436  0.076
+     James Harden  ast   6.5   114   -151       6.0    2   10     0.388    0.437 -0.050
+     James Harden  pts  17.5  -103   -124      16.8    9   25     0.426    0.478 -0.053
+     James Harden  reb   4.5  -109   -120       4.8    2    8     0.498    0.489  0.009
+    Jarrett Allen  pts  11.5  -105   -121      11.6    7   17     0.467    0.483 -0.017
+    Jarrett Allen  reb   7.5  -114   -115       7.8    4   13     0.488    0.499 -0.011
+Julian Champagnie  3pm   2.5   122   -161       2.6    1    5     0.468    0.422  0.046
+Julian Champagnie  pts  10.5  -107   -119       9.6    3   16     0.382    0.488 -0.105
+Julian Champagnie  reb   4.5  -155    118       4.8    2    8     0.495    0.570 -0.075
+    Meleek Thomas  3pm   1.5   117   -154       1.8    0    4     0.528    0.432  0.096
+    Meleek Thomas  pts   9.5   101   -129       9.6    4   16     0.466    0.469 -0.003
+    Peyton Watson  3pm   1.5   140   -186       1.3    0    3     0.365    0.390 -0.025
+    Peyton Watson  pts   9.5  -124   -103      10.8    5   17     0.573    0.522  0.052
+    Peyton Watson  reb   4.5   120   -158       4.0    1    7     0.375    0.426 -0.051
+      Sam Merrill  3pm   1.5  -102   -129       1.5    0    3     0.432    0.473 -0.041
+      Sam Merrill  pts   7.5  -103   -124       7.6    2   13     0.462    0.478 -0.016
+      Sam Merrill  reb   2.5   129   -170       2.6    1    5     0.462    0.410  0.053
+   Stephon Castle  3pm   1.5  -172    130       2.9    1    5     0.779    0.593  0.186
+   Stephon Castle  ast   7.5  -102   -128       6.9    3   12     0.379    0.474 -0.094
+   Stephon Castle  pts  17.5  -113   -113      19.2   12   27     0.582    0.500  0.083
+   Stephon Castle  reb   5.5  -106   -125       6.0    2   10     0.524    0.481  0.043
+Victor Wembanyama  3pm   2.5   123   -162       2.6    1    5     0.473    0.420  0.053
+Victor Wembanyama  ast   3.5   102   -135       3.6    1    7     0.458    0.463 -0.005
+Victor Wembanyama  pts  31.5  -117   -109      34.2   25   44     0.625    0.508  0.117
+Victor Wembanyama  reb  13.5   102   -135      12.8    7   19     0.399    0.463 -0.064
+Wemby pts: close game 33.8 | SA by 15+ 35.7 | SA loses 32.6
+margin sd 14.2 team sd 11.2
+
+=== Harper out: SA 114.6 - CLE 110.1 | SA win 62% | SA -4.5 covers 50% | margin p10/50/p90 -14/4/23 | total o224.5 50% | SA 3PM 16.5, CLE 3PM 13.3 | SA by 15+ 23%, CLE win by 10+ 15%
+           player stat  line  over  under  sim_mean  p10  p90  sim_over  dk_over    gap
+    Devin Vassell  3pm   2.5   124   -164       2.3    0    4     0.403    0.418 -0.015
+    Devin Vassell  ast   2.5  -157    119       3.5    1    7     0.640    0.572  0.068
+    Devin Vassell  pts  12.5  -110   -115      14.5    8   22     0.617    0.495  0.122
+    Devin Vassell  reb   3.5  -162    122       4.3    1    8     0.598    0.579  0.019
+ Donovan Mitchell  3pm   2.5   110   -145       2.7    1    5     0.491    0.446  0.045
+ Donovan Mitchell  ast   4.5  -111   -119       4.3    1    8     0.425    0.492 -0.067
+ Donovan Mitchell  pts  24.5  -112   -114      24.6   16   33     0.484    0.498 -0.014
+ Donovan Mitchell  reb   4.5   102   -134       4.6    2    8     0.475    0.464  0.011
+      Evan Mobley  3pm   1.5   148   -197       1.5    0    3     0.435    0.378  0.057
+      Evan Mobley  ast   3.5   123   -163       3.8    1    7     0.502    0.420  0.083
+      Evan Mobley  pts  14.5  -118   -108      14.8    8   22     0.490    0.510 -0.020
+      Evan Mobley  reb   7.5  -139    105       6.9    3   11     0.381    0.544 -0.163
+     James Harden  3pm   2.5   115   -151       2.7    1    5     0.511    0.436  0.075
+     James Harden  ast   6.5   114   -151       6.0    2   10     0.386    0.437 -0.051
+     James Harden  pts  17.5  -103   -124      16.9   10   25     0.428    0.478 -0.050
+     James Harden  reb   4.5  -109   -120       4.8    2    8     0.499    0.489  0.010
+    Jarrett Allen  pts  11.5  -105   -121      11.7    7   17     0.474    0.483 -0.009
+    Jarrett Allen  reb   7.5  -114   -115       7.8    4   12     0.489    0.499 -0.010
+Julian Champagnie  3pm   2.5   122   -161       2.8    1    5     0.522    0.422  0.100
+Julian Champagnie  pts  10.5  -107   -119      10.7    4   18     0.468    0.488 -0.020
+Julian Champagnie  reb   4.5  -155    118       5.3    2    9     0.577    0.570  0.007
+    Meleek Thomas  3pm   1.5   117   -154       1.8    0    4     0.531    0.432  0.099
+    Meleek Thomas  pts   9.5   101   -129       9.6    4   16     0.467    0.469 -0.002
+    Peyton Watson  3pm   1.5   140   -186       1.3    0    3     0.374    0.390 -0.016
+    Peyton Watson  pts   9.5  -124   -103      10.9    5   17     0.584    0.522  0.062
+    Peyton Watson  reb   4.5   120   -158       4.1    1    7     0.378    0.426 -0.048
+      Sam Merrill  3pm   1.5  -102   -129       1.5    0    3     0.434    0.473 -0.038
+      Sam Merrill  pts   7.5  -103   -124       7.6    2   13     0.462    0.478 -0.017
+      Sam Merrill  reb   2.5   129   -170       2.6    0    5     0.465    0.410  0.055
+   Stephon Castle  3pm   1.5  -172    130       3.2    1    6     0.821    0.593  0.228
+   Stephon Castle  ast   7.5  -102   -128       7.5    3   12     0.452    0.474 -0.021
+   Stephon Castle  pts  17.5  -113   -113      22.1   14   31     0.744    0.500  0.244
+   Stephon Castle  reb   5.5  -106   -125       6.6    3   11     0.594    0.481  0.113
+Victor Wembanyama  3pm   2.5   123   -162       2.7    1    5     0.494    0.420  0.073
+Victor Wembanyama  ast   3.5   102   -135       3.8    1    7     0.488    0.463  0.025
+Victor Wembanyama  pts  31.5  -117   -109      37.8   28   48     0.792    0.508  0.284
+Victor Wembanyama  reb  13.5   102   -135      13.2    7   20     0.436    0.463 -0.027
+Wemby pts: close game 37.8 | SA by 15+ 38.6 | SA loses 36.4

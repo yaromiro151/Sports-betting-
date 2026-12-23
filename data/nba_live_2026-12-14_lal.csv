@@ -1,0 +1,46 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,foul3_late,period,starter,team_lead
+True,"NO @ LAL (2:33 - 2nd, 46-49)",Austin Reaves,LAL,ast,6.5,-160,124,3.0,15.0,20.2,4.0,2.7,0.296,-0.319,0.258,False,False,1.47,False,1.0,False,2,1,3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Jeremiah Fears,NO,ast,6.5,-115,-115,4.0,12.0,16.2,3.0,2.8,0.492,-0.043,-0.027,False,False,1.65,True,2.0,False,2,1,-3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Quentin Grimes,LAL,ast,4.5,124,-160,2.0,17.0,18.8,3.0,1.8,0.279,-0.168,0.106,False,True,1.49,False,1.0,False,2,1,3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Collin Sexton,LAL,ast,4.5,130,-166,3.0,9.0,9.9,2.0,1.5,0.409,-0.026,-0.033,False,True,1.0,False,1.0,False,2,0,3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Derik Queen,NO,ast,3.5,-180,140,3.0,10.0,11.8,1.0,1.4,0.722,0.079,-0.139,False,True,1.0,False,1.0,False,2,0,-3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Jalen Green,NO,ast,3.5,-120,-110,2.0,12.0,15.6,2.0,1.7,0.474,-0.072,0.002,False,False,1.0,False,0.0,False,2,1,-3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Walker Kessler,LAL,ast,3.5,130,-166,2.0,14.0,18.3,2.0,1.4,0.386,-0.049,-0.01,False,False,1.0,False,1.0,False,2,1,3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Zion Williamson,NO,ast,2.5,-145,114,1.0,13.0,18.3,2.0,1.5,0.415,-0.177,0.118,False,False,1.45,False,1.0,False,2,1,-3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Austin Reaves,LAL,pts,31.5,-110,-120,15.0,15.0,20.2,17.0,15.0,0.367,-0.157,0.088,False,False,1.47,False,1.0,False,2,1,3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Zion Williamson,NO,pts,26.5,-110,-120,13.0,13.0,18.3,14.0,13.7,0.468,-0.056,-0.013,False,False,1.45,False,1.0,False,2,1,-3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Quentin Grimes,LAL,pts,20.5,-125,-105,11.0,17.0,18.8,10.0,9.0,0.411,-0.145,0.077,False,True,1.49,False,1.0,False,2,1,3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Jeremiah Fears,NO,pts,16.5,-135,105,10.0,12.0,16.2,7.0,9.0,0.707,0.133,-0.195,False,False,1.65,True,2.0,False,2,1,-3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Michael Porter Jr.,NO,pts,15.5,-130,100,4.0,16.0,20.4,12.0,10.9,0.408,-0.157,0.092,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Jalen Green,NO,pts,11.5,-125,-105,4.0,12.0,15.6,8.0,7.0,0.393,-0.163,0.095,False,False,1.0,False,0.0,False,2,1,-3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Derik Queen,NO,pts,10.5,-125,-105,6.0,10.0,11.8,5.0,6.6,0.714,0.158,-0.226,False,True,1.0,False,1.0,False,2,0,-3.0
+True,"NO @ LAL (2:33 - 2nd, 46-49)",Collin Sexton,LAL,pts,10.5,-105,-125,3.0,9.0,9.9,8.0,5.4,0.214,-0.298,0.23,False,True,1.0,False,1.0,False,2,0,3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Matisse Thybulle,LAL,pts,10.5,120,-154,7.0,10.0,12.9,4.0,4.6,0.627,0.172,-0.233,False,False,1.0,False,1.0,False,2,1,3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Sandro Mamukelashvili,LAL,pts,9.5,105,-135,4.0,11.0,12.2,6.0,4.9,0.369,-0.119,0.057,False,True,1.0,False,0.0,False,2,0,3.0
+True,"NO @ LAL (2:33 - 2nd, 46-49)",Walker Kessler,LAL,pts,7.5,-140,110,0.0,14.0,18.3,8.0,6.1,0.288,-0.295,0.236,False,False,1.0,False,1.0,False,2,1,3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Saddiq Bey,NO,pts,7.5,-110,-120,3.0,9.0,12.4,5.0,5.8,0.634,0.11,-0.179,False,True,1.0,False,0.0,False,2,0,-3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Jake LaRavia,LAL,pts,7.5,105,-135,4.0,10.0,13.4,4.0,3.6,0.456,-0.032,-0.03,False,True,1.0,False,1.0,False,2,1,3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Ziaire Williams,LAL,pts,5.5,100,-130,2.0,9.0,11.2,4.0,4.2,0.573,0.073,-0.138,False,True,1.0,False,2.0,False,2,0,3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Yves Missi,NO,pts,3.5,-188,145,2.0,11.0,12.3,2.0,2.9,0.745,0.092,-0.153,False,False,1.0,False,0.0,False,2,1,-3.0
+True,"NO @ LAL (2:33 - 2nd, 46-49)",Walker Kessler,LAL,reb,9.5,-140,110,3.0,14.0,18.3,7.0,5.5,0.327,-0.256,0.196,False,False,1.0,False,1.0,False,2,1,3.0
+True,"NO @ LAL (2:33 - 2nd, 46-49)",Yves Missi,NO,reb,7.5,-110,-120,5.0,11.0,12.3,3.0,4.8,0.791,0.267,-0.336,False,False,1.0,False,0.0,False,2,1,-3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Zion Williamson,NO,reb,6.5,135,-175,3.0,13.0,18.3,4.0,3.2,0.396,-0.03,-0.032,False,False,1.45,False,1.0,False,2,1,-3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Michael Porter Jr.,NO,reb,5.5,-115,-115,2.0,16.0,20.4,4.0,3.6,0.461,-0.074,0.004,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Jake LaRavia,LAL,reb,5.5,140,-180,3.0,10.0,13.4,3.0,2.5,0.441,0.024,-0.084,False,True,1.0,False,1.0,False,2,1,3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Quentin Grimes,LAL,reb,4.5,-188,145,3.0,17.0,18.8,2.0,2.2,0.605,-0.048,-0.013,False,True,1.49,False,1.0,False,2,1,3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Derik Queen,NO,reb,4.5,-154,120,2.0,10.0,11.8,3.0,3.4,0.608,0.001,-0.062,False,True,1.0,False,1.0,False,2,0,-3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Austin Reaves,LAL,reb,4.5,110,-140,2.0,15.0,20.2,3.0,2.2,0.362,-0.115,0.055,False,False,1.47,False,1.0,False,2,1,3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Jalen Green,NO,reb,3.5,-188,145,2.0,12.0,15.6,2.0,2.0,0.572,-0.08,0.019,False,False,1.0,False,0.0,False,2,1,-3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Sandro Mamukelashvili,LAL,reb,3.5,100,-130,1.0,11.0,12.2,3.0,2.0,0.324,-0.176,0.11,False,True,1.0,False,0.0,False,2,0,3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Matisse Thybulle,LAL,reb,3.5,120,-154,2.0,10.0,12.9,2.0,1.5,0.432,-0.023,-0.038,False,False,1.0,False,1.0,False,2,1,3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Quentin Grimes,LAL,3pm,4.5,145,-188,3.0,17.0,18.8,2.0,1.5,0.411,0.003,-0.064,False,True,1.49,False,1.0,False,2,1,3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Jeremiah Fears,NO,3pm,2.5,-105,-125,2.0,12.0,16.2,1.0,0.9,0.527,0.015,-0.083,False,False,1.65,True,2.0,False,2,1,-3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Matisse Thybulle,LAL,3pm,1.5,-135,105,1.0,10.0,12.9,1.0,0.8,0.517,-0.057,-0.005,False,False,1.0,False,1.0,False,2,1,3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Collin Sexton,LAL,3pm,1.5,-130,100,1.0,9.0,9.9,1.0,0.5,0.382,-0.183,0.118,False,True,1.0,False,1.0,False,2,0,3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Michael Porter Jr.,NO,3pm,1.5,-120,-110,0.0,16.0,20.4,2.0,1.5,0.401,-0.145,0.075,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Saddiq Bey,NO,3pm,1.5,-120,-110,1.0,9.0,12.4,1.0,0.9,0.531,-0.015,-0.055,False,True,1.0,False,0.0,False,2,0,-3.0
+True,"NO @ LAL (2:33 - 2nd, 46-49)",Austin Reaves,LAL,3pm,1.5,-110,-120,0.0,15.0,20.2,2.0,1.0,0.253,-0.27,0.201,False,False,1.47,False,1.0,False,2,1,3.0
+True,"NO @ LAL (2:33 - 2nd, 46-49)",Jalen Green,NO,3pm,0.5,-188,145,0.0,12.0,15.6,1.0,0.6,0.397,-0.256,0.195,False,False,1.0,False,0.0,False,2,1,-3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Sandro Mamukelashvili,LAL,3pm,0.5,-125,-105,0.0,11.0,12.2,1.0,0.6,0.411,-0.145,0.077,False,True,1.0,False,0.0,False,2,0,3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Ziaire Williams,LAL,3pm,0.5,-115,-115,0.0,9.0,11.2,1.0,0.7,0.467,-0.068,-0.002,False,True,1.0,False,2.0,False,2,0,3.0
+False,"NO @ LAL (2:33 - 2nd, 46-49)",Jake LaRavia,LAL,3pm,0.5,145,-188,0.0,10.0,13.4,1.0,0.4,0.311,-0.097,0.036,False,True,1.0,False,1.0,False,2,1,3.0

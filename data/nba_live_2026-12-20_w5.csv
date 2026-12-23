@@ -1,0 +1,83 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,foul3_late,period,starter,team_lead
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Derrick White,BOS,ast,6.5,-125,-105,4.0,15.0,18.8,3.0,3.3,0.572,0.017,-0.085,False,False,1.0,False,0.0,False,2,1,7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Jayson Tatum,BOS,ast,5.5,110,-140,2.0,14.0,19.6,4.0,2.9,0.336,-0.14,0.08,False,False,1.68,True,0.0,False,2,1,7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Ausar Thompson,DET,ast,4.5,-145,114,2.0,12.0,16.5,3.0,2.7,0.469,-0.123,0.064,False,False,1.0,False,1.0,False,2,1,-7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Kevin Huerter,DET,ast,4.5,-130,100,3.0,9.0,12.2,2.0,1.7,0.477,-0.089,0.023,False,True,1.0,False,1.0,False,2,0,-7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Daniss Jenkins,DET,ast,4.5,-110,-120,2.0,14.0,18.4,3.0,2.1,0.342,-0.182,0.113,False,True,1.65,True,1.0,False,2,1,-7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Payton Pritchard,BOS,ast,3.5,-135,105,2.0,14.0,16.6,2.0,2.2,0.593,0.019,-0.081,False,True,1.0,False,1.0,False,2,0,7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Isaiah Joe,DET,ast,2.5,140,-180,1.0,12.0,16.3,2.0,1.6,0.442,0.025,-0.085,False,True,1.0,False,1.0,False,2,1,-7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Jayson Tatum,BOS,pts,32.5,-130,100,18.0,14.0,19.6,15.0,16.9,0.604,0.039,-0.104,False,False,1.68,True,0.0,False,2,1,7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Paul George,BOS,pts,26.5,-125,-105,17.0,13.0,17.2,10.0,12.7,0.701,0.145,-0.213,False,False,2.13,True,2.0,False,2,1,7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Daniss Jenkins,DET,pts,19.5,100,-130,11.0,14.0,18.4,9.0,9.8,0.577,0.077,-0.142,False,True,1.65,True,1.0,False,2,1,-7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",John Collins,DET,pts,18.5,-135,105,12.0,13.0,16.1,7.0,8.9,0.698,0.124,-0.186,False,False,1.94,True,0.0,False,2,1,-7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Derrick White,BOS,pts,16.5,-110,-120,8.0,15.0,18.8,9.0,8.8,0.482,-0.041,-0.028,False,False,1.0,False,0.0,False,2,1,7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Duncan Robinson,DET,pts,13.5,-105,-125,6.0,14.0,17.8,8.0,8.9,0.593,0.081,-0.149,False,False,1.0,False,0.0,False,2,1,-7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Ausar Thompson,DET,pts,11.5,-154,120,6.0,12.0,16.5,6.0,6.6,0.591,-0.016,-0.045,False,False,1.0,False,1.0,False,2,1,-7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Payton Pritchard,BOS,pts,11.5,-125,-105,5.0,14.0,16.6,7.0,7.5,0.57,0.014,-0.082,False,True,1.0,False,1.0,False,2,0,7.0
+True,"DET @ BOS (2:46 - 2nd, 54-61)",Mitchell Robinson,BOS,pts,10.5,130,-166,8.0,14.0,14.9,3.0,5.0,0.815,0.381,-0.439,False,True,1.0,False,2.0,False,2,0,7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Isaiah Joe,DET,pts,8.5,-110,-120,2.0,12.0,16.3,7.0,7.8,0.593,0.069,-0.138,False,True,1.0,False,1.0,False,2,1,-7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Kevin Huerter,DET,pts,8.5,100,-130,4.0,9.0,12.2,5.0,4.7,0.474,-0.026,-0.039,False,True,1.0,False,1.0,False,2,0,-7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Luka Garza,BOS,pts,7.5,-115,-115,3.0,7.0,8.3,5.0,3.6,0.31,-0.225,0.155,False,True,1.0,False,1.0,False,2,1,7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Jayson Tatum,BOS,reb,10.5,-130,100,6.0,14.0,19.6,5.0,5.0,0.522,-0.043,-0.022,False,False,1.68,True,0.0,False,2,1,7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Ausar Thompson,DET,reb,7.5,100,-130,3.0,12.0,16.5,5.0,4.4,0.424,-0.076,0.011,False,False,1.0,False,1.0,False,2,1,-7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",John Collins,DET,reb,6.5,-115,-115,3.0,13.0,16.1,4.0,3.3,0.41,-0.125,0.055,False,False,1.94,True,0.0,False,2,1,-7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Baylor Scheierman,BOS,reb,4.5,-140,110,3.0,8.0,10.8,2.0,2.5,0.676,0.092,-0.152,False,True,1.0,False,2.0,False,2,0,7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Paul George,BOS,reb,4.5,-135,105,2.0,13.0,17.2,3.0,2.7,0.474,-0.101,0.039,False,False,2.13,True,2.0,False,2,1,7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Paul Reed Jr,DET,reb,4.5,114,-145,2.0,8.0,10.9,3.0,2.8,0.496,0.028,-0.087,False,True,1.0,False,2.0,False,2,0,-7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Derrick White,BOS,reb,3.5,-188,145,2.0,15.0,18.8,2.0,2.0,0.575,-0.078,0.017,False,False,1.0,False,0.0,False,2,1,7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Isaiah Joe,DET,reb,3.5,120,-154,2.0,12.0,16.3,2.0,1.7,0.478,0.024,-0.085,False,True,1.0,False,1.0,False,2,1,-7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Payton Pritchard,BOS,reb,3.5,135,-175,2.0,14.0,16.6,2.0,1.7,0.492,0.067,-0.129,False,True,1.0,False,1.0,False,2,0,7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Duncan Robinson,DET,reb,2.5,154,-200,1.0,14.0,17.8,2.0,1.1,0.302,-0.092,0.031,False,False,1.0,False,0.0,False,2,1,-7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Paul George,BOS,3pm,4.5,135,-175,3.0,13.0,17.2,2.0,2.0,0.517,0.091,-0.153,False,False,2.13,True,2.0,False,2,1,7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Daniss Jenkins,DET,3pm,4.5,160,-210,3.0,14.0,18.4,2.0,1.7,0.462,0.078,-0.14,False,True,1.65,True,1.0,False,2,1,-7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Duncan Robinson,DET,3pm,3.5,-110,-120,2.0,14.0,17.8,2.0,1.9,0.497,-0.027,-0.042,False,False,1.0,False,0.0,False,2,1,-7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Jayson Tatum,BOS,3pm,3.5,-105,-125,2.0,14.0,19.6,2.0,1.8,0.467,-0.045,-0.022,False,False,1.68,True,0.0,False,2,1,7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Derrick White,BOS,3pm,3.5,175,-230,2.0,15.0,18.8,2.0,1.4,0.389,0.025,-0.086,False,False,1.0,False,0.0,False,2,1,7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",John Collins,DET,3pm,2.5,-195,150,2.0,13.0,16.1,1.0,1.2,0.626,-0.035,-0.026,False,False,1.94,True,0.0,False,2,1,-7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Isaiah Joe,DET,3pm,1.5,120,-154,0.0,12.0,16.3,2.0,1.4,0.374,-0.081,0.02,False,True,1.0,False,1.0,False,2,1,-7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Payton Pritchard,BOS,3pm,0.5,-195,150,0.0,14.0,16.6,1.0,1.0,0.569,-0.092,0.031,False,True,1.0,False,1.0,False,2,0,7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Kevin Huerter,DET,3pm,0.5,-110,-120,0.0,9.0,12.2,1.0,0.5,0.365,-0.159,0.09,False,True,1.0,False,1.0,False,2,0,-7.0
+False,"DET @ BOS (2:46 - 2nd, 54-61)",Baylor Scheierman,BOS,3pm,0.5,100,-130,0.0,8.0,10.8,1.0,0.7,0.456,-0.044,-0.022,False,True,1.0,False,2.0,False,2,0,7.0
+False,"GS @ MIL (Halftime, 47-53)",Stephen Curry,GS,ast,6.5,120,-154,4.0,16.0,15.8,3.0,2.5,0.425,-0.03,-0.031,False,False,0.61,False,0.0,False,2,1,-6.0
+False,"GS @ MIL (Halftime, 47-53)",Ousmane Dieng,MIL,ast,5.5,114,-145,4.0,10.0,9.1,2.0,1.7,0.481,0.014,-0.073,False,True,1.0,False,1.0,False,2,0,6.0
+False,"GS @ MIL (Halftime, 47-53)",Kyle Kuzma,MIL,ast,5.5,145,-188,4.0,14.0,14.2,2.0,1.8,0.497,0.089,-0.15,False,False,1.0,False,1.0,False,2,1,6.0
+True,"GS @ MIL (Halftime, 47-53)",Ryan Rollins,MIL,ast,4.5,-120,-110,2.0,15.0,14.1,3.0,1.8,0.275,-0.271,0.201,False,True,2.57,True,1.0,False,2,1,6.0
+False,"GS @ MIL (Halftime, 47-53)",Brandin Podziemski,GS,ast,4.5,110,-140,2.0,15.0,16.5,3.0,1.8,0.277,-0.2,0.14,False,False,1.0,False,1.0,False,2,1,-6.0
+False,"GS @ MIL (Halftime, 47-53)",Brayden Burries,MIL,ast,3.5,-188,145,2.0,16.0,14.8,2.0,1.6,0.452,-0.201,0.14,False,True,1.0,False,1.0,False,2,1,6.0
+True,"GS @ MIL (Halftime, 47-53)",Yaxel Lendeborg,GS,ast,3.5,100,-130,1.0,15.0,16.1,3.0,1.6,0.228,-0.272,0.207,False,False,1.0,False,2.0,False,2,1,-6.0
+False,"GS @ MIL (Halftime, 47-53)",Gui Santos,GS,ast,2.5,145,-188,1.0,11.0,11.5,2.0,1.0,0.27,-0.138,0.077,False,True,1.0,False,0.0,False,2,1,-6.0
+False,"GS @ MIL (Halftime, 47-53)",Ryan Rollins,MIL,pts,26.5,-120,-110,18.0,15.0,14.1,9.0,8.7,0.47,-0.075,0.006,False,True,2.57,True,1.0,False,2,1,6.0
+False,"GS @ MIL (Halftime, 47-53)",Stephen Curry,GS,pts,25.5,-120,-110,10.0,16.0,15.8,16.0,14.9,0.417,-0.128,0.059,False,False,0.61,False,0.0,False,2,1,-6.0
+False,"GS @ MIL (Halftime, 47-53)",Kel'el Ware,MIL,pts,20.5,-125,-105,12.0,15.0,14.5,9.0,8.0,0.399,-0.157,0.089,False,True,1.64,True,0.0,False,2,1,6.0
+False,"GS @ MIL (Halftime, 47-53)",Yaxel Lendeborg,GS,pts,15.5,-115,-115,5.0,15.0,16.1,11.0,8.6,0.285,-0.249,0.18,False,False,1.0,False,2.0,False,2,1,-6.0
+False,"GS @ MIL (Halftime, 47-53)",Brandin Podziemski,GS,pts,13.5,-130,100,5.0,15.0,16.5,9.0,7.7,0.377,-0.188,0.123,False,False,1.0,False,1.0,False,2,1,-6.0
+False,"GS @ MIL (Halftime, 47-53)",Charles Bassey,GS,pts,12.5,-135,105,7.0,13.0,11.4,6.0,6.0,0.518,-0.056,-0.006,False,True,1.0,False,1.0,False,2,1,-6.0
+False,"GS @ MIL (Halftime, 47-53)",Brandon Williams,GS,pts,11.5,100,-130,7.0,9.0,8.2,5.0,5.8,0.632,0.132,-0.197,False,True,1.0,False,0.0,False,2,0,-6.0
+True,"GS @ MIL (Halftime, 47-53)",Brayden Burries,MIL,pts,10.5,-120,-110,2.0,16.0,14.8,9.0,6.4,0.233,-0.312,0.243,False,True,1.0,False,1.0,False,2,1,6.0
+False,"GS @ MIL (Halftime, 47-53)",Kyle Kuzma,MIL,pts,10.5,100,-130,3.0,14.0,14.2,8.0,5.9,0.276,-0.224,0.159,False,False,1.0,False,1.0,False,2,1,6.0
+False,"GS @ MIL (Halftime, 47-53)",Gui Santos,GS,pts,6.5,-115,-115,2.0,11.0,11.5,5.0,4.4,0.433,-0.102,0.032,False,True,1.0,False,0.0,False,2,1,-6.0
+False,"GS @ MIL (Halftime, 47-53)",Ousmane Dieng,MIL,pts,5.5,-115,-115,2.0,10.0,9.1,4.0,2.9,0.333,-0.202,0.132,False,True,1.0,False,1.0,False,2,0,6.0
+False,"GS @ MIL (Halftime, 47-53)",A.J. Green,MIL,pts,3.5,-115,-115,0.0,12.0,10.2,4.0,3.5,0.446,-0.089,0.02,False,True,1.0,False,1.0,False,2,1,6.0
+False,"GS @ MIL (Halftime, 47-53)",Kel'el Ware,MIL,reb,10.5,-145,114,6.0,15.0,14.5,5.0,4.9,0.507,-0.085,0.026,False,True,1.64,True,0.0,False,2,1,6.0
+False,"GS @ MIL (Halftime, 47-53)",Charles Bassey,GS,reb,10.5,100,-130,6.0,13.0,11.4,5.0,4.2,0.399,-0.101,0.036,False,True,1.0,False,1.0,False,2,1,-6.0
+False,"GS @ MIL (Halftime, 47-53)",Yaxel Lendeborg,GS,reb,6.5,-130,100,3.0,15.0,16.1,4.0,3.4,0.421,-0.144,0.079,False,False,1.0,False,2.0,False,2,1,-6.0
+False,"GS @ MIL (Halftime, 47-53)",Ousmane Dieng,MIL,reb,6.5,-105,-125,5.0,10.0,9.1,2.0,1.9,0.533,0.021,-0.089,False,True,1.0,False,1.0,False,2,0,6.0
+False,"GS @ MIL (Halftime, 47-53)",Brayden Burries,MIL,reb,5.5,-145,114,3.0,16.0,14.8,3.0,3.1,0.558,-0.034,-0.025,False,True,1.0,False,1.0,False,2,1,6.0
+False,"GS @ MIL (Halftime, 47-53)",Kyle Kuzma,MIL,reb,4.5,-154,120,3.0,14.0,14.2,2.0,2.5,0.679,0.072,-0.133,False,False,1.0,False,1.0,False,2,1,6.0
+False,"GS @ MIL (Halftime, 47-53)",Brandin Podziemski,GS,reb,4.5,-140,110,2.0,15.0,16.5,3.0,2.3,0.383,-0.2,0.141,False,False,1.0,False,1.0,False,2,1,-6.0
+False,"GS @ MIL (Halftime, 47-53)",Brandon Williams,GS,reb,3.5,-140,110,3.0,9.0,8.2,1.0,1.3,0.698,0.115,-0.174,False,True,1.0,False,0.0,False,2,0,-6.0
+False,"GS @ MIL (Halftime, 47-53)",Ryan Rollins,MIL,reb,2.5,-160,124,1.0,15.0,14.1,2.0,1.8,0.521,-0.094,0.032,False,True,2.57,True,1.0,False,2,1,6.0
+False,"GS @ MIL (Halftime, 47-53)",A.J. Green,MIL,reb,2.5,-154,120,2.0,12.0,10.2,1.0,1.1,0.641,0.034,-0.095,False,True,1.0,False,1.0,False,2,1,6.0
+False,"GS @ MIL (Halftime, 47-53)",Gui Santos,GS,reb,2.5,-154,120,1.0,11.0,11.5,2.0,1.8,0.504,-0.102,0.041,False,True,1.0,False,0.0,False,2,1,-6.0
+False,"GS @ MIL (Halftime, 47-53)",Stephen Curry,GS,reb,2.5,-135,105,1.0,16.0,15.8,2.0,1.7,0.479,-0.095,0.033,False,False,0.61,False,0.0,False,2,1,-6.0
+False,"GS @ MIL (Halftime, 47-53)",Ryan Rollins,MIL,3pm,5.5,165,-215,4.0,15.0,14.1,2.0,1.4,0.383,0.005,-0.065,False,True,2.57,True,1.0,False,2,1,6.0
+False,"GS @ MIL (Halftime, 47-53)",Stephen Curry,GS,3pm,4.5,120,-154,2.0,16.0,15.8,3.0,2.3,0.385,-0.07,0.009,False,False,0.61,False,0.0,False,2,1,-6.0
+False,"GS @ MIL (Halftime, 47-53)",Brandin Podziemski,GS,3pm,2.5,140,-180,1.0,15.0,16.5,2.0,1.2,0.322,-0.094,0.035,False,False,1.0,False,1.0,False,2,1,-6.0
+False,"GS @ MIL (Halftime, 47-53)",Yaxel Lendeborg,GS,3pm,1.5,-200,154,1.0,15.0,16.1,1.0,0.9,0.526,-0.141,0.081,False,False,1.0,False,2.0,False,2,1,-6.0
+False,"GS @ MIL (Halftime, 47-53)",A.J. Green,MIL,3pm,1.5,135,-175,0.0,12.0,10.2,2.0,0.9,0.242,-0.184,0.122,False,True,1.0,False,1.0,False,2,1,6.0
+False,"GS @ MIL (Halftime, 47-53)",Kyle Kuzma,MIL,3pm,0.5,-154,120,0.0,14.0,14.2,1.0,0.7,0.454,-0.152,0.091,False,False,1.0,False,1.0,False,2,1,6.0
+False,"GS @ MIL (Halftime, 47-53)",Brayden Burries,MIL,3pm,0.5,-145,114,0.0,16.0,14.8,1.0,0.5,0.384,-0.208,0.149,False,True,1.0,False,1.0,False,2,1,6.0
+False,"GS @ MIL (Halftime, 47-53)",Kel'el Ware,MIL,3pm,0.5,-130,100,0.0,15.0,14.5,1.0,0.4,0.327,-0.239,0.173,False,True,1.64,True,0.0,False,2,1,6.0
+False,"GS @ MIL (Halftime, 47-53)",Ousmane Dieng,MIL,3pm,0.5,110,-140,0.0,10.0,9.1,1.0,0.4,0.316,-0.161,0.101,False,True,1.0,False,1.0,False,2,0,6.0
+False,"GS @ MIL (Halftime, 47-53)",Gui Santos,GS,3pm,0.5,135,-175,0.0,11.0,11.5,1.0,0.4,0.306,-0.12,0.058,False,True,1.0,False,0.0,False,2,1,-6.0
+False,"GS @ MIL (Halftime, 47-53)",Brandon Williams,GS,3pm,0.5,280,-395,0.0,9.0,8.2,1.0,0.3,0.259,-0.004,-0.057,False,True,1.0,False,0.0,False,2,0,-6.0

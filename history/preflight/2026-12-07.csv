@@ -1,0 +1,4 @@
+source,sport,game,team,player,stat,side,line,verdict,reasons
+mine,nba,GS @ NO,NO,Jeremiah Fears,3pm,under,1.5,WARN,"WARN: raw edge 23%: too big, find the reason before betting"
+mine,nba,BKN @ CHI,CHI,Josh Giddey,pts,under,12.5,WARN,WARN: line 12.5 vs season avg 10.3: check role
+mine,nba,BKN @ CHI,CHI,Jalen Smith,reb,under,8.5,WARN,"WARN: raw edge 16%: too big, find the reason before betting"

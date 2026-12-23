@@ -1,0 +1,64 @@
+date,sport,kind,game,player,stat,side,line,price,model_p,stake,result,final,profit,placed,logged_at,_n,tag,dk_over,model_over,stale,now,need,exp_left,margin,game_snap,p_dk_side,p_model_side,imp
+2026-11-29,nfl,live,ATL @ MIN,T.J. Hockenson,rec_yds,over,57.5,-115.0,0.731,5.0,W,73.0,0.8695652173913042,,,tj hockenson,,,,,,,,,,,0.731,0.5348837209302326
+2026-11-29,nfl,live,ATL @ MIN,Bijan Robinson,rec_yds,over,38.5,-115.0,0.73,5.0,L,32.0,-1.0,,,bijan robinson,,,,,,,,,,,0.73,0.5348837209302326
+2026-11-29,nfl,live,ATL @ MIN,Michael Penix Jr.,pass_cmp,under,17.5,-115.0,0.698,5.0,W,14.0,0.8695652173913042,,,michael penix,,,,,,,,,,,0.698,0.5348837209302326
+2026-11-29,nfl,live,BAL @ HOU,Woody Marks,rush_att,over,6.5,-145.0,0.797,5.0,W,7.0,0.6896551724137931,,,woody marks,,,,,,,,,,,0.797,0.5918367346938775
+2026-11-29,nfl,live,BAL @ HOU,Justice Hill,rush_yds,over,34.5,-120.0,0.782,5.0,W,41.0,0.8333333333333335,,,justice hill,,,,,,,,,,,0.782,0.5454545454545454
+2026-11-29,nfl,live,BAL @ HOU,Nico Collins,rec,under,5.5,-155.0,0.784,5.0,L,6.0,-1.0,,,nico collins,,,,,,,,,,,0.784,0.607843137254902
+2026-11-29,nfl,live,NO @ CIN,Travis Etienne Jr.,rec,over,4.5,-115.0,0.719,5.0,W,5.0,0.8695652173913042,,,travis etienne,,,,,,,,,,,0.719,0.5348837209302326
+2026-11-29,nfl,live,NO @ CIN,Devaughn Vele,rec_yds,over,37.5,-115.0,0.674,5.0,L,27.0,-1.0,,,devaughn vele,,,,,,,,,,,0.674,0.5348837209302326
+2026-11-29,nfl,live,NYG @ IND,Jonathan Taylor,rush_yds,over,85.5,-115.0,0.754,5.0,W,133.0,0.8695652173913042,,,jonathan taylor,,,,,,,,,,,0.754,0.5348837209302326
+2026-11-29,nfl,live,NYG @ IND,Jonathan Taylor,rec_yds,over,23.5,-110.0,0.767,5.0,W,46.0,0.9090909090909092,,,jonathan taylor,,,,,,,,,,,0.767,0.5238095238095238
+2026-11-29,nfl,live,NYG @ IND,Malachi Fields,rec,over,3.5,-110.0,0.706,5.0,W,4.0,0.9090909090909092,,,malachi fields,,,,,,,,,,,0.706,0.5238095238095238
+2026-11-29,nfl,live,NYJ @ MIA,Ollie Gordon II,rec,over,4.5,-155.0,0.841,5.0,W,7.0,0.6451612903225805,,,ollie gordon,,,,,,,,,,,0.841,0.607843137254902
+2026-11-29,nfl,live,NYJ @ MIA,Kenyon Sadiq,rec_yds,over,21.5,-120.0,0.672,5.0,L,9.0,-1.0,,,kenyon sadiq,,,,,,,,,,,0.672,0.5454545454545454
+2026-11-29,nfl,live,TEN @ JAX,Gunnar Helm,rec_yds,over,28.5,-115.0,0.706,5.0,L,25.0,-1.0,,,gunnar helm,,,,,,,,,,,0.706,0.5348837209302326
+2026-11-29,nfl,live,TEN @ JAX,Xavier Restrepo,rec_yds,over,0.5,-115.0,0.7,5.0,W,7.0,0.8695652173913042,,,xavier restrepo,,,,,,,,,,,0.7,0.5348837209302326
+2026-11-29,nfl,live,ATL @ MIN,Bijan Robinson,rush_att,over,28.5,-140.0,0.798,5.0,L,27.0,-1.0,,,bijan robinson,,,,,,,,,,,0.798,0.5833333333333333
+2026-11-29,nfl,live,ATL @ MIN,Michael Penix Jr.,pass_att,under,26.5,-115.0,0.71,5.0,W,21.0,0.8695652173913042,,,michael penix,,,,,,,,,,,0.71,0.5348837209302326
+2026-11-29,nfl,live,BAL @ HOU,Tank Dell,rec_yds,over,70.5,-115.0,0.747,5.0,L,64.0,-1.0,,,tank dell,,,,,,,,,,,0.747,0.5348837209302326
+2026-11-29,nfl,live,BAL @ HOU,Zay Flowers,rec_yds,over,98.5,-120.0,0.755,5.0,W,110.0,0.8333333333333335,,,zay flowers,,,,,,,,,,,0.755,0.5454545454545454
+2026-11-29,nfl,live,NO @ CIN,Travis Etienne Jr.,rec_yds,over,26.5,-125.0,0.805,5.0,L,22.0,-1.0,,,travis etienne,,,,,,,,,,,0.805,0.5555555555555556
+2026-11-29,nfl,live,NO @ CIN,Travis Etienne Jr.,rush_att,over,12.5,-160.0,0.821,5.0,W,15.0,0.625,,,travis etienne,,,,,,,,,,,0.821,0.6153846153846154
+2026-11-29,nfl,live,NYG @ IND,Jonathan Taylor,rec,over,3.5,-180.0,0.845,5.0,L,3.0,-1.0,,,jonathan taylor,,,,,,,,,,,0.845,0.6428571428571428
+2026-11-29,nfl,live,NYG @ IND,Tyler Warren,rec_yds,over,28.5,-125.0,0.693,5.0,W,63.0,0.8,,,tyler warren,,,,,,,,,,,0.693,0.5555555555555556
+2026-11-29,nfl,live,NYJ @ MIA,Mason Taylor,rec,over,3.5,-135.0,0.818,5.0,L,3.0,-1.0,,,mason taylor,,,,,,,,,,,0.818,0.574468085106383
+2026-11-29,nfl,live,TEN @ JAX,Jakobi Meyers,rec_yds,over,64.5,-115.0,0.775,5.0,L,60.0,-1.0,,,jakobi meyers,,,,,,,,,,,0.775,0.5348837209302326
+2026-11-29,nfl,live,SEA @ SF,Keenan Allen,rec_yds,over,27.5,-120.0,0.775,5.0,L,13.0,-1.0,,,keenan allen,,,,,,,,,,,0.775,0.5454545454545454
+2026-11-29,nfl,live,SEA @ SF,Deebo Samuel,rec_yds,over,21.5,-120.0,0.74,5.0,W,87.0,0.8333333333333335,,,deebo samuel,,,,,,,,,,,0.74,0.5454545454545454
+2026-11-29,nfl,live,WAS @ ARI,Stefon Diggs,rec,over,6.5,-115.0,0.701,5.0,W,7.0,0.8695652173913042,,,stefon diggs,,,,,,,,,,,0.701,0.5348837209302326
+2026-11-29,nfl,live,NE @ LAC,Tre Harris,rec,over,3.5,-165.0,0.789,5.0,W,6.0,0.606060606060606,,,tre harris,,,,,,,,,,,0.789,0.6226415094339623
+2026-11-29,nfl,live,NE @ LAC,Kimani Vidal,rush_yds,over,24.5,-125.0,0.705,5.0,L,19.0,-1.0,,,kimani vidal,,,,,,,,,,,0.705,0.5555555555555556
+2026-11-29,nfl,live,SEA @ SF,Sam Darnold,pass_cmp,under,20.5,-140.0,0.753,5.0,W,19.0,0.7142857142857144,,,sam darnold,,,,,,,,,,,0.753,0.5833333333333333
+2026-11-29,nfl,live,LV @ CLE,Michael Mayer,rec,over,4.5,135.0,0.645,5.0,W,5.0,1.35,,,michael mayer,,,,,,,,,,,0.645,0.425531914893617
+2026-11-29,nfl,live,LV @ CLE,Deshaun Watson,rush_yds,over,29.5,-120.0,0.702,5.0,L,26.0,-1.0,,,deshaun watson,,,,,,,,,,,0.702,0.5454545454545454
+2026-11-29,nfl,live,LV @ CLE,Mike Washington Jr.,rush_yds,over,39.5,-115.0,0.745,5.0,L,19.0,-1.0,,,mike washington,,,,,,,,,,,0.745,0.5348837209302326
+2026-11-29,nfl,live,LV @ CLE,Michael Mayer,rec,over,3.5,-195.0,0.747,5.0,W,5.0,0.5128205128205128,,,michael mayer,,,,,,,,,,,0.747,0.6610169491525424
+2026-11-29,nfl,live,LV @ CLE,Deshaun Watson,pass_cmp,over,20.5,-105.0,0.722,5.0,W,24.0,0.9523809523809524,,,deshaun watson,,,,,,,,,,,0.722,0.5121951219512195
+2026-11-29,nfl,live,LV @ CLE,KC Concepcion,rec,over,5.5,-160.0,0.754,5.0,L,5.0,-1.0,,,kc concepcion,,,,,,,,,,,0.754,0.6153846153846154
+2026-12-03,nfl,live,KC @ LA,Tutu Atwell,rec,over,1.5,-135.0,0.765,5.0,L,1.0,-1.0,,,tutu atwell,,,,,,,,,,,0.765,0.574468085106383
+2026-12-03,nfl,live,KC @ LA,Rashee Rice,rec,over,4.5,-160.0,0.73,5.0,L,4.0,-1.0,,,rashee rice,,,,,,,,,,,0.73,0.6153846153846154
+2026-12-03,nfl,live,KC @ LA,Patrick Mahomes,pass_att,over,35.5,-105.0,0.645,5.0,W,43.0,0.9523809523809524,,,patrick mahomes,,,,,,,,,,,0.645,0.5121951219512195
+2026-12-03,nfl,live,KC @ LA,Xavier Worthy,rec,over,2.5,-185.0,0.808,5.0,W,3.0,0.5405405405405406,,,xavier worthy,,,,,,,,,,,0.808,0.6491228070175439
+2026-12-03,nfl,live,KC @ LA,Emmett Johnson,rec,over,3.5,-225.0,0.862,5.0,L,3.0,-1.0,,,emmett johnson,,,,,,,,,,,0.862,0.6923076923076923
+2026-12-03,nfl,live,KC @ LA,Patrick Mahomes,pass_cmp,over,30.5,-110.0,0.707,5.0,L,28.0,-1.0,,,patrick mahomes,,,,,,,,,,,0.707,0.5238095238095238
+2026-12-13,nfl,live,ATL @ CLE,Bijan Robinson,rush_att,under,11.5,-110.0,0.75,5.0,W,8.0,0.9090909090909092,False,2026-12-13T19:29Z,bijan robinson,half1,0.5147058823529411,0.254,True,4.0,8.0,5.8,-11.0,"ATL @ CLE (Halftime, 6-17)",0.4852941176470589,0.75,0.5238095238095238
+2026-12-13,nfl,live,DEN @ NYJ,Jaylen Waddle,rec_yds,over,52.5,-115.0,0.74,5.0,W,57.0,0.8695652173913042,False,2026-12-13T19:29Z,jaylen waddle,half1,0.4951076320939335,0.743,False,36.0,17.0,30.2,1.0,"DEN @ NYJ (0:31 - 2nd, 10-9)",0.4951076320939335,0.74,0.5348837209302326
+2026-12-13,nfl,live,HOU @ WAS,C.J. Stroud,pass_cmp,over,25.5,-105.0,0.76,5.0,W,32.0,0.9523809523809524,False,2026-12-13T19:29Z,cj stroud,half1,0.4753937007874015,0.759,False,16.0,10.0,13.8,7.0,"HOU @ WAS (14:56 - 3rd, 13-6)",0.4753937007874015,0.76,0.5121951219512195
+2026-12-13,nfl,live,IND @ PHI,Saquon Barkley,rush_yds,over,58.5,-115.0,0.75,5.0,L,43.0,-1.0,False,2026-12-13T19:29Z,saquon barkley,half1,0.5,0.748,False,41.0,18.0,31.3,-17.0,"IND @ PHI (0:09 - 2nd, 17-0)",0.5,0.75,0.5348837209302326
+2026-12-13,nfl,live,KC @ CIN,Chase Brown,rec,over,4.5,100.0,0.69,5.0,L,4.0,-1.0,False,2026-12-13T19:29Z,chase brown,half1,0.4653465346534653,0.688,False,3.0,2.0,2.6,7.0,"KC @ CIN (0:03 - 2nd, 6-13)",0.4653465346534653,0.69,0.5
+2026-12-13,nfl,live,NO @ CAR,Chuba Hubbard,rush_att,over,29.5,-105.0,0.67,5.0,W,31.0,0.9523809523809524,False,2026-12-13T19:29Z,chuba hubbard,half1,0.4753937007874015,0.674,False,17.0,13.0,15.9,14.0,"NO @ CAR (1:54 - 2nd, 14-28)",0.4753937007874015,0.67,0.5121951219512195
+2026-12-13,nfl,live,TB @ BAL,Cade Otton,rec,over,5.5,-135.0,0.72,5.0,W,9.0,0.7407407407407407,False,2026-12-13T19:29Z,cade otton,half1,0.5346534653465347,0.721,False,4.0,2.0,2.7,-2.0,"TB @ BAL (Halftime, 14-16)",0.5346534653465347,0.72,0.574468085106383
+2026-12-13,nfl,live,TEN @ DET,Amon-Ra St. Brown,rec,over,8.5,-160.0,0.77,3.0,W,10.0,0.625,False,2026-12-13T19:29Z,amon-ra st brown,half1,0.5751633986928104,0.766,False,6.0,3.0,4.5,10.0,"TEN @ DET (0:52 - 2nd, 7-17)",0.5751633986928104,0.77,0.6153846153846154
+2026-12-13,nfl,live,CHI @ MIA,Caleb Williams,rush_yds,over,15.5,-110.0,0.75,3.0,W,20.0,0.9090909090909092,False,2026-12-13T19:29Z,caleb williams,half1,0.4852941176470587,0.746,False,12.0,4.0,9.9,9.0,"CHI @ MIA (0:30 - 2nd, 19-10)",0.4852941176470587,0.75,0.5238095238095238
+2026-12-13,nfl,live,LA @ SF,Christian McCaffrey,rush_yds,over,69.5,-120.0,0.75,5.0,L,69.0,-1.0,False,2026-12-13T22:31Z,christian mccaffrey,half4b,0.5048923679060665,0.724,False,41.0,29.0,38.3,8.0,"LA @ SF (1:10 - 2nd, 6-14)",0.5048923679060665,0.75,0.5454545454545454
+2026-12-13,nfl,live,LA @ SF,Deebo Samuel,rec,over,4.5,120.0,0.69,3.0,W,6.0,1.2000000000000002,False,2026-12-13T22:31Z,deebo samuel,half4b,0.4248366013071895,0.691,False,3.0,2.0,2.6,8.0,"LA @ SF (1:10 - 2nd, 6-14)",0.4248366013071895,0.69,0.45454545454545453
+2026-12-13,nfl,live,LAC @ LV,Jack Bech,rec_yds,over,19.5,-115.0,0.64,3.0,W,54.0,0.8695652173913042,False,2026-12-13T22:31Z,jack bech,half4b,0.4951076320939335,0.637,False,11.0,9.0,13.6,-15.0,"LAC @ LV (Halftime, 21-6)",0.4951076320939335,0.64,0.5348837209302326
+2026-12-13,nfl,live,NYG @ SEA,Isaiah Likely,rec_yds,over,70.5,-120.0,0.65,4.0,L,66.0,-1.0,False,2026-12-13T22:31Z,isaiah likely,half4b,0.5048923679060665,0.649,False,42.0,29.0,37.3,-3.0,"NYG @ SEA (2:00 - 2nd, 7-10)",0.5048923679060665,0.65,0.5454545454545454
+2026-12-13,nfl,live,NYG @ SEA,Sam Darnold,rush_yds,over,0.5,-115.0,0.74,3.0,L,0.0,-1.0,False,2026-12-13T22:31Z,sam darnold,half4b,0.4951076320939335,0.738,False,0.0,1.0,3.9,3.0,"NYG @ SEA (2:00 - 2nd, 7-10)",0.4951076320939335,0.74,0.5348837209302326
+2026-12-13,nfl,live,LA @ SF,Keenan Allen,rec_yds,over,37.5,-120.0,0.75,3.0,L,29.0,-1.0,False,2026-12-13T22:36Z,keenan allen,half4b,0.5048923679060665,0.758,False,25.0,13.0,26.0,8.0,"LA @ SF (1:10 - 2nd, 6-14)",0.5048923679060665,0.75,0.5454545454545454
+2026-12-13,nfl,live,LA @ SF,Blake Corum,rec_yds,over,25.5,-110.0,0.76,3.0,L,18.0,-1.0,False,2026-12-13T22:36Z,blake corum,half4b,0.4852941176470587,0.757,False,18.0,8.0,12.9,-8.0,"LA @ SF (1:10 - 2nd, 6-14)",0.4852941176470587,0.76,0.5238095238095238
+2026-12-13,nfl,live,BUF @ GB,Kaleb Johnson,rush_yds,over,2.5,-110.0,0.63,3.0,L,0.0,-1.0,False,2026-12-14T02:49Z,kaleb johnson,halfsnf3,0.4852941176470587,0.633,False,0.0,3.0,6.3,10.0,"BUF @ GB (0:08 - 2nd, 13-23)",0.4852941176470587,0.63,0.5238095238095238
+2026-12-13,nfl,live,BUF @ GB,Dalton Kincaid,rec_yds,over,37.5,-115.0,0.6,3.0,W,38.0,0.8695652173913042,False,2026-12-14T02:49Z,dalton kincaid,halfsnf3,0.4951076320939335,0.598,False,20.0,18.0,23.0,-10.0,"BUF @ GB (0:08 - 2nd, 13-23)",0.4951076320939335,0.6,0.5348837209302326
+2026-12-13,nfl,live,BUF @ GB,Khalil Shakir,rec_yds,over,59.5,-115.0,0.72,5.0,W,68.0,0.8695652173913042,False,2026-12-14T03:00Z,khalil shakir,halfsnf3,0.5,0.724,False,36.0,24.0,36.7,-10.0,"BUF @ GB (0:08 - 2nd, 13-23)",0.5,0.72,0.5348837209302326
+2026-12-13,nfl,live,BUF @ GB,DJ Moore,rec_yds,over,80.5,-115.0,0.67,4.0,W,98.0,0.8695652173913042,False,2026-12-14T03:00Z,dj moore,halfsnf3,0.4951076320939335,0.675,False,50.0,31.0,40.7,-10.0,"BUF @ GB (0:08 - 2nd, 13-23)",0.4951076320939335,0.67,0.5348837209302326

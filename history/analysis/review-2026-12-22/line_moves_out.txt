@@ -1,0 +1,46 @@
+slates: ['2026-12-04', '2026-12-05', '2026-12-06', '2026-12-07', '2026-12-08', '2026-12-10', '2026-12-11', '2026-12-12', '2026-12-13', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18', '2026-12-19', '2026-12-20', '2026-12-21']
+
+== Dec 4-21
+            props  morning_under_won  morning_said  morning_roi  new_line_under_won  new_line_said  new_line_roi  slates
+bucket                                                                                                                  
+fell 1+     455.0              0.622         0.540        0.084               0.451          0.459        -0.086    17.0
+flat (<1)  3677.0              0.515         0.506       -0.047               0.515          0.507        -0.049    17.0
+rose 1+     446.0              0.422         0.466       -0.136               0.543          0.533        -0.048    17.0
+
+== Dec 7-21 (after the study)
+            props  morning_under_won  morning_said  morning_roi  new_line_under_won  new_line_said  new_line_roi  slates
+bucket                                                                                                                  
+fell 1+     413.0              0.630         0.540        0.098               0.465          0.459        -0.055    14.0
+flat (<1)  3271.0              0.514         0.506       -0.046               0.514          0.507        -0.048    14.0
+rose 1+     387.0              0.421         0.465       -0.138               0.543          0.532        -0.046    14.0
+
+== Dec 7-20
+            props  morning_under_won  morning_said  morning_roi  new_line_under_won  new_line_said  new_line_roi  slates
+bucket                                                                                                                  
+fell 1+     376.0              0.625         0.541        0.089               0.463          0.458        -0.058    13.0
+flat (<1)  2994.0              0.513         0.505       -0.047               0.513          0.507        -0.051    13.0
+rose 1+     343.0              0.411         0.464       -0.158               0.525          0.534        -0.080    13.0
+
+== Dec 21
+           props  morning_under_won  morning_said  morning_roi  new_line_under_won  new_line_said  new_line_roi  slates
+bucket                                                                                                                 
+fell 1+     37.0              0.676         0.536        0.191               0.486          0.460        -0.021     1.0
+flat (<1)  277.0              0.531         0.514       -0.032               0.531          0.510        -0.027     1.0
+rose 1+     44.0              0.500         0.473        0.014               0.682          0.522         0.215     1.0
+
+out of sample rose 1+: morning under 0.421 on 387, 95% 0.372-0.470; priced 0.465
+out of sample fell 1+: new-line under 0.465 on 413, 95% 0.417-0.513; priced 0.459
+('fell 1+', '3pm') {'props': 32.0, 'morning_under_won': 0.656, 'morning_said': 0.623, 'new_line_under_won': 0.219, 'new_line_said': 0.379}
+('fell 1+', 'ast') {'props': 62.0, 'morning_under_won': 0.645, 'morning_said': 0.57, 'new_line_under_won': 0.339, 'new_line_said': 0.429}
+('fell 1+', 'pts') {'props': 199.0, 'morning_under_won': 0.603, 'morning_said': 0.511, 'new_line_under_won': 0.528, 'new_line_said': 0.487}
+('fell 1+', 'reb') {'props': 120.0, 'morning_under_won': 0.658, 'morning_said': 0.551, 'new_line_under_won': 0.492, 'new_line_said': 0.448}
+('rose 1+', '3pm') {'props': 34.0, 'morning_under_won': 0.441, 'morning_said': 0.399, 'new_line_under_won': 0.588, 'new_line_said': 0.6}
+('rose 1+', 'ast') {'props': 62.0, 'morning_under_won': 0.387, 'morning_said': 0.438, 'new_line_under_won': 0.629, 'new_line_said': 0.557}
+('rose 1+', 'pts') {'props': 217.0, 'morning_under_won': 0.41, 'morning_said': 0.49, 'new_line_under_won': 0.493, 'new_line_said': 0.51}
+('rose 1+', 'reb') {'props': 74.0, 'morning_under_won': 0.473, 'morning_said': 0.446, 'new_line_under_won': 0.595, 'new_line_said': 0.546}
+Dec 7-20: morning unders after a 1+ rise: 0.411 vs 0.464 priced, n 343 (95% 0.359-0.463)
+Dec 7-20: morning overs after a 1+ fall: 0.375 vs 0.459 priced, n 376 (95% 0.326-0.424)
+Dec 7-21: morning unders after a 1+ rise: 0.421 vs 0.465 priced, n 387 (95% 0.372-0.470)
+Dec 7-21: morning overs after a 1+ fall: 0.370 vs 0.460 priced, n 413 (95% 0.324-0.417)
+Dec 21: morning unders after a 1+ rise: 0.500 vs 0.473 priced, n 44 (95% 0.352-0.648)
+Dec 21: morning overs after a 1+ fall: 0.324 vs 0.464 priced, n 37 (95% 0.173-0.475)

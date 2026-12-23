@@ -1,0 +1,2 @@
+source,sport,game,team,player,stat,side,line,verdict,reasons
+extra,nba,POR @ DAL,DAL,P.J. Washington,pts,over,10.5,WARN,"WARN: pregame rule: not a star (waived for halftime playbook overs: 166 such lines went +10.6%) | WARN: pregame market check: DK was 3+ pts worse than a solid read before tip (waived for halftime playbook overs, user Dec 10) | PASS: live edge +20.0% at live DK -125 (live model 75.6%; minimum 10%). Live edges of 10%+ won 43% at halftime since Dec 3 (46 sides)"

@@ -1,0 +1,375 @@
+
+== daily1220 by sport/verdict
+                   n     W     L  units  exp_W_at_price  model_exp_W  n_priced
+sport verdict                                                                 
+nba   BLOCK     48.0  22.0  26.0  -6.10            25.5         35.3      48.0
+      WAIT       1.0   1.0   0.0   1.23             0.4          0.6       1.0
+nfl   BLOCK    136.0  64.0  72.0  16.21            58.9         94.3     136.0
+      WARN      13.0   7.0   6.0   0.23             6.7         10.4      13.0
+
+== pretip1220 by sport/verdict
+                  n     W     L  units  exp_W_at_price  model_exp_W  n_priced
+sport verdict                                                                
+nba   BLOCK    52.0  25.0  27.0  -4.07            27.4         38.4      52.0
+      WARN      2.0   0.0   2.0  -2.00             1.0          1.4       2.0
+nfl   BLOCK    42.0  24.0  18.0  15.31            18.7         29.0      42.0
+      WARN      6.0   3.0   3.0  -0.24             3.0          4.6       6.0
+
+== unique sides (first verdict, 11:47 first): 222 VOID 6
+                   n     W     L  units  exp_W_at_price  model_exp_W  n_priced
+sport verdict                                                                 
+nba   BLOCK     65.0  30.0  35.0  -7.89            34.5         47.7      65.0
+      WAIT       1.0   1.0   0.0   1.23             0.4          0.6       1.0
+      WARN       2.0   0.0   2.0  -2.00             1.0          1.4       2.0
+nfl   BLOCK    136.0  64.0  72.0  16.21            58.9         94.3     136.0
+      WARN      12.0   6.0   6.0  -0.61             6.2          9.6      12.0
+all: {'n': 216.0, 'W': 101.0, 'L': 115.0, 'units': 6.94, 'exp_W_at_price': 101.0, 'model_exp_W': 153.6, 'n_priced': 216.0}
+NFL without anytime TDs: {'n': 116.0, 'W': 63.0, 'L': 53.0, 'units': 3.9, 'exp_W_at_price': 60.6, 'model_exp_W': 94.3, 'n_priced': 116.0}
+NFL anytime TDs: {'n': 32.0, 'W': 7.0, 'L': 25.0, 'units': 11.7, 'exp_W_at_price': 4.4, 'model_exp_W': 9.7, 'n_priced': 32.0}
+
+by sport/side:
+                n     W     L  units  exp_W_at_price  model_exp_W  n_priced
+sport side                                                                 
+nba   over   18.0   9.0   9.0  -0.14             9.3         12.4      18.0
+      under  50.0  22.0  28.0  -8.51            26.6         37.2      50.0
+nfl   over   93.0  41.0  52.0  16.58            35.9         57.2      93.0
+      under  55.0  29.0  26.0  -0.98            29.2         46.8      55.0
+
+BLOCK flags (a side can carry several):
+                                             flag sport    n    W    L  units  exp_W_at_price  model_exp_W  n_priced
+                                     bet type off   nba 32.0 12.0 20.0  -9.51            17.1         24.0      32.0
+                                         raw edge   nba 34.0 16.0 18.0  -2.47            17.7         25.6      34.0
+                                         raw edge   nfl 75.0 38.0 37.0  12.58            33.3         52.4      75.0
+                                     market check   nba 28.0 15.0 13.0   0.52            14.8         20.3      28.0
+                                     market check   nfl 24.0 12.0 12.0  -1.24            12.6         19.2      24.0
+                           role changed (minutes)   nba 18.0  9.0  9.0  -1.51             9.7         13.5      18.0
+                       line vs season (role/news)   nba  7.0  3.0  4.0  -1.47             3.8          5.6       7.0
+                       line vs season (role/news)   nfl 48.0 21.0 27.0  -7.30            25.1         39.0      48.0
+                                    model vs line   nba 11.0  5.0  6.0  -2.42             6.1          9.0      11.0
+                                    model vs line   nfl 82.0 42.0 40.0  -3.14            43.5         67.8      82.0
+rule (role player / not a star / low volume / TD)   nba 16.0  8.0  8.0  -0.03             8.2         11.0      16.0
+rule (role player / not a star / low volume / TD)   nfl 93.0 41.0 52.0  16.58            35.9         57.2      93.0
+                         anytime TD (single only)   nfl 32.0  7.0 25.0  11.70             4.4          9.7      32.0
+
+unique sides:
+      file sport       game                   player       stat  side  line  price  model_p verdict  final result    profit
+ daily1220   nfl  CLE @ NYG          Shedeur Sanders   pass_att under  32.5 -119.0    0.799    WARN   25.0      W  0.840336
+ daily1220   nfl  ATL @ WAS       Brian Robinson Jr. anytime_td  over   0.5  550.0    0.477   BLOCK    0.0      L -1.000000
+ daily1220   nfl  ATL @ WAS               John Bates anytime_td  over   0.5 2200.0    0.193   BLOCK    0.0      L -1.000000
+ daily1220   nfl  ATL @ WAS              Andy Dalton   pass_att  over  32.5 -121.0    0.983   BLOCK   37.0      W  0.826446
+ daily1220   nfl  ATL @ WAS              Andy Dalton   pass_cmp  over  20.5 -104.0    0.906   BLOCK   24.0      W  0.961538
+ daily1220   nfl  ATL @ WAS           Jayden Daniels   pass_tds under   1.5 -133.0    0.777    WARN    2.0      L -1.000000
+ daily1220   nfl  ATL @ WAS              Andy Dalton   pass_tds  over   1.5  193.0    0.545   BLOCK    3.0      W  1.930000
+ daily1220   nfl  ATL @ WAS              Andy Dalton   pass_yds  over 210.5 -113.0    0.950   BLOCK  309.0      W  0.884956
+ daily1220   nfl  ATL @ WAS         Antonio Williams    rec_yds  over  32.5 -110.0    0.802   BLOCK   46.0      W  0.909091
+ daily1220   nfl  ATL @ WAS         Zachariah Branch    rec_yds under  19.5 -111.0    0.883   BLOCK   81.0      L -1.000000
+ daily1220   nfl  ATL @ WAS   Jacory Croskey-Merritt    rec_yds  over   2.5 -119.0    0.761   BLOCK    0.0      L -1.000000
+ daily1220   nfl  ATL @ WAS       Brian Robinson Jr.   rush_yds  over  18.5 -111.0    0.715   BLOCK   36.0      W  0.900901
+ daily1220   nfl  ATL @ WAS            Rachaad White   rush_yds  over   9.5 -109.0    0.812   BLOCK    0.0      L -1.000000
+ daily1220   nfl  ATL @ WAS              Andy Dalton   rush_yds under   1.5 -104.0    0.729   BLOCK   -1.0      W  0.961538
+ daily1220   nfl  BAL @ PIT              Josh Cuevas anytime_td  over   0.5 1200.0    0.231   BLOCK    0.0      L -1.000000
+ daily1220   nfl  BAL @ PIT            Mason Rudolph   pass_att under  29.5 -105.0    0.789    WARN   43.0      L -1.000000
+ daily1220   nfl  BAL @ PIT           Rashod Bateman    rec_yds  over  20.5 -112.0    0.749   BLOCK    0.0      L -1.000000
+ daily1220   nfl  BAL @ PIT           Germie Bernard    rec_yds  over  19.5 -115.0    0.740   BLOCK   46.0      W  0.869565
+ daily1220   nfl  BAL @ PIT           Matthew Hibner    rec_yds  over  10.5 -112.0    0.840   BLOCK    8.0      L -1.000000
+ daily1220   nfl  BAL @ PIT              Rico Dowdle    rec_yds under   9.5 -119.0    0.996   BLOCK   20.0      L -1.000000
+ daily1220   nfl  BAL @ PIT       Darnell Washington        rec under   1.5 -130.0    0.843   BLOCK    1.0      W  0.769231
+ daily1220   nfl  BAL @ PIT             Justice Hill   rush_yds  over  17.5 -113.0    0.763   BLOCK   31.0      W  0.884956
+ daily1220   nfl  BAL @ PIT            Mason Rudolph   rush_yds under   5.5 -107.0    0.882   BLOCK   19.0      L -1.000000
+ daily1220   nfl  BAL @ PIT          Jacoby Brissett   rush_yds under   3.5 -108.0    0.795   BLOCK    1.0      W  0.925926
+ daily1220   nfl  CIN @ CAR               Joe Burrow anytime_td  over   0.5  330.0    0.430   BLOCK    0.0      L -1.000000
+ daily1220   nfl  CIN @ CAR             Colbie Young anytime_td  over   0.5 1000.0    0.257   BLOCK    0.0      L -1.000000
+ daily1220   nfl  CIN @ CAR               Joe Burrow   pass_tds under   2.5 -117.0    0.818    WARN    2.0      W  0.854701
+ daily1220   nfl  CIN @ CAR           Andrei Iosivas    rec_yds  over  10.5 -115.0    0.837   BLOCK   12.0      W  0.869565
+ daily1220   nfl  CIN @ CAR          Jonathon Brooks    rec_yds  over   7.5 -108.0    0.728   BLOCK    0.0      L -1.000000
+ daily1220   nfl  CIN @ CAR         John Metchie III    rec_yds  over   6.5 -104.0    0.698   BLOCK   83.0      W  0.961538
+ daily1220   nfl  CIN @ CAR              Chase Brown   rush_att under  14.5 -107.0    0.860    WARN   13.0      W  0.934579
+ daily1220   nfl  CIN @ CAR            Samaje Perine   rush_yds  over  18.5 -116.0    0.752   BLOCK    5.0      L -1.000000
+ daily1220   nfl  CIN @ CAR          Jonathon Brooks   rush_yds  over  12.5 -110.0    0.753   BLOCK   45.0      W  0.909091
+ daily1220   nfl  CIN @ CAR              Bryce Young   rush_yds under   4.5 -108.0    0.839   BLOCK    9.0      L -1.000000
+ daily1220   nfl  CLE @ NYG         Tyrone Tracy Jr. anytime_td  over   0.5  450.0    0.363   BLOCK    1.0      W  4.500000
+ daily1220   nfl  CLE @ NYG              Jerry Jeudy anytime_td  over   0.5  700.0    0.318   BLOCK    0.0      L -1.000000
+ daily1220   nfl  CLE @ NYG            Xavier Gipson anytime_td  over   0.5  900.0    0.216   BLOCK    0.0      L -1.000000
+ daily1220   nfl  CLE @ NYG         Devin Singletary anytime_td  over   0.5 1700.0    0.229   BLOCK    0.0      L -1.000000
+ daily1220   nfl  CLE @ NYG     Zaire Mitchell-Paden anytime_td  over   0.5 4500.0    0.102   BLOCK    0.0      L -1.000000
+ daily1220   nfl  CLE @ NYG          Shedeur Sanders   pass_int under   0.5  101.0    1.000    WARN    2.0      L -1.000000
+ daily1220   nfl  CLE @ NYG          Shedeur Sanders   pass_tds  over   1.5  192.0    0.666   BLOCK    0.0      L -1.000000
+ daily1220   nfl  CLE @ NYG            KC Concepcion    rec_yds  over  49.5 -112.0    0.882   BLOCK   36.0      L -1.000000
+ daily1220   nfl  CLE @ NYG           Malachi Fields    rec_yds  over  29.5 -111.0    0.733   BLOCK    5.0      L -1.000000
+ daily1220   nfl  CLE @ NYG             Cam Skattebo    rec_yds  over   6.5 -104.0    0.696   BLOCK    5.0      L -1.000000
+ daily1220   nfl  CLE @ NYG            Dylan Sampson   rush_att under   6.5 -116.0    0.768   BLOCK    9.0      L -1.000000
+ daily1220   nfl  CLE @ NYG         Tyrone Tracy Jr.   rush_yds under  19.5 -111.0    0.998   BLOCK   52.0      L -1.000000
+ daily1220   nfl   MIA @ GB              Jordan Love anytime_td  over   0.5  750.0    0.255   BLOCK    1.0      W  7.500000
+ daily1220   nfl   MIA @ GB                Bo Melton anytime_td  over   0.5  900.0    0.190   BLOCK    0.0      L -1.000000
+ daily1220   nfl   MIA @ GB             Jalen Reagor anytime_td  over   0.5 2500.0    0.118   BLOCK    NaN   VOID       NaN
+ daily1220   nfl   MIA @ GB               Chris Bell    rec_yds under  26.5 -109.0    0.725   BLOCK   19.0      W  0.917431
+ daily1220   nfl   MIA @ GB             Greg Dulcich    rec_yds  over  21.5 -110.0    0.738   BLOCK   22.0      W  0.909091
+ daily1220   nfl   MIA @ GB        Kevin Coleman Jr.    rec_yds under  17.5 -109.0    0.708   BLOCK   43.0      L -1.000000
+ daily1220   nfl   MIA @ GB              Jonnu Smith    rec_yds under  14.5 -108.0    0.881   BLOCK   13.0      W  0.925926
+ daily1220   nfl   MIA @ GB            Jaylen Wright    rec_yds under   6.5 -115.0    1.000   BLOCK    0.0      W  0.869565
+ daily1220   nfl   MIA @ GB        Kevin Coleman Jr.        rec under   1.5  117.0    0.724   BLOCK    2.0      L -1.000000
+ daily1220   nfl   MIA @ GB              Jonnu Smith        rec under   1.5  106.0    0.964   BLOCK    2.0      L -1.000000
+ daily1220   nfl   MIA @ GB            Jaylen Wright        rec under   1.5 -138.0    1.000   BLOCK    0.0      W  0.724638
+ daily1220   nfl   MIA @ GB            Jalen Tolbert        rec under   0.5  150.0    0.565   BLOCK    0.0      W  1.500000
+ daily1220   nfl   MIA @ GB            Kaytron Allen   rush_att under  11.5  108.0    0.980   BLOCK    5.0      W  1.080000
+ daily1220   nfl   MIA @ GB              Josh Jacobs   rush_yds under  68.5 -112.0    0.816   BLOCK   82.0      L -1.000000
+ daily1220   nfl   MIA @ GB            Kaytron Allen   rush_yds under  45.5 -113.0    0.953   BLOCK    7.0      W  0.884956
+ daily1220   nfl   MIA @ GB            Jaylen Wright   rush_yds under  21.5 -108.0    0.976   BLOCK   36.0      L -1.000000
+ daily1220   nfl   MIA @ GB          Savion Williams   rush_yds  over   8.5 -109.0    0.744   BLOCK    0.0      L -1.000000
+ daily1220   nfl   MIA @ GB             Chris Brooks   rush_yds  over   3.5 -116.0    0.786   BLOCK   25.0      W  0.862069
+ daily1220   nfl  JAX @ HOU      Chris Rodriguez Jr. anytime_td  over   0.5 2200.0    0.436   BLOCK    0.0      L -1.000000
+ daily1220   nfl  JAX @ HOU              C.J. Stroud   pass_att  over  35.5 -121.0    0.758   BLOCK   45.0      W  0.826446
+ daily1220   nfl  JAX @ HOU              C.J. Stroud   pass_cmp  over  22.5 -118.0    0.783   BLOCK   27.0      W  0.847458
+ daily1220   nfl  JAX @ HOU        Parker Washington    rec_yds  over  53.5 -112.0    0.769   BLOCK   33.0      L -1.000000
+ daily1220   nfl  JAX @ HOU            Jakobi Meyers    rec_yds  over  31.5 -115.0    0.870   BLOCK    0.0      L -1.000000
+ daily1220   nfl  JAX @ HOU             Josh Cameron    rec_yds  over  11.5 -113.0    0.851   BLOCK   25.0      W  0.884956
+ daily1220   nfl  JAX @ HOU           Bhayshul Tuten    rec_yds  over  10.5 -106.0    0.716   BLOCK   -1.0      L -1.000000
+ daily1220   nfl  JAX @ HOU            Jakobi Meyers        rec  over   3.5  108.0    0.736   BLOCK    0.0      L -1.000000
+ daily1220   nfl  JAX @ HOU             Josh Cameron        rec  over   1.5  108.0    0.713   BLOCK    2.0      W  1.080000
+ daily1220   nfl  IND @ TEN                 Cam Ward anytime_td  over   0.5  300.0    0.370   BLOCK    0.0      L -1.000000
+ daily1220   nfl  IND @ TEN            Elic Ayomanor anytime_td  over   0.5  400.0    0.320   BLOCK    1.0      W  4.000000
+ daily1220   nfl  IND @ TEN             Seth McGowan anytime_td  over   0.5  550.0    0.356   BLOCK    1.0      W  5.500000
+ daily1220   nfl  IND @ TEN             Quez Watkins anytime_td  over   0.5 1000.0    0.290   BLOCK    0.0      L -1.000000
+ daily1220   nfl  IND @ TEN       Anthony Richardson   pass_yds  over 199.5 -112.0    0.881   BLOCK  145.0      L -1.000000
+ daily1220   nfl  IND @ TEN            Anthony Gould        rec under   2.5 -123.0    0.797   BLOCK    2.0      W  0.813008
+ daily1220   nfl  IND @ TEN       Anthony Richardson   rush_yds under  48.5 -109.0    0.725   BLOCK   46.0      W  0.917431
+ daily1220   nfl  IND @ TEN             Seth McGowan   rush_yds  over  22.5 -111.0    0.749   BLOCK   55.0      W  0.900901
+ daily1220   nfl  IND @ TEN                 Cam Ward   rush_yds  over  16.5 -114.0    0.739   BLOCK    8.0      L -1.000000
+ daily1220   nfl    NO @ TB            Ted Hurst III anytime_td  over   0.5  245.0    0.423   BLOCK    0.0      L -1.000000
+ daily1220   nfl    NO @ TB            Devaughn Vele anytime_td  over   0.5  360.0    0.329   BLOCK    0.0      L -1.000000
+ daily1220   nfl    NO @ TB          Spencer Rattler anytime_td  over   0.5  600.0    0.340   BLOCK    0.0      L -1.000000
+ daily1220   nfl    NO @ TB                Noah Fant anytime_td  over   0.5  850.0    0.246   BLOCK    0.0      L -1.000000
+ daily1220   nfl    NO @ TB             Alvin Kamara anytime_td  over   0.5 1300.0    0.228   BLOCK    0.0      L -1.000000
+ daily1220   nfl    NO @ TB          Spencer Rattler   pass_int  over   0.5 -139.0    0.892   BLOCK    1.0      W  0.719424
+ daily1220   nfl    NO @ TB          Spencer Rattler   pass_tds  over   1.5  182.0    0.575   BLOCK    1.0      L -1.000000
+ daily1220   nfl    NO @ TB               Cade Otton    rec_yds  over  31.5 -112.0    0.732   BLOCK   32.0      W  0.892857
+ daily1220   nfl    NO @ TB           Jalen McMillan    rec_yds under  13.5 -109.0    0.854   BLOCK   25.0      L -1.000000
+ daily1220   nfl    NO @ TB       Travis Etienne Jr.    rec_yds  over  10.5 -109.0    0.778   BLOCK    8.0      L -1.000000
+ daily1220   nfl    NO @ TB              Sean Tucker    rec_yds under   7.5 -115.0    0.994   BLOCK    0.0      W  0.869565
+ daily1220   nfl    NO @ TB            Josh Williams        rec under   1.5  117.0    0.755   BLOCK    4.0      L -1.000000
+ daily1220   nfl    NO @ TB           Jalen McMillan        rec under   1.5 -139.0    0.805   BLOCK    2.0      L -1.000000
+ daily1220   nfl    NO @ TB              Sean Tucker        rec under   1.5 -167.0    0.980   BLOCK    0.0      W  0.598802
+ daily1220   nfl    NO @ TB            Audric Estime        rec under   0.5 -119.0    0.822   BLOCK    2.0      L -1.000000
+ daily1220   nfl    NO @ TB              Sean Tucker   rush_att under  16.5 -116.0    1.000   BLOCK   21.0      L -1.000000
+ daily1220   nfl    NO @ TB              Sean Tucker   rush_yds under  68.5 -113.0    1.000   BLOCK   93.0      L -1.000000
+ daily1220   nfl    NO @ TB            Josh Williams   rush_yds under  22.5 -113.0    1.000   BLOCK    7.0      W  0.884956
+ daily1220   nfl    NO @ TB          Spencer Rattler   rush_yds under  18.5 -108.0    0.810   BLOCK   14.0      W  0.925926
+ daily1220   nfl  NYJ @ ARI          Adonai Mitchell anytime_td  over   0.5  250.0    0.412   BLOCK    0.0      L -1.000000
+ daily1220   nfl  NYJ @ ARI            Reggie Virgil anytime_td  over   0.5  550.0    0.329   BLOCK    1.0      W  5.500000
+ daily1220   nfl  NYJ @ ARI              Andrew Beck anytime_td  over   0.5 1300.0    0.218   BLOCK    0.0      L -1.000000
+ daily1220   nfl  NYJ @ ARI        Teagan Quitoriano anytime_td  over   0.5 1700.0    0.173   BLOCK    NaN   VOID       NaN
+ daily1220   nfl  NYJ @ ARI               Geno Smith   pass_att under  29.5 -118.0    0.751   BLOCK   23.0      W  0.847458
+ daily1220   nfl  NYJ @ ARI               Geno Smith   pass_cmp under  19.5  102.0    0.739    WARN   18.0      W  1.020000
+ daily1220   nfl  NYJ @ ARI               Geno Smith   pass_int under   0.5 -129.0    0.887    WARN    1.0      L -1.000000
+ daily1220   nfl  NYJ @ ARI              Simi Fehoko    rec_yds under  20.5 -109.0    0.835   BLOCK   22.0      L -1.000000
+ daily1220   nfl  NYJ @ ARI              Simi Fehoko        rec under   2.5 -182.0    0.894   BLOCK    2.0      W  0.549451
+ daily1220   nfl  NYJ @ ARI            Reggie Virgil        rec under   1.5 -115.0    0.888   BLOCK    5.0      L -1.000000
+ daily1220   nfl  NYJ @ ARI              Breece Hall   rush_att  over  11.5 -124.0    0.915   BLOCK   13.0      W  0.806452
+ daily1220   nfl  NYJ @ ARI               Geno Smith   rush_yds  over   4.5 -110.0    0.745   BLOCK   -1.0      L -1.000000
+ daily1220   nfl   DAL @ LA                Max Klare anytime_td  over   0.5  650.0    0.257   BLOCK    0.0      L -1.000000
+ daily1220   nfl   DAL @ LA             Dak Prescott anytime_td  over   0.5  750.0    0.223   BLOCK    3.0      W  7.500000
+ daily1220   nfl   DAL @ LA          KaVontae Turpin anytime_td  over   0.5  900.0    0.245   BLOCK    0.0      L -1.000000
+ daily1220   nfl   DAL @ LA               CJ Daniels    rec_yds under  11.5 -112.0    0.770   BLOCK   12.0      L -1.000000
+ daily1220   nfl   DAL @ LA             Tyler Higbee        rec under   3.5 -117.0    0.750    WARN    1.0      W  0.854701
+ daily1220   nfl   DAL @ LA               CJ Daniels        rec under   1.5 -229.0    0.960   BLOCK    1.0      W  0.436681
+ daily1220   nfl   DAL @ LA                Max Klare        rec under   0.5  174.0    0.636    WARN    2.0      L -1.000000
+ daily1220   nfl   DAL @ LA           Kyren Williams   rush_att  over   8.5 -105.0    0.830   BLOCK    6.0      L -1.000000
+ daily1220   nfl   DAL @ LA              Blake Corum   rush_yds  over  94.5 -113.0    0.722   BLOCK  149.0      W  0.884956
+ daily1220   nfl   DAL @ LA           Kyren Williams   rush_yds  over  36.5 -114.0    0.817   BLOCK   34.0      L -1.000000
+ daily1220   nfl   DAL @ LA         Matthew Stafford   rush_yds  over   0.5  109.0    0.761   BLOCK   -2.0      L -1.000000
+ daily1220   nfl   DEN @ LV               Pat Bryant anytime_td  over   0.5  220.0    0.565   BLOCK    1.0      W  2.200000
+ daily1220   nfl   DEN @ LV                RJ Harvey anytime_td  over   0.5  230.0    0.434   BLOCK    0.0      L -1.000000
+ daily1220   nfl   DEN @ LV               Ian Thomas anytime_td  over   0.5 2800.0    0.177   BLOCK    0.0      L -1.000000
+ daily1220   nfl   DEN @ LV         Fernando Mendoza   pass_int under   0.5 -102.0    0.760    WARN    1.0      L -1.000000
+ daily1220   nfl   DEN @ LV               Pat Bryant    rec_yds  over  44.5 -114.0    0.740   BLOCK   84.0      W  0.877193
+ daily1220   nfl   DEN @ LV            Ashton Jeanty    rec_yds  over  28.5 -115.0    0.860   BLOCK   86.0      W  0.869565
+ daily1220   nfl   DEN @ LV                RJ Harvey    rec_yds  over  27.5 -110.0    0.824   BLOCK   39.0      W  0.909091
+ daily1220   nfl   DEN @ LV               Tre Tucker    rec_yds  over  26.5 -113.0    0.761   BLOCK   10.0      L -1.000000
+ daily1220   nfl   DEN @ LV            Jonah Coleman    rec_yds  over   8.5 -114.0    0.779   BLOCK   34.0      W  0.877193
+ daily1220   nfl   DEN @ LV              Evan Engram        rec under   2.5 -159.0    0.874   BLOCK    2.0      W  0.628931
+ daily1220   nfl   DEN @ LV            Jonah Coleman        rec  over   1.5  117.0    0.759   BLOCK    4.0      W  1.170000
+ daily1220   nfl   DEN @ LV            Jonah Coleman   rush_att under  17.5 -115.0    0.853   BLOCK   10.0      W  0.869565
+ daily1220   nfl  DET @ MIN              Myles Price anytime_td  over   0.5 1300.0    0.200   BLOCK    0.0      L -1.000000
+ daily1220   nfl  DET @ MIN             Kirk Cousins   pass_att  over  35.5 -109.0    0.807   BLOCK   44.0      W  0.917431
+ daily1220   nfl  DET @ MIN             Kirk Cousins   pass_cmp  over  22.5 -114.0    0.858   BLOCK   35.0      W  0.877193
+ daily1220   nfl  DET @ MIN             Kirk Cousins   pass_yds  over 247.5 -111.0    0.747   BLOCK  262.0      W  0.900901
+ daily1220   nfl  DET @ MIN         Justin Jefferson    rec_yds  over  91.5 -113.0    0.721   BLOCK   54.0      L -1.000000
+ daily1220   nfl  DET @ MIN           T.J. Hockenson    rec_yds  over  43.5 -110.0    0.860   BLOCK   32.0      L -1.000000
+ daily1220   nfl  DET @ MIN              Aaron Jones    rec_yds  over  15.5 -117.0    0.763   BLOCK   21.0      W  0.854701
+ daily1220   nfl  DET @ MIN              Ben Yurosek    rec_yds  over   6.5 -106.0    0.752   BLOCK   20.0      W  0.943396
+ daily1220   nfl  DET @ MIN               Cody White    rec_yds  over   0.5  128.0    0.753   BLOCK   16.0      W  1.280000
+ daily1220   nfl  DET @ MIN         Justin Jefferson        rec  over   7.5 -113.0    0.732   BLOCK    8.0      W  0.884956
+ daily1220   nfl  DET @ MIN             Jordan Mason   rush_att under  12.5 -131.0    0.772   BLOCK    8.0      W  0.763359
+ daily1220   nfl  DET @ MIN              Aaron Jones   rush_att under   9.5 -113.0    0.789    WARN    8.0      W  0.884956
+ daily1220   nfl  DET @ MIN            Jacob Saylors   rush_yds under   3.5 -104.0    0.985   BLOCK    3.0      W  0.961538
+ daily1220   nfl  DET @ MIN               Jared Goff   rush_yds  over   1.5 -120.0    0.894   BLOCK   -1.0      L -1.000000
+ daily1220   nba  WSH @ BKN           Day'Ron Sharpe        pts under   9.5  101.0    0.627   BLOCK   11.0      L -1.000000
+ daily1220   nba  HOU @ TOR             Jakob Poeltl        ast under   1.5  110.0    0.658    WAIT    NaN   VOID       NaN
+ daily1220   nba  HOU @ TOR             Allen Graves        ast under   1.5 -219.0    0.869   BLOCK    1.0      W  0.456621
+ daily1220   nba  HOU @ TOR               Tari Eason        pts  over   9.5  101.0    0.668   BLOCK   13.0      W  1.010000
+ daily1220   nba  HOU @ TOR             Allen Graves        pts under   8.5 -101.0    0.794   BLOCK    4.0      W  0.990099
+ daily1220   nba  HOU @ TOR             Allen Graves        reb under   5.5 -138.0    0.779   BLOCK    6.0      L -1.000000
+ daily1220   nba  HOU @ TOR             R.J. Barrett        3pm under   1.5  123.0    0.572    WAIT    0.0      W  1.230000
+ daily1220   nba  PHX @ MEM          Dejounte Murray        ast under   4.5 -109.0    0.809   BLOCK    5.0      L -1.000000
+ daily1220   nba  PHX @ MEM          Dejounte Murray        pts under  14.5 -115.0    0.825   BLOCK   15.0      L -1.000000
+ daily1220   nba  PHX @ MEM           Khaman Maluach        pts under   9.5 -113.0    0.663   BLOCK    4.0      W  0.884956
+ daily1220   nba  PHX @ MEM           Jordan Goodwin        pts under   9.5 -115.0    0.773   BLOCK   12.0      L -1.000000
+ daily1220   nba  PHX @ MEM              Kris Murray        pts under   5.5 -102.0    0.694   BLOCK    8.0      L -1.000000
+ daily1220   nba  PHX @ MEM                Ryan Dunn        pts under   5.5 -106.0    0.820   BLOCK    2.0      W  0.943396
+ daily1220   nba  PHX @ MEM                Ryan Dunn        reb under   4.5  106.0    0.654   BLOCK    6.0      L -1.000000
+ daily1220   nba  PHX @ MEM             Jerami Grant        reb under   2.5 -186.0    0.828   BLOCK    2.0      W  0.537634
+ daily1220   nba UTAH @ CLE             Jusuf Nurkic        ast  over   5.5  105.0    0.643   BLOCK    6.0      W  1.050000
+ daily1220   nba UTAH @ CLE               Ace Bailey        pts  over  12.5 -120.0    0.679   BLOCK   24.0      W  0.833333
+ daily1220   nba UTAH @ CLE         Brice Sensabaugh        pts  over  12.5 -113.0    0.695   BLOCK    9.0      L -1.000000
+ daily1220   nba UTAH @ CLE         Jaren Jackson Jr        pts  over  11.5 -119.0    0.766   BLOCK   10.0      L -1.000000
+ daily1220   nba UTAH @ CLE            Meleek Thomas        pts  over   8.5 -109.0    0.747   BLOCK    5.0      L -1.000000
+ daily1220   nba UTAH @ CLE             Jaxson Hayes        pts  over   7.5 -107.0    0.688   BLOCK   19.0      W  0.934579
+ daily1220   nba UTAH @ CLE           Svi Mykhailiuk        pts  over   6.5  106.0    0.656   BLOCK    3.0      L -1.000000
+ daily1220   nba  SAC @ MIA          De'Andre Hunter        pts  over  14.5 -112.0    0.666   BLOCK   18.0      W  0.892857
+ daily1220   nba  SAC @ MIA             Ryan Conwell        pts  over   8.5 -115.0    0.724   BLOCK    3.0      L -1.000000
+ daily1220   nba  SAC @ MIA              Zach LaVine        reb  over   3.5  121.0    0.599   BLOCK    4.0      W  1.210000
+ daily1220   nba  OKC @ ATL            Corey Kispert        pts under  14.5 -116.0    0.849   BLOCK    9.0      W  0.862069
+ daily1220   nba  OKC @ ATL        Kingston Flemings        pts under  12.5 -105.0    0.748   BLOCK   14.0      L -1.000000
+ daily1220   nba  OKC @ ATL            Luguentz Dort        pts under  12.5 -121.0    0.871   BLOCK   15.0      L -1.000000
+ daily1220   nba  OKC @ ATL            Dyson Daniels        pts under  10.5 -101.0    0.679   BLOCK    6.0      W  0.990099
+ daily1220   nba  OKC @ ATL         Kenrich Williams        pts under  10.5 -124.0    0.722   BLOCK   14.0      L -1.000000
+ daily1220   nba  OKC @ ATL       Isaiah Hartenstein        pts under   9.5 -108.0    0.703   BLOCK   10.0      L -1.000000
+ daily1220   nba  OKC @ ATL             Zuby Ejiofor        pts under   7.5 -121.0    0.699   BLOCK   12.0      L -1.000000
+ daily1220   nba  OKC @ ATL        Kingston Flemings        reb under   3.5  105.0    0.629   BLOCK    6.0      L -1.000000
+ daily1220   nba    SA @ NO        Victor Wembanyama        pts  over  30.5 -119.0    0.678   BLOCK   27.0      L -1.000000
+ daily1220   nba    SA @ NO            Carter Bryant        pts under   6.5 -121.0    0.698   BLOCK    5.0      W  0.826446
+ daily1220   nba    SA @ NO               Yves Missi        pts  over   4.5  105.0    0.627   BLOCK    9.0      W  1.050000
+ daily1220   nba    SA @ NO            Carter Bryant        reb under   4.5 -155.0    0.862   BLOCK    7.0      L -1.000000
+ daily1220   nba  DET @ BOS              Jalen Duren        pts  over   9.5 -106.0    0.642   BLOCK    NaN   VOID       NaN
+ daily1220   nba   GS @ MIL            Stephen Curry        pts  over  26.5 -113.0    0.694   BLOCK   31.0      W  0.884956
+ daily1220   nba   GS @ MIL              Tyler Herro        pts under  22.5 -122.0    0.715   BLOCK    NaN   VOID       NaN
+ daily1220   nba   GS @ MIL             Ryan Rollins        pts under  15.5 -120.0    0.748   BLOCK   24.0      L -1.000000
+ daily1220   nba   GS @ MIL              Kel'el Ware        pts under  14.5 -108.0    0.688   BLOCK   20.0      L -1.000000
+ daily1220   nba   GS @ MIL              Kel'el Ware        reb under   9.5 -116.0    0.690   BLOCK    6.0      W  0.862069
+ daily1220   nba  IND @ LAC                Max Strus        ast under   3.5 -152.0    0.770   BLOCK    2.0      W  0.657895
+ daily1220   nba  IND @ LAC             Kobe Sanders        ast under   2.5 -107.0    0.862   BLOCK    2.0      W  0.934579
+ daily1220   nba  IND @ LAC           Brandon Ingram        pts under  20.5 -124.0    0.719   BLOCK   22.0      L -1.000000
+ daily1220   nba  IND @ LAC          Andrew Nembhard        pts under  12.5 -105.0    0.642   BLOCK   21.0      L -1.000000
+ daily1220   nba  IND @ LAC             Kobe Sanders        pts under  11.5 -119.0    0.954   BLOCK    9.0      W  0.840336
+ daily1220   nba  IND @ LAC              Brook Lopez        pts under  11.5 -126.0    0.710   BLOCK   21.0      L -1.000000
+ daily1220   nba  IND @ LAC                Max Strus        pts under  10.5 -123.0    0.889   BLOCK   25.0      L -1.000000
+ daily1220   nba  IND @ LAC             Kobe Sanders        reb under   3.5 -124.0    0.801   BLOCK    0.0      W  0.806452
+ daily1220   nba  IND @ LAC             Kobe Sanders        3pm under   1.5  144.0    0.653   BLOCK    1.0      W  1.440000
+pretip1220   nba  WSH @ BKN           Day'Ron Sharpe        pts under  10.5 -130.0    0.722   BLOCK   11.0      L -1.000000
+pretip1220   nba  WSH @ BKN                Alex Sarr        pts  over   9.5 -101.0    0.656   BLOCK   11.0      W  0.990099
+pretip1220   nba  WSH @ BKN               Will Riley        pts under   8.5 -122.0    0.807   BLOCK    4.0      W  0.819672
+pretip1220   nba  HOU @ TOR     Collin Murray-Boyles        pts under  13.5 -126.0    0.758   BLOCK   20.0      L -1.000000
+pretip1220   nba  HOU @ TOR             Allen Graves        pts under   9.5 -118.0    0.844   BLOCK    4.0      W  0.847458
+pretip1220   nba UTAH @ CLE         Brice Sensabaugh        pts  over  11.5 -105.0    0.765   BLOCK    9.0      L -1.000000
+pretip1220   nba UTAH @ CLE            Meleek Thomas        pts  over   9.5 -106.0    0.657   BLOCK    5.0      L -1.000000
+pretip1220   nba  SAC @ MIA             Ryan Conwell        pts  over   7.5 -122.0    0.808   BLOCK    3.0      L -1.000000
+pretip1220   nba  SAC @ MIA           Andrew Wiggins        pts  over   6.5 -119.0    0.681   BLOCK    NaN   VOID       NaN
+pretip1220   nba  OKC @ ATL       Isaiah Hartenstein        ast under   3.5  117.0    0.598   BLOCK    3.0      W  1.170000
+pretip1220   nba  OKC @ ATL Nickeil Alexander-Walker        pts under  23.5 -124.0    0.702   BLOCK   22.0      W  0.806452
+pretip1220   nba  OKC @ ATL            Dyson Daniels        pts under  11.5 -130.0    0.763   BLOCK    6.0      W  0.769231
+pretip1220   nba  OKC @ ATL             Jared McCain        3pm under   2.5  106.0    0.627    WARN    5.0      L -1.000000
+pretip1220   nba    SA @ NO        Julian Champagnie        pts under  10.5 -105.0    0.645   BLOCK   24.0      L -1.000000
+pretip1220   nba    SA @ NO            Carter Bryant        reb under   3.5  118.0    0.728   BLOCK    7.0      L -1.000000
+pretip1220   nba  DET @ BOS               Isaiah Joe        pts under  14.5 -110.0    0.686   BLOCK    6.0      W  0.909091
+pretip1220   nba   GS @ MIL            Ousmane Dieng        pts under   8.5 -107.0    0.869   BLOCK    9.0      L -1.000000
+pretip1220   nba   GS @ MIL            Ousmane Dieng        reb under   3.5 -105.0    0.798    WARN    7.0      L -1.000000
+pretip1220   nba  IND @ LAC          Andrew Nembhard        pts under  13.5 -126.0    0.721   BLOCK   21.0      L -1.000000
+pretip1220   nba  IND @ LAC            Pascal Siakam        reb under   5.5 -111.0    0.680   BLOCK    5.0      W  0.900901
+
+VOID: sport            player       stat  side  line verdict
+  nfl      Jalen Reagor anytime_td  over   0.5   BLOCK
+  nfl Teagan Quitoriano anytime_td  over   0.5   BLOCK
+  nba      Jakob Poeltl        ast under   1.5    WAIT
+  nba       Jalen Duren        pts  over   9.5   BLOCK
+  nba       Tyler Herro        pts under  22.5   BLOCK
+  nba    Andrew Wiggins        pts  over   6.5   BLOCK
+
+verdict at 11:47 vs pre-tip (sides in both, changed):
+Empty DataFrame
+Columns: [v1147, vpretip]
+Index: []
+pre-tip only sides: 20  11:47 only: 118
+
+BLOCK sides by class (if overridden:):
+                                      n     W     L  units  exp_W_at_price  model_exp_W  n_priced
+sport kind                                                                                       
+nba   caution: market / edge size   3.0   2.0   1.0   1.07             1.5          2.0       3.0
+      caution: policy              28.0  12.0  16.0  -4.55            14.7         19.8      28.0
+      information                  34.0  16.0  18.0  -4.41            18.3         25.9      34.0
+nfl   caution: market / edge size   2.0   2.0   0.0   1.61             1.1          1.5       2.0
+      caution: policy              45.0  17.0  28.0  18.45            10.8         19.7      45.0
+      information                  89.0  45.0  44.0  -3.85            47.0         73.1      89.0
+                                 n     W     L  units  exp_W_at_price  model_exp_W  n_priced
+kind                                                                                        
+caution: market / edge size    5.0   4.0   1.0   2.68             2.6          3.5       5.0
+caution: policy               73.0  29.0  44.0  13.90            25.5         39.5      73.0
+information                  123.0  61.0  62.0  -8.26            65.2         99.0     123.0
+                  player stat  side  line  final result                        kind
+          Day'Ron Sharpe  pts under   9.5   11.0      L             caution: policy
+            Allen Graves  ast under   1.5    1.0      W                 information
+              Tari Eason  pts  over   9.5   13.0      W             caution: policy
+            Allen Graves  pts under   8.5    4.0      W                 information
+            Allen Graves  reb under   5.5    6.0      L                 information
+         Dejounte Murray  ast under   4.5    5.0      L                 information
+         Dejounte Murray  pts under  14.5   15.0      L                 information
+          Khaman Maluach  pts under   9.5    4.0      W                 information
+          Jordan Goodwin  pts under   9.5   12.0      L                 information
+             Kris Murray  pts under   5.5    8.0      L                 information
+               Ryan Dunn  pts under   5.5    2.0      W                 information
+               Ryan Dunn  reb under   4.5    6.0      L                 information
+            Jerami Grant  reb under   2.5    2.0      W                 information
+            Jusuf Nurkic  ast  over   5.5    6.0      W             caution: policy
+              Ace Bailey  pts  over  12.5   24.0      W             caution: policy
+        Brice Sensabaugh  pts  over  12.5    9.0      L             caution: policy
+        Jaren Jackson Jr  pts  over  11.5   10.0      L             caution: policy
+           Meleek Thomas  pts  over   8.5    5.0      L                 information
+            Jaxson Hayes  pts  over   7.5   19.0      W             caution: policy
+          Svi Mykhailiuk  pts  over   6.5    3.0      L             caution: policy
+         De'Andre Hunter  pts  over  14.5   18.0      W             caution: policy
+            Ryan Conwell  pts  over   8.5    3.0      L                 information
+             Zach LaVine  reb  over   3.5    4.0      W             caution: policy
+           Corey Kispert  pts under  14.5    9.0      W                 information
+       Kingston Flemings  pts under  12.5   14.0      L                 information
+           Luguentz Dort  pts under  12.5   15.0      L             caution: policy
+           Dyson Daniels  pts under  10.5    6.0      W             caution: policy
+        Kenrich Williams  pts under  10.5   14.0      L             caution: policy
+      Isaiah Hartenstein  pts under   9.5   10.0      L             caution: policy
+            Zuby Ejiofor  pts under   7.5   12.0      L                 information
+       Kingston Flemings  reb under   3.5    6.0      L                 information
+       Victor Wembanyama  pts  over  30.5   27.0      L caution: market / edge size
+           Carter Bryant  pts under   6.5    5.0      W                 information
+              Yves Missi  pts  over   4.5    9.0      W             caution: policy
+           Carter Bryant  reb under   4.5    7.0      L                 information
+             Jalen Duren  pts  over   9.5    NaN   VOID                 information
+           Stephen Curry  pts  over  26.5   31.0      W                 information
+             Tyler Herro  pts under  22.5    NaN   VOID             caution: policy
+            Ryan Rollins  pts under  15.5   24.0      L             caution: policy
+             Kel'el Ware  pts under  14.5   20.0      L                 information
+             Kel'el Ware  reb under   9.5    6.0      W                 information
+               Max Strus  ast under   3.5    2.0      W                 information
+            Kobe Sanders  ast under   2.5    2.0      W                 information
+          Brandon Ingram  pts under  20.5   22.0      L                 information
+         Andrew Nembhard  pts under  12.5   21.0      L             caution: policy
+            Kobe Sanders  pts under  11.5    9.0      W                 information
+             Brook Lopez  pts under  11.5   21.0      L                 information
+               Max Strus  pts under  10.5   25.0      L                 information
+            Kobe Sanders  reb under   3.5    0.0      W                 information
+            Kobe Sanders  3pm under   1.5    1.0      W                 information
+          Day'Ron Sharpe  pts under  10.5   11.0      L             caution: policy
+               Alex Sarr  pts  over   9.5   11.0      W             caution: policy
+              Will Riley  pts under   8.5    4.0      W                 information
+    Collin Murray-Boyles  pts under  13.5   20.0      L             caution: policy
+            Allen Graves  pts under   9.5    4.0      W                 information
+        Brice Sensabaugh  pts  over  11.5    9.0      L             caution: policy
+           Meleek Thomas  pts  over   9.5    5.0      L                 information
+            Ryan Conwell  pts  over   7.5    3.0      L             caution: policy
+          Andrew Wiggins  pts  over   6.5    NaN   VOID                 information
+      Isaiah Hartenstein  ast under   3.5    3.0      W caution: market / edge size
+Nickeil Alexander-Walker  pts under  23.5   22.0      W             caution: policy
+           Dyson Daniels  pts under  11.5    6.0      W             caution: policy
+       Julian Champagnie  pts under  10.5   24.0      L             caution: policy
+           Carter Bryant  reb under   3.5    7.0      L                 information
+              Isaiah Joe  pts under  14.5    6.0      W             caution: policy
+           Ousmane Dieng  pts under   8.5    9.0      L             caution: policy
+         Andrew Nembhard  pts under  13.5   21.0      L             caution: policy
+           Pascal Siakam  reb under   5.5    5.0      W caution: market / edge size

@@ -1,0 +1,9 @@
+teams that played Dec 21: 20; Dec 22 slate: ['DAL', 'DET', 'GS', 'OKC', 'TOR', 'WSH']; overlap: []
+
+priced_2026-12-22.csv: 136 rows, 136 re-priced; saved teams in the b2b list: 0
+  mu with the 20-team list == mu with an empty list: True; rule_ok equal: True
+  saved mu matches the re-price within 1%: 136 of 136; any saved mu at 0.96x the re-price: 0
+
+priced_2026-12-22-pretip.csv: 140 rows, 140 re-priced; saved teams in the b2b list: 0
+  mu with the 20-team list == mu with an empty list: True; rule_ok equal: True
+  saved mu matches the re-price within 1%: 140 of 140; any saved mu at 0.96x the re-price: 0

@@ -1,0 +1,59 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,period,team_lead
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Day'Ron Sharpe,BKN,ast,4.5,110,-140,2.0,14.0,14.8,3.0,2.1,0.348,-0.128,0.069,False,False,1.0,False,2.0,2,-0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Zion Williamson,NO,ast,4.5,120,-154,2.0,13.0,21.1,3.0,2.0,0.326,-0.129,0.068,False,False,1.0,False,1.0,2,0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Mikel Brown Jr.,BKN,ast,4.5,130,-166,2.0,14.0,14.8,3.0,1.8,0.266,-0.169,0.11,False,True,1.65,True,1.0,2,-0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Jeremiah Fears,NO,ast,3.5,-140,110,1.0,13.0,18.6,3.0,2.6,0.454,-0.129,0.07,False,False,1.0,False,1.0,2,0.0
+True,"NO @ BKN (3:02 - 2nd, 44-44)",Julius Randle,BKN,ast,3.5,-140,110,1.0,16.0,17.6,3.0,1.8,0.284,-0.3,0.24,False,False,1.0,False,0.0,2,-0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Saddiq Bey,NO,ast,2.5,-166,130,2.0,9.0,20.5,1.0,2.1,0.83,0.205,-0.264,False,True,1.0,False,1.0,2,0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Michael Porter Jr,BKN,ast,2.5,130,-166,1.0,15.0,19.6,2.0,1.0,0.275,-0.16,0.101,False,False,1.1,False,0.0,2,-0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Jalen Green,NO,ast,2.5,145,-188,1.0,10.0,17.3,2.0,1.6,0.459,0.051,-0.112,False,False,1.0,False,0.0,2,0.0
+True,"NO @ BKN (3:02 - 2nd, 44-44)",Julius Randle,BKN,pts,23.5,-105,-125,9.0,16.0,17.6,15.0,11.2,0.232,-0.28,0.212,False,False,1.0,False,0.0,2,-0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Michael Porter Jr,BKN,pts,22.5,-120,-110,10.0,15.0,19.6,13.0,12.1,0.429,-0.117,0.048,False,False,1.1,False,0.0,2,-0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Trey Murphy III,NO,pts,21.5,-110,-120,12.0,11.0,22.3,10.0,13.5,0.746,0.222,-0.291,False,False,2.12,True,1.0,2,0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Zion Williamson,NO,pts,21.5,100,-130,7.0,13.0,21.1,15.0,14.0,0.421,-0.079,0.013,False,False,1.0,False,1.0,2,0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Mikel Brown Jr.,BKN,pts,19.5,-110,-120,12.0,14.0,14.8,8.0,8.6,0.568,0.045,-0.114,False,True,1.65,True,1.0,2,-0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Jalen Green,NO,pts,14.5,-120,-110,7.0,10.0,17.3,8.0,8.9,0.599,0.053,-0.123,False,False,1.0,False,0.0,2,0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Jeremiah Fears,NO,pts,10.5,-125,-105,2.0,13.0,18.6,9.0,8.4,0.444,-0.111,0.044,False,False,1.0,False,1.0,2,0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Danny Wolf,BKN,pts,10.5,-110,-120,6.0,11.0,13.1,5.0,5.6,0.607,0.083,-0.152,False,True,1.0,False,1.0,2,-0.0
+True,"NO @ BKN (3:02 - 2nd, 44-44)",Saddiq Bey,NO,pts,8.5,-125,-105,3.0,9.0,20.5,6.0,9.8,0.838,0.283,-0.35,False,True,1.0,False,1.0,2,0.0
+True,"NO @ BKN (3:02 - 2nd, 44-44)",Day'Ron Sharpe,BKN,pts,8.5,-105,-125,2.0,14.0,14.8,7.0,4.9,0.25,-0.263,0.195,False,False,1.0,False,2.0,2,-0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Egor Demin,BKN,pts,7.5,-110,-120,3.0,8.0,13.0,5.0,5.9,0.638,0.114,-0.183,False,True,1.0,False,3.0,2,-0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Derik Queen,NO,pts,6.5,105,-135,2.0,10.0,11.0,5.0,5.5,0.593,0.105,-0.167,False,True,1.0,False,0.0,2,0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Yves Missi,NO,pts,5.5,150,-195,3.0,11.0,11.6,3.0,2.7,0.485,0.085,-0.146,False,False,1.0,False,0.0,2,0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Noah Clowney,BKN,pts,4.5,-115,-115,0.0,11.0,12.1,5.0,3.7,0.32,-0.215,0.145,False,True,1.0,False,1.0,2,-0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Day'Ron Sharpe,BKN,reb,11.5,-110,-120,6.0,14.0,14.8,6.0,4.7,0.337,-0.187,0.118,False,False,1.0,False,2.0,2,-0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Michael Porter Jr,BKN,reb,7.5,-135,105,4.0,15.0,19.6,4.0,4.1,0.547,-0.027,-0.035,False,False,1.1,False,0.0,2,-0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Zion Williamson,NO,reb,7.5,100,-130,4.0,13.0,21.1,4.0,4.2,0.563,0.063,-0.128,False,False,1.0,False,1.0,2,0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Danny Wolf,BKN,reb,6.5,-130,100,4.0,11.0,13.1,3.0,3.2,0.586,0.02,-0.086,False,True,1.0,False,1.0,2,-0.0
+True,"NO @ BKN (3:02 - 2nd, 44-44)",Julius Randle,BKN,reb,6.5,124,-160,2.0,16.0,17.6,5.0,2.8,0.171,-0.276,0.214,False,False,1.0,False,0.0,2,-0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Derik Queen,NO,reb,5.5,-105,-125,3.0,10.0,11.0,3.0,3.4,0.607,0.095,-0.163,False,True,1.0,False,0.0,2,0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Trey Murphy III,NO,reb,4.5,-110,-120,2.0,11.0,22.3,3.0,3.2,0.585,0.061,-0.13,False,False,2.12,True,1.0,2,0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Jeremiah Fears,NO,reb,4.5,100,-130,2.0,13.0,18.6,3.0,2.7,0.481,-0.019,-0.046,False,False,1.0,False,1.0,2,0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Noah Clowney,BKN,reb,3.5,140,-180,1.0,11.0,12.1,3.0,1.9,0.29,-0.126,0.067,False,True,1.0,False,1.0,2,-0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Saddiq Bey,NO,reb,2.5,-154,120,1.0,9.0,20.5,2.0,2.8,0.718,0.111,-0.172,False,True,1.0,False,1.0,2,0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Jalen Green,NO,reb,2.5,-115,-115,1.0,10.0,17.3,2.0,2.0,0.57,0.035,-0.105,False,False,1.0,False,0.0,2,0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Mikel Brown Jr.,BKN,reb,2.5,124,-160,1.0,14.0,14.8,2.0,1.1,0.308,-0.138,0.077,False,True,1.65,True,1.0,2,-0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Trey Murphy III,NO,3pm,5.5,100,-130,4.0,11.0,22.3,2.0,2.4,0.597,0.097,-0.162,False,False,2.12,True,1.0,2,0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Michael Porter Jr,BKN,3pm,3.5,-160,124,2.0,15.0,19.6,2.0,2.0,0.513,-0.103,0.041,False,False,1.1,False,0.0,2,-0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Mikel Brown Jr.,BKN,3pm,3.5,175,-230,2.0,14.0,14.8,2.0,1.4,0.366,0.002,-0.062,False,True,1.65,True,1.0,2,-0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Danny Wolf,BKN,3pm,2.5,-145,114,2.0,11.0,13.1,1.0,1.3,0.65,0.058,-0.117,False,True,1.0,False,1.0,2,-0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Saddiq Bey,NO,3pm,1.5,-160,124,1.0,9.0,20.5,1.0,1.4,0.682,0.067,-0.129,False,True,1.0,False,1.0,2,0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Jalen Green,NO,3pm,1.5,-135,105,1.0,10.0,17.3,1.0,0.9,0.533,-0.041,-0.021,False,False,1.0,False,0.0,2,0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Julius Randle,BKN,3pm,0.5,-188,145,0.0,16.0,17.6,1.0,0.7,0.443,-0.21,0.149,False,False,1.0,False,0.0,2,-0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Egor Demin,BKN,3pm,0.5,-154,120,0.0,8.0,13.0,1.0,0.8,0.504,-0.103,0.042,False,True,1.0,False,3.0,2,-0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Jeremiah Fears,NO,3pm,0.5,-140,110,0.0,13.0,18.6,1.0,0.5,0.367,-0.217,0.157,False,False,1.0,False,1.0,2,0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Noah Clowney,BKN,3pm,0.5,-130,100,0.0,11.0,12.1,1.0,0.5,0.392,-0.173,0.108,False,True,1.0,False,1.0,2,-0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Keon Ellis,BKN,3pm,0.5,100,-130,0.0,8.0,12.2,1.0,0.5,0.374,-0.126,0.061,False,True,1.0,False,0.0,2,-0.0
+False,"NO @ BKN (3:02 - 2nd, 44-44)",Zion Williamson,NO,3pm,0.5,470,-750,0.0,13.0,21.1,1.0,0.2,0.2,0.025,-0.083,False,False,1.0,False,1.0,2,0.0
+False,"CLE @ MIA (2:55 - 2nd, 35-58)",Giannis Antetokounmpo,MIA,ast,6.5,-115,-115,4.0,13.0,19.8,3.0,3.4,0.603,0.068,-0.137,False,False,1.0,False,1.0,2,23.0
+False,"CLE @ MIA (2:55 - 2nd, 35-58)",Donovan Mitchell,CLE,ast,5.5,100,-130,3.0,14.0,20.7,3.0,3.2,0.561,0.061,-0.127,False,False,1.0,False,1.0,2,-23.0
+False,"CLE @ MIA (2:55 - 2nd, 35-58)",James Harden,CLE,ast,4.5,-105,-125,1.0,14.0,20.3,4.0,2.6,0.274,-0.238,0.171,False,False,2.32,True,1.0,2,-23.0
+False,"CLE @ MIA (2:55 - 2nd, 35-58)",Bam Adebayo,MIA,ast,4.5,100,-130,3.0,14.0,20.8,2.0,2.3,0.614,0.114,-0.179,True,False,1.63,True,2.0,2,23.0
+False,"CLE @ MIA (2:55 - 2nd, 35-58)",James Harden,CLE,pts,28.5,-105,-125,18.0,14.0,20.3,11.0,14.1,0.708,0.196,-0.264,False,False,2.32,True,1.0,2,-23.0
+False,"CLE @ MIA (2:55 - 2nd, 35-58)",Giannis Antetokounmpo,MIA,pts,23.5,100,-130,9.0,13.0,19.8,15.0,16.7,0.593,0.093,-0.159,False,False,1.0,False,1.0,2,23.0
+True,"CLE @ MIA (2:55 - 2nd, 35-58)",Bam Adebayo,MIA,pts,20.5,-125,-105,13.0,14.0,20.8,8.0,13.2,0.856,0.301,-0.369,False,False,1.63,True,2.0,2,23.0
+False,"CLE @ MIA (2:55 - 2nd, 35-58)",Donovan Mitchell,CLE,pts,16.5,-105,-125,2.0,14.0,20.7,15.0,13.1,0.363,-0.149,0.081,False,False,1.0,False,1.0,2,-23.0
+False,"CLE @ MIA (2:55 - 2nd, 35-58)",Bam Adebayo,MIA,reb,9.5,120,-154,5.0,14.0,20.8,5.0,5.4,0.576,0.121,-0.182,False,False,1.63,True,2.0,2,23.0
+False,"CLE @ MIA (2:55 - 2nd, 35-58)",Giannis Antetokounmpo,MIA,reb,7.5,-110,-120,2.0,13.0,19.8,6.0,6.3,0.552,0.028,-0.097,False,False,1.0,False,1.0,2,23.0
+False,"CLE @ MIA (2:55 - 2nd, 35-58)",James Harden,CLE,reb,5.5,135,-175,3.0,14.0,20.3,3.0,3.0,0.551,0.125,-0.187,False,False,2.32,True,1.0,2,-23.0
+False,"CLE @ MIA (2:55 - 2nd, 35-58)",Bam Adebayo,MIA,3pm,1.5,124,-160,1.0,14.0,20.8,1.0,0.7,0.449,0.002,-0.064,True,False,1.63,True,2.0,2,23.0

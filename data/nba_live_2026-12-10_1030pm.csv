@@ -1,0 +1,50 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,period,team_lead
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Fred VanVleet,HOU,ast,6.5,-135,105,4.0,10.0,19.3,3.0,4.1,0.693,0.119,-0.181,False,False,1.0,False,1.0,2,10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Alperen Sengun,HOU,ast,5.5,-175,135,3.0,13.0,21.2,3.0,4.2,0.701,0.065,-0.127,False,False,1.0,False,1.0,2,10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Darius Garland,LAC,ast,5.5,-120,-110,2.0,17.0,17.6,4.0,2.9,0.328,-0.218,0.149,False,False,0.96,False,2.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Kevin Durant,HOU,ast,4.5,-140,110,3.0,13.0,19.5,2.0,2.2,0.604,0.02,-0.08,True,False,2.21,True,0.0,2,10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Brandon Ingram,LAC,ast,4.5,145,-188,2.0,15.0,16.4,3.0,2.2,0.356,-0.052,-0.009,False,False,1.0,False,1.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Derrick Jones,LAC,ast,3.5,-115,-115,3.0,12.0,16.7,1.0,1.3,0.698,0.163,-0.232,False,False,1.0,False,2.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Kris Dunn,LAC,ast,3.5,114,-145,2.0,6.0,18.1,2.0,2.9,0.714,0.247,-0.306,False,True,1.0,False,1.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Marcus Smart,HOU,ast,2.5,135,-175,1.0,8.0,14.7,2.0,1.7,0.467,0.042,-0.103,True,True,1.0,False,2.0,2,10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Max Strus,LAC,ast,2.5,160,-210,1.0,8.0,17.3,2.0,2.0,0.561,0.177,-0.239,False,True,1.0,False,0.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Kevin Durant,HOU,pts,28.5,-115,-115,18.0,13.0,19.5,11.0,14.8,0.748,0.213,-0.283,False,False,2.21,True,0.0,2,10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Darius Garland,LAC,pts,21.5,-125,-105,10.0,17.0,17.6,12.0,10.7,0.388,-0.167,0.099,False,False,0.96,False,2.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Jabari Smith Jr,HOU,pts,21.5,-120,-110,14.0,14.0,17.8,8.0,10.3,0.708,0.162,-0.232,False,False,2.07,True,0.0,2,10.0
+True,"HOU @ LAC (2:45 - 2nd, 59-49)",Brandon Ingram,LAC,pts,19.5,-125,-105,8.0,15.0,16.4,12.0,9.5,0.291,-0.265,0.197,False,False,1.0,False,1.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Rui Hachimura,LAC,pts,16.5,-125,-105,10.0,14.0,15.5,7.0,8.1,0.625,0.069,-0.137,False,False,1.5,False,3.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Alperen Sengun,HOU,pts,14.5,-125,-105,5.0,13.0,21.2,10.0,13.3,0.734,0.178,-0.246,False,False,1.0,False,1.0,2,10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Amen Thompson,HOU,pts,12.5,-105,-125,5.0,15.0,18.1,8.0,8.6,0.568,0.056,-0.124,False,False,1.0,False,1.0,2,10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Tari Eason,HOU,pts,9.5,-120,-110,5.0,8.0,13.5,5.0,6.1,0.659,0.114,-0.183,False,True,1.0,False,1.0,2,10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Brook Lopez,LAC,pts,8.5,-125,-105,3.0,13.0,13.5,6.0,7.0,0.63,0.074,-0.142,False,True,1.0,False,0.0,2,-10.0
+True,"HOU @ LAC (2:45 - 2nd, 59-49)",Keaton Wagler,LAC,pts,8.5,-125,-105,5.0,7.0,12.9,4.0,7.1,0.86,0.304,-0.372,False,True,1.0,False,1.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Reed Sheppard,HOU,pts,8.5,100,-130,5.0,9.0,10.4,4.0,5.1,0.691,0.191,-0.257,False,True,1.0,False,1.0,2,10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Fred VanVleet,HOU,pts,6.5,-110,-120,0.0,10.0,19.3,7.0,7.4,0.552,0.028,-0.098,False,False,1.0,False,1.0,2,10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Marcus Smart,HOU,pts,5.5,-145,114,3.0,8.0,14.7,3.0,4.5,0.771,0.179,-0.238,False,True,1.0,False,2.0,2,10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Derrick Jones,LAC,pts,4.5,100,-130,0.0,12.0,16.7,5.0,5.4,0.58,0.08,-0.145,False,False,1.0,False,2.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Max Strus,LAC,pts,3.5,110,-140,0.0,8.0,17.3,4.0,4.9,0.668,0.192,-0.251,False,True,1.0,False,0.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Alperen Sengun,HOU,reb,9.5,-110,-120,5.0,13.0,21.2,5.0,6.0,0.645,0.121,-0.19,False,False,1.0,False,1.0,2,10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Rui Hachimura,LAC,reb,8.5,-120,-110,6.0,14.0,15.5,3.0,3.8,0.675,0.13,-0.199,False,False,1.5,False,3.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Amen Thompson,HOU,reb,7.5,124,-160,4.0,15.0,18.1,4.0,3.8,0.499,0.052,-0.114,False,False,1.0,False,1.0,2,10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Brandon Ingram,LAC,reb,5.5,-166,130,3.0,15.0,16.4,3.0,2.9,0.527,-0.097,0.038,False,False,1.0,False,1.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Tari Eason,HOU,reb,5.5,-120,-110,3.0,8.0,13.5,3.0,3.5,0.624,0.078,-0.148,False,True,1.0,False,1.0,2,10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Kevin Durant,HOU,reb,5.5,-105,-125,3.0,13.0,19.5,3.0,3.2,0.588,0.075,-0.143,False,False,2.21,True,0.0,2,10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Jabari Smith Jr,HOU,reb,5.5,105,-135,2.0,14.0,17.8,4.0,3.0,0.354,-0.134,0.072,False,False,2.07,True,0.0,2,10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Derrick Jones,LAC,reb,4.5,-180,140,3.0,12.0,16.7,2.0,2.9,0.731,0.088,-0.148,False,False,1.0,False,2.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Brook Lopez,LAC,reb,3.5,-120,-110,1.0,13.0,13.5,3.0,2.4,0.42,-0.125,0.056,False,True,1.0,False,0.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Fred VanVleet,HOU,reb,3.5,114,-145,2.0,10.0,19.3,2.0,2.1,0.578,0.111,-0.17,True,False,1.0,False,1.0,2,10.0
+True,"HOU @ LAC (2:45 - 2nd, 59-49)",Kris Dunn,LAC,reb,3.5,114,-145,2.0,6.0,18.1,2.0,3.2,0.785,0.318,-0.377,False,True,1.0,False,1.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Keaton Wagler,LAC,reb,3.5,160,-210,2.0,7.0,12.9,2.0,2.1,0.589,0.204,-0.266,False,True,1.0,False,1.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Marcus Smart,HOU,reb,2.5,-210,160,2.0,8.0,14.7,1.0,1.9,0.822,0.145,-0.207,True,True,1.0,False,2.0,2,10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Max Strus,LAC,reb,2.5,-130,100,1.0,8.0,17.3,2.0,2.5,0.678,0.113,-0.178,False,True,1.0,False,0.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Jabari Smith Jr,HOU,3pm,4.5,-238,180,4.0,14.0,17.8,1.0,1.8,0.757,0.052,-0.114,True,False,2.07,True,0.0,2,10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Kevin Durant,HOU,3pm,4.5,-175,135,4.0,13.0,19.5,1.0,1.7,0.737,0.101,-0.163,True,False,2.21,True,0.0,2,10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Darius Garland,LAC,3pm,3.5,160,-210,2.0,17.0,17.6,2.0,1.4,0.378,-0.006,-0.056,False,False,0.96,False,2.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Rui Hachimura,LAC,3pm,1.5,-188,145,1.0,14.0,15.5,1.0,1.1,0.597,-0.056,-0.005,False,False,1.5,False,3.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Reed Sheppard,HOU,3pm,1.5,-145,114,1.0,9.0,10.4,1.0,1.1,0.597,0.005,-0.064,True,True,1.0,False,1.0,2,10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Tari Eason,HOU,3pm,1.5,105,-135,1.0,8.0,13.5,1.0,0.7,0.453,-0.035,-0.028,True,True,1.0,False,1.0,2,10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Fred VanVleet,HOU,3pm,1.5,120,-154,0.0,10.0,19.3,2.0,1.4,0.375,-0.08,0.019,True,False,1.0,False,1.0,2,10.0
+True,"HOU @ LAC (2:45 - 2nd, 59-49)",Brandon Ingram,LAC,3pm,0.5,-188,145,0.0,15.0,16.4,1.0,0.5,0.382,-0.271,0.21,False,False,1.0,False,1.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Brook Lopez,LAC,3pm,0.5,-145,114,0.0,13.0,13.5,1.0,0.7,0.479,-0.113,0.054,False,True,1.0,False,0.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Max Strus,LAC,3pm,0.5,-125,-105,0.0,8.0,17.3,1.0,1.1,0.609,0.054,-0.121,False,True,1.0,False,0.0,2,-10.0
+False,"HOU @ LAC (2:45 - 2nd, 59-49)",Marcus Smart,HOU,3pm,0.5,100,-130,0.0,8.0,14.7,1.0,0.6,0.44,-0.06,-0.005,True,True,1.0,False,2.0,2,10.0

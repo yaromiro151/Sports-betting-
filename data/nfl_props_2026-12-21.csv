@@ -1,0 +1,74 @@
+event_id,commence,home,away,player,stat,line,over,under
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Kenneth Walker III,anytime_td,,-160,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Rhamondre Stevenson,anytime_td,,175,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Travis Kelce,anytime_td,,215,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Josh Downs,anytime_td,,245,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Rashee Rice,anytime_td,,300,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Kansas City Chiefs D/ST,anytime_td,,340,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,New England Patriots D/ST,anytime_td,,475,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Emmett Johnson,anytime_td,,500,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Xavier Worthy,anytime_td,,600,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Cyrus Allen,anytime_td,,600,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Patrick Mahomes,anytime_td,,700,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Noah Gray,anytime_td,,700,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Romeo Doubs,anytime_td,,700,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Mack Hollins,anytime_td,,700,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Hunter Henry,anytime_td,,750,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Eli Raridon,anytime_td,,850,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,DeMario Douglas,anytime_td,,900,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Lan Larison,anytime_td,,950,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Corey Kiner,anytime_td,,1000,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Tommy DeVito,anytime_td,,1100,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Jake Briningstool,anytime_td,,1700,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,John FitzPatrick,anytime_td,,1700,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Andrew Armstrong,anytime_td,,2200,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Efton Chism III,anytime_td,,2200,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Kyle Williams,anytime_td,,2500,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Jaydn Ott,anytime_td,,3500,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Reggie Gilliam,anytime_td,,6000,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Cameron Latu,anytime_td,,6000,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Patrick Mahomes,pass_att,32.5,-112,-113.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Tommy DeVito,pass_att,29.5,-109,-117.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Patrick Mahomes,pass_cmp,20.5,-102,-125.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Tommy DeVito,pass_cmp,16.5,101,-129.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Patrick Mahomes,pass_int,0.5,-114,-112.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Tommy DeVito,pass_int,0.5,-175,137.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Patrick Mahomes,pass_tds,1.5,105,-133.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Tommy DeVito,pass_tds,0.5,-111,-115.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Patrick Mahomes,pass_yds,225.5,-113,-111.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Tommy DeVito,pass_yds,155.5,-113,-111.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Josh Downs,rec_yds,41.5,-110,-114.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Travis Kelce,rec_yds,40.5,-113,-111.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Rashee Rice,rec_yds,34.5,-110,-114.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Mack Hollins,rec_yds,27.5,-115,-109.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Romeo Doubs,rec_yds,27.5,-111,-113.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Hunter Henry,rec_yds,25.5,-113,-111.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,DeMario Douglas,rec_yds,22.5,-115,-109.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Rhamondre Stevenson,rec_yds,20.5,-110,-114.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Cyrus Allen,rec_yds,18.5,-117,-108.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Kenneth Walker III,rec_yds,16.5,-115,-109.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Eli Raridon,rec_yds,16.5,-112,-112.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Xavier Worthy,rec_yds,14.5,-111,-113.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Emmett Johnson,rec_yds,14.5,-110,-114.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Noah Gray,rec_yds,10.5,-117,-107.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Josh Downs,rec,3.5,-159,124.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Travis Kelce,rec,3.5,-127,-101.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Rashee Rice,rec,3.5,124,-159.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Rhamondre Stevenson,rec,3.5,131,-168.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Mack Hollins,rec,2.5,-134,105.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Hunter Henry,rec,2.5,-122,-104.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Kenneth Walker III,rec,2.5,-118,-108.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Romeo Doubs,rec,2.5,107,-136.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,DeMario Douglas,rec,2.5,129,-165.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Eli Raridon,rec,1.5,-176,138.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Emmett Johnson,rec,1.5,-150,117.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Cyrus Allen,rec,1.5,115,-147.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Noah Gray,rec,1.5,116,-148.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Xavier Worthy,rec,1.5,145,-186.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Kenneth Walker III,rush_att,19.5,-105,-122.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Rhamondre Stevenson,rush_att,14.5,103,-131.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Kenneth Walker III,rush_yds,86.5,-114,-110.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Rhamondre Stevenson,rush_yds,52.5,-109,-115.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Emmett Johnson,rush_yds,14.5,-117,-107.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Tommy DeVito,rush_yds,14.5,-114,-110.0
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,Patrick Mahomes,rush_yds,7.5,-116,-108.0

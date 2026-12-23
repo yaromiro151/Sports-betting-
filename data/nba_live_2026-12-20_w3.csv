@@ -1,0 +1,82 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,foul3_late,period,starter,team_lead
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Keyonte George,UTAH,ast,8.5,-135,105,6.0,14.0,18.6,3.0,4.2,0.707,0.132,-0.194,False,False,1.0,False,0.0,False,2,1,-6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Jusuf Nurkic,UTAH,ast,8.5,124,-160,5.0,12.0,14.1,4.0,4.4,0.569,0.123,-0.185,False,False,1.0,False,2.0,False,2,1,-6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",James Harden,CLE,ast,7.5,-135,105,4.0,12.0,17.5,4.0,3.5,0.443,-0.131,0.069,False,False,1.0,False,2.0,False,2,1,6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Donovan Mitchell,CLE,ast,4.5,-130,100,2.0,15.0,19.5,3.0,2.6,0.45,-0.115,0.05,False,False,0.89,False,1.0,False,2,1,6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Sam Merrill,CLE,ast,3.5,-215,165,3.0,12.0,15.2,1.0,1.7,0.774,0.092,-0.152,False,True,1.0,False,2.0,False,2,1,6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Donovan Mitchell,CLE,pts,27.5,-105,-125,10.0,15.0,19.5,18.0,14.2,0.262,-0.25,0.182,False,False,0.89,False,1.0,False,2,1,6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Lauri Markkanen,UTAH,pts,23.5,-125,-105,13.0,12.0,16.1,11.0,10.5,0.456,-0.099,0.031,False,False,1.91,True,1.0,False,2,1,-6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Ace Bailey,UTAH,pts,18.5,-115,-115,11.0,13.0,17.0,8.0,9.1,0.61,0.075,-0.144,False,False,1.82,True,2.0,False,2,1,-6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Evan Mobley,CLE,pts,17.5,-130,100,8.0,15.0,18.9,10.0,9.7,0.474,-0.091,0.026,False,False,1.0,False,0.0,False,2,1,6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Keyonte George,UTAH,pts,17.5,-125,-105,6.0,14.0,18.6,12.0,10.6,0.38,-0.176,0.108,False,False,1.0,False,0.0,False,2,1,-6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",James Harden,CLE,pts,16.5,-120,-110,6.0,12.0,17.5,11.0,9.7,0.381,-0.164,0.095,False,False,1.0,False,2.0,False,2,1,6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Brice Sensabaugh,UTAH,pts,14.5,-125,-105,9.0,11.0,12.9,6.0,8.1,0.73,0.174,-0.242,False,True,1.0,False,1.0,False,2,0,-6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Peyton Watson,CLE,pts,12.5,-105,-125,6.0,10.0,12.7,7.0,5.5,0.333,-0.179,0.111,False,False,1.0,False,0.0,False,2,0,6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Jarrett Allen,CLE,pts,12.5,100,-130,6.0,9.0,13.8,7.0,6.7,0.476,-0.024,-0.042,False,False,1.0,False,0.0,False,2,1,6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Jaren Jackson Jr,UTAH,pts,12.5,105,-135,6.0,10.0,12.3,7.0,8.4,0.649,0.162,-0.224,False,True,1.0,False,1.0,False,2,1,-6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Sam Merrill,CLE,pts,10.5,-115,-115,6.0,12.0,15.2,5.0,5.5,0.594,0.059,-0.129,False,True,1.0,False,2.0,False,2,1,6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Jaxson Hayes,UTAH,pts,10.5,100,-130,6.0,9.0,11.1,5.0,4.9,0.511,0.011,-0.076,False,True,1.0,False,0.0,False,2,0,-6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Meleek Thomas,CLE,pts,6.5,-110,-120,2.0,9.0,10.9,5.0,5.4,0.586,0.062,-0.131,False,True,1.0,False,2.0,False,2,0,6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Jusuf Nurkic,UTAH,pts,5.5,-120,-110,2.0,12.0,14.1,4.0,4.5,0.608,0.063,-0.132,False,False,1.0,False,2.0,False,2,1,-6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Svi Mykhailiuk,UTAH,pts,3.5,-105,-125,0.0,9.0,11.0,4.0,3.3,0.417,-0.095,0.027,False,True,1.0,False,1.0,False,2,0,-6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",James Harden,CLE,reb,6.5,105,-135,4.0,12.0,17.5,3.0,3.1,0.553,0.066,-0.128,False,False,1.0,False,2.0,False,2,1,6.0
+True,"UTAH @ CLE (2:41 - 2nd, 55-61)",Evan Mobley,CLE,reb,6.5,114,-145,1.0,15.0,18.9,6.0,3.4,0.165,-0.302,0.243,False,False,1.0,False,0.0,False,2,1,6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Ace Bailey,UTAH,reb,5.5,-115,-115,3.0,13.0,17.0,3.0,3.1,0.557,0.022,-0.092,False,False,1.82,True,2.0,False,2,1,-6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Jarrett Allen,CLE,reb,5.5,110,-140,1.0,9.0,13.8,5.0,3.5,0.28,-0.196,0.137,False,False,1.0,False,0.0,False,2,1,6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Lauri Markkanen,UTAH,reb,5.5,114,-145,2.0,12.0,16.1,4.0,3.0,0.342,-0.125,0.066,False,False,1.91,True,1.0,False,2,1,-6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Jusuf Nurkic,UTAH,reb,4.5,-154,120,1.0,12.0,14.1,4.0,4.4,0.585,-0.022,-0.039,False,False,1.0,False,2.0,False,2,1,-6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Keyonte George,UTAH,reb,4.5,-135,105,3.0,14.0,18.6,2.0,2.4,0.649,0.075,-0.137,False,False,1.0,False,0.0,False,2,1,-6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Jaren Jackson Jr,UTAH,reb,4.5,-120,-110,3.0,10.0,12.3,2.0,2.3,0.639,0.094,-0.163,False,True,1.0,False,1.0,False,2,1,-6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Donovan Mitchell,CLE,reb,4.5,-115,-115,2.0,15.0,19.5,3.0,2.4,0.422,-0.113,0.043,False,False,0.89,False,1.0,False,2,1,6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Sam Merrill,CLE,reb,4.5,120,-154,3.0,12.0,15.2,2.0,2.1,0.581,0.127,-0.188,False,True,1.0,False,2.0,False,2,1,6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Jaxson Hayes,UTAH,reb,2.5,-160,124,0.0,9.0,11.1,3.0,2.4,0.407,-0.208,0.147,False,True,1.0,False,0.0,False,2,0,-6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Peyton Watson,CLE,reb,2.5,135,-175,0.0,10.0,12.7,3.0,1.5,0.204,-0.221,0.159,False,False,1.0,False,0.0,False,2,0,6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Ace Bailey,UTAH,3pm,3.5,-188,145,3.0,13.0,17.0,1.0,1.4,0.672,0.019,-0.08,False,False,1.82,True,2.0,False,2,1,-6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Lauri Markkanen,UTAH,3pm,3.5,-115,-115,2.0,12.0,16.1,2.0,1.8,0.47,-0.065,-0.005,False,False,1.91,True,1.0,False,2,1,-6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Sam Merrill,CLE,3pm,2.5,-210,160,2.0,12.0,15.2,1.0,1.3,0.648,-0.03,-0.032,False,True,1.0,False,2.0,False,2,1,6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Donovan Mitchell,CLE,3pm,2.5,-125,-105,1.0,15.0,19.5,2.0,1.3,0.361,-0.195,0.127,False,False,0.89,False,1.0,False,2,1,6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Brice Sensabaugh,UTAH,3pm,1.5,-188,145,1.0,11.0,12.9,1.0,1.2,0.627,-0.026,-0.035,False,True,1.0,False,1.0,False,2,0,-6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Evan Mobley,CLE,3pm,1.5,-125,-105,1.0,15.0,18.9,1.0,1.0,0.568,0.013,-0.08,False,False,1.0,False,0.0,False,2,1,6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",James Harden,CLE,3pm,1.5,110,-140,0.0,12.0,17.5,2.0,1.2,0.31,-0.166,0.107,False,False,1.0,False,2.0,False,2,1,6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Keyonte George,UTAH,3pm,1.5,150,-195,0.0,14.0,18.6,2.0,1.0,0.248,-0.152,0.091,False,False,1.0,False,0.0,False,2,1,-6.0
+True,"UTAH @ CLE (2:41 - 2nd, 55-61)",Peyton Watson,CLE,3pm,0.5,-154,120,0.0,10.0,12.7,1.0,0.5,0.342,-0.264,0.203,False,False,1.0,False,0.0,False,2,0,6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Svi Mykhailiuk,UTAH,3pm,0.5,-154,120,0.0,9.0,11.0,1.0,0.7,0.473,-0.133,0.072,False,True,1.0,False,1.0,False,2,0,-6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Meleek Thomas,CLE,3pm,0.5,-125,-105,0.0,9.0,10.9,1.0,0.9,0.535,-0.021,-0.047,False,True,1.0,False,2.0,False,2,0,6.0
+False,"UTAH @ CLE (2:41 - 2nd, 55-61)",Jaren Jackson Jr,UTAH,3pm,0.5,135,-175,0.0,10.0,12.3,1.0,0.5,0.373,-0.053,-0.009,False,True,1.0,False,1.0,False,2,1,-6.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Davion Mitchell,MIA,ast,9.5,-110,-120,5.0,15.0,18.1,5.0,4.5,0.432,-0.092,0.023,False,False,1.0,False,1.0,False,2,1,10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Darius Acuff Jr.,SAC,ast,8.5,-135,105,5.0,16.0,19.4,4.0,3.5,0.442,-0.132,0.07,False,False,1.58,True,1.0,False,2,1,-10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Giannis Antetokounmpo,MIA,ast,8.5,114,-145,6.0,15.0,16.2,3.0,3.3,0.587,0.119,-0.178,False,False,1.18,False,3.0,True,2,1,10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Zach LaVine,SAC,ast,4.5,135,-175,3.0,15.0,17.1,2.0,1.7,0.475,0.05,-0.111,False,False,1.0,False,2.0,False,2,1,-10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Domantas Sabonis,SAC,ast,3.5,-180,140,2.0,16.0,17.1,2.0,2.2,0.59,-0.053,-0.007,False,False,1.39,False,1.0,False,2,1,-10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Bam Adebayo,MIA,ast,2.5,-110,-120,1.0,18.0,19.2,2.0,1.5,0.434,-0.09,0.02,True,False,1.33,False,0.0,False,2,1,10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Darius Acuff Jr.,SAC,pts,29.5,-130,100,17.0,16.0,19.4,13.0,14.6,0.602,0.037,-0.102,False,False,1.58,True,1.0,False,2,1,-10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Giannis Antetokounmpo,MIA,pts,28.5,-120,-110,15.0,15.0,16.2,14.0,14.2,0.502,-0.044,-0.025,False,False,1.18,False,3.0,True,2,1,10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Bam Adebayo,MIA,pts,23.5,-120,-110,14.0,18.0,19.2,10.0,12.1,0.664,0.118,-0.187,False,False,1.33,False,0.0,False,2,1,10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Domantas Sabonis,SAC,pts,16.5,-125,-105,10.0,16.0,17.1,7.0,8.3,0.645,0.09,-0.157,False,False,1.39,False,1.0,False,2,1,-10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Zach LaVine,SAC,pts,14.5,-120,-110,5.0,15.0,17.1,10.0,9.6,0.467,-0.078,0.009,False,False,1.0,False,2.0,False,2,1,-10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Davion Mitchell,MIA,pts,14.5,105,-135,7.0,15.0,18.1,8.0,8.1,0.519,0.032,-0.094,False,False,1.0,False,1.0,False,2,1,10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Klay Thompson,MIA,pts,13.5,-110,-120,6.0,12.0,13.6,8.0,7.7,0.471,-0.053,-0.017,False,False,1.0,False,0.0,False,2,1,10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",De'Andre Hunter,SAC,pts,10.5,-120,-110,3.0,17.0,19.3,8.0,7.2,0.421,-0.124,0.055,False,False,1.0,False,1.0,False,2,1,-10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Pelle Larsson,MIA,pts,10.5,-105,-125,5.0,13.0,15.0,6.0,5.9,0.499,-0.014,-0.054,False,True,1.0,False,0.0,False,2,1,10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Precious Achiuwa,SAC,pts,7.5,-140,110,2.0,16.0,15.7,6.0,5.7,0.484,-0.099,0.04,False,True,1.0,False,2.0,False,2,1,-10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Ryan Conwell,MIA,pts,6.5,-110,-120,3.0,11.0,11.4,4.0,4.7,0.637,0.113,-0.182,False,True,1.0,False,0.0,False,2,0,10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Bobby Portis,MIA,pts,6.5,100,-130,3.0,8.0,8.6,4.0,3.4,0.435,-0.065,0.0,False,True,1.0,False,0.0,False,2,0,10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Domantas Sabonis,SAC,reb,12.5,100,-130,6.0,16.0,17.1,7.0,6.5,0.453,-0.047,-0.018,False,False,1.39,False,1.0,False,2,1,-10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Bam Adebayo,MIA,reb,11.5,-110,-120,7.0,18.0,19.2,5.0,5.4,0.572,0.048,-0.118,False,False,1.33,False,0.0,False,2,1,10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Giannis Antetokounmpo,MIA,reb,8.5,-140,110,3.0,15.0,16.2,6.0,5.3,0.424,-0.16,0.1,False,False,1.18,False,3.0,True,2,1,10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Bobby Portis,MIA,reb,7.5,120,-154,5.0,8.0,8.6,3.0,2.9,0.515,0.061,-0.122,False,True,1.0,False,0.0,False,2,0,10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Precious Achiuwa,SAC,reb,6.5,-145,114,3.0,16.0,15.7,4.0,3.5,0.437,-0.155,0.096,False,True,1.0,False,2.0,False,2,1,-10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",De'Andre Hunter,SAC,reb,4.5,-105,-125,2.0,17.0,19.3,3.0,2.4,0.413,-0.099,0.031,False,False,1.0,False,1.0,False,2,1,-10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Pelle Larsson,MIA,reb,3.5,-110,-120,2.0,13.0,15.0,2.0,1.7,0.49,-0.034,-0.035,True,True,1.0,False,0.0,False,2,1,10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Darius Acuff Jr.,SAC,reb,2.5,-154,120,1.0,16.0,19.4,2.0,1.6,0.468,-0.138,0.077,False,False,1.58,True,1.0,False,2,1,-10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Zach LaVine,SAC,reb,2.5,-130,100,1.0,15.0,17.1,2.0,1.7,0.485,-0.081,0.015,False,False,1.0,False,2.0,False,2,1,-10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Davion Mitchell,MIA,reb,2.5,120,-154,1.0,15.0,18.1,2.0,1.2,0.335,-0.119,0.059,True,False,1.0,False,1.0,False,2,1,10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Klay Thompson,MIA,3pm,3.5,-135,105,2.0,12.0,13.6,2.0,1.9,0.498,-0.076,0.014,True,False,1.0,False,0.0,False,2,1,10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Darius Acuff Jr.,SAC,3pm,3.5,120,-154,2.0,16.0,19.4,2.0,1.6,0.428,-0.026,-0.034,False,False,1.58,True,1.0,False,2,1,-10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Zach LaVine,SAC,3pm,2.5,124,-160,1.0,15.0,17.1,2.0,1.3,0.358,-0.088,0.027,False,False,1.0,False,2.0,False,2,1,-10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",De'Andre Hunter,SAC,3pm,1.5,-200,154,1.0,17.0,19.3,1.0,1.1,0.603,-0.064,0.003,False,False,1.0,False,1.0,False,2,1,-10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Ryan Conwell,MIA,3pm,1.5,-140,110,1.0,11.0,11.4,1.0,1.0,0.583,-0.0,-0.059,True,True,1.0,False,0.0,False,2,0,10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Pelle Larsson,MIA,3pm,1.5,114,-145,1.0,13.0,15.0,1.0,0.7,0.453,-0.014,-0.045,True,True,1.0,False,0.0,False,2,1,10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Bobby Portis,MIA,3pm,1.5,120,-154,1.0,8.0,8.6,1.0,0.6,0.435,-0.019,-0.042,True,True,1.0,False,0.0,False,2,0,10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Davion Mitchell,MIA,3pm,0.5,-160,124,0.0,15.0,18.1,1.0,0.8,0.506,-0.109,0.047,True,False,1.0,False,1.0,False,2,1,10.0
+False,"SAC @ MIA (1:20 - 2nd, 52-62)",Bam Adebayo,MIA,3pm,0.5,114,-145,0.0,18.0,19.2,1.0,0.4,0.328,-0.139,0.08,True,False,1.33,False,0.0,False,2,1,10.0

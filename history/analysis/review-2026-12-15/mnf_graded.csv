@@ -1,0 +1,47 @@
+player,team,stat,line,over,under,now,need,exp_left,model_over,real_over,edge_over,edge_under,stale,qb_change,note,game,margin,final,y,dk_over,ret_over
+Mason Rudolph,PIT,pass_att,30.5,-135,100.0,11.0,20.0,10.0,0.03,0.434,-0.545,0.47,True,True,QB change: Mason Rudolph for Aaron Rodgers; season rates are the other QB's,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,30,0,0.5346534653465347,-1.0
+Trevor Lawrence,JAX,pass_att,28.5,-120,-115.0,13.0,16.0,17.6,0.581,0.52,0.035,-0.116,False,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",4.0,28,0,0.5048923679060665,-1.0
+Mason Rudolph,PIT,pass_cmp,18.5,105,-140.0,7.0,12.0,6.3,0.067,0.378,-0.421,0.349,True,True,QB change: Mason Rudolph for Aaron Rodgers; season rates are the other QB's,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,19,1,0.4554079696394688,1.0499999999999998
+Trevor Lawrence,JAX,pass_cmp,16.5,-115,-120.0,7.0,10.0,10.2,0.521,0.5,-0.014,-0.067,False,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",4.0,17,1,0.4951076320939335,0.8695652173913042
+Mason Rudolph,PIT,pass_int,0.5,-125,-110.0,0.0,1.0,0.1,0.071,0.426,-0.484,0.405,True,True,QB change: Mason Rudolph for Aaron Rodgers; season rates are the other QB's,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,1,1,0.5147058823529411,0.8
+Trevor Lawrence,JAX,pass_int,0.5,185,-255.0,0.0,1.0,0.3,0.289,0.32,-0.062,-0.007,False,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",4.0,1,1,0.3281719436098913,1.85
+Trevor Lawrence,JAX,pass_tds,0.5,-135,100.0,0.0,1.0,0.4,0.303,0.488,-0.272,0.197,True,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",4.0,1,1,0.5346534653465347,0.7407407407407407
+Mason Rudolph,PIT,pass_tds,0.5,110,-150.0,0.0,1.0,0.1,0.138,0.382,-0.338,0.262,True,True,QB change: Mason Rudolph for Aaron Rodgers; season rates are the other QB's,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,0,0,0.4424778761061946,-1.0
+Mason Rudolph,PIT,pass_yds,229.5,-120,-115.0,114.0,116.0,98.5,0.376,0.479,-0.169,0.089,True,True,QB change: Mason Rudolph for Aaron Rodgers; season rates are the other QB's,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,231,1,0.5048923679060665,0.8333333333333335
+Trevor Lawrence,JAX,pass_yds,194.5,-120,-115.0,90.0,105.0,124.0,0.658,0.536,0.113,-0.193,False,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",4.0,175,0,0.5048923679060665,-1.0
+Jakobi Meyers,JAX,rec_yds,79.5,-120,-115.0,55.0,25.0,50.4,0.892,0.582,0.347,-0.427,True,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",4.0,88,1,0.5048923679060665,0.8333333333333335
+DK Metcalf,PIT,rec_yds,78.5,-115,-120.0,54.0,25.0,43.1,0.821,0.56,0.286,-0.367,True,True,QB change: Mason Rudolph for Aaron Rodgers; season rates are the other QB's,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,91,1,0.4951076320939335,0.8695652173913042
+Josh Cameron,JAX,rec_yds,38.5,-115,-115.0,24.0,15.0,23.1,0.718,0.544,0.183,-0.253,False,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",4.0,49,1,0.5,0.8695652173913042
+Jaylen Warren,PIT,rec_yds,31.5,-110,-120.0,21.0,11.0,18.3,0.729,0.538,0.206,-0.275,True,True,QB change: Mason Rudolph for Aaron Rodgers; season rates are the other QB's,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,22,0,0.48987854251012153,-1.0
+Pat Freiermuth,PIT,rec_yds,25.5,-115,-120.0,12.0,14.0,14.6,0.544,0.505,0.009,-0.089,True,True,QB change: Mason Rudolph for Aaron Rodgers; season rates are the other QB's,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,52,1,0.4951076320939335,0.8695652173913042
+Brenton Strange,JAX,rec_yds,13.5,-115,-120.0,0.0,14.0,10.2,0.422,0.481,-0.113,0.032,False,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",4.0,0,0,0.4951076320939335,-1.0
+Michael Pittman Jr.,PIT,rec_yds,12.5,-115,-120.0,7.0,6.0,10.5,0.672,0.531,0.137,-0.218,True,True,QB change: Mason Rudolph for Aaron Rodgers; season rates are the other QB's,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,7,0,0.4951076320939335,-1.0
+Germie Bernard,PIT,rec_yds,10.5,-115,-115.0,0.0,11.0,9.8,0.484,0.497,-0.051,-0.018,True,True,QB change: Mason Rudolph for Aaron Rodgers; season rates are the other QB's,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,26,1,0.5,0.8695652173913042
+Brian Thomas Jr,JAX,rec_yds,6.5,-115,-115.0,0.0,7.0,3.5,0.349,0.47,-0.186,0.116,False,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",4.0,10,1,0.5,0.8695652173913042
+Darnell Washington,PIT,rec_yds,6.5,-115,-115.0,0.0,7.0,7.9,0.534,0.507,-0.001,-0.069,True,True,QB change: Mason Rudolph for Aaron Rodgers; season rates are the other QB's,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,6,0,0.5,-1.0
+Bhayshul Tuten,JAX,rec_yds,4.5,-120,-115.0,0.0,5.0,5.7,0.547,0.513,0.001,-0.082,False,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",4.0,0,0,0.5048923679060665,-1.0
+Rico Dowdle,PIT,rec_yds,3.5,-110,-120.0,0.0,4.0,2.6,0.452,0.482,-0.072,0.002,True,True,QB change: Mason Rudolph for Aaron Rodgers; season rates are the other QB's,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,7,1,0.48987854251012153,0.9090909090909092
+Max Hurleman,PIT,rec_yds,0.5,105,-145.0,0.0,1.0,11.4,0.725,0.506,0.237,-0.317,True,True,QB change: Mason Rudolph for Aaron Rodgers; season rates are the other QB's,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,0,0,0.4518211157215307,-1.0
+Nate Boerkircher,JAX,rec_yds,0.5,125,-170.0,0.0,1.0,3.0,0.618,0.455,0.173,-0.247,False,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",4.0,17,1,0.41379310344827586,1.25
+Jakobi Meyers,JAX,rec,7.5,100,-135.0,5.0,3.0,4.4,0.757,0.524,0.257,-0.331,True,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",4.0,9,1,0.4653465346534653,1.0
+Pat Freiermuth,PIT,rec,3.5,-130,-105.0,2.0,2.0,2.1,0.594,0.538,0.028,-0.106,True,True,QB change: Mason Rudolph for Aaron Rodgers; season rates are the other QB's,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,4,1,0.5246062992125985,0.7692307692307692
+Jaylen Warren,PIT,rec,3.5,-125,-110.0,2.0,2.0,1.9,0.552,0.522,-0.004,-0.076,True,True,QB change: Mason Rudolph for Aaron Rodgers; season rates are the other QB's,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,3,0,0.5147058823529411,-1.0
+DK Metcalf,PIT,rec,3.5,145,-195.0,1.0,3.0,1.5,0.205,0.346,-0.203,0.134,True,True,QB change: Mason Rudolph for Aaron Rodgers; season rates are the other QB's,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,3,0,0.381753477838887,-1.0
+Josh Cameron,JAX,rec,2.5,110,-145.0,1.0,2.0,1.3,0.365,0.43,-0.111,0.043,False,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",4.0,5,1,0.4458598726114649,1.1
+Michael Pittman Jr.,PIT,rec,1.5,-165,120.0,1.0,1.0,1.1,0.657,0.594,0.035,-0.112,True,True,QB change: Mason Rudolph for Aaron Rodgers; season rates are the other QB's,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,1,0,0.5780254777070064,-1.0
+Brenton Strange,JAX,rec,1.5,100,-135.0,0.0,2.0,1.0,0.274,0.427,-0.226,0.152,False,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",4.0,0,0,0.4653465346534653,-1.0
+Germie Bernard,PIT,rec,1.5,100,-135.0,0.0,2.0,0.9,0.228,0.418,-0.272,0.198,True,True,QB change: Mason Rudolph for Aaron Rodgers; season rates are the other QB's,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,3,1,0.4653465346534653,1.0
+Rico Dowdle,PIT,rec,0.5,-190,140.0,0.0,1.0,0.6,0.464,0.582,-0.191,0.119,True,True,QB change: Mason Rudolph for Aaron Rodgers; season rates are the other QB's,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,3,1,0.611260053619303,0.5263157894736841
+Darnell Washington,PIT,rec,0.5,-185,135.0,0.0,1.0,0.5,0.39,0.561,-0.259,0.184,True,True,QB change: Mason Rudolph for Aaron Rodgers; season rates are the other QB's,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,1,1,0.6040291767974991,0.5405405405405406
+Bhayshul Tuten,JAX,rec,0.5,-170,125.0,0.0,1.0,0.6,0.443,0.558,-0.187,0.113,False,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",4.0,0,0,0.5862068965517241,-1.0
+Brian Thomas Jr,JAX,rec,0.5,-155,115.0,0.0,1.0,0.3,0.254,0.504,-0.354,0.281,True,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",4.0,1,1,0.5665108372290694,0.6451612903225805
+Max Hurleman,PIT,rec,0.5,-105,-130.0,0.0,1.0,0.8,0.528,0.486,0.016,-0.093,True,True,QB change: Mason Rudolph for Aaron Rodgers; season rates are the other QB's,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,0,0,0.47539370078740156,-1.0
+Nate Boerkircher,JAX,rec,0.5,115,-155.0,0.0,1.0,0.3,0.261,0.399,-0.204,0.131,False,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",4.0,1,1,0.43348916277093075,1.15
+Bhayshul Tuten,JAX,rush_att,18.5,-105,-130.0,10.0,9.0,10.5,0.632,0.507,0.12,-0.198,False,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",4.0,20,1,0.47539370078740156,0.9523809523809523
+Jaylen Warren,PIT,rush_att,12.5,-140,105.0,5.0,8.0,7.3,0.43,0.522,-0.153,0.082,False,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,13,1,0.5445920303605313,0.7142857142857144
+Rico Dowdle,PIT,rush_att,5.5,-165,120.0,2.0,4.0,3.2,0.394,0.541,-0.229,0.152,False,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,6,1,0.5780254777070064,0.606060606060606
+Bhayshul Tuten,JAX,rush_yds,73.5,-120,-115.0,45.0,29.0,43.4,0.793,0.562,0.247,-0.328,False,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",4.0,79,1,0.5048923679060665,0.8333333333333335
+J.K. Dobbins,JAX,rush_yds,62.5,-115,-115.0,42.0,21.0,31.5,0.844,0.569,0.309,-0.379,True,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",4.0,47,0,0.5,-1.0
+Jaylen Warren,PIT,rush_yds,42.5,-115,-115.0,16.0,27.0,27.2,0.512,0.502,-0.023,-0.047,False,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,42,0,0.5,-1.0
+Rico Dowdle,PIT,rush_yds,16.5,-120,-115.0,5.0,12.0,11.9,0.511,0.506,-0.034,-0.046,False,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,8,0,0.5048923679060665,-1.0
+Mason Rudolph,PIT,rush_yds,2.5,-120,-110.0,0.0,3.0,0.9,0.291,0.466,-0.254,0.185,True,False,,"PIT @ JAX (3:13 - 2nd, 6-10)",-4.0,6,1,0.5101214574898786,0.8333333333333335

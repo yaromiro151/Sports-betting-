@@ -1,0 +1,80 @@
+game,market,line,pick,dk,pin,fair,ev,best_other,n_books
+Barcelona v Manchester City,h2h,,Barcelona,105,103,0.48,-0.015,109,32
+AS Roma v Sporting Lisbon,h2h,,AS Roma,-215,-220,0.667,-0.023,-189,32
+AEK Athens v Galatasaray,h2h,,AEK Athens,155,155,0.383,-0.024,165,31
+Aston Villa v Paris Saint Germain,draw_no_bet,,Paris Saint Germain,-210,-215,0.66,-0.026,-205,5
+Barcelona v Manchester City,btts,,No,260,258,0.27,-0.027,285,8
+Manchester United v RB Leipzig,btts,,No,245,244,0.281,-0.03,255,9
+Napoli v Club Brugge,btts,,No,225,224,0.299,-0.03,235,8
+Napoli v Club Brugge,totals,4.5,Under,-220,-225,0.666,-0.031,-214,8
+Aston Villa v Paris Saint Germain,totals,3.5,Over,110,110,0.462,-0.031,116,18
+Bayern Munich v Slavia Praha,totals,3.5,Over,-170,-176,0.609,-0.033,-149,8
+Barcelona v Manchester City,totals,3.5,Over,-130,-126,0.545,-0.035,-115,21
+Napoli v Club Brugge,h2h,,Napoli,-135,-135,0.554,-0.036,-122,32
+Manchester United v RB Leipzig,totals,4.5,Under,-225,-225,0.667,-0.037,-224,8
+AS Roma v Sporting Lisbon,totals,2.5,Over,-240,-244,0.68,-0.037,-232,10
+AEK Athens v Galatasaray,totals,3.5,Over,165,165,0.363,-0.037,172,9
+Aston Villa v Paris Saint Germain,totals,2.5,Over,-220,-222,0.661,-0.038,-223,10
+Aston Villa v Paris Saint Germain,h2h,,Paris Saint Germain,-105,-102,0.492,-0.039,105,32
+Manchester United v RB Leipzig,h2h,,Manchester United,105,108,0.469,-0.039,112,32
+Aston Villa v Paris Saint Germain,h2h,,Draw,280,286,0.253,-0.04,300,32
+Manchester United v RB Leipzig,h2h,,Draw,310,317,0.234,-0.041,335,32
+Manchester United v RB Leipzig,draw_no_bet,,RB Leipzig,145,147,0.391,-0.041,152,6
+Bayern Munich v Slavia Praha,draw_no_bet,,Bayern Munich,-4000,-2257,0.934,-0.042,-2000,5
+Napoli v Club Brugge,draw_no_bet,,Napoli,-290,-279,0.712,-0.042,-286,5
+Bayern Munich v Slavia Praha,totals,4.5,Under,-160,-161,0.589,-0.043,-150,16
+Manchester United v RB Leipzig,totals,3.5,Under,100,102,0.479,-0.043,110,21
+AEK Athens v Galatasaray,totals,2.5,Over,-150,-146,0.574,-0.043,-134,18
+AS Roma v Sporting Lisbon,btts,,Yes,-185,-180,0.621,-0.043,-169,9
+Barcelona v Manchester City,totals,4.5,Over,170,172,0.354,-0.044,180,8
+AS Roma v Sporting Lisbon,draw_no_bet,,AS Roma,-575,-526,0.814,-0.044,-481,6
+Barcelona v Manchester City,draw_no_bet,,Barcelona,-185,-179,0.621,-0.044,-178,5
+AEK Athens v Galatasaray,btts,,No,145,148,0.39,-0.045,160,8
+Bayern Munich v Slavia Praha,h2h,,Draw,800,815,0.106,-0.045,900,32
+Bayern Munich v Slavia Praha,h2h,,Bayern Munich,-700,-620,0.836,-0.045,-492,32
+Aston Villa v Paris Saint Germain,btts,,No,200,204,0.318,-0.046,210,8
+Barcelona v Manchester City,h2h,,Draw,310,319,0.233,-0.046,333,32
+Barcelona v Manchester City,totals,4.5,Under,-210,-204,0.646,-0.046,-200,8
+AS Roma v Sporting Lisbon,totals,3.5,Over,100,103,0.476,-0.047,112,21
+Napoli v Club Brugge,totals,3.5,Under,100,103,0.476,-0.047,110,22
+Barcelona v Manchester City,totals,2.5,Over,-330,-314,0.73,-0.048,-296,10
+AEK Athens v Galatasaray,h2h,,Galatasaray,175,182,0.346,-0.048,188,31
+Manchester United v RB Leipzig,h2h,,RB Leipzig,220,228,0.297,-0.049,245,32
+Bayern Munich v Slavia Praha,btts,,No,110,113,0.452,-0.051,120,8
+Napoli v Club Brugge,h2h,,Draw,330,337,0.221,-0.051,360,32
+Manchester United v RB Leipzig,draw_no_bet,,Manchester United,-180,-170,0.609,-0.053,-180,6
+AEK Athens v Galatasaray,totals,3.5,Under,-205,-195,0.637,-0.053,-200,9
+Bayern Munich v Slavia Praha,totals,4.5,Over,130,132,0.411,-0.054,135,16
+Barcelona v Manchester City,totals,2.5,Under,250,257,0.27,-0.056,260,10
+AS Roma v Sporting Lisbon,totals,3.5,Under,-125,-118,0.524,-0.058,-115,21
+Napoli v Club Brugge,totals,3.5,Over,-125,-118,0.524,-0.058,-114,22
+AEK Athens v Galatasaray,btts,,Yes,-185,-171,0.61,-0.06,-169,8
+Bayern Munich v Slavia Praha,totals,3.5,Under,140,144,0.391,-0.061,148,8
+Napoli v Club Brugge,btts,,Yes,-295,-264,0.701,-0.061,-244,8
+Aston Villa v Paris Saint Germain,btts,,Yes,-265,-239,0.682,-0.061,-227,8
+Bayern Munich v Slavia Praha,btts,,Yes,-140,-132,0.548,-0.061,-122,8
+AEK Athens v Galatasaray,draw_no_bet,,AEK Athens,-125,-117,0.521,-0.062,-116,5
+Barcelona v Manchester City,btts,,Yes,-350,-307,0.73,-0.062,-294,8
+Manchester United v RB Leipzig,totals,3.5,Over,-125,-117,0.521,-0.062,-114,21
+Manchester United v RB Leipzig,btts,,Yes,-330,-290,0.719,-0.063,-263,9
+Aston Villa v Paris Saint Germain,totals,3.5,Under,-135,-125,0.538,-0.063,-118,18
+AEK Athens v Galatasaray,totals,2.5,Under,120,127,0.426,-0.063,126,18
+AEK Athens v Galatasaray,h2h,,Draw,245,260,0.271,-0.065,260,31
+AEK Athens v Galatasaray,draw_no_bet,,Galatasaray,-105,102,0.479,-0.065,100,5
+Manchester United v RB Leipzig,totals,4.5,Over,180,189,0.333,-0.067,195,8
+Aston Villa v Paris Saint Germain,totals,2.5,Under,175,183,0.339,-0.068,194,10
+Barcelona v Manchester City,totals,3.5,Under,105,115,0.455,-0.068,110,21
+Aston Villa v Paris Saint Germain,h2h,,Aston Villa,265,282,0.255,-0.069,290,32
+AS Roma v Sporting Lisbon,totals,2.5,Under,190,199,0.32,-0.071,205,10
+Barcelona v Manchester City,draw_no_bet,,Manchester City,145,155,0.379,-0.071,150,5
+AS Roma v Sporting Lisbon,btts,,No,145,155,0.379,-0.072,162,9
+AS Roma v Sporting Lisbon,draw_no_bet,,Sporting Lisbon,400,422,0.186,-0.072,410,6
+Bayern Munich v Slavia Praha,h2h,,Slavia Praha,1500,1575,0.058,-0.073,2000,32
+Napoli v Club Brugge,h2h,,Club Brugge,310,328,0.225,-0.076,340,32
+AS Roma v Sporting Lisbon,h2h,,Draw,390,415,0.188,-0.077,430,32
+Napoli v Club Brugge,draw_no_bet,,Club Brugge,220,236,0.288,-0.079,230,5
+Napoli v Club Brugge,totals,4.5,Over,175,188,0.334,-0.081,185,8
+Barcelona v Manchester City,h2h,,Manchester City,220,240,0.287,-0.082,245,32
+Aston Villa v Paris Saint Germain,draw_no_bet,,Aston Villa,165,184,0.34,-0.098,174,5
+AS Roma v Sporting Lisbon,h2h,,Sporting Lisbon,500,570,0.145,-0.131,600,32
+Bayern Munich v Slavia Praha,draw_no_bet,,Slavia Praha,1100,1388,0.066,-0.213,1320,5

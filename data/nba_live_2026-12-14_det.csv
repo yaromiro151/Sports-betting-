@@ -1,0 +1,43 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,foul3_late,period,starter,team_lead
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Mikel Brown Jr.,BKN,ast,6.5,145,-188,4.0,12.0,16.1,3.0,2.8,0.483,0.075,-0.136,False,True,1.0,False,2.0,False,2,1,-5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Ausar Thompson,DET,ast,4.5,110,-140,1.0,13.0,17.5,4.0,2.5,0.262,-0.214,0.155,False,False,1.0,False,0.0,False,2,1,5.0
+True,"BKN @ DET (3:02 - 2nd, 40-45)",Daniss Jenkins,DET,ast,3.5,-154,120,1.0,13.0,18.0,3.0,2.0,0.329,-0.278,0.217,False,True,1.0,False,1.0,False,2,1,5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Day'Ron Sharpe,BKN,ast,3.5,124,-160,2.0,10.0,14.5,2.0,2.1,0.584,0.138,-0.2,False,False,1.0,False,3.0,False,2,1,-5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Julius Randle,BKN,ast,3.5,140,-180,1.0,15.0,20.0,3.0,2.1,0.341,-0.076,0.017,False,False,1.0,False,1.0,False,2,1,-5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Kevin Huerter,DET,ast,2.5,110,-140,1.0,11.0,14.1,2.0,1.3,0.371,-0.105,0.045,False,True,1.0,False,1.0,False,2,0,5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Julius Randle,BKN,pts,19.5,-120,-110,7.0,15.0,20.0,13.0,12.5,0.459,-0.086,0.017,False,False,1.0,False,1.0,False,2,1,-5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Mikel Brown Jr.,BKN,pts,17.5,-115,-115,9.0,12.0,16.1,9.0,9.3,0.533,-0.002,-0.068,False,True,1.0,False,2.0,False,2,1,-5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Noah Clowney,BKN,pts,13.5,-130,100,8.0,15.0,17.1,6.0,6.7,0.596,0.031,-0.096,False,True,1.0,False,0.0,False,2,1,-5.0
+True,"BKN @ DET (3:02 - 2nd, 40-45)",John Collins,DET,pts,13.5,-125,-105,5.0,10.0,14.4,9.0,6.9,0.293,-0.263,0.195,False,False,1.0,False,2.0,False,2,1,5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Daniss Jenkins,DET,pts,13.5,-120,-110,5.0,13.0,18.0,9.0,8.2,0.427,-0.118,0.049,False,True,1.0,False,1.0,False,2,1,5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Isaiah Joe,DET,pts,12.5,-120,-110,3.0,14.0,17.6,10.0,8.7,0.381,-0.164,0.095,False,True,1.0,False,0.0,False,2,1,5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Ausar Thompson,DET,pts,10.5,-130,100,4.0,13.0,17.5,7.0,6.3,0.426,-0.139,0.074,False,False,1.0,False,0.0,False,2,1,5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Kevin Huerter,DET,pts,10.5,-125,-105,6.0,11.0,14.1,5.0,5.5,0.592,0.037,-0.105,False,True,1.0,False,1.0,False,2,0,5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Day'Ron Sharpe,BKN,pts,8.5,-145,114,5.0,10.0,14.5,4.0,5.6,0.739,0.147,-0.206,False,False,1.0,False,3.0,False,2,1,-5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Egor Demin,BKN,pts,8.5,-130,100,4.0,10.0,11.9,5.0,5.4,0.573,0.008,-0.073,False,True,1.0,False,1.0,False,2,0,-5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Duncan Robinson,DET,pts,7.5,-120,-110,0.0,12.0,16.4,8.0,7.3,0.427,-0.119,0.049,False,False,1.0,False,2.0,False,2,1,5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Tolu Smith,DET,pts,5.5,100,-130,2.0,6.0,6.9,4.0,2.6,0.27,-0.23,0.165,False,True,1.0,False,0.0,False,2,0,5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Danny Wolf,BKN,pts,4.5,-130,100,0.0,12.0,15.6,5.0,5.4,0.576,0.01,-0.076,False,True,1.0,False,2.0,False,2,1,-5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Day'Ron Sharpe,BKN,reb,8.5,-145,114,5.0,10.0,14.5,4.0,4.8,0.639,0.047,-0.107,False,False,1.0,False,3.0,False,2,1,-5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Ausar Thompson,DET,reb,8.5,100,-130,4.0,13.0,17.5,5.0,4.7,0.479,-0.021,-0.044,False,False,1.0,False,0.0,False,2,1,5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Danny Wolf,BKN,reb,6.5,105,-135,3.0,12.0,15.6,4.0,3.6,0.456,-0.032,-0.031,False,True,1.0,False,2.0,False,2,1,-5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Tolu Smith,DET,reb,5.5,-160,124,3.0,6.0,6.9,3.0,2.8,0.493,-0.122,0.06,False,True,1.0,False,0.0,False,2,0,5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Julius Randle,BKN,reb,5.5,-135,105,2.0,15.0,20.0,4.0,3.2,0.387,-0.187,0.125,False,False,1.0,False,1.0,False,2,1,-5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Noah Clowney,BKN,reb,5.5,120,-154,2.0,15.0,17.1,4.0,2.6,0.279,-0.176,0.115,False,True,1.0,False,0.0,False,2,1,-5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Isaiah Joe,DET,reb,4.5,-160,124,3.0,14.0,17.6,2.0,2.1,0.594,-0.022,-0.04,False,True,1.0,False,0.0,False,2,1,5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Duncan Robinson,DET,reb,4.5,124,-160,3.0,12.0,16.4,2.0,1.6,0.466,0.019,-0.081,False,False,1.0,False,2.0,False,2,1,5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Daniss Jenkins,DET,reb,2.5,-166,130,1.0,13.0,18.0,2.0,1.7,0.496,-0.128,0.07,False,True,1.0,False,1.0,False,2,1,5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",John Collins,DET,reb,2.5,-166,130,0.0,10.0,14.4,3.0,2.3,0.391,-0.233,0.174,False,False,1.0,False,2.0,False,2,1,5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Mikel Brown Jr.,BKN,reb,2.5,-120,-110,1.0,12.0,16.1,2.0,1.3,0.361,-0.184,0.115,False,True,1.0,False,2.0,False,2,1,-5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Egor Demin,BKN,reb,2.5,145,-188,1.0,10.0,11.9,2.0,1.0,0.28,-0.129,0.068,False,True,1.0,False,1.0,False,2,0,-5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Isaiah Joe,DET,3pm,2.5,-180,140,1.0,14.0,17.6,2.0,1.7,0.461,-0.182,0.123,False,True,1.0,False,0.0,False,2,1,5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Mikel Brown Jr.,BKN,3pm,2.5,135,-175,1.0,12.0,16.1,2.0,1.4,0.375,-0.051,-0.011,False,True,1.0,False,2.0,False,2,1,-5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Daniss Jenkins,DET,3pm,1.5,-230,175,1.0,13.0,18.0,1.0,1.2,0.636,-0.061,0.0,False,True,1.0,False,1.0,False,2,1,5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Julius Randle,BKN,3pm,1.5,-140,110,1.0,15.0,20.0,1.0,1.0,0.568,-0.015,-0.044,False,False,1.0,False,1.0,False,2,1,-5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Duncan Robinson,DET,3pm,1.5,-115,-115,0.0,12.0,16.4,2.0,1.4,0.385,-0.15,0.08,False,False,1.0,False,2.0,False,2,1,5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Noah Clowney,BKN,3pm,0.5,-188,145,0.0,15.0,17.1,1.0,0.7,0.481,-0.172,0.111,False,True,1.0,False,0.0,False,2,1,-5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Danny Wolf,BKN,3pm,0.5,-166,130,0.0,12.0,15.6,1.0,1.2,0.618,-0.006,-0.053,False,True,1.0,False,2.0,False,2,1,-5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Egor Demin,BKN,3pm,0.5,-145,114,0.0,10.0,11.9,1.0,0.7,0.461,-0.131,0.071,False,True,1.0,False,1.0,False,2,0,-5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",John Collins,DET,3pm,0.5,-135,105,0.0,10.0,14.4,1.0,0.7,0.481,-0.094,0.032,False,False,1.0,False,2.0,False,2,1,5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Kevin Huerter,DET,3pm,0.5,-110,-120,0.0,11.0,14.1,1.0,0.5,0.394,-0.13,0.06,False,True,1.0,False,1.0,False,2,0,5.0
+False,"BKN @ DET (3:02 - 2nd, 40-45)",Day'Ron Sharpe,BKN,3pm,0.5,500,-810,0.0,10.0,14.5,1.0,0.2,0.138,-0.029,-0.028,False,False,1.0,False,3.0,False,2,1,-5.0
