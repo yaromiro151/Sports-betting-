@@ -862,3 +862,33 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   - Rotowire minutes: 4.78 against 4.73 (581); Rotowire won Dec 22 (3.77 against 4.05).
 - **No new mistakes, no code changes, 235 tests pass. Nothing changed** (stakes, caps, weight, bet types and every
   BLOCK as on Dec 22).
+
+## Learning coach review 2026-12-24 (Wed Dec 23: 15 NBA games; full write-up: history/reviews/2026-12-24.md)
+- **No bet of any kind.** Bank $443.34 (Challenge 6-8). Third day at 0.10: 5 sides staked at 11:47 and 9 at pre-tip, all
+  BLOCK. The gate read the `-pretip` board. As if bet, the 11 distinct sides went 5-6, -1.18u. Vucevic, Bona (pts),
+  Porter Jr. and Gordon lost on role or history misreads the BLOCKs named.
+- **Halftime trigger, first multi-game rows:** 15 of 15 games. Rows 2 and 3 fired at the first halftime with the slow
+  game 1:34 and 0:25 short (HOU @ PHI 5:34, TOR @ MEM 4:25). No game was lost and no false wave warning printed.
+- **Halftime:** the playbook overs at $0 went 2-0, +1.60u (McDaniels, Toppin). The $0 drops are 7-5, +0.82u over Dec
+  20-23, and the playbook is 21-23 since the minutes blend (44).
+  - Score-filter BLOCKs went 15-7: up 6+ 11-3 (all three losses by one), down 6+ 4-4.
+- **Score filter, up 6+, at its test size:** 34 gate lines, 27-7, +16.10u. Hit 79% (95% 63-90%) against a 54% break-even;
+  return +47% (95% +24% to +73% by team-game).
+  - The original sample (Nov 25 - Dec 8) had all overs up 6+ at -9% (373), and the same kind of line 15-17, -13% (32).
+    Pooled it's +18%, and the interval crosses zero.
+  - Proposed to the user as BLOCK to WARN (#9, low-medium confidence). Every line was a $0 stake at 0.10. Down 6+:
+    7-13, -37% (20).
+- **Live:** model 0.2453 against DK 0.2440 (558). Pooled best weight Dec 16-23 about 0.17 (2,464), flat from 0.10 to 0.25.
+- **What 0.10 dropped:** a 0.20 gate could have passed 3-2 at 11:47 and 3-0 at pre-tip (+4.81u, other BLOCKs not
+  re-run), plus +1.60u at halftime.
+- **News:** the 8 official "Available" non-players were 7 two-way / G League rows (printed that way on the report) and
+  one end-of-bench player. Not a data error.
+  - Without the G League rows, Available played 64 of 69 and official Out 0 of 454 (0 of 293 rotation players). The
+    grade now prints the split.
+  - ESPN beat official Questionable on 3 of 4 Outs (Poeltl, Gillespie, Biberovic sat; Draymond played).
+- **Rotowire minutes:** 4.91 against 4.71 (745), now worse than the last 10. The blend is 4.2% better.
+- **Late line move (Dec 7-23):** unders after a 1+ rise 43.1% against 46.4% (469); overs after a 1+ fall 37.6% against
+  46.0% (484).
+- **Shadows:** gap overs 269 graded, 48.7% against 57.2%, -15.1%; nine of ten nights lost.
+- **No new mistakes.** Reporting change in `newsfeed.grade` (G League split), 3 tests; 238 pass. **Nothing changed:**
+  stakes, caps, weight, bet types and every BLOCK as on Dec 23.

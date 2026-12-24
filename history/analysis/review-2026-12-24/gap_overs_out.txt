@@ -1,0 +1,74 @@
+rows by date: {'2026-12-14': 31, '2026-12-15': 5, '2026-12-16': 64, '2026-12-17': 6, '2026-12-18': 46, '2026-12-19': 8, '2026-12-20': 26, '2026-12-21': 31, '2026-12-22': 12, '2026-12-23': 48} | ungraded: 8 ['Terrence Shannon Jr.', 'Landry Shamet', 'Landry Shamet', 'Baylor Scheierman', 'Victor Wembanyama', 'Dillon Brooks', 'Bones Hyland', 'Patrick Williams']
+             n   W    hit        ci95  break_even    roi  units  model  books
+date                                                                         
+2026-12-14  31  16  0.516   0.34-0.69       0.574 -0.084  -2.60  0.621  0.537
+2026-12-15   5   2  0.400  -0.03-0.83       0.586 -0.324  -1.62  0.614  0.553
+2026-12-16  63  26  0.413   0.29-0.53       0.564 -0.273 -17.20  0.622  0.530
+2026-12-17   6   3  0.500   0.10-0.90       0.583 -0.121  -0.73  0.590  0.549
+2026-12-18  43  23  0.535   0.39-0.68       0.576 -0.082  -3.51  0.623  0.538
+2026-12-19   8   4  0.500   0.15-0.85       0.583 -0.113  -0.90  0.645  0.547
+2026-12-20  26  12  0.462   0.27-0.65       0.561 -0.171  -4.45  0.599  0.524
+2026-12-21  28  14  0.500   0.31-0.69       0.562 -0.119  -3.34  0.620  0.531
+2026-12-22  12   8  0.667   0.40-0.93       0.597  0.111   1.33  0.587  0.560
+2026-12-23  47  23  0.489   0.35-0.63       0.582 -0.163  -7.65  0.605  0.542
+             n   W    hit       ci95  break_even    roi  units  model  books
+stat clean                                                                  
+ast  False  70  35  0.500  0.38-0.62       0.587 -0.148 -10.39  0.615  0.553
+     True   90  43  0.478  0.37-0.58       0.577 -0.173 -15.60  0.599  0.541
+reb  False  43  22  0.512  0.36-0.66       0.555 -0.086  -3.69  0.629  0.515
+     True   66  31  0.470  0.35-0.59       0.563 -0.167 -11.00  0.628  0.525
+        n   W    hit       ci95  break_even    roi  units  model  books
+stat                                                                   
+ast   160  78  0.488  0.41-0.56       0.581 -0.162 -25.99  0.606  0.547
+reb   109  53  0.486  0.39-0.58       0.560 -0.135 -14.69  0.628  0.521
+all {'n': 269, 'W': 131, 'hit': 0.487, 'ci95': '0.43-0.55', 'break_even': 0.572, 'roi': -0.151, 'units': -40.68, 'model': 0.615, 'books': 0.536}
+     game             player stat  line  over   mu  model_over  cons_over  clean  actual result  profit
+DET @ ATL         Isaiah Joe  ast   2.5  -149  3.7       0.670   0.545546  False     2.0      L  -1.000
+DET @ ATL       Zuby Ejiofor  reb   3.5  -152  4.3       0.599   0.573143  False     9.0      W   0.658
+CHA @ ORL     Brandon Miller  ast   2.5  -171  3.5       0.634   0.578422  False     3.0      W   0.585
+CHA @ ORL    Dennis Schroder  ast   2.5  -163  4.0       0.720   0.565447   True     4.0      W   0.613
+CHA @ ORL      Grayson Allen  ast   2.5  -150  3.4       0.631   0.568897  False     1.0      L  -1.000
+CHA @ ORL           Naz Reid  reb   8.5  -114 10.3       0.642   0.498926  False     9.0      W   0.877
+CLE @ WSH   Donovan Mitchell  ast   4.5  -145  5.9       0.642   0.555885   True     6.0      W   0.690
+POR @ BOS      Neemias Queta  ast   1.5  -187  2.5       0.688   0.601924  False     2.0      W   0.535
+POR @ BOS  Baylor Scheierman  ast   1.5  -149  1.8       0.516   0.527357  False     1.0      L  -1.000
+POR @ BOS  Baylor Scheierman  reb   4.5   113  6.2       0.700   0.436606  False     4.0      L  -1.000
+ SA @ BKN       Dylan Harper  ast   4.5  -153  5.4       0.588   0.572461  False     2.0      L  -1.000
+ SA @ BKN  Victor Wembanyama  ast   2.5  -140  3.1       0.573   0.532203   True     0.0      L  -1.000
+ SA @ BKN         Danny Wolf  ast   1.5  -170  1.9       0.535   0.581622   True     0.0      L  -1.000
+ SA @ BKN  Julian Champagnie  ast   1.5  -154  1.8       0.507   0.577695   True     2.0      W   0.649
+ SA @ BKN      Tobias Harris  reb   4.5  -148  5.8       0.655   0.525380   True     8.0      W   0.676
+ SA @ BKN    Mikel Brown Jr.  reb   2.5  -114  3.0       0.549   0.527722  False     1.0      L  -1.000
+CHI @ MIA          Tre Jones  ast   4.5  -104  5.4       0.579   0.512449   True     6.0      W   0.962
+CHI @ MIA      Pelle Larsson  ast   2.5  -149  3.0       0.551   0.569334   True     4.0      W   0.671
+CHI @ MIA        Josh Giddey  reb   6.5  -144  7.8       0.615   0.547775  False     7.0      W   0.694
+CHI @ MIA        Isaac Okoro  reb   2.5  -158  3.1       0.577   0.558148  False     1.0      L  -1.000
+CHI @ MIA    Davion Mitchell  reb   2.5  -125  3.0       0.558   0.500399  False     2.0      L  -1.000
+HOU @ PHI     Alperen Sengun  ast   6.5  -142  8.2       0.640   0.551073   True     7.0      W   0.704
+HOU @ PHI          Dean Wade  ast   1.5  -161  1.9       0.558   0.574801  False     2.0      W   0.621
+HOU @ PHI         Tari Eason  ast   1.5  -140  2.0       0.560   0.552085  False     1.0      L  -1.000
+HOU @ PHI      Fred VanVleet  reb   2.5  -145  3.1       0.581   0.559291  False     3.0      W   0.690
+UTAH @ NY         Ace Bailey  ast   1.5  -159  1.8       0.507   0.570406   True     1.0      L  -1.000
+UTAH @ NY    Lauri Markkanen  ast   1.5  -152  1.8       0.515   0.563796   True     1.0      L  -1.000
+UTAH @ NY   Brice Sensabaugh  reb   3.5   115  4.8       0.678   0.451588  False     2.0      L  -1.000
+TOR @ MEM     Cameron Boozer  ast   3.5  -103  4.7       0.642   0.481343   True     6.0      W   0.971
+TOR @ MEM     Ja'Kobe Walter  ast   1.5  -163  2.0       0.582   0.581266  False     0.0      L  -1.000
+TOR @ MEM     Cameron Boozer  reb   6.5  -104  7.9       0.633   0.485097   True     5.0      L  -1.000
+MIN @ MIL    Jaden McDaniels  reb   5.5  -149  7.1       0.665   0.551793   True     6.0      W   0.671
+ OKC @ NO        Derik Queen  reb   5.5  -149  6.8       0.634   0.535027   True     6.0      W   0.671
+ OKC @ NO     Jeremiah Fears  reb   3.5  -156  4.3       0.595   0.562564   True     5.0      W   0.641
+ OKC @ NO        Jalen Green  reb   3.5  -150  4.2       0.585   0.555146   True     0.0      L  -1.000
+IND @ PHX    Andrew Nembhard  reb   2.5  -152  3.0       0.549   0.552378  False     5.0      W   0.658
+DEN @ LAL     Quentin Grimes  ast   2.5   115  3.3       0.612   0.439551   True     2.0      L  -1.000
+DEN @ LAL     Walker Kessler  ast   1.5  -157  2.4       0.657   0.590416   True     0.0      L  -1.000
+DEN @ LAL       Jake LaRavia  ast   1.5  -142  2.3       0.648   0.545340   True     0.0      L  -1.000
+DEN @ LAL  Derrick Jones Jr.  reb   3.5   101  4.7       0.657   0.455872  False     4.0      W   1.010
+DEN @ LAL    Cameron Johnson  reb   2.5  -158  3.6       0.662   0.565502   True     5.0      W   0.633
+DEN @ LAL     Quentin Grimes  reb   2.5  -141  3.5       0.650   0.531853  False     4.0      W   0.709
+DEN @ LAL    Ziaire Williams  reb   2.5  -129  3.0       0.552   0.503725   True     1.0      L  -1.000
+ GS @ LAC     Darius Garland  ast   6.5  -145  8.0       0.623   0.557548  False     2.0      L  -1.000
+ GS @ LAC Brandin Podziemski  ast   3.5  -132  4.6       0.633   0.543472  False     1.0      L  -1.000
+ GS @ LAC    Yaxel Lendeborg  ast   3.5  -132  4.3       0.585   0.547548  False     8.0      W   0.758
+ GS @ LAC       Kobe Sanders  ast   1.5  -193  1.8       0.509   0.603901   True     0.0      L  -1.000
+nights: 10 lost: 9
+before Dec 23: {'n': 222, 'W': 108, 'hit': 0.486, 'ci95': '0.42-0.55', 'break_even': 0.571, 'roi': -0.149, 'units': -33.02, 'model': 0.617, 'books': 0.535}

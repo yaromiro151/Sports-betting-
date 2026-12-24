@@ -29,6 +29,10 @@ ROOT = Path(__file__).resolve().parent.parent
 LOG = ROOT / "history" / "shadow_news.csv"
 GRADED = ROOT / "history" / "shadow_news_graded.csv"
 STATUSES = ("Out", "Doubtful", "Questionable", "Probable", "Available")
+# Dec 24 review: the report prints two-way and assigned players as "Available GLeague-Two-Way" or "Available
+# GLeague-OnAssignment". They rarely play (Dec 23: 7 of the 8 Available rows that didn't play; Dec 15-23: 1 of 13
+# played), so the morning grade shows them apart from the rotation.
+GLEAGUE = re.compile(r"G\s*League", re.I)
 COLS = ["ts_utc", "day", "source", "report", "gdate", "game", "team", "player", "key", "status", "reason",
         "starter", "pct_play", "proj_min"]
 # Rotowire abbreviations that differ from ours (ESPN's)
@@ -348,6 +352,13 @@ def grade(day: str, box: pd.DataFrame | None = None, log: pd.DataFrame | None = 
     for src in ("official", "espn"):
         s = g[g.source == src]
         res[src] = {st: f"{int(x.played.sum())}/{len(x)} played" for st, x in s.groupby("status")}
+    o_rows = g[g.source == "official"]
+    reason = o_rows["reason"] if "reason" in o_rows else pd.Series("", index=o_rows.index)
+    gl = reason.fillna("").astype(str).str.contains(GLEAGUE)
+    if gl.any():   # the same counts with two-way / assigned players apart (Dec 24 review)
+        res["official_gleague"] = {st: f"{int(x.played.sum())}/{len(x)} played" for st, x in o_rows[gl].groupby("status")}
+        res["official_ex_gleague"] = {st: f"{int(x.played.sum())}/{len(x)} played"
+                                      for st, x in o_rows[~gl].groupby("status")}
     # where the official report and ESPN disagreed, who was right about playing
     o = g[g.source == "official"].set_index("key")
     e = g[g.source == "espn"].set_index("key")

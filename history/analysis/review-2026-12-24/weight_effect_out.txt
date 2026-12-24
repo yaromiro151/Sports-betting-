@@ -1,0 +1,154 @@
+
+data/priced_2026-12-23.csv: 613 props, 1226 sides; staked at 0.20: 66, at 0.10: 5
+  0.20-staked sides as if bet (1u each): 26-38, -14.67u; raw-edge BLOCKed anyway: 33 of 66
+  of those, not raw-edge BLOCKed: 32, 17-15, +0.94u
+  clear both the raw-edge BLOCK and the bet-type switches ([['nba', 'pts', 'over'], ['nba', '3pm', 'over'], ['nba', 'pts', 'under'], ['nba', 'reb', 'under']]): 5, 3-2, +1.64u: [('Scoot Henderson', 'ast', 'under', 2.5), ('Zaccharie Risacher', '3pm', 'under', 1.5), ('Luguentz Dort', '3pm', 'under', 1.5), ('Jamal Shead', 'ast', 'under', 5.5), ('Allen Graves', '3pm', 'under', 0.5)]
+                  player stat  side  line  price  model_p  raw_edge  raw_block  s20  s10  final   won  units
+               Adem Bona  pts under   5.5    106    0.929     0.472       True    5    5    8.0 False -1.000
+               Adem Bona  reb under   6.5   -130    0.925     0.396       True    5    1    5.0  True  0.769
+          Nikola Vucevic  pts under  10.5   -128    0.919     0.390       True    5    2   16.0 False -1.000
+            Aaron Gordon  pts under  13.5   -121    0.873     0.356       True    5    1   19.0 False -1.000
+       Baylor Scheierman  pts  over   6.5    107    0.778     0.322       True    9    1    6.0 False -1.000
+              Sam Hauser  pts  over   5.5   -136    0.865     0.321       True    9    0    0.0 False -1.000
+          Nikola Vucevic  reb under   7.5   -114    0.815     0.316       True    5    0    8.0 False -1.000
+       Derrick Jones Jr.  pts  over   7.5   -120    0.830     0.315       True    9    0   12.0  True  0.833
+            Allen Graves  pts under   8.5   -113    0.815     0.315       True    5    0    3.0  True  0.885
+    Terrence Shannon Jr.  pts  over  11.5   -109    0.799     0.307       True    8    0    NaN   NaN    NaN
+          Quentin Grimes  pts  over   9.5   -109    0.795     0.302       True    8    0    4.0 False -1.000
+           DeMar DeRozan  pts  over   6.5   -125    0.826     0.302       True    8    0    0.0 False -1.000
+         Craig Porter Jr  pts under   4.5   -118    0.812     0.302       True    5    0    8.0 False -1.000
+         Scoot Henderson  pts under  14.5   -106    0.785     0.300       True    5    0    7.0  True  0.943
+             Jamal Shead  pts under   9.5   -130    0.826     0.293       True    5    0   14.0 False -1.000
+           Luguentz Dort  pts under  11.5   -102    0.763     0.288       True    5    0   27.0 False -1.000
+       Morez Johnson Jr.  pts under  10.5    100    0.741     0.269       True    5    0   14.0 False -1.000
+         Anfernee Simons  ast under   1.5   -132    0.797     0.265       True    5    0    2.0 False -1.000
+         Lauri Markkanen  pts under  18.5   -107    0.750     0.262       True    5    0   30.0 False -1.000
+       Baylor Scheierman  reb  over   4.5    113    0.700     0.260       True    5    0    4.0 False -1.000
+           Corey Kispert  pts under  12.5   -107    0.744     0.256       True    5    0   16.0 False -1.000
+           Carter Bryant  reb under   4.5   -153    0.814     0.248       True    4    0    1.0  True  0.654
+      Christian Anderson  pts  over   5.5   -134    0.787     0.247       True    5    0    2.0 False -1.000
+        Kevin Porter Jr.  ast under   3.5   -170    0.833     0.244       True    3    0    3.0  True  0.588
+        Brice Sensabaugh  reb  over   3.5    115    0.678     0.243       True    4    0    2.0 False -1.000
+           Dyson Daniels  pts under  10.5   -121    0.747     0.231      False    4    0    2.0  True  0.826
+             Kel'el Ware  reb under   9.5   -111    0.715     0.222      False    3    0   19.0 False -1.000
+              Isaiah Joe  pts under  14.5   -126    0.744     0.218      False    3    0   17.0 False -1.000
+      Zaccharie Risacher  reb under   4.5    105    0.673     0.216      False    3    0    7.0 False -1.000
+         Anfernee Simons  pts under  10.5   -124    0.734     0.212      False    3    0   12.0 False -1.000
+        Precious Achiuwa  reb under   7.5   -123    0.725     0.209      False    2    0    7.0  True  0.813
+             Nic Claxton  reb under   6.5   -110    0.697     0.207      False    2    0    9.0 False -1.000
+            Jrue Holiday  pts under  14.5   -115    0.709     0.205      False    3    0   15.0 False -1.000
+             Deni Avdija  pts under  23.5   -118    0.715     0.205      False    3    0   27.0 False -1.000
+         Dejounte Murray  pts under  15.5   -113    0.703     0.203      False    3    0    3.0  True  0.885
+            Kobe Sanders  reb under   2.5    103    0.664     0.202      False    2    0    4.0 False -1.000
+              Isaiah Joe  reb under   2.5    127    0.614     0.201      False    3    0    1.0  True  1.270
+          Cameron Boozer  pts  over  13.5   -112    0.699     0.200       True    3    0    9.0 False -1.000
+              Coby White  reb under   3.5   -139    0.744     0.199      False    1    0    2.0  True  0.719
+         Scoot Henderson  ast under   2.5   -105    0.678     0.198      False    2    0    4.0 False -1.000
+            Jordan Walsh  pts  over   4.5   -116    0.704     0.197       True    3    0    7.0  True  0.862
+            Kobe Sanders  pts under   8.5   -126    0.721     0.195      False    2    0   16.0 False -1.000
+      Zaccharie Risacher  3pm under   1.5   -121    0.707     0.195      False    1    0    0.0  True  0.826
+            Caleb Martin  reb under   3.5    102    0.656     0.193      False    2    0    6.0 False -1.000
+       Derrick Jones Jr.  reb  over   3.5    101    0.657     0.191       True    2    0    4.0  True  1.010
+        Precious Achiuwa  pts under  12.5   -123    0.710     0.190      False    2    0   18.0 False -1.000
+               Zach Edey  pts under  10.5   -135    0.730     0.188      False    2    0    9.0  True  0.741
+            John Collins  pts under  14.5   -110    0.681     0.186      False    2    0   11.0  True  0.909
+       Kingston Flemings  pts under  12.5   -103    0.664     0.185      False    2    0   11.0  True  0.971
+          Brandon Ingram  pts under  19.5   -116    0.692     0.185      False    2    0   11.0  True  0.862
+    Collin Murray-Boyles  pts under  14.5   -108    0.672     0.183      False    2    0   14.0  True  0.926
+            R.J. Barrett  pts under  20.5   -122    0.699     0.180      False    1    0   19.0  True  0.820
+           Austin Reaves  pts  over  23.5   -106    0.663     0.178       True    2    0   18.0 False -1.000
+      Brandin Podziemski  pts  over  14.5   -119    0.690     0.178       True    1    0   24.0  True  0.840
+          Quentin Grimes  ast  over   2.5    115    0.612     0.177       True    1    0    2.0 False -1.000
+             Bam Adebayo  pts  over  20.5   -106    0.660     0.175       True    1    0    4.0 False -1.000
+Kentavious Caldwell-Pope  pts under   7.5   -129    0.704     0.173      False    1    0    5.0  True  0.775
+      Michael Porter Jr.  pts under  19.5   -106    0.658     0.173      False    1    0   11.0  True  0.943
+           Luguentz Dort  3pm under   1.5    130    0.579     0.172      False    2    0    4.0 False -1.000
+        Ryan Kalkbrenner  reb under   6.5    104    0.629     0.170      False    1    0    9.0 False -1.000
+Nickeil Alexander-Walker  pts under  23.5   -118    0.677     0.167      False    1    0   19.0  True  0.847
+             Jamal Shead  ast under   5.5    114    0.604     0.166      False    1    0    4.0  True  1.140
+               Max Strus  pts under   9.5   -108    0.655     0.165      False    1    0   18.0 False -1.000
+        Brice Sensabaugh  pts  over  11.5    100    0.626     0.154       True    1    0    8.0 False -1.000
+            Allen Graves  3pm under   0.5    167    0.498     0.146      False    1    0    0.0  True  1.670
+    Terrence Shannon Jr.  3pm  over   1.5    173    0.485     0.141      False    1    0    NaN   NaN    NaN
+
+data/priced_2026-12-23-pretip.csv: 701 props, 1402 sides; staked at 0.20: 76, at 0.10: 9
+  0.20-staked sides as if bet (1u each): 38-38, -2.10u; raw-edge BLOCKed anyway: 41 of 76
+  of those, not raw-edge BLOCKed: 35, 17-18, -1.74u
+  clear both the raw-edge BLOCK and the bet-type switches ([['nba', 'pts', 'over'], ['nba', '3pm', 'over'], ['nba', 'pts', 'under'], ['nba', 'reb', 'under']]): 3, 3-0, +3.17u: [('Brayden Burries', 'ast', 'under', 3.5), ('Zaccharie Risacher', '3pm', 'under', 1.5), ('Ryan Dunn', '3pm', 'under', 0.5)]
+                  player stat  side  line  price  model_p  raw_edge  raw_block  s20  s10  final   won  units
+               Adem Bona  pts under   5.5   -107    0.929     0.441       True    5    4    8.0 False -1.000
+          Nikola Vucevic  pts under  10.5   -121    0.919     0.402       True    5    3   16.0 False -1.000
+               Adem Bona  reb under   5.5    105    0.852     0.396       True    5    2    5.0  True  1.050
+            Aaron Gordon  pts under  13.5   -105    0.873     0.390       True    5    3   19.0 False -1.000
+              Will Riley  reb under   2.5    114    0.813     0.375       True    5    2    1.0  True  1.140
+       Baylor Scheierman  pts  over   5.5   -113    0.862     0.362       True   10    2    6.0  True  0.885
+              Sam Hauser  pts  over   6.5    112    0.782     0.337       True   10    2    0.0 False -1.000
+            Allen Graves  pts under   8.5   -103    0.815     0.336       True    5    1    3.0  True  0.971
+         Craig Porter Jr  pts under   4.5   -103    0.812     0.334       True    5    1    8.0 False -1.000
+          Quentin Grimes  pts  over   8.5   -128    0.859     0.330       True   10    0    4.0 False -1.000
+             Derik Queen  pts under  13.5   -126    0.848     0.322       True    5    0    7.0  True  0.794
+       Derrick Jones Jr.  pts  over   7.5   -117    0.830     0.322       True    9    0   12.0  True  0.855
+       Baylor Scheierman  reb  over   3.5   -117    0.824     0.320       True    8    0    4.0  True  0.855
+          Nikola Vucevic  reb under   7.5   -114    0.815     0.316       True    5    0    8.0 False -1.000
+       Morez Johnson Jr.  pts under  11.5   -124    0.817     0.295       True    5    0   14.0 False -1.000
+         Bilal Coulibaly  pts under   7.5   -105    0.764     0.281       True    5    0   15.0 False -1.000
+           Luguentz Dort  pts under  11.5   -107    0.763     0.275       True    5    0   27.0 False -1.000
+              Will Riley  pts under   8.5   -102    0.740     0.264       True    5    0    6.0  True  0.980
+         Lauri Markkanen  pts under  18.5   -107    0.750     0.262       True    5    0   30.0 False -1.000
+        Brice Sensabaugh  reb  over   3.5    124    0.678     0.260       True    5    0    2.0 False -1.000
+          Nique Clifford  reb under   3.5   -133    0.792     0.258       True    4    0    2.0  True  0.752
+           DeMar DeRozan  pts  over   7.5   -105    0.739     0.257       True    6    0    0.0 False -1.000
+      Christian Anderson  pts  over   5.5   -130    0.787     0.254       True    5    0    2.0 False -1.000
+    Collin Murray-Boyles  pts under  15.5   -110    0.741     0.247       True    5    0   14.0  True  0.909
+           Dyson Daniels  pts under  10.5   -113    0.747     0.247       True    5    0    2.0  True  0.885
+          Cameron Boozer  pts  over  12.5   -123    0.766     0.246       True    5    0    9.0 False -1.000
+         Brayden Burries  pts under  16.5   -123    0.766     0.245       True    5    0   15.0  True  0.813
+        Kevin Porter Jr.  ast under   3.5   -169    0.833     0.244       True    3    0    3.0  True  0.592
+         Scoot Henderson  pts under  14.5   -110    0.729     0.235       True    4    0    7.0  True  0.909
+       Derrick Jones Jr.  reb  over   3.5    118    0.657     0.228       True    4    0    4.0  True  1.180
+           Corey Kispert  pts under  12.5   -122    0.744     0.226      False    4    0   16.0 False -1.000
+         Brayden Burries  ast under   3.5    119    0.650     0.222      False    4    0    2.0  True  1.190
+         Kelly Oubre Jr.  reb under   4.5   -150    0.782     0.220      False    2    0    7.0 False -1.000
+            Santi Aldama  pts under  10.5   -110    0.712     0.218      False    4    0    2.0  True  0.909
+              Egor Demin  pts  over   9.5   -123    0.737     0.217       True    3    0   11.0  True  0.813
+           Carter Bryant  reb under   3.5    109    0.663     0.215      False    3    0    1.0  True  1.090
+        Kenrich Williams  reb under   5.5   -154    0.782     0.214      False    1    0    8.0 False -1.000
+             Kel'el Ware  reb under   9.5   -116    0.715     0.213      False    2    0   19.0 False -1.000
+         Bilal Coulibaly  reb under   4.5   -156    0.781     0.210      False    1    0    6.0 False -1.000
+         Dennis Schroder  ast  over   2.5   -120    0.720     0.210       True    2    0    4.0  True  0.833
+          Quentin Grimes  ast  over   2.5    133    0.612     0.210       True    3    0    2.0 False -1.000
+         Dejounte Murray  pts under  15.5   -110    0.703     0.209      False    3    0    3.0  True  0.909
+             Nic Claxton  reb under   6.5   -122    0.721     0.207      False    2    0    9.0 False -1.000
+            Allen Graves  reb under   5.5   -129    0.730     0.203      False    1    0    8.0 False -1.000
+            Kobe Sanders  pts under   8.5   -122    0.721     0.202      False    3    0   16.0 False -1.000
+          Cameron Boozer  reb  over   5.5   -140    0.748     0.202       True    1    0    5.0 False -1.000
+      Michael Porter Jr.  pts under  21.5   -112    0.700     0.201      False    3    0   11.0  True  0.893
+        Ryan Kalkbrenner  reb under   7.5   -138    0.744     0.201      False    1    0    9.0 False -1.000
+      Zaccharie Risacher  reb under   4.5   -102    0.673     0.200      False    2    0    7.0 False -1.000
+            Jordan Walsh  pts  over   4.5   -116    0.704     0.198       True    2    0    7.0  True  0.862
+          Cameron Boozer  ast  over   3.5    110    0.642     0.197       True    2    0    6.0  True  1.100
+         Brayden Burries  reb under   6.5   -103    0.671     0.196      False    2    0    7.0 False -1.000
+              A.J. Green  pts under   8.5   -125    0.720     0.196      False    2    0   12.0 False -1.000
+          Brandon Ingram  pts under  19.5   -112    0.692     0.194      False    2    0   11.0  True  0.893
+            Caleb Martin  reb under   3.5    101    0.656     0.191      False    1    0    6.0 False -1.000
+            Kobe Sanders  reb under   2.5   -103    0.664     0.189      False    1    0    4.0 False -1.000
+                Naz Reid  reb  over   8.5    106    0.642     0.188       True    2    0    9.0  True  1.060
+            Oso Ighodaro  pts under   6.5   -137    0.732     0.187      False    1    0    4.0  True  0.730
+          Nique Clifford  pts under   5.5    105    0.647     0.187      False    2    0    6.0 False -1.000
+      Zaccharie Risacher  3pm under   1.5   -125    0.707     0.187      False    1    0    0.0  True  0.800
+    Collin Murray-Boyles  reb under   6.5    110    0.632     0.185      False    2    0    6.0  True  1.100
+Nickeil Alexander-Walker  pts under  23.5   -109    0.677     0.185      False    2    0   19.0  True  0.917
+              Isaiah Joe  pts under  13.5   -107    0.672     0.184      False    2    0   17.0 False -1.000
+        Brice Sensabaugh  pts  over  10.5   -127    0.710     0.182       True    1    0    8.0 False -1.000
+             Bam Adebayo  pts  over  20.5   -103    0.660     0.182       True    2    0    4.0 False -1.000
+       Kingston Flemings  pts under  12.5   -105    0.664     0.181      False    2    0   11.0  True  0.952
+            Jordan Poole  pts  over   8.5    101    0.649     0.180       True    2    0    5.0 False -1.000
+          Bennett Stirtz  pts under  10.5   -126    0.705     0.179      False    1    0   10.0  True  0.794
+            R.J. Barrett  pts under  20.5   -123    0.699     0.178      False    1    0   19.0  True  0.813
+              Isaiah Joe  reb under   2.5    113    0.614     0.174      False    1    0    1.0  True  1.130
+             Jalen Green  pts under  17.5   -111    0.668     0.171      False    1    0   19.0 False -1.000
+          Jeremiah Fears  pts under  16.5   -115    0.675     0.171      False    1    0   24.0 False -1.000
+               Zach Edey  pts under   9.5    101    0.636     0.167      False    1    0    9.0  True  1.010
+             Rudy Gobert  ast  over   2.5    140    0.555     0.165       True    1    0    3.0  True  1.400
+           Ousmane Dieng  pts under   7.5   -105    0.645     0.163      False    1    0    0.0  True  0.952
+               Ryan Dunn  3pm under   0.5    118    0.592     0.162      False    1    0    0.0  True  1.180

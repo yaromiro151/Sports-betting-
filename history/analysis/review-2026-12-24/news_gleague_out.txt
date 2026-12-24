@@ -1,0 +1,11 @@
+== Dec 23
+  Out          all 0/114    G League 0/18    other 0/96     other, rotation (last-10 10+ min) 0/64
+  Questionable all 11/18    G League 0/0     other 11/18    other, rotation (last-10 10+ min) 9/15
+  Probable     all 1/1      G League 0/0     other 1/1      other, rotation (last-10 10+ min) 1/1
+  Available    all 13/21    G League 0/7     other 13/14    other, rotation (last-10 10+ min) 11/11
+== Dec 15-23
+  Out          all 0/640    G League 0/186   other 0/454    other, rotation (last-10 10+ min) 0/293
+  Doubtful     all 0/8      G League 0/3     other 0/5      other, rotation (last-10 10+ min) 0/4
+  Questionable all 36/66    G League 0/2     other 36/64    other, rotation (last-10 10+ min) 32/56
+  Probable     all 8/9      G League 1/1     other 7/8      other, rotation (last-10 10+ min) 7/8
+  Available    all 65/82    G League 1/13    other 64/69    other, rotation (last-10 10+ min) 62/65

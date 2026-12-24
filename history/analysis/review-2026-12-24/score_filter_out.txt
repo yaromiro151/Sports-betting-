@@ -1,0 +1,56 @@
+gate score-filter BLOCKs by night and side:
+                     n   W  units
+night      filt                  
+2026-12-20 down 6+   7   1  -5.29
+           up 6+     4   4   3.28
+2026-12-21 down 6+   5   2  -1.30
+           up 6+    14  10   4.57
+2026-12-22 up 6+     2   2   1.86
+2026-12-23 down 6+   8   4  -0.81
+           up 6+    14  11   6.40
+Dec 20-23 down 6+: n 20, 7-13, hit 0.350 (95% 0.181-0.567), break-even 0.545, units -7.39, return -0.370 (95% by line -0.731 to +0.004; by team-game, 12 clusters: -0.815 to +0.062)
+  Dec 20-22 down 6+: n 12, 3-9, hit 0.250 (95% 0.089-0.532), break-even 0.548, units -6.58, return -0.549 (95% by line -1.000 to -0.087)
+Dec 20-23 up 6+: n 34, 27-7, hit 0.794 (95% 0.632-0.897), break-even 0.541, units +16.10, return +0.474 (95% by line +0.199 to +0.724; by team-game, 19 clusters: +0.241 to +0.728)
+  Dec 20-22 up 6+: n 20, 16-4, hit 0.800 (95% 0.584-0.919), break-even 0.533, units +9.71, return +0.485 (95% by line +0.124 to +0.803)
+
+up 6+ by lead:
+         n   W  units
+lead_b               
+6-9      9   7   3.79
+10-14   19  15   9.33
+15+      6   5   2.98
+up 6+ by stat:
+       n   W  units
+stat               
+3pm    5   4   3.34
+pts   20  16   9.70
+reb    9   7   3.06
+up 6+ model said 0.695 DK no-vig 0.507 hit 0.794
+up 6+ coded stake at 0.10 (sum of $): 0
+
+original sample: 1465 lines, dates 2026-11-25 to 2026-12-08
+  all overs up 6+: n 373, 180-193, hit 0.483 (95% 0.432-0.533), break-even 0.529, units -34.66, return -0.093 (95% by line -0.190 to +0.005)
+  props-anyway def up 6+: n 32, 15-17, hit 0.469 (95% 0.309-0.636), break-even 0.541, units -4.20, return -0.131 (95% by line -0.449 to +0.195; by team-game, 11 clusters: -0.417 to +0.210)
+  all overs down 6+: n 338, 178-160, hit 0.527 (95% 0.473-0.579), break-even 0.529, units -1.54, return -0.005 (95% by line -0.107 to +0.098)
+  props-anyway def down 6+: n 25, 15-10, hit 0.600 (95% 0.407-0.766), break-even 0.540, units +2.74, return +0.110 (95% by line -0.262 to +0.462; by team-game, 13 clusters: -0.291 to +0.442)
+  all overs within 5: n 754, 389-365, hit 0.516 (95% 0.480-0.551), break-even 0.526, units -17.26, return -0.023 (95% by line -0.092 to +0.046)
+  playbook passes within 5: n 57, 35-22, hit 0.614 (95% 0.484-0.729), break-even 0.545, units +7.08, return +0.124 (95% by line -0.113 to +0.354; by team-game, 23 clusters: -0.132 to +0.346)
+            n    hit    ret
+lead_b                     
+down 15+    7  0.286 -0.502
+down 6-14  18  0.722  0.348
+within 5   57  0.614  0.124
+up 6-9      9  0.444 -0.229
+up 10-14    7  0.571  0.148
+up 15+     16  0.438 -0.198
+original props-anyway up 6+ by month:
+      n    hit    ret
+era                  
+Dec  19  0.526 -0.014
+Nov  13  0.385 -0.303
+Dec 18-19 props-anyway up 6+: n 3, 2-1, hit 0.667 (95% 0.208-0.939), break-even 0.526, units +0.91, return +0.303 (95% by line -1.000 to +1.000)
+Dec 18-23 props-anyway up 6+: n 37, 29-8, hit 0.784 (95% 0.628-0.886), break-even 0.539, units +17.01, return +0.460 (95% by line +0.197 to +0.699)
+
+up 6+ after the watch list was set (Dec 21-23): n 30, 23-7, hit 0.767 (95% 0.591-0.882), break-even 0.539, units +12.83, return +0.428 (95% by line +0.128 to +0.701; by team-game, 16 clusters: +0.173 to +0.708)
+up 6+ original (Nov 25 - Dec 8) + gate (Dec 20-23): n 66, 42-24, hit 0.636 (95% 0.516-0.742), break-even 0.541, units +11.90, return +0.180 (95% by line -0.044 to +0.396; by team-game, 30 clusters: -0.043 to +0.426)
+down 6+ original + gate: n 45, 22-23, hit 0.489 (95% 0.350-0.630), break-even 0.542, units -4.65, return -0.103 (95% by line -0.380 to +0.164; by team-game, 25 clusters: -0.425 to +0.168)
