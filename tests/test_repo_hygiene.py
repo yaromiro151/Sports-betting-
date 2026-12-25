@@ -65,3 +65,34 @@ def test_no_large_data_file_is_tracked():
 def test_no_env_or_database_file_is_tracked():
     bad = never_tracked(_tracked())
     assert not bad, f"env or database files are tracked (MISTAKES #33): {bad}"
+
+
+# MISTAKES #75 (Dec 25): the #33 clean-up (bf1329c) untracked all 104 files, the 82 dated boards and snapshots with the
+# 22 strays, "kept locally". The Dec 24 container move dropped them: the NFL model-vs-DK sample fell from 2,532 props to
+# 1,766 and the NBA BLOCK record lost 3 prices, with no error. A dated board that history once tracked stays tracked.
+REMOVED_ON_PURPOSE: set[str] = set()      # a dated board deliberately dropped from the record goes here, with a reason
+
+
+def untracked_evidence(deleted: list[str], tracked: set[str]) -> list[str]:
+    """Dated boards and snapshots that a commit removed from the index and that aren't tracked now."""
+    return sorted({p for p in deleted if DATA_OK.match(p) and p not in tracked and p not in REMOVED_ON_PURPOSE})
+
+
+def test_the_dec11_untrack_is_caught():
+    deleted = ["data/cache.db", "data/nba_box_2027.csv", "data/nfl_priced_wk12.csv", "data/nfl_priced_2026-11-29_am.csv",
+               "data/priced_2026-12-08_am.csv", "data/nba_live_2026-12-01_a.csv"]
+    assert untracked_evidence(deleted, {"data/nba_live_2026-12-01_a.csv"}) == [
+        "data/nfl_priced_2026-11-29_am.csv", "data/priced_2026-12-08_am.csv"]
+    assert untracked_evidence(deleted, set(p for p in deleted if DATA_OK.match(p))) == []
+
+
+def test_dated_boards_and_snapshots_stay_tracked():
+    try:
+        out = subprocess.run(["git", "log", "--all", "--diff-filter=D", "--name-only", "--format=", "--", "data"],
+                             cwd=ROOT, capture_output=True, check=True)
+    except (OSError, subprocess.CalledProcessError):
+        pytest.skip("not a git checkout")
+    deleted = [p for p in out.stdout.decode().splitlines() if p]
+    gone = untracked_evidence(deleted, set(_tracked("data")))
+    assert not gone, (f"{len(gone)} dated boards / snapshots were untracked and live only on one disk (MISTAKES #75). "
+                      f"Restore with `git show <commit>^:<path> > <path>` and `git add -f <path>`: {gone[:5]}")

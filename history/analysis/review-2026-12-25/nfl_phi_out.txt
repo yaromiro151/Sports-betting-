@@ -1,0 +1,124 @@
+station               ts                    text  temp_f  wind_mph  gust_mph  precip_1h_mm
+   KPHL 2026-12-25T00:30                  Cloudy      63       6.0       NaN           NaN
+   KPHL 2026-12-25T00:47                              62       7.0       NaN           0.3
+   KPHL 2026-12-25T00:54                              62      10.0       NaN           0.5
+   KPHL 2026-12-25T01:00              Light Rain      63      13.0       NaN           NaN
+   KPHL 2026-12-25T01:05                    Rain      63      10.0       NaN           NaN
+   KPHL 2026-12-25T01:19 Heavy Rain and Fog/Mist      61      13.0       NaN           1.5
+   KPHL 2026-12-25T01:35              Light Rain      60      11.0       NaN           2.3
+   KPHL 2026-12-25T01:48              Light Rain      61       9.0       NaN           2.5
+   KPHL 2026-12-25T01:54              Light Rain      60       8.0       NaN           2.8
+   KPHL 2026-12-25T02:15              Light Rain      59      12.0       NaN           NaN
+   KPHL 2026-12-25T02:20              Light Rain      59      12.0       NaN           NaN
+   KPHL 2026-12-25T02:45              Light Rain      57      14.0      20.0           NaN
+   KPHL 2026-12-25T02:50              Light Rain      55       NaN       NaN           NaN
+   KPHL 2026-12-25T02:54              Light Rain      56       NaN      25.0           1.5
+   KPHL 2026-12-25T03:00                    Rain      55       NaN      24.0           NaN
+   KPHL 2026-12-25T03:05              Light Rain      55       NaN       NaN           NaN
+   KPHL 2026-12-25T03:10              Light Rain      55       NaN       NaN           NaN
+   KPHL 2026-12-25T03:35                              54      16.0       NaN           0.8
+   KPHL 2026-12-25T04:00              Light Rain      52      12.0       NaN           NaN
+   KPHL 2026-12-25T04:05              Light Rain      52      13.0       NaN           NaN
+   KPHL 2026-12-25T04:20              Light Rain      50      18.0       NaN           NaN
+   KPHL 2026-12-25T04:25                              50      16.0       NaN           0.5
+   KPHL 2026-12-25T04:30                    Rain      50       NaN      24.0           NaN
+   KPHL 2026-12-25T04:35                    Rain      48      16.0       NaN           NaN
+   KPHL 2026-12-25T04:38                              49       NaN       NaN           0.8
+   KPHL 2026-12-25T04:45              Light Rain      48       NaN       NaN           NaN
+   KPHL 2026-12-25T04:50              Light Rain      48      14.0       NaN           NaN
+
+score: [('PHI', ['0', '7', '3', '3'], '13'), ('HOU', ['7', '3', '0', '7'], '17')]
+DK: HOU -6.5 total 35.5
+gameInfo weather: None venue: Lincoln Financial Field
+
+              player team  attempts  completions  pass_yds  pass_tds  ints  carries  rush_yds  targets  rec  rec_yds  tds
+        C.J. Stroud  HOU      28.0         16.0     114.0       2.0   0.0      5.0      15.0      0.0  0.0      0.0  0.0
+        Woody Marks  HOU       0.0          0.0       0.0       0.0   0.0     17.0      68.0      2.0  2.0     11.0  0.0
+    Emari Demercado  HOU       0.0          0.0       0.0       0.0   0.0     14.0      54.0      2.0  1.0      8.0  0.0
+       Nico Collins  HOU       0.0          0.0       0.0       0.0   0.0      1.0       5.0      5.0  3.0      8.0  0.0
+Marvin Harrison Jr.  HOU       0.0          0.0       0.0       0.0   0.0      0.0       0.0      8.0  6.0     66.0  1.0
+      Foster Moreau  HOU       0.0          0.0       0.0       0.0   0.0      0.0       0.0      1.0  1.0     16.0  1.0
+  Xavier Hutchinson  HOU       0.0          0.0       0.0       0.0   0.0      0.0       0.0      6.0  3.0      5.0  0.0
+     Dalton Schultz  HOU       0.0          0.0       0.0       0.0   0.0      0.0       0.0      1.0  0.0      0.0  0.0
+       Tanner McKee  PHI      26.0         14.0     119.0       0.0   0.0      1.0       5.0      0.0  0.0      0.0  0.0
+        Tank Bigsby  PHI       0.0          0.0       0.0       0.0   0.0     12.0      69.0      2.0  2.0    -12.0  1.0
+          AJ Dillon  PHI       0.0          0.0       0.0       0.0   0.0     14.0      44.0      4.0  2.0     14.0  0.0
+       Elijah Moore  PHI       0.0          0.0       0.0       0.0   0.0      1.0      -2.0      0.0  0.0      0.0  0.0
+      DeVonta Smith  PHI       0.0          0.0       0.0       0.0   0.0      0.0       0.0      7.0  3.0     44.0  0.0
+     Dallas Goedert  PHI       0.0          0.0       0.0       0.0   0.0      0.0       0.0      3.0  3.0     39.0  0.0
+        Makai Lemon  PHI       0.0          0.0       0.0       0.0   0.0      0.0       0.0      7.0  4.0     34.0  0.0
+        Eli Stowers  PHI       0.0          0.0       0.0       0.0   0.0      0.0       0.0      1.0  0.0      0.0  0.0
+HOU 16/28 net pass yds 114 rush att 37 rush yds 142 fumbles lost 0 by quarter: [((1, 'att'), 5), ((1, 'rush'), 11), ((2, 'att'), 10), ((2, 'rush'), 8), ((3, 'att'), 6), ((3, 'rush'), 9), ((4, 'att'), 7), ((4, 'rush'), 9)]
+PHI 14/26 net pass yds 101 rush att 28 rush yds 116 fumbles lost 1 by quarter: [((1, 'att'), 7), ((1, 'rush'), 5), ((2, 'att'), 4), ((2, 'rush'), 10), ((2, 'sack'), 1), ((3, 'att'), 6), ((3, 'rush'), 7), ((3, 'sack'), 1), ((4, 'att'), 10), ((4, 'rush'), 6), ((4, 'sack'), 1)]
+
+ESPN box vs nflverse week 16: 65 ESPN players, 30 nflverse rows; stat differences: 0
+
+board props with no box line (did not play or no touch): ['Grant Calcaterra', 'Jawhar Jordan', 'Johnny Mundt', 'Kayshon Boutte', 'Tank Dell', 'Zach Ertz']
+
+11:47 board, two-sided props (no TDs) by group: over hit vs DK no-vig, model
+  QB volume / yards: n 6, overs hit 0 of 6 (0.000), DK said 0.499, model said 0.840
+  TD / INT: n 4, overs hit 1 of 4 (0.250), DK said 0.492, model said 0.457
+  receiving: n 22, overs hit 8 of 22 (0.364), DK said 0.498, model said 0.550
+  rushing: n 8, overs hit 6 of 8 (0.750), DK said 0.488, model said 0.355
+  passing + receiving: overs 8 of 28, DK 0.498, model 0.612
+    HOU: overs 3 of 13, DK 0.497, model 0.668
+    PHI: overs 5 of 15, DK 0.499, model 0.563
+  anytime TDs: 3 of 20 scored: [('Tank Bigsby', 185), ('Marvin Harrison Jr.', 400), ('Foster Moreau', 1200)]
+
+pre-tip board, two-sided props (no TDs) by group: over hit vs DK no-vig, model
+  QB volume / yards: n 6, overs hit 0 of 6 (0.000), DK said 0.488, model said 0.837
+  TD / INT: n 4, overs hit 1 of 4 (0.250), DK said 0.500, model said 0.457
+  receiving: n 24, overs hit 7 of 24 (0.292), DK said 0.470, model said 0.503
+  rushing: n 8, overs hit 6 of 8 (0.750), DK said 0.492, model said 0.276
+  passing + receiving: overs 7 of 30, DK 0.474, model 0.569
+    HOU: overs 4 of 15, DK 0.484, model 0.607
+    PHI: overs 3 of 15, DK 0.463, model 0.531
+  anytime TDs: 3 of 20 scored: [('Tank Bigsby', 185), ('Marvin Harrison Jr.', 340), ('Foster Moreau', 1200)]
+
+pre-tip QB and rushing lines: line, model mean, final
+      player     stat  line  over  under    mu  season  model_over  dk_over  final
+ C.J. Stroud pass_att  32.5  -108 -118.0  40.2    37.4       0.842 0.489602   28.0
+Tanner McKee pass_att  30.5  -108 -118.0  36.8    38.0       0.852 0.489602   26.0
+ C.J. Stroud pass_cmp  20.5  -103 -124.0  25.1    23.7       0.845 0.478236   16.0
+Tanner McKee pass_cmp  18.5   101 -129.0  22.3    24.0       0.804 0.468984   14.0
+ C.J. Stroud pass_int   0.5   109 -140.0   0.6     0.6       0.477 0.450620    0.0
+Tanner McKee pass_int   0.5  -152  119.0   0.6     0.7       0.445 0.569142    0.0
+ C.J. Stroud pass_tds   1.5   131 -168.0   1.8     1.9       0.529 0.408487    2.0
+Tanner McKee pass_tds   0.5  -155  121.0   0.5     0.7       0.378 0.573257    0.0
+ C.J. Stroud pass_yds 214.5  -112 -112.0 267.7   266.4       0.768 0.500000  114.0
+Tanner McKee pass_yds 168.5  -113 -111.0 208.3   212.7       0.908 0.502106  119.0
+ Tank Bigsby rush_att  16.5   101 -129.0   6.2     5.7       0.001 0.468984   12.0
+ Woody Marks rush_att  15.5  -107 -119.0  11.8    10.8       0.139 0.487517   17.0
+ C.J. Stroud rush_att   3.5  -105 -122.0   3.0     2.7       0.363 0.482409    5.0
+ Tank Bigsby rush_yds  56.5  -110 -114.0  20.1    18.2       0.006 0.495788   69.0
+ Woody Marks rush_yds  53.5  -110 -114.0  41.0    38.2       0.267 0.495788   68.0
+   AJ Dillon rush_yds  14.5  -113 -111.0   7.4     8.6       0.171 0.502106   44.0
+ C.J. Stroud rush_yds  12.5  -118 -107.0  14.0    13.5       0.581 0.511518   15.0
+Tanner McKee rush_yds   7.5  -107 -117.0  11.2     9.2       0.680 0.489460    5.0
+
+pre-tip receiving lines: line, model mean, final
+             player team    stat  line   mu  season  model_over  dk_over  final                                       note
+      DeVonta Smith  PHI rec_yds  55.5 65.9    78.9       0.592 0.504212   44.0 QB change: history is with the old starter
+       Nico Collins  HOU rec_yds  51.5 58.9    64.4       0.590 0.497894    8.0                                        NaN
+Marvin Harrison Jr.  HOU rec_yds  36.5 43.8    38.1       0.632 0.506320   66.0                                 low volume
+  Xavier Hutchinson  HOU rec_yds  35.5 44.7    37.4       0.655 0.497894    5.0                                 low volume
+        Makai Lemon  PHI rec_yds  29.5 45.8    47.7       0.762 0.495788   34.0 QB change: history is with the old starter
+     Dallas Goedert  PHI rec_yds  27.5 44.6    46.3       0.820 0.492676   39.0 QB change: history is with the old starter
+     Dalton Schultz  HOU rec_yds  23.5 31.5    34.6       0.629 0.506320    0.0                                 low volume
+        Woody Marks  HOU rec_yds  12.5 14.2    14.3       0.573 0.504212   11.0                                 low volume
+        Eli Stowers  PHI rec_yds  10.5 16.0    15.4       0.646 0.493680    0.0 QB change: history is with the old starter
+        Tank Bigsby  PHI rec_yds   9.5  1.0     1.7       0.000 0.489460  -12.0 QB change: history is with the old starter
+       Elijah Moore  PHI rec_yds   8.5  6.4     6.7       0.343 0.495788    0.0 QB change: history is with the old starter
+      Foster Moreau  HOU rec_yds   0.5  3.6     5.7       0.711 0.492575   16.0                                 low volume
+      DeVonta Smith  PHI     rec   5.5  4.0     5.6       0.243 0.434405    3.0 QB change: history is with the old starter
+       Nico Collins  HOU     rec   4.5  5.0     5.1       0.520 0.474041    3.0                                        NaN
+        Makai Lemon  PHI     rec   3.5  4.9     5.3       0.665 0.460793    4.0 QB change: history is with the old starter
+  Xavier Hutchinson  HOU     rec   3.5  3.7     3.2       0.488 0.444218    3.0                                 low volume
+Marvin Harrison Jr.  HOU     rec   3.5  3.6     3.3       0.473 0.425023    6.0                                 low volume
+     Dallas Goedert  PHI     rec   3.5  4.6     5.0       0.624 0.410075    3.0 QB change: history is with the old starter
+     Dalton Schultz  HOU     rec   2.5  3.2     3.5       0.594 0.535963    0.0                                 low volume
+        Woody Marks  HOU     rec   2.5  2.3     2.2       0.400 0.426743    2.0                                 low volume
+        Tank Bigsby  PHI     rec   2.5  0.3     0.5       0.004 0.388445    2.0 QB change: history is with the old starter
+        Eli Stowers  PHI     rec   1.5  1.6     1.4       0.473 0.468984    0.0 QB change: history is with the old starter
+       Elijah Moore  PHI     rec   1.5  0.9     1.0       0.235 0.351607    0.0 QB change: history is with the old starter
+      Foster Moreau  HOU     rec   0.5  0.5     0.9       0.389 0.485429    1.0                                 low volume

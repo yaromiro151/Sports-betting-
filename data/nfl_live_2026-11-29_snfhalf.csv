@@ -1,0 +1,57 @@
+player,team,stat,line,over,under,now,need,exp_left,model_over,edge_over,edge_under,stale
+Quinshon Judkins,CLE,anytime_td,0.5,230,,0.0,1.0,0.1,0.096,-0.207,,False
+Harold Fannin Jr.,CLE,anytime_td,0.5,330,,0.0,1.0,0.1,0.09,-0.143,,False
+KC Concepcion,CLE,anytime_td,0.5,360,,0.0,1.0,0.1,0.093,-0.125,,False
+Ashton Jeanty,LV,anytime_td,0.5,450,,0.0,1.0,0.1,0.097,-0.085,,False
+Deshaun Watson,CLE,anytime_td,0.5,475,,0.0,1.0,0.1,0.096,-0.078,,False
+Dylan Sampson,CLE,anytime_td,0.5,475,,0.0,1.0,0.0,0.0,-0.174,,False
+Jerry Jeudy,CLE,anytime_td,0.5,700,,0.0,1.0,0.0,0.0,-0.125,,False
+Michael Mayer,LV,anytime_td,0.5,750,,0.0,1.0,0.0,0.014,-0.104,,False
+Tre Tucker,LV,anytime_td,0.5,900,,0.0,1.0,0.1,0.053,-0.047,,False
+Fernando Mendoza,LV,anytime_td,0.5,1000,,0.0,1.0,0.1,0.081,-0.01,,False
+Jack Bech,LV,anytime_td,0.5,1100,,0.0,1.0,0.1,0.09,0.006,,False
+Mike Washington Jr.,LV,anytime_td,0.5,1100,,0.0,1.0,0.0,0.014,-0.07,,False
+Jalen Nailor,LV,anytime_td,0.5,1500,,0.0,1.0,0.0,0.017,-0.046,,False
+Tylan Wallace,CLE,anytime_td,0.5,1700,,0.0,1.0,0.0,0.0,-0.056,,False
+Blake Whiteheart,CLE,anytime_td,0.5,1900,,0.0,1.0,0.0,0.021,-0.029,,False
+Connor Heyward,LV,anytime_td,0.5,2000,,0.0,1.0,0.0,0.0,-0.048,,False
+Raheim Sanders,CLE,anytime_td,0.5,2200,,0.0,1.0,0.0,0.0,-0.043,,False
+Malachi Corley,CLE,anytime_td,0.5,2800,,0.0,1.0,0.0,0.0,-0.034,,False
+Isaiah Bond,CLE,anytime_td,0.5,3000,,0.0,1.0,0.0,0.0,-0.032,,False
+Ian Thomas,LV,anytime_td,0.5,3000,,0.0,1.0,0.1,0.081,0.048,,False
+Dylan Laube,LV,anytime_td,0.5,4500,,0.0,1.0,0.0,0.014,-0.008,,False
+Malik Benson,LV,anytime_td,0.5,5500,,0.0,1.0,0.0,0.0,-0.018,,False
+Dareke Young,LV,anytime_td,0.5,7500,,0.0,1.0,0.0,0.0,-0.013,,False
+Deshaun Watson,CLE,pass_att,35.5,-105,-130.0,20.0,16.0,18.8,0.641,0.129,-0.206,False
+Deshaun Watson,CLE,pass_cmp,20.5,-105,-130.0,12.0,9.0,11.8,0.722,0.21,-0.287,False
+Fernando Mendoza,LV,pass_cmp,14.5,105,-145.0,6.0,9.0,6.5,0.242,-0.245,0.166,False
+Deshaun Watson,CLE,pass_int,0.5,190,-260.0,0.0,1.0,0.1,0.126,-0.219,0.152,False
+Fernando Mendoza,LV,pass_tds,0.5,150,-205.0,0.0,1.0,0.3,0.223,-0.177,0.105,False
+Fernando Mendoza,LV,pass_yds,157.5,-115,-115.0,64.0,94.0,70.7,0.314,-0.221,0.152,False
+Michael Mayer,LV,rec_yds,40.5,-115,-115.0,28.0,13.0,21.6,0.719,0.184,-0.253,False
+Ashton Jeanty,LV,rec_yds,39.5,-120,-115.0,25.0,15.0,24.0,0.705,0.159,-0.24,False
+Harold Fannin Jr.,CLE,rec_yds,33.5,-120,-115.0,15.0,19.0,25.4,0.593,0.048,-0.128,False
+Dylan Sampson,CLE,rec_yds,17.5,-125,-110.0,12.0,6.0,14.7,0.749,0.194,-0.273,False
+Jack Bech,LV,rec_yds,13.5,-120,-115.0,3.0,11.0,9.8,0.483,-0.062,-0.018,False
+Tre Tucker,LV,rec_yds,13.5,-115,-120.0,0.0,14.0,11.9,0.471,-0.064,-0.017,False
+Jalen Nailor,LV,rec_yds,0.5,-115,-115.0,0.0,1.0,3.1,0.663,0.128,-0.197,False
+Tylan Wallace,CLE,rec_yds,0.5,155,-210.0,0.0,1.0,1.5,0.632,0.24,-0.309,False
+KC Concepcion,CLE,rec,5.5,-160,120.0,4.0,2.0,3.0,0.754,0.138,-0.208,False
+Michael Mayer,LV,rec,4.5,-115,-115.0,3.0,2.0,2.3,0.636,0.101,-0.171,False
+Harold Fannin Jr.,CLE,rec,4.5,145,-195.0,2.0,3.0,2.3,0.398,-0.01,-0.059,False
+Ashton Jeanty,LV,rec,2.5,-165,120.0,1.0,2.0,1.7,0.482,-0.14,0.063,False
+Jack Bech,LV,rec,2.5,110,-150.0,1.0,2.0,1.4,0.385,-0.091,0.015,False
+Dylan Sampson,CLE,rec,2.5,115,-155.0,1.0,2.0,1.4,0.407,-0.058,-0.014,False
+Quinshon Judkins,CLE,rec,1.5,-140,105.0,1.0,1.0,1.1,0.656,0.072,-0.143,False
+Tre Tucker,LV,rec,1.5,155,-210.0,0.0,2.0,0.7,0.169,-0.223,0.153,False
+Jalen Nailor,LV,rec,0.5,-130,-105.0,0.0,1.0,0.4,0.326,-0.239,0.161,False
+Tylan Wallace,CLE,rec,0.5,135,-180.0,0.0,1.0,0.3,0.245,-0.18,0.112,False
+Ashton Jeanty,LV,rush_att,13.5,100,-135.0,8.0,6.0,6.7,0.605,0.105,-0.18,False
+Mike Washington Jr.,LV,rush_att,8.5,-130,-105.0,5.0,4.0,4.5,0.611,0.046,-0.123,False
+Dylan Sampson,CLE,rush_att,6.5,125,-165.0,3.0,4.0,2.5,0.257,-0.187,0.12,False
+Quinshon Judkins,CLE,rush_yds,54.5,-115,-115.0,24.0,31.0,22.8,0.298,-0.237,0.167,False
+Ashton Jeanty,LV,rush_yds,37.5,-120,-115.0,21.0,17.0,21.0,0.606,0.061,-0.141,False
+Mike Washington Jr.,LV,rush_yds,32.5,-120,-115.0,21.0,12.0,17.3,0.677,0.131,-0.211,False
+Deshaun Watson,CLE,rush_yds,26.5,-115,-120.0,16.0,11.0,14.9,0.681,0.146,-0.226,False
+Dylan Sampson,CLE,rush_yds,21.5,-115,-120.0,11.0,11.0,9.1,0.429,-0.106,0.026,False
+KC Concepcion,CLE,rush_yds,1.5,-105,-130.0,1.0,1.0,1.5,0.609,0.096,-0.174,False

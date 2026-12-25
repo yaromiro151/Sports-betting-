@@ -1,0 +1,39 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role
+False,"SAC @ PHX (Halftime, 47-64)",Jordan Goodwin,PHX,ast,6.5,100,-130,5.0,14.0,11.2,2.0,2.1,0.575,0.075,-0.141,True,True
+False,"SAC @ PHX (Halftime, 47-64)",Collin Gillespie,PHX,ast,4.5,-166,130,3.0,15.0,12.0,2.0,1.9,0.53,-0.094,0.035,True,True
+False,"SAC @ PHX (Halftime, 47-64)",Domantas Sabonis,SAC,ast,4.5,110,-140,2.0,17.0,13.8,3.0,2.0,0.331,-0.145,0.086,False,False
+False,"SAC @ PHX (Halftime, 47-64)",Miles Bridges,PHX,ast,4.5,145,-188,3.0,15.0,15.0,2.0,2.0,0.545,0.137,-0.198,True,False
+False,"SAC @ PHX (Halftime, 47-64)",Darius Acuff Jr.,SAC,ast,3.5,-160,124,1.0,18.0,19.2,3.0,2.9,0.511,-0.104,0.042,False,False
+False,"SAC @ PHX (Halftime, 47-64)",Keegan Murray,SAC,ast,3.5,-135,105,3.0,17.0,15.9,1.0,1.4,0.704,0.129,-0.192,False,False
+False,"SAC @ PHX (Halftime, 47-64)",Oso Ighodaro,PHX,ast,3.5,120,-154,2.0,9.0,16.7,2.0,2.5,0.659,0.205,-0.266,True,True
+False,"SAC @ PHX (Halftime, 47-64)",Devin Booker,PHX,ast,3.5,145,-188,1.0,18.0,18.1,3.0,2.2,0.366,-0.043,-0.018,False,False
+False,"SAC @ PHX (Halftime, 47-64)",Dillon Brooks,PHX,ast,2.5,-180,140,2.0,14.0,15.8,1.0,1.6,0.753,0.11,-0.169,True,False
+False,"SAC @ PHX (Halftime, 47-64)",Devin Booker,PHX,pts,23.5,-115,-115,13.0,18.0,18.1,11.0,12.7,0.624,0.09,-0.159,False,False
+False,"SAC @ PHX (Halftime, 47-64)",Darius Acuff Jr.,SAC,pts,22.5,-125,-105,12.0,18.0,19.2,11.0,13.1,0.648,0.092,-0.16,False,False
+False,"SAC @ PHX (Halftime, 47-64)",Dillon Brooks,PHX,pts,17.5,-125,-105,11.0,14.0,15.8,7.0,9.0,0.707,0.151,-0.219,False,False
+False,"SAC @ PHX (Halftime, 47-64)",Domantas Sabonis,SAC,pts,16.5,105,-135,10.0,17.0,13.8,7.0,6.7,0.473,-0.015,-0.047,False,False
+False,"SAC @ PHX (Halftime, 47-64)",Miles Bridges,PHX,pts,15.5,100,-130,9.0,15.0,15.0,7.0,7.6,0.574,0.074,-0.14,False,False
+False,"SAC @ PHX (Halftime, 47-64)",Collin Gillespie,PHX,pts,15.5,110,-140,10.0,15.0,12.0,6.0,5.4,0.443,-0.033,-0.027,False,True
+False,"SAC @ PHX (Halftime, 47-64)",Emanuel Sharp,SAC,pts,11.5,-115,-115,9.0,15.0,12.0,3.0,4.2,0.74,0.205,-0.275,False,True
+False,"SAC @ PHX (Halftime, 47-64)",De'Andre Hunter,SAC,pts,10.5,-120,-110,5.0,17.0,18.4,6.0,7.2,0.65,0.104,-0.174,False,False
+False,"SAC @ PHX (Halftime, 47-64)",Keegan Murray,SAC,pts,7.5,105,-135,2.0,17.0,15.9,6.0,4.8,0.359,-0.129,0.067,False,False
+False,"SAC @ PHX (Halftime, 47-64)",Jordan Goodwin,PHX,pts,4.5,-115,-115,0.0,14.0,11.2,5.0,3.7,0.318,-0.216,0.147,False,True
+False,"SAC @ PHX (Halftime, 47-64)",Domantas Sabonis,SAC,reb,13.5,110,-140,8.0,17.0,13.8,6.0,5.9,0.5,0.024,-0.083,False,False
+False,"SAC @ PHX (Halftime, 47-64)",Khaman Maluach,PHX,reb,10.5,-105,-125,7.0,15.0,12.0,4.0,4.3,0.572,0.06,-0.127,False,True
+False,"SAC @ PHX (Halftime, 47-64)",Jordan Goodwin,PHX,reb,7.5,100,-130,5.0,14.0,11.2,3.0,2.8,0.5,0.0,-0.066,False,True
+False,"SAC @ PHX (Halftime, 47-64)",Miles Bridges,PHX,reb,5.5,-140,110,3.0,15.0,15.0,3.0,3.5,0.626,0.042,-0.102,False,False
+False,"SAC @ PHX (Halftime, 47-64)",Collin Gillespie,PHX,reb,5.5,-125,-105,4.0,15.0,12.0,2.0,1.9,0.552,-0.003,-0.064,True,True
+False,"SAC @ PHX (Halftime, 47-64)",Keegan Murray,SAC,reb,5.5,124,-160,3.0,17.0,15.9,3.0,2.4,0.424,-0.022,-0.039,False,False
+False,"SAC @ PHX (Halftime, 47-64)",Oso Ighodaro,PHX,reb,4.5,105,-135,2.0,9.0,16.7,3.0,3.6,0.65,0.162,-0.224,False,True
+False,"SAC @ PHX (Halftime, 47-64)",Dillon Brooks,PHX,reb,4.5,120,-154,3.0,14.0,15.8,2.0,2.4,0.645,0.19,-0.251,True,False
+False,"SAC @ PHX (Halftime, 47-64)",Devin Booker,PHX,reb,3.5,114,-145,2.0,18.0,18.1,2.0,1.6,0.466,-0.001,-0.058,True,False
+False,"SAC @ PHX (Halftime, 47-64)",De'Andre Hunter,SAC,reb,2.5,-145,114,1.0,17.0,18.4,2.0,2.0,0.573,-0.019,-0.04,False,False
+False,"SAC @ PHX (Halftime, 47-64)",Emanuel Sharp,SAC,3pm,3.5,110,-140,3.0,15.0,12.0,1.0,1.1,0.617,0.141,-0.201,False,True
+False,"SAC @ PHX (Halftime, 47-64)",Darius Acuff Jr.,SAC,3pm,2.5,-215,165,2.0,18.0,19.2,1.0,1.6,0.724,0.041,-0.101,False,False
+False,"SAC @ PHX (Halftime, 47-64)",Collin Gillespie,PHX,3pm,2.5,-200,154,2.0,15.0,12.0,1.0,1.1,0.614,-0.053,-0.007,True,True
+False,"SAC @ PHX (Halftime, 47-64)",Devin Booker,PHX,3pm,1.5,-195,150,1.0,18.0,18.1,1.0,1.1,0.59,-0.071,0.01,True,False
+False,"SAC @ PHX (Halftime, 47-64)",Miles Bridges,PHX,3pm,1.5,-166,130,1.0,15.0,15.0,1.0,0.9,0.525,-0.099,0.04,True,False
+False,"SAC @ PHX (Halftime, 47-64)",Dillon Brooks,PHX,3pm,1.5,-145,114,1.0,14.0,15.8,1.0,1.1,0.595,0.003,-0.063,True,False
+False,"SAC @ PHX (Halftime, 47-64)",De'Andre Hunter,SAC,3pm,1.5,-135,105,1.0,17.0,18.4,1.0,1.1,0.592,0.018,-0.08,False,False
+False,"SAC @ PHX (Halftime, 47-64)",Jordan Goodwin,PHX,3pm,0.5,-175,135,0.0,14.0,11.2,1.0,0.8,0.507,-0.129,0.067,True,True
+False,"SAC @ PHX (Halftime, 47-64)",Keegan Murray,SAC,3pm,0.5,-105,-125,0.0,17.0,15.9,1.0,0.4,0.31,-0.202,0.134,False,False

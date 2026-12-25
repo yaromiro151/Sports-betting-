@@ -1,0 +1,123 @@
+board,player,team,stat,line,over,under,mu,season,model_over,dk_over,final,note,over_won
+11:47,Woody Marks,HOU,anytime_td,0.5,180,,0.1,0.2,0.121,0.35714285714285715,0.0,TD = single only,0.0
+11:47,Tank Bigsby,PHI,anytime_td,0.5,185,,0.1,0.2,0.13,0.3508771929824561,1.0,TD = single only,1.0
+11:47,Nico Collins,HOU,anytime_td,0.5,190,,0.3,0.5,0.269,0.3448275862068966,0.0,TD = single only,0.0
+11:47,DeVonta Smith,PHI,anytime_td,0.5,255,,0.6,0.7,0.382,0.28169014084507044,0.0,TD = single only,0.0
+11:47,Xavier Hutchinson,HOU,anytime_td,0.5,350,,0.3,0.3,0.274,0.2222222222222222,0.0,TD = single only,0.0
+11:47,Dalton Schultz,HOU,anytime_td,0.5,400,,0.1,0.1,0.115,0.2,0.0,TD = single only,0.0
+11:47,Marvin Harrison Jr.,HOU,anytime_td,0.5,400,,0.4,0.4,0.3,0.2,1.0,TD = single only,1.0
+11:47,Dallas Goedert,PHI,anytime_td,0.5,600,,0.1,0.2,0.136,0.14285714285714285,0.0,TD = single only,0.0
+11:47,Makai Lemon,PHI,anytime_td,0.5,650,,0.1,0.1,0.098,0.13333333333333333,0.0,TD = single only,0.0
+11:47,C.J. Stroud,HOU,anytime_td,0.5,800,,0.0,0.1,0.08,0.1111111111111111,0.0,TD = single only,0.0
+11:47,AJ Dillon,PHI,anytime_td,0.5,950,,0.0,0.0,0.089,0.09523809523809523,0.0,TD = single only,0.0
+11:47,Tanner McKee,PHI,anytime_td,0.5,1000,,0.0,0.0,0.089,0.09090909090909091,0.0,TD = single only,0.0
+11:47,Eli Stowers,PHI,anytime_td,0.5,1000,,0.0,0.0,0.072,0.09090909090909091,0.0,TD = single only,0.0
+11:47,Elijah Moore,PHI,anytime_td,0.5,1200,,0.0,0.0,0.049,0.07692307692307693,0.0,TD = single only,0.0
+11:47,Foster Moreau,HOU,anytime_td,0.5,1200,,0.1,0.2,0.148,0.07692307692307693,1.0,TD = single only,1.0
+11:47,Cade Stover,HOU,anytime_td,0.5,1500,,0.0,0.0,0.049,0.0625,0.0,TD = single only,0.0
+11:47,Emari Demercado,HOU,anytime_td,0.5,1800,,0.0,0.0,0.072,0.05263157894736842,0.0,TD = single only,0.0
+11:47,Brevin Jordan,HOU,anytime_td,0.5,2200,,0.0,0.0,0.08,0.043478260869565216,0.0,TD = single only,0.0
+11:47,Nikko Remigio,HOU,anytime_td,0.5,2500,,0.0,0.0,0.046,0.038461538461538464,0.0,TD = single only,0.0
+11:47,Britain Covey,PHI,anytime_td,0.5,3000,,0.0,0.0,0.049,0.03225806451612903,0.0,TD = single only,0.0
+11:47,C.J. Stroud,HOU,pass_att,32.5,-115,-111.0,40.2,37.4,0.842,0.5041554124246832,28.0,edge too big: check role/news,0.0
+11:47,Tanner McKee,PHI,pass_att,30.5,-111,-115.0,36.8,38.0,0.852,0.4958445875753168,26.0,QB change: history is with the old starter,0.0
+11:47,C.J. Stroud,HOU,pass_cmp,20.5,102,-130.0,25.1,23.7,0.845,0.46691027202598456,16.0,edge too big: check role/news,0.0
+11:47,Tanner McKee,PHI,pass_cmp,17.5,-128,100.0,22.3,24.0,0.859,0.5289256198347108,14.0,QB change: history is with the old starter,0.0
+11:47,C.J. Stroud,HOU,pass_int,0.5,113,-145.0,0.6,0.6,0.477,0.44235803918028344,0.0,,0.0
+11:47,Tanner McKee,PHI,pass_int,0.5,-149,116.0,0.6,0.7,0.445,0.5638007147361783,0.0,QB change: history is with the old starter,0.0
+11:47,C.J. Stroud,HOU,pass_tds,1.5,137,-176.0,1.8,1.9,0.529,0.3981994459833795,2.0,,1.0
+11:47,Tanner McKee,PHI,pass_tds,0.5,-149,116.0,0.5,0.7,0.378,0.5638007147361783,0.0,QB change: history is with the old starter,0.0
+11:47,C.J. Stroud,HOU,pass_yds,217.5,-111,-113.0,267.7,266.4,0.755,0.4978941161605526,114.0,edge too big: check role/news,0.0
+11:47,Tanner McKee,PHI,pass_yds,171.5,-112,-112.0,208.3,212.7,0.89,0.5,119.0,QB change: history is with the old starter,0.0
+11:47,DeVonta Smith,PHI,rec_yds,53.5,-111,-113.0,65.9,78.9,0.609,0.4978941161605526,44.0,QB change: history is with the old starter,0.0
+11:47,Nico Collins,HOU,rec_yds,46.5,-115,-109.0,58.9,64.4,0.649,0.5063197809142617,8.0,,0.0
+11:47,Xavier Hutchinson,HOU,rec_yds,29.5,-113,-111.0,44.7,37.4,0.746,0.5021058838394474,5.0,low volume,0.0
+11:47,Marvin Harrison Jr.,HOU,rec_yds,28.5,-109,-115.0,43.8,38.1,0.761,0.4936802190857383,66.0,low volume,1.0
+11:47,Makai Lemon,PHI,rec_yds,27.5,-109,-115.0,45.8,47.7,0.788,0.4936802190857383,34.0,QB change: history is with the old starter,1.0
+11:47,Dallas Goedert,PHI,rec_yds,25.5,-111,-113.0,44.6,46.3,0.847,0.4978941161605526,39.0,QB change: history is with the old starter,1.0
+11:47,Dalton Schultz,HOU,rec_yds,23.5,-108,-116.0,31.5,34.6,0.629,0.49157113958192844,0.0,low volume,0.0
+11:47,Woody Marks,HOU,rec_yds,11.5,-109,-115.0,14.2,14.3,0.615,0.4936802190857383,11.0,low volume,0.0
+11:47,Eli Stowers,PHI,rec_yds,11.5,-107,-117.0,16.0,15.4,0.62,0.48945992664108945,0.0,QB change: history is with the old starter,0.0
+11:47,Tank Bigsby,PHI,rec_yds,9.5,-109,-115.0,1.0,1.7,0.0,0.4936802190857383,-12.0,QB change: history is with the old starter,0.0
+11:47,Elijah Moore,PHI,rec_yds,7.5,-109,-116.0,6.4,6.7,0.416,0.4926759856030803,0.0,QB change: history is with the old starter,0.0
+11:47,DeVonta Smith,PHI,rec,4.5,-141,110.0,4.0,5.6,0.376,0.551293986222305,3.0,QB change: history is with the old starter,0.0
+11:47,Nico Collins,HOU,rec,4.5,115,-147.0,5.0,5.1,0.52,0.4386821774265162,3.0,,0.0
+11:47,Makai Lemon,PHI,rec,3.5,116,-148.0,4.9,5.3,0.665,0.4368658399098083,4.0,QB change: history is with the old starter,1.0
+11:47,Xavier Hutchinson,HOU,rec,2.5,-176,137.0,3.7,3.2,0.674,0.6018005540166205,3.0,low volume,1.0
+11:47,Dallas Goedert,PHI,rec,2.5,-172,134.0,4.6,5.0,0.781,0.596726366979006,3.0,QB change: history is with the old starter,1.0
+11:47,Dalton Schultz,HOU,rec,2.5,-122,-105.0,3.2,3.5,0.594,0.517591059602649,0.0,low volume,0.0
+11:47,Marvin Harrison Jr.,HOU,rec,2.5,-113,-113.0,3.6,3.3,0.66,0.5,6.0,low volume,1.0
+11:47,Woody Marks,HOU,rec,2.5,110,-141.0,2.3,2.2,0.4,0.4487060137776951,2.0,low volume,0.0
+11:47,Tank Bigsby,PHI,rec,1.5,-182,142.0,0.3,0.5,0.034,0.6096561652178728,2.0,QB change: history is with the old starter,1.0
+11:47,Eli Stowers,PHI,rec,1.5,102,-131.0,1.6,1.4,0.473,0.466082886082079,0.0,QB change: history is with the old starter,0.0
+11:47,Elijah Moore,PHI,rec,1.5,178,-231.0,0.9,1.0,0.235,0.3401220740253602,0.0,QB change: history is with the old starter,0.0
+11:47,Tank Bigsby,PHI,rush_att,16.5,-107,-119.0,6.2,5.7,0.001,0.487517163899638,12.0,low volume,0.0
+11:47,Woody Marks,HOU,rush_att,11.5,-103,-123.0,12.4,10.7,0.606,0.4791397221410989,17.0,low volume,1.0
+11:47,C.J. Stroud,HOU,rush_att,3.5,107,-137.0,3.0,2.7,0.363,0.45525269405866414,5.0,low volume,1.0
+11:47,Tank Bigsby,PHI,rush_yds,55.5,-110,-114.0,20.1,18.2,0.007,0.495787700084246,69.0,low volume,1.0
+11:47,Woody Marks,HOU,rush_yds,39.5,-109,-115.0,40.0,34.3,0.511,0.4936802190857383,68.0,low volume,1.0
+11:47,AJ Dillon,PHI,rush_yds,17.5,-107,-117.0,7.4,8.6,0.089,0.48945992664108945,44.0,low volume,1.0
+11:47,C.J. Stroud,HOU,rush_yds,12.5,-109,-115.0,14.0,13.5,0.581,0.4936802190857383,15.0,low volume,1.0
+11:47,Tanner McKee,PHI,rush_yds,7.5,-118,-107.0,11.2,9.2,0.68,0.5115178421846206,5.0,low volume,0.0
+pre-tip,Woody Marks,HOU,anytime_td,0.5,175,,0.1,0.2,0.121,0.36363636363636365,0.0,TD = single only,0.0
+pre-tip,Nico Collins,HOU,anytime_td,0.5,175,,0.3,0.5,0.269,0.36363636363636365,0.0,TD = single only,0.0
+pre-tip,Tank Bigsby,PHI,anytime_td,0.5,185,,0.1,0.2,0.13,0.3508771929824561,1.0,TD = single only,1.0
+pre-tip,DeVonta Smith,PHI,anytime_td,0.5,250,,0.6,0.7,0.382,0.2857142857142857,0.0,TD = single only,0.0
+pre-tip,Xavier Hutchinson,HOU,anytime_td,0.5,290,,0.3,0.3,0.274,0.25641025641025644,0.0,TD = single only,0.0
+pre-tip,Marvin Harrison Jr.,HOU,anytime_td,0.5,340,,0.4,0.4,0.3,0.22727272727272727,1.0,TD = single only,1.0
+pre-tip,Dalton Schultz,HOU,anytime_td,0.5,400,,0.1,0.1,0.115,0.2,0.0,TD = single only,0.0
+pre-tip,Makai Lemon,PHI,anytime_td,0.5,650,,0.1,0.1,0.098,0.13333333333333333,0.0,TD = single only,0.0
+pre-tip,Dallas Goedert,PHI,anytime_td,0.5,650,,0.1,0.2,0.136,0.13333333333333333,0.0,TD = single only,0.0
+pre-tip,C.J. Stroud,HOU,anytime_td,0.5,700,,0.0,0.1,0.08,0.125,0.0,TD = single only,0.0
+pre-tip,Emari Demercado,HOU,anytime_td,0.5,800,,0.0,0.0,0.072,0.1111111111111111,0.0,TD = single only,0.0
+pre-tip,AJ Dillon,PHI,anytime_td,0.5,850,,0.0,0.0,0.089,0.10526315789473684,0.0,TD = single only,0.0
+pre-tip,Eli Stowers,PHI,anytime_td,0.5,1000,,0.0,0.0,0.072,0.09090909090909091,0.0,TD = single only,0.0
+pre-tip,Tanner McKee,PHI,anytime_td,0.5,1100,,0.0,0.0,0.089,0.08333333333333333,0.0,TD = single only,0.0
+pre-tip,Foster Moreau,HOU,anytime_td,0.5,1200,,0.1,0.2,0.148,0.07692307692307693,1.0,TD = single only,1.0
+pre-tip,Elijah Moore,PHI,anytime_td,0.5,1400,,0.0,0.0,0.049,0.06666666666666667,0.0,TD = single only,0.0
+pre-tip,Cade Stover,HOU,anytime_td,0.5,1400,,0.0,0.0,0.049,0.06666666666666667,0.0,TD = single only,0.0
+pre-tip,Brevin Jordan,HOU,anytime_td,0.5,2200,,0.0,0.0,0.08,0.043478260869565216,0.0,TD = single only,0.0
+pre-tip,Nikko Remigio,HOU,anytime_td,0.5,3000,,0.0,0.0,0.046,0.03225806451612903,0.0,TD = single only,0.0
+pre-tip,Britain Covey,PHI,anytime_td,0.5,3500,,0.0,0.0,0.049,0.027777777777777776,0.0,TD = single only,0.0
+pre-tip,C.J. Stroud,HOU,pass_att,32.5,-108,-118.0,40.2,37.4,0.842,0.48960239560805185,28.0,edge too big: check role/news,0.0
+pre-tip,Tanner McKee,PHI,pass_att,30.5,-108,-118.0,36.8,38.0,0.852,0.48960239560805185,26.0,QB change: history is with the old starter,0.0
+pre-tip,C.J. Stroud,HOU,pass_cmp,20.5,-103,-124.0,25.1,23.7,0.845,0.47823563551944287,16.0,edge too big: check role/news,0.0
+pre-tip,Tanner McKee,PHI,pass_cmp,18.5,101,-129.0,22.3,24.0,0.804,0.46898359581396304,14.0,QB change: history is with the old starter,0.0
+pre-tip,C.J. Stroud,HOU,pass_int,0.5,109,-140.0,0.6,0.6,0.477,0.450619601952685,0.0,,0.0
+pre-tip,Tanner McKee,PHI,pass_int,0.5,-152,119.0,0.6,0.7,0.445,0.5691423881821912,0.0,QB change: history is with the old starter,0.0
+pre-tip,C.J. Stroud,HOU,pass_tds,1.5,131,-168.0,1.8,1.9,0.529,0.408486769906109,2.0,,1.0
+pre-tip,Tanner McKee,PHI,pass_tds,0.5,-155,121.0,0.5,0.7,0.378,0.5732574679943101,0.0,QB change: history is with the old starter,0.0
+pre-tip,C.J. Stroud,HOU,pass_yds,214.5,-112,-112.0,267.7,266.4,0.768,0.5,114.0,edge too big: check role/news,0.0
+pre-tip,Tanner McKee,PHI,pass_yds,168.5,-113,-111.0,208.3,212.7,0.908,0.5021058838394474,119.0,QB change: history is with the old starter,0.0
+pre-tip,DeVonta Smith,PHI,rec_yds,55.5,-114,-110.0,65.9,78.9,0.592,0.5042122999157539,44.0,QB change: history is with the old starter,0.0
+pre-tip,Nico Collins,HOU,rec_yds,51.5,-111,-113.0,58.9,64.4,0.59,0.4978941161605526,8.0,,0.0
+pre-tip,Marvin Harrison Jr.,HOU,rec_yds,36.5,-115,-109.0,43.8,38.1,0.632,0.5063197809142617,66.0,low volume,1.0
+pre-tip,Xavier Hutchinson,HOU,rec_yds,35.5,-111,-113.0,44.7,37.4,0.655,0.4978941161605526,5.0,low volume,0.0
+pre-tip,Makai Lemon,PHI,rec_yds,29.5,-110,-114.0,45.8,47.7,0.762,0.495787700084246,34.0,QB change: history is with the old starter,1.0
+pre-tip,Dallas Goedert,PHI,rec_yds,27.5,-109,-116.0,44.6,46.3,0.82,0.4926759856030803,39.0,QB change: history is with the old starter,1.0
+pre-tip,Dalton Schultz,HOU,rec_yds,23.5,-115,-109.0,31.5,34.6,0.629,0.5063197809142617,0.0,low volume,0.0
+pre-tip,Woody Marks,HOU,rec_yds,12.5,-114,-110.0,14.2,14.3,0.573,0.5042122999157539,11.0,low volume,0.0
+pre-tip,Eli Stowers,PHI,rec_yds,10.5,-109,-115.0,16.0,15.4,0.646,0.4936802190857383,0.0,QB change: history is with the old starter,0.0
+pre-tip,Tank Bigsby,PHI,rec_yds,9.5,-107,-117.0,1.0,1.7,0.0,0.48945992664108945,-12.0,QB change: history is with the old starter,0.0
+pre-tip,Elijah Moore,PHI,rec_yds,8.5,-110,-114.0,6.4,6.7,0.343,0.495787700084246,0.0,QB change: history is with the old starter,0.0
+pre-tip,Foster Moreau,HOU,rec_yds,0.5,-108,-115.0,3.6,5.7,0.711,0.4925753075943996,16.0,low volume,1.0
+pre-tip,DeVonta Smith,PHI,rec,5.5,117,-150.0,4.0,5.6,0.243,0.4344048653344917,3.0,QB change: history is with the old starter,0.0
+pre-tip,Nico Collins,HOU,rec,4.5,-101,-126.0,5.0,5.1,0.52,0.47404053829539783,3.0,,0.0
+pre-tip,Makai Lemon,PHI,rec,3.5,105,-133.0,4.9,5.3,0.665,0.46079303866310695,4.0,QB change: history is with the old starter,1.0
+pre-tip,Xavier Hutchinson,HOU,rec,3.5,112,-144.0,3.7,3.2,0.488,0.4442178852315759,3.0,low volume,0.0
+pre-tip,Marvin Harrison Jr.,HOU,rec,3.5,122,-156.0,3.6,3.3,0.473,0.4250232434586267,6.0,low volume,1.0
+pre-tip,Dallas Goedert,PHI,rec,3.5,130,-167.0,4.6,5.0,0.624,0.41007525725694977,3.0,QB change: history is with the old starter,0.0
+pre-tip,Dalton Schultz,HOU,rec,2.5,-132,103.0,3.2,3.5,0.594,0.5359628770301624,0.0,low volume,0.0
+pre-tip,Woody Marks,HOU,rec,2.5,121,-155.0,2.3,2.2,0.4,0.4267425320056899,2.0,low volume,0.0
+pre-tip,Tank Bigsby,PHI,rec,2.5,143,-184.0,0.3,0.5,0.004,0.3884451252872306,2.0,QB change: history is with the old starter,0.0
+pre-tip,Eli Stowers,PHI,rec,1.5,101,-129.0,1.6,1.4,0.473,0.46898359581396304,0.0,QB change: history is with the old starter,0.0
+pre-tip,Elijah Moore,PHI,rec,1.5,169,-218.0,0.9,1.0,0.235,0.3516065544769023,0.0,QB change: history is with the old starter,0.0
+pre-tip,Foster Moreau,HOU,rec,0.5,-106,-120.0,0.5,0.9,0.389,0.48542880932556204,1.0,low volume,1.0
+pre-tip,Tank Bigsby,PHI,rush_att,16.5,101,-129.0,6.2,5.7,0.001,0.46898359581396304,12.0,low volume,0.0
+pre-tip,Woody Marks,HOU,rush_att,15.5,-107,-119.0,11.8,10.8,0.139,0.487517163899638,17.0,low volume,1.0
+pre-tip,C.J. Stroud,HOU,rush_att,3.5,-105,-122.0,3.0,2.7,0.363,0.48240894039735105,5.0,low volume,1.0
+pre-tip,Tank Bigsby,PHI,rush_yds,56.5,-110,-114.0,20.1,18.2,0.006,0.495787700084246,69.0,low volume,1.0
+pre-tip,Woody Marks,HOU,rush_yds,53.5,-110,-114.0,41.0,38.2,0.267,0.495787700084246,68.0,low volume,1.0
+pre-tip,AJ Dillon,PHI,rush_yds,14.5,-113,-111.0,7.4,8.6,0.171,0.5021058838394474,44.0,low volume,1.0
+pre-tip,C.J. Stroud,HOU,rush_yds,12.5,-118,-107.0,14.0,13.5,0.581,0.5115178421846206,15.0,low volume,1.0
+pre-tip,Tanner McKee,PHI,rush_yds,7.5,-107,-117.0,11.2,9.2,0.68,0.48945992664108945,5.0,low volume,0.0

@@ -200,3 +200,17 @@ N19. (Dec 13) Game lines go through `staking.single` at DK's price like props, a
   weight 0.00 (0.10: 0.2463; 0.20: 0.2472). Dec 20 alone (466) was the model's first good big slate: best weight 0.20,
   QB-stat under leans 13-9. The weekly learn (Dec 21) fits one weight for all bets with a 0.10 floor.
   `history/analysis/review-2026-12-21/nfl_calibration.py`.
+
+### Dec 24 (Thu, week 16): HOU 17 @ PHI 13, rain all game (--wx PHI). No card, no Challenge bet (grades: history/reviews/2026-12-25.md)
+- Every staked side BLOCK (12 at 11:47, 15 pre-kick); as if bet the 20 distinct sides went 6-14, +2.07u (Moreau ATD
+  +1200 the only reason it's positive; without TDs 5-13, -8.93u).
+- **Rain (KPHL: heavy at kickoff, light to moderate all game, gusts 20-25):** QB volume overs 0 of 6 (Stroud 16/28 114,
+  McKee 14/26 119), passing and receiving overs 7 of 30 against DK's 47%, rushing overs 6 of 8. Weather homes since
+  Dec 6: passing and receiving overs 45.1% (366 props, 10 games) against 54.4% elsewhere, DK about 49.6% in both.
+- **QB change (McKee for Milton):** the model priced McKee from his October starts (36.8 att, 208 yds) with no weather;
+  DK was closer on every line. QB-change sides at the gate since Dec 6: 12-15; the QB's own lines 0-5.
+- **Fresh lead-back absence (Saquon, played Dec 19):** split backfield, Dillon 37 snaps / 14-44, Bigsby 20 snaps / 12-69
+  and a TD. The model had both at backup roles (Bigsby 6.2 carries, 99% on his unders: 3-3). The line-vs-season and
+  model-far-from-line BLOCKs caught it; the model has no usage shift for a new RB1 absence.
+- **NFL pregame model vs DK, 13 slates (2,593 props):** best weight 0.00 (0.10 costs 0.0004); Dec 24 was its worst slate
+  (0.3697 against 0.2386). `history/analysis/review-2026-12-25/nfl_calibration.py`.

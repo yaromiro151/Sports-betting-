@@ -1,0 +1,57 @@
+player,team,stat,line,over,under,now,need,exp_left,model_over,edge_over,edge_under,stale
+Blake Corum,LA,anytime_td,0.5,140,,0.0,1.0,0.2,0.178,-0.239,,False
+Kenneth Walker III,KC,anytime_td,0.5,185,,0.0,1.0,0.3,0.264,-0.087,,False
+Kyren Williams,LA,anytime_td,0.5,310,,0.0,1.0,0.1,0.133,-0.111,,False
+Travis Kelce,KC,anytime_td,0.5,450,,0.0,1.0,0.2,0.161,-0.021,,False
+Rashee Rice,KC,anytime_td,0.5,550,,0.0,1.0,0.0,0.042,-0.112,,False
+Emmett Johnson,KC,anytime_td,0.5,550,,0.0,1.0,0.2,0.188,0.034,,False
+Konata Mumpfield,LA,anytime_td,0.5,600,,0.0,1.0,0.0,0.015,-0.128,,False
+Josh Downs,KC,anytime_td,0.5,600,,0.0,1.0,0.1,0.059,-0.084,,False
+Tyler Higbee,LA,anytime_td,0.5,750,,0.0,1.0,0.1,0.061,-0.056,,False
+Colby Parkinson,LA,anytime_td,0.5,800,,0.0,1.0,0.0,0.017,-0.095,,False
+Xavier Worthy,KC,anytime_td,0.5,950,,0.0,1.0,0.1,0.061,-0.034,,False
+Patrick Mahomes,KC,anytime_td,0.5,1300,,0.0,1.0,0.0,0.015,-0.057,,False
+Noah Gray,KC,anytime_td,0.5,1300,,0.0,1.0,0.0,0.015,-0.057,,False
+Tutu Atwell,LA,anytime_td,0.5,1600,,0.0,1.0,0.0,0.0,-0.059,,False
+Cyrus Allen,KC,anytime_td,0.5,1600,,0.0,1.0,0.1,0.051,-0.008,,False
+Xavier Smith,LA,anytime_td,0.5,2200,,0.0,1.0,0.1,0.061,0.018,,False
+Matthew Stafford,LA,anytime_td,0.5,2500,,0.0,1.0,0.0,0.0,-0.038,,False
+Andrew Armstrong,KC,anytime_td,0.5,4000,,0.0,1.0,0.1,0.057,0.032,,False
+Ronnie Rivers,LA,anytime_td,0.5,5000,,0.0,1.0,0.0,0.0,-0.02,,False
+Jake Briningstool,KC,anytime_td,0.5,6000,,0.0,1.0,0.0,0.0,-0.016,,False
+Jaydn Ott,KC,anytime_td,0.5,6500,,0.0,1.0,0.0,0.0,-0.015,,False
+Patrick Mahomes,KC,pass_att,44.5,-125,-110.0,29.0,16.0,23.1,0.803,0.247,-0.327,False
+Matthew Stafford,LA,pass_att,27.5,-115,-115.0,12.0,16.0,14.5,0.389,-0.146,0.076,False
+Patrick Mahomes,KC,pass_cmp,30.5,-110,-125.0,19.0,12.0,15.3,0.707,0.183,-0.262,False
+Matthew Stafford,LA,pass_cmp,17.5,-120,-115.0,7.0,11.0,9.1,0.331,-0.214,0.134,False
+Patrick Mahomes,KC,pass_int,1.5,215,-295.0,1.0,1.0,0.6,0.429,0.111,-0.176,False
+Matthew Stafford,LA,pass_int,0.5,160,-220.0,0.0,1.0,0.2,0.221,-0.163,0.091,False
+Matthew Stafford,LA,pass_tds,1.5,-125,-105.0,1.0,1.0,0.9,0.59,0.035,-0.103,False
+Patrick Mahomes,KC,pass_tds,0.5,-155,115.0,0.0,1.0,0.7,0.485,-0.123,0.05,False
+Matthew Stafford,LA,pass_yds,179.5,-115,-120.0,75.0,105.0,95.7,0.435,-0.1,0.019,False
+Konata Mumpfield,LA,rec_yds,49.5,-120,-115.0,28.0,22.0,24.3,0.557,0.011,-0.092,False
+Colby Parkinson,LA,rec_yds,28.5,-120,-110.0,19.0,10.0,12.4,0.647,0.102,-0.171,False
+Travis Kelce,KC,rec_yds,26.5,-115,-115.0,6.0,21.0,17.7,0.442,-0.093,0.023,False
+Xavier Worthy,KC,rec_yds,22.5,-115,-120.0,17.0,6.0,16.1,0.771,0.236,-0.316,False
+Tyler Higbee,LA,rec_yds,12.5,-110,-120.0,0.0,13.0,6.2,0.328,-0.196,0.127,False
+Kyren Williams,LA,rec_yds,9.5,-115,-120.0,1.0,9.0,5.9,0.41,-0.125,0.044,False
+Blake Corum,LA,rec_yds,6.5,-110,-120.0,0.0,7.0,3.2,0.337,-0.186,0.117,False
+Rashee Rice,KC,rec,4.5,-135,100.0,3.0,2.0,2.8,0.731,0.156,-0.231,False
+Emmett Johnson,KC,rec,3.5,-225,165.0,3.0,1.0,2.2,0.862,0.17,-0.24,False
+Travis Kelce,KC,rec,3.5,-170,125.0,2.0,2.0,2.0,0.573,-0.057,-0.017,False
+Konata Mumpfield,LA,rec,3.5,-145,105.0,2.0,2.0,1.6,0.452,-0.14,0.06,False
+Colby Parkinson,LA,rec,3.5,105,-140.0,2.0,2.0,1.6,0.47,-0.017,-0.054,False
+Kenneth Walker III,KC,rec,3.5,135,-185.0,2.0,2.0,1.9,0.541,0.115,-0.19,False
+Xavier Worthy,KC,rec,2.5,-185,135.0,2.0,1.0,1.8,0.808,0.158,-0.233,False
+Kyren Williams,LA,rec,2.5,-110,-125.0,1.0,2.0,1.4,0.39,-0.134,0.054,False
+Noah Gray,KC,rec,1.5,-150,110.0,1.0,1.0,1.0,0.597,-0.003,-0.073,False
+Cyrus Allen,KC,rec,1.5,-105,-130.0,1.0,1.0,0.8,0.538,0.026,-0.103,False
+Tutu Atwell,LA,rec,1.5,130,-180.0,1.0,1.0,0.9,0.564,0.13,-0.207,False
+Xavier Smith,LA,rec,0.5,170,-235.0,0.0,1.0,0.2,0.172,-0.199,0.127,False
+Blake Corum,LA,rush_att,18.5,-115,-120.0,9.0,10.0,8.3,0.344,-0.19,0.11,False
+Kenneth Walker III,KC,rush_att,13.5,-110,-125.0,7.0,7.0,8.2,0.64,0.116,-0.196,False
+Emmett Johnson,KC,rush_att,2.5,-130,100.0,0.0,3.0,2.8,0.5,-0.065,0.0,False
+Blake Corum,LA,rush_yds,74.5,-120,-115.0,32.0,43.0,37.4,0.433,-0.113,0.033,False
+Kenneth Walker III,KC,rush_yds,41.5,-115,-115.0,15.0,27.0,30.8,0.554,0.019,-0.089,False
+Kyren Williams,LA,rush_yds,26.5,-115,-115.0,9.0,18.0,17.3,0.496,-0.039,-0.031,False
+Emmett Johnson,KC,rush_yds,9.5,-120,-115.0,0.0,10.0,12.8,0.561,0.016,-0.096,False

@@ -1,0 +1,66 @@
+
+== daily1224: {'n': 12.0, 'W': 4.0, 'L': 8.0, 'units': 6.61, 'exp_W_DK': 5.05, 'exp_W_model': 9.72}; without TDs: {'n': 10.0, 'W': 3.0, 'L': 7.0, 'units': -4.39, 'exp_W_DK': 4.89, 'exp_W_model': 9.14}
+        player       stat  side  line  price    mu  model_p  dk_nv  final result  profit
+Kayshon Boutte anytime_td  over   0.5 1100.0   0.6    0.422  0.083    0.0      L  -1.000
+ Foster Moreau anytime_td  over   0.5 1200.0   0.1    0.148  0.077    1.0      W  12.000
+   C.J. Stroud   pass_att  over  32.5 -115.0  40.2    0.842  0.504   28.0      L  -1.000
+  Tanner McKee   pass_att  over  30.5 -111.0  36.8    0.852  0.496   26.0      L  -1.000
+   C.J. Stroud   pass_cmp  over  20.5  102.0  25.1    0.845  0.467   16.0      L  -1.000
+  Tanner McKee   pass_yds  over 171.5 -112.0 208.3    0.890  0.500  119.0      L  -1.000
+Dallas Goedert    rec_yds  over  25.5 -111.0  44.6    0.847  0.498   39.0      W   0.901
+   Tank Bigsby    rec_yds under   9.5 -115.0   1.0    1.000  0.506  -12.0      W   0.870
+   Tank Bigsby        rec under   1.5  142.0   0.3    0.966  0.390    2.0      L  -1.000
+   Tank Bigsby   rush_att under  16.5 -119.0   6.2    0.999  0.512   12.0      W   0.840
+   Tank Bigsby   rush_yds under  55.5 -114.0  20.1    0.993  0.504   69.0      L  -1.000
+     AJ Dillon   rush_yds under  17.5 -117.0   7.4    0.911  0.511   44.0      L  -1.000
+
+== pretip1224: {'n': 15.0, 'W': 5.0, 'L': 10.0, 'units': 5.09, 'exp_W_DK': 6.82, 'exp_W_model': 12.18}; without TDs: {'n': 13.0, 'W': 4.0, 'L': 9.0, 'units': -5.91, 'exp_W_DK': 6.59, 'exp_W_model': 11.61}
+        player       stat  side  line  price    mu  model_p  dk_nv  final result  profit
+Kayshon Boutte anytime_td  over   0.5  550.0   0.6    0.422  0.154    0.0      L  -1.000
+ Foster Moreau anytime_td  over   0.5 1200.0   0.1    0.148  0.077    1.0      W  12.000
+   C.J. Stroud   pass_att  over  32.5 -108.0  40.2    0.842  0.490   28.0      L  -1.000
+  Tanner McKee   pass_att  over  30.5 -108.0  36.8    0.852  0.490   26.0      L  -1.000
+   C.J. Stroud   pass_cmp  over  20.5 -103.0  25.1    0.845  0.478   16.0      L  -1.000
+  Tanner McKee   pass_cmp  over  18.5  101.0  22.3    0.804  0.469   14.0      L  -1.000
+  Tanner McKee   pass_yds  over 168.5 -113.0 208.3    0.908  0.502  119.0      L  -1.000
+Dallas Goedert    rec_yds  over  27.5 -109.0  44.6    0.820  0.493   39.0      W   0.917
+Kayshon Boutte    rec_yds  over  14.5 -114.0  45.3    0.860  0.504    0.0      L  -1.000
+   Tank Bigsby    rec_yds under   9.5 -117.0   1.0    1.000  0.511  -12.0      W   0.855
+   Tank Bigsby        rec under   2.5 -184.0   0.3    0.996  0.612    2.0      W   0.543
+   Tank Bigsby   rush_att under  16.5 -129.0   6.2    0.999  0.531   12.0      W   0.775
+   Woody Marks   rush_att under  15.5 -119.0  11.8    0.861  0.512   17.0      L  -1.000
+   Tank Bigsby   rush_yds under  56.5 -114.0  20.1    0.994  0.504   69.0      L  -1.000
+     AJ Dillon   rush_yds under  14.5 -111.0   7.4    0.829  0.498   44.0      L  -1.000
+
+== distinct sides (first verdict, 11:47 first): 20: {'n': 20.0, 'W': 6.0, 'L': 14.0, 'units': 2.07, 'exp_W_DK': 9.14, 'exp_W_model': 16.79}
+   without TDs: {'n': 18.0, 'W': 5.0, 'L': 13.0, 'units': -8.93, 'exp_W_DK': 8.98, 'exp_W_model': 16.22}  TDs: {'n': 2.0, 'W': 1.0, 'L': 1.0, 'units': 11.0, 'exp_W_DK': 0.16, 'exp_W_model': 0.57}
+
+by flag (both boards, every row; a side can carry several):
+  weather (any): {'n': 19.0, 'W': 4.0, 'L': 15.0, 'units': -11.57, 'exp_W_DK': 9.46, 'exp_W_model': 16.79}
+  weather: pass/rec overs: {'n': 12.0, 'W': 2.0, 'L': 10.0, 'units': -8.18, 'exp_W_DK': 5.89, 'exp_W_model': 10.21}
+  weather: rushing unders: {'n': 7.0, 'W': 2.0, 'L': 5.0, 'units': -3.38, 'exp_W_DK': 3.57, 'exp_W_model': 6.59}
+  QB change: {'n': 11.0, 'W': 5.0, 'L': 6.0, 'units': -1.91, 'exp_W_DK': 5.47, 'exp_W_model': 9.94}
+  market check: {'n': 7.0, 'W': 0.0, 'L': 7.0, 'units': -7.0, 'exp_W_DK': 3.41, 'exp_W_model': 5.89}
+  raw edge (BLOCK): {'n': 14.0, 'W': 2.0, 'L': 12.0, 'units': -10.18, 'exp_W_DK': 6.13, 'exp_W_model': 11.05}
+  raw edge (WARN, unders): {'n': 11.0, 'W': 5.0, 'L': 6.0, 'units': -2.12, 'exp_W_DK': 5.59, 'exp_W_model': 10.55}
+  line vs season: {'n': 10.0, 'W': 4.0, 'L': 6.0, 'units': -2.57, 'exp_W_DK': 5.07, 'exp_W_model': 9.11}
+  model vs line: {'n': 13.0, 'W': 7.0, 'L': 6.0, 'units': -0.3, 'exp_W_DK': 6.57, 'exp_W_model': 12.21}
+  TD single only: {'n': 4.0, 'W': 2.0, 'L': 2.0, 'units': 22.0, 'exp_W_DK': 0.39, 'exp_W_model': 1.14}
+  rule: low volume / edge too big: {'n': 5.0, 'W': 0.0, 'L': 5.0, 'units': -5.0, 'exp_W_DK': 2.44, 'exp_W_model': 4.23}
+  receiver-room WARN: {'n': 3.0, 'W': 2.0, 'L': 1.0, 'units': 0.82, 'exp_W_DK': 1.49, 'exp_W_model': 2.53}
+
+by flag (distinct sides; a side can carry several):
+  weather (any): {'n': 15.0, 'W': 3.0, 'L': 12.0, 'units': -9.34, 'exp_W_DK': 7.47, 'exp_W_model': 13.26}
+  weather: pass/rec overs: {'n': 9.0, 'W': 2.0, 'L': 7.0, 'units': -5.18, 'exp_W_DK': 4.43, 'exp_W_model': 7.67}
+  weather: rushing unders: {'n': 6.0, 'W': 1.0, 'L': 5.0, 'units': -4.16, 'exp_W_DK': 3.04, 'exp_W_model': 5.59}
+  QB change: {'n': 9.0, 'W': 4.0, 'L': 5.0, 'units': -1.77, 'exp_W_DK': 4.47, 'exp_W_model': 8.08}
+  market check: {'n': 4.0, 'W': 0.0, 'L': 4.0, 'units': -4.0, 'exp_W_DK': 1.95, 'exp_W_model': 3.35}
+  raw edge (BLOCK): {'n': 10.0, 'W': 2.0, 'L': 8.0, 'units': -6.18, 'exp_W_DK': 4.52, 'exp_W_model': 8.09}
+  raw edge (WARN, unders): {'n': 9.0, 'W': 3.0, 'L': 6.0, 'units': -3.75, 'exp_W_DK': 4.55, 'exp_W_model': 8.55}
+  line vs season: {'n': 9.0, 'W': 3.0, 'L': 6.0, 'units': -3.34, 'exp_W_DK': 4.54, 'exp_W_model': 8.11}
+  model vs line: {'n': 11.0, 'W': 5.0, 'L': 6.0, 'units': -1.93, 'exp_W_DK': 5.53, 'exp_W_model': 10.22}
+  TD single only: {'n': 2.0, 'W': 1.0, 'L': 1.0, 'units': 11.0, 'exp_W_DK': 0.16, 'exp_W_model': 0.57}
+  rule: low volume / edge too big: {'n': 3.0, 'W': 0.0, 'L': 3.0, 'units': -3.0, 'exp_W_DK': 1.48, 'exp_W_model': 2.55}
+  receiver-room WARN: {'n': 3.0, 'W': 2.0, 'L': 1.0, 'units': 0.82, 'exp_W_DK': 1.49, 'exp_W_model': 2.53}
+
+NFL BLOCKs, Dec 19-24: 89.0-122.0, +5.42u (211.0); TDs 10.0-41.0, +15.45u; without TDs 79.0-81.0, -10.03u

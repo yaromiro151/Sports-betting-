@@ -892,3 +892,24 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 - **Shadows:** gap overs 269 graded, 48.7% against 57.2%, -15.1%; nine of ten nights lost.
 - **No new mistakes.** Reporting change in `newsfeed.grade` (G League split), 3 tests; 238 pass. **Nothing changed:**
   stakes, caps, weight, bet types and every BLOCK as on Dec 23.
+
+## Learning coach review 2026-12-25 (Thu Dec 24: TNF HOU 17 @ PHI 13, rain; no NBA; full write-up: history/reviews/2026-12-25.md)
+- **No bet of any kind.** Bank $443.34 (Challenge 6-8). All 27 staked sides BLOCK (12 at 11:47, 15 pre-kick, on the
+  right boards, `--wx PHI` both times). As if bet the 20 distinct sides went 6-14, +2.07u; without TDs 5-13, -8.93u
+  (DK expected 9.0 wins, the model 16.2).
+- **Rain killed the passing:** QB volume overs 0 of 6, passing and receiving overs 7 of 30 (DK 47%), rushing overs 6 of 8.
+  The weather BLOCK's sides went 3-12; since Dec 13 7-15, -8.58u (22). Board-wide in the 10 weather homes since Dec 6,
+  passing and receiving overs hit 45.1% (366) against 54.4% elsewhere, with DK pricing them alike.
+- **Bigsby's lead-back lines:** a split backfield (12 carries, 69 yards). The model's 97-100% unders went 3-3, DK's 3.0
+  expected; Dillon's yards unders 0-2. The model has no usage shift for a fresh RB1 absence; the line-vs-season and
+  model-vs-line BLOCKs caught it.
+- **QB change:** McKee priced from October starts with no weather; every McKee over BLOCKed (0-4 as if bet). QB-change
+  sides since Dec 6: 12-15 (27); the QB's own lines 0-5, receivers and backs 12-10.
+- **NFL model vs DK:** 2,593 props, 13 slates, best weight 0.00 (bootstrap 0.00-0.05). Dec 24 its worst slate.
+- **What 0.10 dropped:** a 0.20 weight stakes 63 NFL sides; a real 0.20 gate BLOCKs all 63. Cost $0.
+- **Data after the container move:** the rebuilt NBA cache matches the history (454 pick finals, 456 gate sides); six
+  later ESPN stat corrections flipped two calibration lines and no pick. **MISTAKES #75:** the Dec 11 #33 clean-up
+  untracked 82 dated boards "kept locally", and the move lost them; two running records changed silently (NFL sample
+  2,532 to 1,766 props, NBA BLOCK record 3 prices). Restored from history and tracked; a hygiene test now fails if a
+  dated board is untracked. 240 tests pass.
+- **Nothing changed:** stakes, caps, weight, bet types and every BLOCK as on Dec 24.

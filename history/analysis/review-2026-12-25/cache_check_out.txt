@@ -1,0 +1,25 @@
+box: 9981 rows, 453 games, 2026-10-20 to 2026-12-23; final 2027 games 453, with no box rows 0
+  2026-12-20: 10 games, 205 rows (0 at 0 minutes)
+  2026-12-21: 10 games, 220 rows (2 at 0 minutes)
+  2026-12-22: 3 games, 61 rows (0 at 0 minutes)
+  2026-12-23: 15 games, 343 rows (0 at 0 minutes)
+
+graded NBA picks: 454, no box match 0, final differs 0
+Challenge NBA rows (ledger final vs box): [('2026-12-01-1', 'Josh Giddey', 'ast', 7.5, 8.0, 12.0, 'won'), ('2026-12-02-1', 'Moussa Diabate', 'reb', 9.5, 9.0, 9.0, 'lost'), ('2026-12-02-2', 'Domantas Sabonis', 'reb', 11.5, 11.0, 11.0, 'lost'), ('2026-12-14-1', 'Wendell Carter Jr', 'reb', 7.5, 7.0, 7.0, 'lost')]
+gate sides Dec 6-23 (blocked_alltime_nba.csv): 456, no box 0, final differs 0
+
+halftime calibration lines (final at grading vs box now):
+  slate 2026-12-15: 82 lines, no box 0, changed 0 []; over/under result flips []
+  slate 2026-12-16: 487 lines, no box 0, changed 0 []; over/under result flips []
+  slate 2026-12-17: 89 lines, no box 0, changed 1 [('Donovan Clingan', 'reb', 9.0, 10.0)]; over/under result flips [('Donovan Clingan', 'reb', 9.5, 9.0, 10.0)]
+  slate 2026-12-18: 396 lines, no box 0, changed 2 [('Luka Doncic', 'reb', 7.0, 8.0), ('Austin Reaves', 'reb', 7.0, 6.0)]; over/under result flips []
+  slate 2026-12-19: 172 lines, no box 0, changed 0 []; over/under result flips []
+  slate 2026-12-20: 373 lines, no box 0, changed 2 [('Darius Acuff Jr.', 'ast', 13.0, 12.0), ('Domantas Sabonis', 'ast', 3.0, 4.0)]; over/under result flips [('Domantas Sabonis', 'ast', 3.5, 3.0, 4.0)]
+  slate 2026-12-21: 401 lines, no box 0, changed 0 []; over/under result flips []
+  slate 2026-12-22: 121 lines, no box 0, changed 0 []; over/under result flips []
+  slate 2026-12-23: 593 lines, no box 0, changed 0 []; over/under result flips []
+  total 2714 lines
+  review-2026-12-21 minutes 2026-12-20: 121 players, differ 0
+  review-2026-12-22 minutes 2026-12-21: 129 players, differ 0
+
+gap-overs shadow: 269 graded, changed 1 [('2026-12-14', 'Caleb Martin', 'ast', 2.5, 4.0, 5.0, 'W')]
