@@ -1,0 +1,239 @@
+event_id,commence,home,away,player,stat,line,over,under
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Josh Jacobs,anytime_td,,-135,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,D'Andre Swift,anytime_td,,-105,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Kyle Monangai,anytime_td,,115,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Christian Watson,anytime_td,,120,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Matthew Golden,anytime_td,,130,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Luther Burden III,anytime_td,,175,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Rome Odunze,anytime_td,,175,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Colston Loveland,anytime_td,,225,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Savion Williams,anytime_td,,390,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Chicago Bears D/ST,anytime_td,,400,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Caleb Williams,anytime_td,,425,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Kalif Raymond,anytime_td,,450,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Green Bay Packers D/ST,anytime_td,,500,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Jonnu Smith,anytime_td,,550,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Jordan Love,anytime_td,,650,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Sam Roush,anytime_td,,750,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Chris Brooks,anytime_td,,850,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Zavion Thomas,anytime_td,,1100,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Mark Redman,anytime_td,,1400,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Hayden Large,anytime_td,,1700,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Tanner Arkin,anytime_td,,1800,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Qadir Ismail,anytime_td,,1900,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Bo Melton,anytime_td,,2000,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,MarShawn Lloyd,anytime_td,,2000,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Roschon Johnson,anytime_td,,2200,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Skyy Moore,anytime_td,,2200,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Jahdae Walker,anytime_td,,3000,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,J. Michael Sturdivant,anytime_td,,3500,
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Jordan Love,pass_att,36.5,-118,-108.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Caleb Williams,pass_att,33.5,-106,-120.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Jordan Love,pass_cmp,21.5,-125,-102.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Caleb Williams,pass_cmp,21.5,101,-128.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Caleb Williams,pass_int,0.5,-112,-114.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Jordan Love,pass_int,0.5,-136,106.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Jordan Love,pass_tds,1.5,-138,108.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Caleb Williams,pass_tds,1.5,-122,-104.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Jordan Love,pass_yds,264.5,-113,-111.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Caleb Williams,pass_yds,233.5,-112,-112.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Matthew Golden,rec_yds,75.5,-114,-110.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Christian Watson,rec_yds,73.5,-114,-110.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Rome Odunze,rec_yds,57.5,-112,-112.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Luther Burden III,rec_yds,54.5,-111,-113.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Savion Williams,rec_yds,35.5,-114,-110.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Colston Loveland,rec_yds,27.5,-109,-115.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Kalif Raymond,rec_yds,21.5,-112,-112.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Josh Jacobs,rec_yds,19.5,-107,-117.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,D'Andre Swift,rec_yds,16.5,-109,-115.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Jonnu Smith,rec_yds,15.5,-116,-108.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Chris Brooks,rec_yds,12.5,-113,-111.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Sam Roush,rec_yds,6.5,-114,-110.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Zavion Thomas,rec_yds,6.5,-109,-115.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Kyle Monangai,rec_yds,5.5,-122,-103.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Mark Redman,rec_yds,0.5,-108,-116.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Matthew Golden,rec,5.5,117,-150.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Christian Watson,rec,4.5,-145,113.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Luther Burden III,rec,4.5,-108,-118.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Rome Odunze,rec,3.5,-146,114.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Savion Williams,rec,3.5,116,-148.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Colston Loveland,rec,3.5,117,-150.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Josh Jacobs,rec,2.5,-151,119.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Kalif Raymond,rec,2.5,-126,-101.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,D'Andre Swift,rec,2.5,-111,-115.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Chris Brooks,rec,1.5,-159,125.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Jonnu Smith,rec,1.5,-143,112.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Kyle Monangai,rec,1.5,159,-205.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Sam Roush,rec,0.5,-237,183.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Zavion Thomas,rec,0.5,-189,147.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Mark Redman,rec,0.5,-126,-101.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Bo Melton,rec,0.5,-112,-113.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Josh Jacobs,rush_att,15.5,-130,102.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,D'Andre Swift,rush_att,12.5,-104,-123.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Kyle Monangai,rush_att,11.5,-101,-127.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Caleb Williams,rush_att,4.5,101,-129.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Jordan Love,rush_att,1.5,-110,-116.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Josh Jacobs,rush_yds,57.5,-115,-109.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Kyle Monangai,rush_yds,48.5,-109,-115.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,D'Andre Swift,rush_yds,47.5,-115,-109.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Caleb Williams,rush_yds,21.5,-109,-115.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Chris Brooks,rush_yds,7.5,-104,-121.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Jordan Love,rush_yds,6.5,-107,-118.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Savion Williams,rush_yds,5.5,-106,-119.0
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Luther Burden III,rush_yds,1.5,-113,-111.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,James Cook,anytime_td,,-170,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Josh Allen,anytime_td,,-140,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Jonah Coleman,anytime_td,,-130,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,DJ Moore,anytime_td,,155,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Pat Bryant,anytime_td,,180,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,RJ Harvey,anytime_td,,215,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Dalton Kincaid,anytime_td,,235,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Khalil Shakir,anytime_td,,235,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Jaylen Waddle,anytime_td,,270,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Courtland Sutton,anytime_td,,300,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Keon Coleman,anytime_td,,350,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Bo Nix,anytime_td,,400,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Evan Engram,anytime_td,,425,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Dawson Knox,anytime_td,,500,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Ty Johnson,anytime_td,,650,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Buffalo Bills D/ST,anytime_td,,700,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Troy Franklin,anytime_td,,750,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Adam Trautman,anytime_td,,750,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Denver Broncos D/ST,anytime_td,,750,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Marvin Mims Jr.,anytime_td,,850,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Nate Adkins,anytime_td,,850,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Skyler Bell,anytime_td,,1100,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Tyrell Shavers,anytime_td,,1200,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Tyler Badie,anytime_td,,1300,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Jackson Hawes,anytime_td,,1600,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Adam Prentice,anytime_td,,1800,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Ray Davis,anytime_td,,2000,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Greg Dortch,anytime_td,,2800,
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Bo Nix,pass_att,34.5,-125,-102.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Josh Allen,pass_att,29.5,-121,-105.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Bo Nix,pass_cmp,23.5,-103,-124.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Josh Allen,pass_cmp,20.5,-108,-118.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Bo Nix,pass_int,0.5,115,-146.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Josh Allen,pass_int,0.5,-130,103.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Josh Allen,pass_tds,1.5,-166,130.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Bo Nix,pass_tds,1.5,-154,120.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Bo Nix,pass_yds,241.5,-112,-112.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Josh Allen,pass_yds,238.5,-113,-111.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Pat Bryant,rec_yds,60.5,-111,-113.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,DJ Moore,rec_yds,55.5,-113,-111.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Khalil Shakir,rec_yds,54.5,-113,-111.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Dalton Kincaid,rec_yds,41.5,-114,-111.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Jaylen Waddle,rec_yds,39.5,-111,-113.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,RJ Harvey,rec_yds,34.5,-114,-111.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Courtland Sutton,rec_yds,21.5,-108,-116.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Keon Coleman,rec_yds,19.5,-114,-110.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Evan Engram,rec_yds,15.5,-112,-112.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Ty Johnson,rec_yds,14.5,-113,-111.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Jonah Coleman,rec_yds,11.5,-111,-113.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Dawson Knox,rec_yds,8.5,-118,-106.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Adam Trautman,rec_yds,8.5,-110,-114.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,James Cook,rec_yds,8.5,-105,-120.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Troy Franklin,rec_yds,6.5,-116,-108.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Pat Bryant,rec,4.5,-127,100.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Khalil Shakir,rec,4.5,-122,-104.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,DJ Moore,rec,4.5,111,-142.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,RJ Harvey,rec,4.5,114,-146.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Jaylen Waddle,rec,3.5,-122,-105.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Dalton Kincaid,rec,3.5,103,-131.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Courtland Sutton,rec,2.5,132,-169.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Ty Johnson,rec,1.5,-153,120.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Evan Engram,rec,1.5,-152,119.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Jonah Coleman,rec,1.5,-140,110.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Keon Coleman,rec,1.5,-133,104.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,James Cook,rec,1.5,107,-137.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Dawson Knox,rec,1.5,114,-145.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Adam Trautman,rec,1.5,148,-190.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Troy Franklin,rec,0.5,-213,165.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,James Cook,rush_att,18.5,-126,-101.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Jonah Coleman,rush_att,13.5,-105,-122.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Josh Allen,rush_att,7.5,-125,-102.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,RJ Harvey,rush_att,5.5,105,-134.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Bo Nix,rush_att,3.5,121,-155.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,James Cook,rush_yds,95.5,-111,-113.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Jonah Coleman,rush_yds,48.5,-112,-112.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Josh Allen,rush_yds,40.5,-114,-110.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,RJ Harvey,rush_yds,19.5,-116,-108.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Bo Nix,rush_yds,8.5,-113,-111.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Ray Davis,rush_yds,2.5,-110,-114.0
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Ty Johnson,rush_yds,2.5,-110,-114.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Jaxon Smith-Njigba,anytime_td,,-105,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Blake Corum,anytime_td,,130,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Emanuel Wilson,anytime_td,,140,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,AJ Barner,anytime_td,,205,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Kyren Williams,anytime_td,,275,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Cooper Kupp,anytime_td,,370,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Colby Parkinson,anytime_td,,390,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Tyler Higbee,anytime_td,,400,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Konata Mumpfield,anytime_td,,400,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Seattle Seahawks D/ST,anytime_td,,425,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Rashid Shaheed,anytime_td,,500,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Los Angeles Rams D/ST,anytime_td,,500,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Max Klare,anytime_td,,850,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Tutu Atwell,anytime_td,,1000,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,CJ Daniels,anytime_td,,1000,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Xavier Smith,anytime_td,,1200,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Tory Horton,anytime_td,,1300,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Sam Darnold,anytime_td,,1500,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Eric Saubert,anytime_td,,1900,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Velus Jones Jr.,anytime_td,,2000,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Matthew Stafford,anytime_td,,2200,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Jack Stoll,anytime_td,,2500,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Brady Russell,anytime_td,,3000,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Nick Kallerup,anytime_td,,3000,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Ronnie Rivers,anytime_td,,3000,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Brennan Presley,anytime_td,,4000,
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Matthew Stafford,pass_att,30.5,-115,-111.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Sam Darnold,pass_att,29.5,-103,-124.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Matthew Stafford,pass_cmp,19.5,-101,-126.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Sam Darnold,pass_cmp,18.5,-127,100.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Sam Darnold,pass_int,0.5,-144,113.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Matthew Stafford,pass_int,0.5,-155,121.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Sam Darnold,pass_tds,1.5,125,-159.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Matthew Stafford,pass_tds,0.5,-250,192.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Sam Darnold,pass_yds,219.5,-112,-112.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Matthew Stafford,pass_yds,197.5,-113,-111.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Jaxon Smith-Njigba,rec_yds,96.5,-112,-112.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Konata Mumpfield,rec_yds,40.5,-114,-110.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Colby Parkinson,rec_yds,30.5,-113,-111.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Tyler Higbee,rec_yds,26.5,-115,-109.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,AJ Barner,rec_yds,19.5,-116,-108.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Cooper Kupp,rec_yds,19.5,-115,-109.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Rashid Shaheed,rec_yds,16.5,-113,-111.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Kyren Williams,rec_yds,15.5,-111,-113.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Emanuel Wilson,rec_yds,14.5,-108,-117.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Blake Corum,rec_yds,10.5,-111,-113.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Max Klare,rec_yds,10.5,-107,-117.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Tutu Atwell,rec_yds,9.5,-112,-112.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,CJ Daniels,rec_yds,6.5,-109,-115.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Xavier Smith,rec_yds,2.5,-111,-113.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Tory Horton,rec_yds,0.5,-105,-119.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Jaxon Smith-Njigba,rec,6.5,-147,115.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Colby Parkinson,rec,3.5,-137,107.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Konata Mumpfield,rec,3.5,-105,-122.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Tyler Higbee,rec,2.5,-158,124.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Kyren Williams,rec,2.5,-109,-117.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,AJ Barner,rec,2.5,102,-130.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Emanuel Wilson,rec,2.5,112,-143.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Cooper Kupp,rec,2.5,130,-166.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Blake Corum,rec,1.5,-126,-101.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Rashid Shaheed,rec,1.5,-122,-105.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Max Klare,rec,1.5,164,-211.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,CJ Daniels,rec,0.5,-189,147.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Tutu Atwell,rec,0.5,-183,142.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Xavier Smith,rec,0.5,-136,107.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Tory Horton,rec,0.5,-119,-107.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Blake Corum,rush_att,17.5,-111,-115.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Emanuel Wilson,rush_att,13.5,-130,102.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Kyren Williams,rush_att,5.5,-108,-118.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Sam Darnold,rush_att,1.5,-132,104.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Matthew Stafford,rush_att,1.5,118,-151.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Blake Corum,rush_yds,73.5,-114,-110.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Emanuel Wilson,rush_yds,44.5,-110,-114.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Kyren Williams,rush_yds,20.5,-110,-114.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Sam Darnold,rush_yds,5.5,-108,-116.0
+f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,Matthew Stafford,rush_yds,0.5,-107,-117.0
