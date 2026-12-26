@@ -1,0 +1,233 @@
+station               ts                   text  temp_f  wind_mph  gust_mph precip_1h_mm
+   KMDW 2026-12-25T17:00 Mostly Clear and Windy      28      21.0      26.0         None
+   KMDW 2026-12-25T17:05 Mostly Clear and Windy      28      20.0      25.0         None
+   KMDW 2026-12-25T17:10           Mostly Clear      28      17.0       NaN         None
+   KMDW 2026-12-25T17:15           Mostly Clear      28      17.0       NaN         None
+   KMDW 2026-12-25T17:25 Mostly Clear and Windy      28      20.0      29.0         None
+   KMDW 2026-12-25T17:30           Mostly Clear      28       NaN       NaN         None
+   KMDW 2026-12-25T17:53                             30      16.0      28.0         None
+   KMDW 2026-12-25T18:00           Mostly Clear      30       NaN       NaN         None
+   KMDW 2026-12-25T18:05           Mostly Clear      30      18.0      28.0         None
+   KMDW 2026-12-25T18:10           Mostly Clear      30      15.0       NaN         None
+   KMDW 2026-12-25T18:15           Mostly Clear      30       NaN      26.0         None
+   KMDW 2026-12-25T18:25           Mostly Clear      32      17.0       NaN         None
+   KMDW 2026-12-25T18:30           Mostly Clear      32      12.0      18.0         None
+   KMDW 2026-12-25T18:35           Mostly Clear      34      16.0      22.0         None
+   KMDW 2026-12-25T18:53                             32      14.0      25.0         None
+   KMDW 2026-12-25T19:00                             34      15.0       NaN         None
+   KMDW 2026-12-25T19:05                             34       NaN       NaN         None
+   KMDW 2026-12-25T19:53          Partly Cloudy      34      15.0       NaN         None
+   KMDW 2026-12-25T20:10                             34      15.0       NaN         None
+   KMDW 2026-12-25T20:15                             34      18.0       NaN         None
+   KMDW 2026-12-25T20:25                             34      16.0       NaN         None
+   KMDW 2026-12-25T20:30                             34      16.0       NaN         None
+   KMDW 2026-12-25T20:53                             35      13.0       NaN         None
+   KMDW 2026-12-25T20:55                             36      17.0       NaN         None
+   KMDW 2026-12-25T21:00                             36      17.0       NaN         None
+   KMDW 2026-12-25T21:05                             36      14.0      21.0         None
+   KMDW 2026-12-25T21:10                             36      15.0       NaN         None
+   KMDW 2026-12-25T21:15                             36      15.0       NaN         None
+   KMDW 2026-12-25T21:25                             34      15.0      22.0         None
+   KMDW 2026-12-25T21:30                             36      12.0       NaN         None
+   KMDW 2026-12-25T21:45                             34      17.0       NaN         None
+   KMDW 2026-12-25T21:50                             34      13.0      18.0         None
+   KMDW 2026-12-25T21:53                             34       NaN      24.0         None
+   KMDW 2026-12-25T21:55                             34      17.0      25.0         None
+   KORD 2026-12-25T17:00                  Clear      27      15.0       NaN         None
+   KORD 2026-12-25T17:05                  Clear      27      14.0      21.0         None
+   KORD 2026-12-25T17:10        Clear and Windy      27      20.0      25.0         None
+   KORD 2026-12-25T17:15        Clear and Windy      27      20.0      26.0         None
+   KORD 2026-12-25T17:20        Clear and Windy      27      20.0       NaN         None
+   KORD 2026-12-25T17:25                  Clear      28      18.0      25.0         None
+   KORD 2026-12-25T17:30                  Clear      28      14.0       NaN         None
+   KORD 2026-12-25T17:51                             29      18.0       NaN         None
+   KORD 2026-12-25T18:05                  Clear      30      17.0       NaN         None
+   KORD 2026-12-25T18:10                  Clear      30      16.0       NaN         None
+   KORD 2026-12-25T18:25                  Clear      30      16.0       NaN         None
+   KORD 2026-12-25T18:30                  Clear      30      16.0       NaN         None
+   KORD 2026-12-25T18:35                  Clear      30      15.0      21.0         None
+   KORD 2026-12-25T18:51                             31      10.0      24.0         None
+   KORD 2026-12-25T19:00                  Clear      32      12.0       NaN         None
+   KORD 2026-12-25T19:05                  Clear      32      13.0      20.0         None
+   KORD 2026-12-25T19:51          Mostly Cloudy      33      15.0      26.0         None
+   KORD 2026-12-25T20:10                  Clear      34      13.0       NaN         None
+   KORD 2026-12-25T20:15                  Clear      34      14.0       NaN         None
+   KORD 2026-12-25T20:25                  Clear      34      13.0      20.0         None
+   KORD 2026-12-25T20:30                  Clear      34      15.0       NaN         None
+   KORD 2026-12-25T20:51                             34      11.0       NaN         None
+   KORD 2026-12-25T20:55                  Clear      34      14.0      21.0         None
+   KORD 2026-12-25T21:00                  Clear      34      14.0       NaN         None
+   KORD 2026-12-25T21:05                  Clear      34      14.0      20.0         None
+   KORD 2026-12-25T21:10                  Clear      34      14.0       NaN         None
+   KORD 2026-12-25T21:15                  Clear      34      12.0       NaN         None
+   KORD 2026-12-25T21:25                  Clear      34      15.0       NaN         None
+   KORD 2026-12-25T21:30                  Clear      34      13.0      18.0         None
+   KORD 2026-12-25T21:35                  Clear      34       NaN      22.0         None
+   KORD 2026-12-25T21:40                  Clear      34       NaN      22.0         None
+   KORD 2026-12-25T21:45                             34      16.0       NaN         None
+   KORD 2026-12-25T21:50                             34      16.0       NaN         None
+   KORD 2026-12-25T21:51                             33       NaN      21.0         None
+   KORD 2026-12-25T21:55                  Clear      34      14.0       NaN         None
+
+GB @ CHI: [('CHI', ['7', '0', '7', '7'], '21'), ('GB', ['0', '10', '0', '9'], '19')]
+  DK: CHI -3.5 total 47.5
+  gameInfo weather: None venue: Soldier Field
+   GB 22/38 net pass yds 264 rush att 17 rush yds 33 sacks 2-15
+   CHI 17/28 net pass yds 107 rush att 37 rush yds 123 sacks 3-13
+
+BUF @ DEN: [('DEN', ['3', '3', '3', '11'], '20'), ('BUF', ['3', '7', '0', '14'], '24')]
+  DK: BUF -3 total 53.5
+  gameInfo weather: None venue: Empower Field at Mile High
+   BUF 26/39 net pass yds 280 rush att 22 rush yds 82 sacks 4-11
+   DEN 28/46 net pass yds 311 rush att 20 rush yds 66 sacks 0-0
+
+LA @ SEA: [('SEA', ['3', '7', '0', '10'], '20'), ('LAR', ['7', '3', '0', '3'], '13')]
+  DK: SEA -3.5 total 37.5
+  gameInfo weather: None venue: Lumen Field
+   LAR 24/41 net pass yds 191 rush att 18 rush yds 70 sacks 0-0
+   SEA 19/23 net pass yds 172 rush att 37 rush yds 140 sacks 1-1
+
+      game             player team  attempts  completions  pass_yds  pass_tds  ints  carries  rush_yds  targets  rec  rec_yds  tds
+ GB @ CHI        Jordan Love   GB      37.0         21.0     270.0       2.0   2.0      1.0       4.0      0.0  0.0      0.0  0.0
+ GB @ CHI   Christian Watson   GB       1.0          1.0       9.0       0.0   0.0      0.0       0.0      8.0  4.0     57.0  0.0
+ GB @ CHI        Josh Jacobs   GB       0.0          0.0       0.0       0.0   0.0     16.0      29.0      4.0  2.0      7.0  0.0
+ GB @ CHI    Savion Williams   GB       0.0          0.0       0.0       0.0   0.0      0.0       0.0      8.0  6.0    105.0  1.0
+ GB @ CHI     Matthew Golden   GB       0.0          0.0       0.0       0.0   0.0      0.0       0.0      6.0  4.0     65.0  1.0
+ GB @ CHI        Jonnu Smith   GB       0.0          0.0       0.0       0.0   0.0      0.0       0.0      6.0  5.0     35.0  0.0
+ GB @ CHI         Skyy Moore   GB       0.0          0.0       0.0       0.0   0.0      0.0       0.0      1.0  1.0     10.0  0.0
+ GB @ CHI        Mark Redman   GB       0.0          0.0       0.0       0.0   0.0      0.0       0.0      2.0  0.0      0.0  0.0
+ GB @ CHI     Caleb Williams  CHI      28.0         17.0     120.0       1.0   0.0      5.0       6.0      0.0  0.0      0.0  0.0
+ GB @ CHI      D'Andre Swift  CHI       0.0          0.0       0.0       0.0   0.0     19.0      63.0      2.0  2.0     17.0  2.0
+ GB @ CHI      Kyle Monangai  CHI       0.0          0.0       0.0       0.0   0.0     13.0      54.0      2.0  2.0      9.0  0.0
+ GB @ CHI  Luther Burden III  CHI       0.0          0.0       0.0       0.0   0.0      0.0       0.0      4.0  3.0     22.0  0.0
+ GB @ CHI   Colston Loveland  CHI       0.0          0.0       0.0       0.0   0.0      0.0       0.0      5.0  3.0     22.0  0.0
+ GB @ CHI        Rome Odunze  CHI       0.0          0.0       0.0       0.0   0.0      0.0       0.0      2.0  2.0     16.0  1.0
+ GB @ CHI          Sam Roush  CHI       0.0          0.0       0.0       0.0   0.0      0.0       0.0      3.0  2.0     15.0  0.0
+ GB @ CHI      Jahdae Walker  CHI       0.0          0.0       0.0       0.0   0.0      0.0       0.0      1.0  1.0     12.0  0.0
+ GB @ CHI      Kalif Raymond  CHI       0.0          0.0       0.0       0.0   0.0      0.0       0.0      3.0  2.0      7.0  0.0
+BUF @ DEN         Josh Allen  BUF      39.0         26.0     291.0       3.0   0.0      4.0      25.0      0.0  0.0      0.0  0.0
+BUF @ DEN     James Cook III  BUF       0.0          0.0       0.0       0.0   0.0     16.0      56.0      4.0  4.0     40.0  0.0
+BUF @ DEN          Ray Davis  BUF       0.0          0.0       0.0       0.0   0.0      1.0       3.0      1.0  0.0      0.0  0.0
+BUF @ DEN         Ty Johnson  BUF       0.0          0.0       0.0       0.0   0.0      1.0      -2.0      5.0  4.0     15.0  0.0
+BUF @ DEN      Khalil Shakir  BUF       0.0          0.0       0.0       0.0   0.0      0.0       0.0     10.0  7.0    103.0  1.0
+BUF @ DEN           DJ Moore  BUF       0.0          0.0       0.0       0.0   0.0      0.0       0.0      4.0  3.0     70.0  1.0
+BUF @ DEN     Dalton Kincaid  BUF       0.0          0.0       0.0       0.0   0.0      0.0       0.0      8.0  7.0     51.0  1.0
+BUF @ DEN       Keon Coleman  BUF       0.0          0.0       0.0       0.0   0.0      0.0       0.0      4.0  1.0     12.0  0.0
+BUF @ DEN     Tyrell Shavers  BUF       0.0          0.0       0.0       0.0   0.0      0.0       0.0      1.0  0.0      0.0  0.0
+BUF @ DEN             Bo Nix  DEN      46.0         28.0     311.0       1.0   0.0      1.0       0.0      0.0  0.0      0.0  0.0
+BUF @ DEN          RJ Harvey  DEN       0.0          0.0       0.0       0.0   0.0      8.0      33.0      6.0  5.0     49.0  0.0
+BUF @ DEN      Jonah Coleman  DEN       0.0          0.0       0.0       0.0   0.0     10.0      30.0      3.0  3.0     22.0  0.0
+BUF @ DEN      Adam Prentice  DEN       0.0          0.0       0.0       0.0   0.0      1.0       3.0      0.0  0.0      0.0  0.0
+BUF @ DEN         Pat Bryant  DEN       0.0          0.0       0.0       0.0   0.0      0.0       0.0     11.0 10.0    131.0  1.0
+BUF @ DEN      Jaylen Waddle  DEN       0.0          0.0       0.0       0.0   0.0      0.0       0.0      8.0  5.0     49.0  0.0
+BUF @ DEN      Troy Franklin  DEN       0.0          0.0       0.0       0.0   0.0      0.0       0.0      3.0  2.0     37.0  0.0
+BUF @ DEN    Marvin Mims Jr.  DEN       0.0          0.0       0.0       0.0   0.0      0.0       0.0      2.0  2.0     15.0  0.0
+BUF @ DEN   Courtland Sutton  DEN       0.0          0.0       0.0       0.0   0.0      0.0       0.0      4.0  1.0      8.0  0.0
+BUF @ DEN        Evan Engram  DEN       0.0          0.0       0.0       0.0   0.0      0.0       0.0      4.0  0.0      0.0  0.0
+BUF @ DEN      Adam Trautman  DEN       0.0          0.0       0.0       0.0   0.0      0.0       0.0      2.0  0.0      0.0  0.0
+ LA @ SEA   Matthew Stafford  LAR      41.0         24.0     191.0       0.0   2.0      1.0       0.0      0.0  0.0      0.0  0.0
+ LA @ SEA        Blake Corum  LAR       0.0          0.0       0.0       0.0   0.0     13.0      56.0      4.0  3.0      9.0  1.0
+ LA @ SEA     Kyren Williams  LAR       0.0          0.0       0.0       0.0   0.0      4.0      14.0      9.0  6.0     32.0  0.0
+ LA @ SEA   Konata Mumpfield  LAR       0.0          0.0       0.0       0.0   0.0      0.0       0.0     12.0  6.0     73.0  0.0
+ LA @ SEA    Colby Parkinson  LAR       0.0          0.0       0.0       0.0   0.0      0.0       0.0      5.0  4.0     30.0  0.0
+ LA @ SEA       Tyler Higbee  LAR       0.0          0.0       0.0       0.0   0.0      0.0       0.0      4.0  2.0     24.0  0.0
+ LA @ SEA        Tutu Atwell  LAR       0.0          0.0       0.0       0.0   0.0      0.0       0.0      1.0  1.0     15.0  0.0
+ LA @ SEA       Xavier Smith  LAR       0.0          0.0       0.0       0.0   0.0      0.0       0.0      1.0  1.0      5.0  0.0
+ LA @ SEA         CJ Daniels  LAR       0.0          0.0       0.0       0.0   0.0      0.0       0.0      1.0  1.0      3.0  0.0
+ LA @ SEA          Max Klare  LAR       0.0          0.0       0.0       0.0   0.0      0.0       0.0      1.0  0.0      0.0  0.0
+ LA @ SEA        Sam Darnold  SEA      23.0         19.0     173.0       1.0   0.0      2.0       3.0      0.0  0.0      0.0  0.0
+ LA @ SEA     Emanuel Wilson  SEA       0.0          0.0       0.0       0.0   0.0     24.0     113.0      2.0  2.0      6.0  0.0
+ LA @ SEA          Joe Mixon  SEA       0.0          0.0       0.0       0.0   0.0      7.0      13.0      1.0  1.0      4.0  0.0
+ LA @ SEA     Rashid Shaheed  SEA       0.0          0.0       0.0       0.0   0.0      2.0       9.0      2.0  2.0     11.0  0.0
+ LA @ SEA          AJ Barner  SEA       0.0          0.0       0.0       0.0   0.0      1.0       1.0      3.0  3.0     12.0  1.0
+ LA @ SEA Jaxon Smith-Njigba  SEA       0.0          0.0       0.0       0.0   0.0      1.0       1.0     11.0  9.0    121.0  1.0
+ LA @ SEA        Cooper Kupp  SEA       0.0          0.0       0.0       0.0   0.0      0.0       0.0      3.0  1.0     12.0  0.0
+ LA @ SEA    Velus Jones Jr.  SEA       0.0          0.0       0.0       0.0   0.0      0.0       0.0      1.0  1.0      7.0  0.0
+
+board props with no box line (did not play or no touch): ['Dawson Knox', 'Eric Saubert', 'J. Michael Sturdivant', 'Jackson Hawes', 'MarShawn Lloyd', 'Nate Adkins', 'Nick Kallerup', 'Qadir Ismail', 'Skyler Bell', 'Tanner Arkin', 'Tory Horton']
+
+11:47 board, two-sided props (no TDs) by game and group: over hit vs DK no-vig, model
+  BUF @ DEN  QB volume / yards: n 6, overs hit 6 of 6 (1.000), DK said 0.502, model said 0.580
+  BUF @ DEN  TD / INT: n 4, overs hit 1 of 4 (0.250), DK said 0.534, model said 0.593
+  BUF @ DEN  receiving: n 28, overs hit 19 of 28 (0.679), DK said 0.501, model said 0.578
+  BUF @ DEN  rushing: n 12, overs hit 3 of 12 (0.250), DK said 0.494, model said 0.408
+  GB @ CHI   QB volume / yards: n 6, overs hit 2 of 6 (0.333), DK said 0.499, model said 0.453
+  GB @ CHI   TD / INT: n 4, overs hit 2 of 4 (0.500), DK said 0.527, model said 0.540
+  GB @ CHI   receiving: n 31, overs hit 9 of 31 (0.290), DK said 0.510, model said 0.520
+  GB @ CHI   rushing: n 13, overs hit 6 of 13 (0.462), DK said 0.493, model said 0.642
+  LA @ SEA   QB volume / yards: n 6, overs hit 3 of 6 (0.500), DK said 0.498, model said 0.360
+  LA @ SEA   TD / INT: n 4, overs hit 1 of 4 (0.250), DK said 0.557, model said 0.533
+  LA @ SEA   receiving: n 28, overs hit 15 of 28 (0.536), DK said 0.505, model said 0.426
+  LA @ SEA   rushing: n 10, overs hit 3 of 10 (0.300), DK said 0.497, model said 0.539
+  BUF @ DEN: passing + receiving overs 25 of 34, DK 0.501, model 0.579
+  GB @ CHI: passing + receiving overs 11 of 37, DK 0.508, model 0.509
+  LA @ SEA: passing + receiving overs 18 of 34, DK 0.504, model 0.414
+
+pre-tip board, two-sided props (no TDs) by game and group: over hit vs DK no-vig, model
+  BUF @ DEN  QB volume / yards: n 6, overs hit 6 of 6 (1.000), DK said 0.502, model said 0.581
+  BUF @ DEN  TD / INT: n 4, overs hit 1 of 4 (0.250), DK said 0.541, model said 0.593
+  BUF @ DEN  receiving: n 28, overs hit 19 of 28 (0.679), DK said 0.500, model said 0.578
+  BUF @ DEN  rushing: n 12, overs hit 3 of 12 (0.250), DK said 0.489, model said 0.407
+  LA @ SEA   QB volume / yards: n 6, overs hit 2 of 6 (0.333), DK said 0.491, model said 0.343
+  LA @ SEA   TD / INT: n 4, overs hit 1 of 4 (0.250), DK said 0.558, model said 0.533
+  LA @ SEA   receiving: n 28, overs hit 15 of 28 (0.536), DK said 0.503, model said 0.424
+  LA @ SEA   rushing: n 10, overs hit 3 of 10 (0.300), DK said 0.490, model said 0.526
+  BUF @ DEN: passing + receiving overs 25 of 34, DK 0.500, model 0.579
+  LA @ SEA: passing + receiving overs 17 of 34, DK 0.501, model 0.410
+
+GB @ CHI lines (both boards; the pre-tip board may not carry this game): line, model mean, final
+board            player team     stat  line  over  under    mu  season  model_over  dk_over  final
+11:47       Jordan Love   GB pass_att  36.5  -118 -108.0  33.6    35.3       0.335 0.510398   37.0
+11:47    Caleb Williams  CHI pass_att  33.5  -106 -120.0  31.9    32.5       0.394 0.485429   28.0
+11:47       Jordan Love   GB pass_cmp  21.5  -125 -102.0  20.5    22.4       0.416 0.523859   21.0
+11:47    Caleb Williams  CHI pass_cmp  21.5   101 -128.0  20.2    21.4       0.386 0.469832   17.0
+11:47    Caleb Williams  CHI pass_int   0.5  -112 -114.0   0.7     0.6       0.492 0.497923    0.0
+11:47       Jordan Love   GB pass_int   0.5  -136  106.0   0.6     0.7       0.468 0.542777    2.0
+11:47       Jordan Love   GB pass_tds   1.5  -138  108.0   2.2     2.1       0.644 0.546701    2.0
+11:47    Caleb Williams  CHI pass_tds   1.5  -122 -104.0   1.9     1.6       0.555 0.518759    1.0
+11:47       Jordan Love   GB pass_yds 264.5  -113 -111.0 290.8   276.9       0.634 0.502106  270.0
+11:47    Caleb Williams  CHI pass_yds 233.5  -112 -112.0 242.7   265.4       0.553 0.500000  120.0
+11:47    Matthew Golden   GB  rec_yds  75.5  -114 -110.0  89.3    82.9       0.621 0.504212   65.0
+11:47  Christian Watson   GB  rec_yds  73.5  -114 -110.0  82.0    84.9       0.577 0.504212   57.0
+11:47       Rome Odunze  CHI  rec_yds  57.5  -112 -112.0  72.7    70.5       0.676 0.500000   16.0
+11:47 Luther Burden III  CHI  rec_yds  54.5  -111 -113.0  57.1    65.0       0.532 0.497894   22.0
+11:47   Savion Williams   GB  rec_yds  35.5  -114 -110.0  33.7    28.2       0.461 0.504212  105.0
+11:47  Colston Loveland  CHI  rec_yds  27.5  -109 -115.0  29.9    36.2       0.542 0.493680   22.0
+11:47     Kalif Raymond  CHI  rec_yds  21.5  -112 -112.0  29.1    30.1       0.649 0.500000    7.0
+11:47       Josh Jacobs   GB  rec_yds  19.5  -107 -117.0  18.3    19.0       0.466 0.489460    7.0
+11:47     D'Andre Swift  CHI  rec_yds  16.5  -109 -115.0  30.0    25.7       0.724 0.493680   17.0
+11:47       Jonnu Smith   GB  rec_yds  15.5  -116 -108.0   7.0     8.2       0.167 0.508429   35.0
+11:47      Chris Brooks   GB  rec_yds  12.5  -113 -111.0  17.3    12.8       0.683 0.502106    0.0
+11:47         Sam Roush  CHI  rec_yds   6.5  -114 -110.0  12.4    12.0       0.732 0.504212   15.0
+11:47     Zavion Thomas  CHI  rec_yds   6.5  -109 -115.0  13.0    14.3       0.693 0.493680    0.0
+11:47     Kyle Monangai  CHI  rec_yds   5.5  -122 -103.0  11.6    12.7       0.822 0.519945    9.0
+11:47       Mark Redman   GB  rec_yds   0.5  -108 -116.0   3.7     3.3       0.743 0.491571    0.0
+11:47    Matthew Golden   GB      rec   5.5   117 -150.0   4.6     5.2       0.330 0.434405    4.0
+11:47  Christian Watson   GB      rec   4.5  -145  113.0   4.8     5.1       0.503 0.557642    4.0
+11:47 Luther Burden III  CHI      rec   4.5  -108 -118.0   4.5     4.7       0.457 0.489602    3.0
+11:47       Rome Odunze  CHI      rec   3.5  -146  114.0   4.2     4.0       0.573 0.559487    2.0
+11:47   Savion Williams   GB      rec   3.5   116 -148.0   2.5     2.6       0.260 0.436866    6.0
+11:47  Colston Loveland  CHI      rec   3.5   117 -150.0   3.2     3.6       0.395 0.434405    3.0
+11:47       Josh Jacobs   GB      rec   2.5  -151  119.0   2.5     3.0       0.451 0.568499    2.0
+11:47     Kalif Raymond  CHI      rec   2.5  -126 -101.0   3.0     3.1       0.555 0.525959    2.0
+11:47     D'Andre Swift  CHI      rec   2.5  -111 -115.0   3.2     2.9       0.584 0.495845    2.0
+11:47      Chris Brooks   GB      rec   1.5  -159  125.0   1.8     1.7       0.516 0.580057    0.0
+11:47       Jonnu Smith   GB      rec   1.5  -143  112.0   0.6     0.6       0.123 0.555075    5.0
+11:47     Kyle Monangai  CHI      rec   1.5   159 -205.0   1.1     1.1       0.292 0.364854    2.0
+11:47         Sam Roush  CHI      rec   0.5  -237  183.0   1.2     1.2       0.688 0.665578    2.0
+11:47     Zavion Thomas  CHI      rec   0.5  -189  147.0   1.0     1.0       0.613 0.617639    0.0
+11:47       Mark Redman   GB      rec   0.5  -126 -101.0   0.3     0.3       0.244 0.525959    0.0
+11:47         Bo Melton   GB      rec   0.5  -112 -113.0   0.6     0.6       0.445 0.498954    0.0
+11:47       Josh Jacobs   GB rush_att  15.5  -130  102.0  16.6    19.7       0.684 0.533090   16.0
+11:47     D'Andre Swift  CHI rush_att  12.5  -104 -123.0  13.5    14.0       0.621 0.480325   19.0
+11:47     Kyle Monangai  CHI rush_att  11.5  -101 -127.0  12.1    12.1       0.552 0.473170   13.0
+11:47    Caleb Williams  CHI rush_att   4.5   101 -129.0   4.9     4.6       0.605 0.468984    5.0
+11:47       Jordan Love   GB rush_att   1.5  -110 -116.0   1.6     1.5       0.537 0.493766    1.0
+11:47       Josh Jacobs   GB rush_yds  57.5  -115 -109.0  74.6    75.7       0.811 0.506320   29.0
+11:47     Kyle Monangai  CHI rush_yds  48.5  -109 -115.0  56.0    56.8       0.589 0.493680   54.0
+11:47     D'Andre Swift  CHI rush_yds  47.5  -115 -109.0  60.9    60.9       0.681 0.506320   63.0
+11:47    Caleb Williams  CHI rush_yds  21.5  -109 -115.0  24.9    21.5       0.585 0.493680    6.0
+11:47      Chris Brooks   GB rush_yds   7.5  -104 -121.0  13.5    13.7       0.801 0.482168    0.0
+11:47       Jordan Love   GB rush_yds   6.5  -107 -118.0   9.4     5.4       0.623 0.488482    4.0
+11:47   Savion Williams   GB rush_yds   5.5  -106 -119.0  10.1    10.4       0.739 0.486381    0.0
+11:47 Luther Burden III  CHI rush_yds   1.5  -113 -111.0   1.6     2.4       0.523 0.502106    0.0

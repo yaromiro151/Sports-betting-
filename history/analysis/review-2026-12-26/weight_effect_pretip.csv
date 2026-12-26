@@ -1,0 +1,59 @@
+sport,game,team,player,stat,side,line,price,model_p,raw_edge,s20,s10,final,won,units,verdict,blocks
+nba,PHI @ LAL,PHI,Adem Bona,pts,under,5.5,-120.0,0.891,0.3764288093255621,5,2,4.0,True,0.8333333333333334,BLOCK,pregame points under; line 5.5 vs season avg 3.0; model 3.1 vs line 5.5; raw edge 35% on a pregame under
+nba,PHI @ LAL,PHI,Adem Bona,reb,under,5.5,-112.0,0.796,0.30206894319469174,5,0,2.0,True,0.8928571428571429,BLOCK,pregame rebound under; raw edge 27% on a pregame under
+nba,MIA @ BOS,BOS,Baylor Scheierman,reb,over,3.5,-123.0,0.805,0.2887800575807956,6,0,4.0,True,0.8130081300813008,BLOCK,role changed; rule; model 6.0 vs line 3.5; raw edge 29% vs DK's no-vig price
+nba,MIA @ BOS,BOS,Baylor Scheierman,pts,over,6.5,-103.0,0.767,0.28876436448055715,7,0,13.0,True,0.970873786407767,BLOCK,role changed; rule; model 9.3 vs line 6.5; raw edge 29% vs DK's no-vig price; pregame points over
+nba,PHI @ LAL,LAL,Quentin Grimes,pts,under,17.5,-105.0,0.765,0.28259105960264896,5,0,18.0,False,-1.0,BLOCK,pregame points under; line 17.5 vs season avg 12.4; raw edge 25% on a pregame under
+nba,MIA @ BOS,BOS,Sam Hauser,pts,over,5.5,-133.0,0.806,0.2680082487309645,6,0,3.0,False,-1.0,BLOCK,rule; line 5.5 vs season avg 7.9; model 8.6 vs line 5.5; market check; raw edge 27% vs DK's no-vig price; pregame points over
+nba,DEN @ GS,DEN,Derrick Jones Jr.,pts,over,8.5,-104.0,0.74,0.259675254742772,6,0,10.0,True,0.9615384615384616,BLOCK,rule; market check; raw edge 26% vs DK's no-vig price
+nba,MIA @ BOS,MIA,Bobby Portis,pts,under,7.5,-127.0,0.763,0.23493347193347203,4,0,8.0,False,-1.0,BLOCK,pregame points under; raw edge 20% on a pregame under
+nba,DEN @ GS,DEN,Nikola Jokic,reb,under,10.5,107.0,0.6779999999999999,0.2249988674971687,4,0,14.0,False,-1.0,BLOCK,pregame rebound under
+nba,DEN @ GS,GS,Brandin Podziemski,pts,over,15.5,-122.0,0.738,0.21924062031015512,4,0,16.0,True,0.819672131147541,BLOCK,rule; market check; raw edge 22% vs DK's no-vig price
+nba,DEN @ GS,DEN,Jamal Murray,pts,over,23.5,-111.0,0.702,0.20615541242468316,3,0,27.0,True,0.9009009009009009,BLOCK,raw edge 21% vs DK's no-vig price; pregame points over
+nba,OKC @ MIN,OKC,Shai Gilgeous-Alexander,pts,under,31.5,-105.0,0.6859999999999999,0.2035910596026489,3,0,38.0,False,-1.0,BLOCK,pregame points under
+nba,PHI @ LAL,PHI,Jaylen Brown,pts,under,22.5,-117.0,0.7090000000000001,0.20068502889452466,3,0,12.0,True,0.8547008547008547,BLOCK,pregame points under
+nba,PHI @ LAL,LAL,Collin Sexton,pts,under,13.5,-116.0,0.704,0.19776558603491268,2,0,14.0,False,-1.0,BLOCK,pregame points under; market check
+nba,PHI @ LAL,PHI,Anfernee Simons,pts,over,6.5,-108.0,0.686,0.1963976043919482,3,0,9.0,True,0.9259259259259259,BLOCK,rule; line 6.5 vs season avg 9.4; raw edge 20% vs DK's no-vig price; pregame points over
+nba,OKC @ MIN,OKC,Aday Mara,reb,under,8.5,-119.0,0.7050000000000001,0.19583129584352088,1,0,10.0,False,-1.0,BLOCK,pregame rebound under
+nba,DEN @ GS,GS,Yaxel Lendeborg,pts,under,19.5,-111.0,0.69,0.19415541242468315,2,0,15.0,True,0.9009009009009009,BLOCK,pregame points under
+nba,PHI @ LAL,PHI,Jaylen Brown,reb,under,5.5,-109.0,0.6679999999999999,0.18015116043582158,1,0,3.0,True,0.9174311926605505,BLOCK,pregame rebound under
+nba,PHI @ LAL,LAL,Quentin Grimes,ast,under,3.5,128.0,0.5640000000000001,0.15288617190365578,1,0,5.0,False,-1.0,WARN,
+nfl,LA @ SEA,LA,Kyren Williams,rush_att,over,5.5,-112.0,0.884,0.3860774472328403,10,2,4.0,False,-1.0,BLOCK,rule; line 5.5 vs season avg 11.9; model 8.8 vs line 5.5; raw edge 39% vs DK's no-vig price
+nfl,BUF @ DEN,DEN,RJ Harvey,rush_yds,under,19.5,-108.0,0.874,0.38242886041807156,5,3,33.0,False,-1.0,BLOCK,line 19.5 vs season avg 14.0
+nfl,BUF @ DEN,DEN,RJ Harvey,rush_att,under,5.5,-138.0,0.925,0.378298796282188,5,1,8.0,False,-1.0,BLOCK,line 5.5 vs season avg 3.8; model 3.3 vs line 5.5
+nfl,BUF @ DEN,DEN,Troy Franklin,rec_yds,over,6.5,-116.0,0.882,0.37357113958192856,10,2,37.0,True,0.8620689655172413,BLOCK,rule; line 6.5 vs season avg 14.1; model 23.1 vs line 6.5; raw edge 37% vs DK's no-vig price
+nfl,BUF @ DEN,DEN,Adam Trautman,rec_yds,over,8.5,-110.0,0.788,0.29221229991575404,8,0,0.0,False,-1.0,BLOCK,rule; model 18.9 vs line 8.5; raw edge 29% vs DK's no-vig price
+nfl,BUF @ DEN,DEN,Jonah Coleman,rush_att,under,13.5,-122.0,0.8009999999999999,0.283408940397351,5,0,10.0,True,0.819672131147541,WARN,
+nfl,LA @ SEA,SEA,Emanuel Wilson,rec,under,2.5,-166.0,0.872,0.2826205619018216,5,0,2.0,True,0.6024096385542169,BLOCK,model 1.2 vs line 2.5; market check
+nfl,LA @ SEA,SEA,Sam Darnold,pass_cmp,under,19.5,-119.0,0.775,0.2625171638996381,5,0,19.0,True,0.8403361344537815,WARN,
+nfl,LA @ SEA,LA,CJ Daniels,rec,under,0.5,147.0,0.644,0.26163888705132105,5,1,1.0,False,-1.0,BLOCK,market check
+nfl,LA @ SEA,SEA,Tory Horton,rec_yds,over,0.5,-105.0,0.742,0.2567710487444608,6,0,0.0,False,-1.0,BLOCK,rule; line 0.5 vs season avg 10.2; model 6.5 vs line 0.5; raw edge 26% vs DK's no-vig price
+nfl,LA @ SEA,LA,Konata Mumpfield,rec_yds,under,42.5,-111.0,0.75,0.2521058838394474,5,0,73.0,False,-1.0,BLOCK,line 42.5 vs season avg 31.2; model 27.3 vs line 42.5
+nfl,LA @ SEA,LA,Kyren Williams,rush_yds,over,21.5,-109.0,0.742,0.2493240143969197,5,0,14.0,False,-1.0,BLOCK,rule; line 21.5 vs season avg 53.2; model 34.5 vs line 21.5; raw edge 25% vs DK's no-vig price
+nfl,BUF @ DEN,DEN,RJ Harvey,rec_yds,over,34.5,-110.0,0.728,0.23221229991575398,5,0,49.0,True,0.9090909090909091,BLOCK,rule; model 48.8 vs line 34.5; raw edge 23% vs DK's no-vig price
+nfl,BUF @ DEN,BUF,Khalil Shakir,rec_yds,over,52.5,-111.0,0.723,0.22510588383944735,4,0,103.0,True,0.9009009009009009,BLOCK,rule; model 74.0 vs line 52.5; raw edge 23% vs DK's no-vig price
+nfl,LA @ SEA,SEA,Sam Darnold,pass_yds,under,224.5,-111.0,0.722,0.22306013060809082,5,0,173.0,True,0.9009009009009009,WARN,
+nfl,LA @ SEA,SEA,Sam Darnold,pass_att,under,29.5,-123.0,0.74,0.220324745257228,3,0,23.0,True,0.8130081300813008,BLOCK,market check
+nfl,LA @ SEA,SEA,Jaxon Smith-Njigba,rec,under,7.5,-144.0,0.772,0.21505636257989535,3,0,9.0,False,-1.0,WARN,
+nfl,LA @ SEA,SEA,Emanuel Wilson,rush_att,under,14.5,-126.0,0.733,0.20704053829539792,3,0,24.0,False,-1.0,WARN,
+nfl,BUF @ DEN,DEN,Jonah Coleman,rec_yds,over,11.5,-115.0,0.712,0.20676987447698736,3,0,22.0,True,0.8695652173913043,BLOCK,rule; line 11.5 vs season avg 22.9; model 20.1 vs line 11.5; raw edge 21% vs DK's no-vig price
+nfl,LA @ SEA,LA,Tyler Higbee,rec,under,2.5,123.0,0.623,0.19968297343150332,3,0,2.0,True,1.23,WARN,
+nfl,LA @ SEA,SEA,Sam Darnold,rush_att,under,1.5,104.0,0.655,0.19218480689435047,3,0,2.0,False,-1.0,BLOCK,model 0.9 vs line 1.5
+nfl,LA @ SEA,LA,Matthew Stafford,pass_yds,under,197.5,-112.0,0.6910000000000001,0.19100000000000006,3,0,191.0,True,0.8928571428571429,WARN,
+nfl,LA @ SEA,LA,Max Klare,rec,under,1.5,-188.0,0.806,0.18975439718580123,1,0,0.0,True,0.5319148936170213,BLOCK,model 0.8 vs line 1.5
+nfl,BUF @ DEN,DEN,Jonah Coleman,rec,over,1.5,-140.0,0.729,0.17843820224719098,1,0,3.0,True,0.7142857142857143,BLOCK,rule; line 1.5 vs season avg 3.1; model 2.8 vs line 1.5; market check; raw edge 18% vs DK's no-vig price
+nfl,BUF @ DEN,DEN,Pat Bryant,anytime_td,over,0.5,175.0,0.52,0.17202261852979556,4,0,1.0,True,1.75,BLOCK,rule; raw edge 16% vs DK's no-vig price
+nfl,LA @ SEA,LA,Blake Corum,rush_att,under,17.5,-117.0,0.681,0.17158025621703088,1,0,13.0,True,0.8547008547008547,BLOCK,market check
+nfl,BUF @ DEN,DEN,Bo Nix,pass_att,over,34.5,-121.0,0.687,0.17148874917273327,1,0,46.0,True,0.8264462809917356,BLOCK,market check; raw edge 17% vs DK's no-vig price
+nfl,BUF @ DEN,DEN,Pat Bryant,rec_yds,over,60.5,-111.0,0.657,0.1591058838394474,1,0,131.0,True,0.9009009009009009,BLOCK,rule; raw edge 16% vs DK's no-vig price
+nfl,LA @ SEA,SEA,AJ Barner,rec_yds,over,19.5,-115.0,0.663,0.15668021908573837,1,0,12.0,False,-1.0,BLOCK,rule; line 19.5 vs season avg 29.0; market check; raw edge 16% vs DK's no-vig price
+nfl,BUF @ DEN,DEN,RJ Harvey,rec,over,4.5,114.0,0.596,0.15548714275481695,1,0,5.0,True,1.14,BLOCK,rule; raw edge 16% vs DK's no-vig price
+nfl,BUF @ DEN,DEN,Bo Nix,pass_yds,over,240.5,-113.0,0.655,0.1528941161605526,1,0,311.0,True,0.8849557522123894,BLOCK,raw edge 15% vs DK's no-vig price
+nfl,BUF @ DEN,BUF,Tyrell Shavers,anytime_td,over,0.5,1100.0,0.203,0.12325518341307816,3,1,0.0,False,-1.0,BLOCK,rule
+nfl,LA @ SEA,LA,Xavier Smith,anytime_td,over,0.5,1200.0,0.186,0.11238940007361059,3,1,0.0,False,-1.0,BLOCK,rule
+nfl,LA @ SEA,SEA,Cooper Kupp,anytime_td,over,0.5,350.0,0.282,0.06934715576820838,1,0,0.0,False,-1.0,BLOCK,rule
+nfl,LA @ SEA,LA,Max Klare,anytime_td,over,0.5,900.0,0.162,0.06630622009569377,1,0,0.0,False,-1.0,BLOCK,rule
+nfl,BUF @ DEN,DEN,Troy Franklin,anytime_td,over,0.5,750.0,0.171,0.058419082465522104,1,0,0.0,False,-1.0,BLOCK,rule
+nfl,LA @ SEA,LA,Ronnie Rivers,anytime_td,over,0.5,4000.0,0.08,0.05666005368187653,1,1,0.0,False,-1.0,BLOCK,rule
+nfl,LA @ SEA,SEA,Velus Jones Jr.,anytime_td,over,0.5,3000.0,0.072,0.04113103874054637,1,0,0.0,False,-1.0,BLOCK,rule
+nfl,LA @ SEA,SEA,Nick Kallerup,anytime_td,over,0.5,4000.0,0.052,0.028660053681876525,1,0,0.0,False,-1.0,BLOCK,rule

@@ -1,0 +1,54 @@
+r1 SA @ NY (3:18 - 2nd, 45-33) 3.30 min left
+r2 MIA @ BOS (3:19 - 2nd, 38-53) 3.32 min left
+r3 PHI @ LAL (3:46 - 2nd, 51-51) 3.77 min left
+r4 OKC @ MIN (3:40 - 2nd, 44-51) 3.67 min left
+r5 DEN @ GS (3:28 - 2nd, 48-52) 3.47 min left
+
+5 games, 225 lines, 213 not stale
+Brier model 0.2708 DK 0.2520; claimed model 0.477 DK 0.499 actual 0.423
+  DEN @ GS   n  43 model 0.2667 DK 0.2406 DK better
+  MIA @ BOS  n  49 model 0.2820 DK 0.2494 DK better
+  OKC @ MIN  n  35 model 0.3089 DK 0.2724 DK better
+  PHI @ LAL  n  49 model 0.2349 DK 0.2558 model better
+  SA @ NY    n  37 model 0.2721 DK 0.2445 DK better
+  weight 0.00: Brier 0.2520
+  weight 0.10: Brier 0.2528
+  weight 0.20: Brier 0.2538
+  weight 0.30: Brier 0.2551
+  weight 0.50: Brier 0.2584
+  model under 40%: n 64, model 0.341, DK 0.458, hit 0.469
+
+10%+ edge overs: 17, 4-13, units -9.62
+10%+ edge unders: 35, 19-16, units +2.62
+
+playbook overs (coded): 1, 0-1, units -1.00
+file    gname         player stat  line  over  under  now  need  exp_left  final  model_over  dk_over  edge_over  team_lead  mins  final_min  stake_010  stake_020
+  r5 DEN @ GS Charles Bassey  reb   3.5  -130    100  2.0   2.0       2.7    2.0       0.713 0.530612      0.148        4.0   4.0        5.0          0          1
+
+props anyway (fail only the score filter): 7, 0-7, units -7.00
+file     gname             player stat  line  over  now  need  exp_left  final  model_over  edge_over  team_lead    filt  over_profit  stake_010  stake_020  final_min
+  r1   SA @ NY      Tobias Harris  pts  10.5  -115  6.0   5.0       6.3    8.0       0.688      0.153       12.0   up 6+         -1.0          0          1       22.0
+  r1   SA @ NY Karl-Anthony Towns  pts  17.5  -120  8.0  10.0      12.3   15.0       0.673      0.128      -12.0 down 6+         -1.0          0          0       35.0
+  r1   SA @ NY     Stephon Castle  pts   9.5  -120  3.0   7.0       9.3    4.0       0.728      0.183       12.0   up 6+         -1.0          0          2       35.0
+  r2 MIA @ BOS   Payton Pritchard  pts  19.5   100 12.0   8.0       9.0   19.0       0.607      0.107       15.0   up 6+         -1.0          0          0       27.0
+  r2 MIA @ BOS  Baylor Scheierman  reb   4.5  -145  3.0   2.0       2.6    4.0       0.697      0.105       15.0   up 6+         -1.0          0          0       16.0
+  r2 MIA @ BOS        Bam Adebayo  pts  15.5   100  7.0   9.0      10.6   10.0       0.642      0.142      -15.0 down 6+         -1.0          0          1       22.0
+  r4 OKC @ MIN        Rudy Gobert  reb  13.5  -135  9.0   5.0       7.7   13.0       0.792      0.218        7.0   up 6+         -1.0          0          5       33.0
+  down 6+: 2, 0-2, units -2.00
+  up 6+: 5, 0-5, units -5.00
+
+rest of game / projection (not stale, one per player-stat)
+  3pm: n 59, actual 50 / projected 59.1 = 0.85
+  ast: n 35, actual 79 / projected 81.5 = 0.97
+  pts: n 60, actual 421 / projected 511.0 = 0.82
+  reb: n 59, actual 186 / projected 181.8 = 1.02
+minutes left, starter=0: n 22, bias -1.8, MAE 3.9
+minutes left, starter=1: n 49, bias -0.1, MAE 3.0
+
+pooled Dec 16-25 (no NBA Dec 24): 2677 lines
+  weight 0.00: Brier 0.24440
+  weight 0.10: Brier 0.24420
+  weight 0.20: Brier 0.24424
+  weight 0.30: Brier 0.24453
+  best weight (0.05 grid): 0.15 (0.24419)
+  model under 40%: n 875, model 0.329, DK 0.450, hit 0.426

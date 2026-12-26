@@ -1,0 +1,11 @@
+pooled Dec 16-25: 2677 lines, best 0.13 (0.24419); 0.00: 0.24440, 0.05: 0.24427, 0.10: 0.24420, 0.15: 0.24419, 0.20: 0.24424, 0.25: 0.24436, 0.30: 0.24453
+  Dec 16: n 460, best 0.00, model 0.2553 DK 0.2434
+  Dec 17: n 85, best 0.00, model 0.2507 DK 0.2316
+  Dec 18: n 379, best 0.50, model 0.2442 DK 0.2443
+  Dec 19: n 153, best 0.00, model 0.2572 DK 0.2372
+  Dec 20: n 352, best 0.00, model 0.2604 DK 0.2413
+  Dec 21: n 367, best 0.15, model 0.2583 DK 0.2486
+  Dec 22: n 110, best 0.50, model 0.2402 DK 0.2519
+  Dec 23: n 558, best 0.45, model 0.2453 DK 0.2440
+  Dec 25: n 213, best 0.00, model 0.2708 DK 0.2520
+by-night bootstrap of the best weight (2,000): median 0.12, 80% 0.00-0.27, 95% 0.00-0.34

@@ -1,0 +1,354 @@
+board,game,player,team,stat,line,over,under,mu,season,model_over,dk_over,final,note,over_won,grp
+11:47,GB @ CHI,Josh Jacobs,GB,anytime_td,0.5,-135,,0.7,0.8,0.435,0.574468085106383,0.0,TD = single only,0.0,TD / INT
+11:47,GB @ CHI,D'Andre Swift,CHI,anytime_td,0.5,-105,,1.0,1.0,0.56,0.5121951219512195,2.0,TD = single only,1.0,TD / INT
+11:47,GB @ CHI,Kyle Monangai,CHI,anytime_td,0.5,115,,0.8,0.8,0.487,0.46511627906976744,0.0,TD = single only,0.0,TD / INT
+11:47,GB @ CHI,Christian Watson,GB,anytime_td,0.5,120,,0.8,0.8,0.518,0.45454545454545453,0.0,TD = single only,0.0,TD / INT
+11:47,GB @ CHI,Matthew Golden,GB,anytime_td,0.5,130,,0.7,0.6,0.467,0.4347826086956522,1.0,TD = single only,1.0,TD / INT
+11:47,GB @ CHI,Luther Burden III,CHI,anytime_td,0.5,175,,0.6,0.4,0.405,0.36363636363636365,0.0,TD = single only,0.0,TD / INT
+11:47,GB @ CHI,Rome Odunze,CHI,anytime_td,0.5,175,,0.5,0.4,0.381,0.36363636363636365,1.0,TD = single only,1.0,TD / INT
+11:47,GB @ CHI,Colston Loveland,CHI,anytime_td,0.5,225,,0.3,0.3,0.267,0.3076923076923077,0.0,TD = single only,0.0,TD / INT
+11:47,GB @ CHI,Savion Williams,GB,anytime_td,0.5,390,,0.1,0.1,0.104,0.2040816326530612,1.0,TD = single only,1.0,TD / INT
+11:47,GB @ CHI,Caleb Williams,CHI,anytime_td,0.5,425,,0.3,0.3,0.267,0.19047619047619047,0.0,TD = single only,0.0,TD / INT
+11:47,GB @ CHI,Kalif Raymond,CHI,anytime_td,0.5,450,,0.2,0.1,0.215,0.18181818181818182,0.0,TD = single only,0.0,TD / INT
+11:47,GB @ CHI,Jonnu Smith,GB,anytime_td,0.5,550,,0.0,0.0,0.046,0.15384615384615385,0.0,TD = single only,0.0,TD / INT
+11:47,GB @ CHI,Jordan Love,GB,anytime_td,0.5,650,,0.4,0.3,0.322,0.13333333333333333,0.0,TD = single only,0.0,TD / INT
+11:47,GB @ CHI,Sam Roush,CHI,anytime_td,0.5,750,,0.0,0.0,0.043,0.11764705882352941,0.0,TD = single only,0.0,TD / INT
+11:47,GB @ CHI,Chris Brooks,GB,anytime_td,0.5,850,,0.2,0.1,0.186,0.10526315789473684,0.0,TD = single only,0.0,TD / INT
+11:47,GB @ CHI,Zavion Thomas,CHI,anytime_td,0.5,1100,,0.2,0.1,0.187,0.08333333333333333,0.0,TD = single only,0.0,TD / INT
+11:47,GB @ CHI,Mark Redman,GB,anytime_td,0.5,1400,,0.0,0.0,0.043,0.06666666666666667,0.0,TD = single only,0.0,TD / INT
+11:47,GB @ CHI,Bo Melton,GB,anytime_td,0.5,2000,,0.2,0.1,0.167,0.047619047619047616,0.0,TD = single only,0.0,TD / INT
+11:47,GB @ CHI,Roschon Johnson,CHI,anytime_td,0.5,2200,,0.1,0.1,0.096,0.043478260869565216,0.0,TD = single only,0.0,TD / INT
+11:47,GB @ CHI,Skyy Moore,GB,anytime_td,0.5,2200,,0.0,0.0,0.061,0.043478260869565216,0.0,TD = single only,0.0,TD / INT
+11:47,GB @ CHI,Jahdae Walker,CHI,anytime_td,0.5,3000,,0.0,0.1,0.08,0.03225806451612903,0.0,TD = single only,0.0,TD / INT
+11:47,GB @ CHI,Jordan Love,GB,pass_att,36.5,-118,-108.0,33.6,35.3,0.335,0.510397604391948,37.0,,1.0,QB volume / yards
+11:47,GB @ CHI,Caleb Williams,CHI,pass_att,33.5,-106,-120.0,31.9,32.5,0.394,0.48542880932556204,28.0,,0.0,QB volume / yards
+11:47,GB @ CHI,Jordan Love,GB,pass_cmp,21.5,-125,-102.0,20.5,22.4,0.416,0.5238589211618258,21.0,,0.0,QB volume / yards
+11:47,GB @ CHI,Caleb Williams,CHI,pass_cmp,21.5,101,-128.0,20.2,21.4,0.386,0.4698318496538082,17.0,,0.0,QB volume / yards
+11:47,GB @ CHI,Caleb Williams,CHI,pass_int,0.5,-112,-114.0,0.7,0.6,0.492,0.4979225527671597,0.0,,0.0,TD / INT
+11:47,GB @ CHI,Jordan Love,GB,pass_int,0.5,-136,106.0,0.6,0.7,0.468,0.5427774333539988,2.0,,1.0,TD / INT
+11:47,GB @ CHI,Jordan Love,GB,pass_tds,1.5,-138,108.0,2.2,2.1,0.644,0.5467012037178121,2.0,,1.0,TD / INT
+11:47,GB @ CHI,Caleb Williams,CHI,pass_tds,1.5,-122,-104.0,1.9,1.6,0.555,0.5187593796898449,1.0,,0.0,TD / INT
+11:47,GB @ CHI,Jordan Love,GB,pass_yds,264.5,-113,-111.0,290.8,276.9,0.634,0.5021058838394474,270.0,,1.0,QB volume / yards
+11:47,GB @ CHI,Caleb Williams,CHI,pass_yds,233.5,-112,-112.0,242.7,265.4,0.553,0.5,120.0,,0.0,QB volume / yards
+11:47,GB @ CHI,Matthew Golden,GB,rec_yds,75.5,-114,-110.0,89.3,82.9,0.621,0.5042122999157539,65.0,,0.0,receiving
+11:47,GB @ CHI,Christian Watson,GB,rec_yds,73.5,-114,-110.0,82.0,84.9,0.577,0.5042122999157539,57.0,,0.0,receiving
+11:47,GB @ CHI,Rome Odunze,CHI,rec_yds,57.5,-112,-112.0,72.7,70.5,0.676,0.5,16.0,low volume,0.0,receiving
+11:47,GB @ CHI,Luther Burden III,CHI,rec_yds,54.5,-111,-113.0,57.1,65.0,0.532,0.4978941161605526,22.0,,0.0,receiving
+11:47,GB @ CHI,Savion Williams,GB,rec_yds,35.5,-114,-110.0,33.7,28.2,0.461,0.5042122999157539,105.0,low volume,1.0,receiving
+11:47,GB @ CHI,Colston Loveland,CHI,rec_yds,27.5,-109,-115.0,29.9,36.2,0.542,0.4936802190857383,22.0,low volume,0.0,receiving
+11:47,GB @ CHI,Kalif Raymond,CHI,rec_yds,21.5,-112,-112.0,29.1,30.1,0.649,0.5,7.0,low volume,0.0,receiving
+11:47,GB @ CHI,Josh Jacobs,GB,rec_yds,19.5,-107,-117.0,18.3,19.0,0.466,0.48945992664108945,7.0,low volume,0.0,receiving
+11:47,GB @ CHI,D'Andre Swift,CHI,rec_yds,16.5,-109,-115.0,30.0,25.7,0.724,0.4936802190857383,17.0,low volume,1.0,receiving
+11:47,GB @ CHI,Jonnu Smith,GB,rec_yds,15.5,-116,-108.0,7.0,8.2,0.167,0.5084288604180714,35.0,low volume,1.0,receiving
+11:47,GB @ CHI,Chris Brooks,GB,rec_yds,12.5,-113,-111.0,17.3,12.8,0.683,0.5021058838394474,0.0,low volume,0.0,receiving
+11:47,GB @ CHI,Sam Roush,CHI,rec_yds,6.5,-114,-110.0,12.4,12.0,0.732,0.5042122999157539,15.0,low volume,1.0,receiving
+11:47,GB @ CHI,Zavion Thomas,CHI,rec_yds,6.5,-109,-115.0,13.0,14.3,0.693,0.4936802190857383,0.0,low volume,0.0,receiving
+11:47,GB @ CHI,Kyle Monangai,CHI,rec_yds,5.5,-122,-103.0,11.6,12.7,0.822,0.5199445750755795,9.0,low volume,1.0,receiving
+11:47,GB @ CHI,Mark Redman,GB,rec_yds,0.5,-108,-116.0,3.7,3.3,0.743,0.49157113958192844,0.0,low volume,0.0,receiving
+11:47,GB @ CHI,Matthew Golden,GB,rec,5.5,117,-150.0,4.6,5.2,0.33,0.4344048653344917,4.0,,0.0,receiving
+11:47,GB @ CHI,Christian Watson,GB,rec,4.5,-145,113.0,4.8,5.1,0.503,0.5576419608197165,4.0,,0.0,receiving
+11:47,GB @ CHI,Luther Burden III,CHI,rec,4.5,-108,-118.0,4.5,4.7,0.457,0.48960239560805185,3.0,,0.0,receiving
+11:47,GB @ CHI,Rome Odunze,CHI,rec,3.5,-146,114.0,4.2,4.0,0.573,0.5594871427548169,2.0,low volume,0.0,receiving
+11:47,GB @ CHI,Savion Williams,GB,rec,3.5,116,-148.0,2.5,2.6,0.26,0.4368658399098083,6.0,low volume,1.0,receiving
+11:47,GB @ CHI,Colston Loveland,CHI,rec,3.5,117,-150.0,3.2,3.6,0.395,0.4344048653344917,3.0,low volume,0.0,receiving
+11:47,GB @ CHI,Josh Jacobs,GB,rec,2.5,-151,119.0,2.5,3.0,0.451,0.5684986848665096,2.0,low volume,0.0,receiving
+11:47,GB @ CHI,Kalif Raymond,CHI,rec,2.5,-126,-101.0,3.0,3.1,0.555,0.5259594617046021,2.0,low volume,0.0,receiving
+11:47,GB @ CHI,D'Andre Swift,CHI,rec,2.5,-111,-115.0,3.2,2.9,0.584,0.4958445875753168,2.0,low volume,0.0,receiving
+11:47,GB @ CHI,Chris Brooks,GB,rec,1.5,-159,125.0,1.8,1.7,0.516,0.5800567490879611,0.0,low volume,0.0,receiving
+11:47,GB @ CHI,Jonnu Smith,GB,rec,1.5,-143,112.0,0.6,0.6,0.123,0.555075435769738,5.0,low volume,1.0,receiving
+11:47,GB @ CHI,Kyle Monangai,CHI,rec,1.5,159,-205.0,1.1,1.1,0.292,0.3648543573180214,2.0,low volume,1.0,receiving
+11:47,GB @ CHI,Sam Roush,CHI,rec,0.5,-237,183.0,1.2,1.2,0.688,0.6655783906084091,2.0,low volume,1.0,receiving
+11:47,GB @ CHI,Zavion Thomas,CHI,rec,0.5,-189,147.0,1.0,1.0,0.613,0.6176388870513211,0.0,low volume,0.0,receiving
+11:47,GB @ CHI,Mark Redman,GB,rec,0.5,-126,-101.0,0.3,0.3,0.244,0.5259594617046021,0.0,low volume,0.0,receiving
+11:47,GB @ CHI,Bo Melton,GB,rec,0.5,-112,-113.0,0.6,0.6,0.445,0.4989542374299339,0.0,low volume,0.0,receiving
+11:47,GB @ CHI,Josh Jacobs,GB,rush_att,15.5,-130,102.0,16.6,19.7,0.684,0.5330897279740154,16.0,,1.0,rushing
+11:47,GB @ CHI,D'Andre Swift,CHI,rush_att,12.5,-104,-123.0,13.5,14.0,0.621,0.480324745257228,19.0,,1.0,rushing
+11:47,GB @ CHI,Kyle Monangai,CHI,rush_att,11.5,-101,-127.0,12.1,12.1,0.552,0.47317042968588763,13.0,,1.0,rushing
+11:47,GB @ CHI,Caleb Williams,CHI,rush_att,4.5,101,-129.0,4.9,4.6,0.605,0.46898359581396304,5.0,low volume,1.0,rushing
+11:47,GB @ CHI,Jordan Love,GB,rush_att,1.5,-110,-116.0,1.6,1.5,0.537,0.4937655860349127,1.0,low volume,0.0,rushing
+11:47,GB @ CHI,Josh Jacobs,GB,rush_yds,57.5,-115,-109.0,74.6,75.7,0.811,0.5063197809142617,29.0,edge too big: check role/news,0.0,rushing
+11:47,GB @ CHI,Kyle Monangai,CHI,rush_yds,48.5,-109,-115.0,56.0,56.8,0.589,0.4936802190857383,54.0,,1.0,rushing
+11:47,GB @ CHI,D'Andre Swift,CHI,rush_yds,47.5,-115,-109.0,60.9,60.9,0.681,0.5063197809142617,63.0,,1.0,rushing
+11:47,GB @ CHI,Caleb Williams,CHI,rush_yds,21.5,-109,-115.0,24.9,21.5,0.585,0.4936802190857383,6.0,low volume,0.0,rushing
+11:47,GB @ CHI,Chris Brooks,GB,rush_yds,7.5,-104,-121.0,13.5,13.7,0.801,0.48216833095577744,0.0,low volume,0.0,rushing
+11:47,GB @ CHI,Jordan Love,GB,rush_yds,6.5,-107,-118.0,9.4,5.4,0.623,0.48848215781537946,4.0,low volume,0.0,rushing
+11:47,GB @ CHI,Savion Williams,GB,rush_yds,5.5,-106,-119.0,10.1,10.4,0.739,0.48638115990613473,0.0,low volume,0.0,rushing
+11:47,GB @ CHI,Luther Burden III,CHI,rush_yds,1.5,-113,-111.0,1.6,2.4,0.523,0.5021058838394474,0.0,low volume,0.0,rushing
+11:47,BUF @ DEN,James Cook,BUF,anytime_td,0.5,-170,,0.8,1.0,0.521,0.6296296296296295,0.0,TD = single only,0.0,TD / INT
+11:47,BUF @ DEN,Josh Allen,BUF,anytime_td,0.5,-140,,0.5,0.9,0.389,0.5833333333333333,0.0,TD = single only,0.0,TD / INT
+11:47,BUF @ DEN,Jonah Coleman,DEN,anytime_td,0.5,-130,,0.9,0.9,0.537,0.5652173913043479,0.0,TD = single only,0.0,TD / INT
+11:47,BUF @ DEN,DJ Moore,BUF,anytime_td,0.5,155,,0.6,0.6,0.425,0.3921568627450981,1.0,TD = single only,1.0,TD / INT
+11:47,BUF @ DEN,Pat Bryant,DEN,anytime_td,0.5,180,,0.9,0.6,0.52,0.35714285714285715,1.0,TD = single only,1.0,TD / INT
+11:47,BUF @ DEN,RJ Harvey,DEN,anytime_td,0.5,215,,0.3,0.3,0.266,0.31746031746031744,0.0,TD = single only,0.0,TD / INT
+11:47,BUF @ DEN,Dalton Kincaid,BUF,anytime_td,0.5,235,,0.2,0.2,0.207,0.29850746268656714,1.0,TD = single only,1.0,TD / INT
+11:47,BUF @ DEN,Khalil Shakir,BUF,anytime_td,0.5,235,,0.5,0.3,0.355,0.29850746268656714,1.0,TD = single only,1.0,TD / INT
+11:47,BUF @ DEN,Jaylen Waddle,DEN,anytime_td,0.5,270,,0.3,0.2,0.226,0.27027027027027023,0.0,TD = single only,0.0,TD / INT
+11:47,BUF @ DEN,Courtland Sutton,DEN,anytime_td,0.5,300,,0.1,0.1,0.107,0.25,0.0,TD = single only,0.0,TD / INT
+11:47,BUF @ DEN,Keon Coleman,BUF,anytime_td,0.5,350,,0.3,0.3,0.232,0.2222222222222222,0.0,TD = single only,0.0,TD / INT
+11:47,BUF @ DEN,Bo Nix,DEN,anytime_td,0.5,400,,0.1,0.1,0.107,0.2,0.0,TD = single only,0.0,TD / INT
+11:47,BUF @ DEN,Evan Engram,DEN,anytime_td,0.5,425,,0.2,0.1,0.199,0.19047619047619047,0.0,TD = single only,0.0,TD / INT
+11:47,BUF @ DEN,Ty Johnson,BUF,anytime_td,0.5,650,,0.0,0.0,0.049,0.13333333333333333,0.0,TD = single only,0.0,TD / INT
+11:47,BUF @ DEN,Troy Franklin,DEN,anytime_td,0.5,750,,0.2,0.1,0.171,0.11764705882352941,0.0,TD = single only,0.0,TD / INT
+11:47,BUF @ DEN,Adam Trautman,DEN,anytime_td,0.5,750,,0.0,0.1,0.076,0.11764705882352941,0.0,TD = single only,0.0,TD / INT
+11:47,BUF @ DEN,Marvin Mims Jr.,DEN,anytime_td,0.5,850,,0.0,0.0,0.049,0.10526315789473684,0.0,TD = single only,0.0,TD / INT
+11:47,BUF @ DEN,Tyrell Shavers,BUF,anytime_td,0.5,1200,,0.2,0.2,0.203,0.07692307692307693,0.0,TD = single only,0.0,TD / INT
+11:47,BUF @ DEN,Tyler Badie,DEN,anytime_td,0.5,1300,,0.0,0.0,0.061,0.07142857142857142,0.0,TD = single only,0.0,TD / INT
+11:47,BUF @ DEN,Adam Prentice,DEN,anytime_td,0.5,1800,,0.0,0.0,0.043,0.05263157894736842,0.0,TD = single only,0.0,TD / INT
+11:47,BUF @ DEN,Ray Davis,BUF,anytime_td,0.5,2000,,0.0,0.0,0.043,0.047619047619047616,0.0,TD = single only,0.0,TD / INT
+11:47,BUF @ DEN,Greg Dortch,BUF,anytime_td,0.5,2800,,0.0,0.0,0.043,0.034482758620689655,0.0,TD = single only,0.0,TD / INT
+11:47,BUF @ DEN,Bo Nix,DEN,pass_att,34.5,-125,-102.0,37.4,33.4,0.687,0.5238589211618258,46.0,,1.0,QB volume / yards
+11:47,BUF @ DEN,Josh Allen,BUF,pass_att,29.5,-121,-105.0,32.1,29.7,0.666,0.5166631951676735,39.0,,1.0,QB volume / yards
+11:47,BUF @ DEN,Bo Nix,DEN,pass_cmp,23.5,-103,-124.0,23.9,20.9,0.535,0.47823563551944287,28.0,,1.0,QB volume / yards
+11:47,BUF @ DEN,Josh Allen,BUF,pass_cmp,20.5,-108,-118.0,19.5,19.1,0.414,0.48960239560805185,26.0,,1.0,QB volume / yards
+11:47,BUF @ DEN,Bo Nix,DEN,pass_int,0.5,115,-146.0,0.7,0.7,0.519,0.43936417217360246,0.0,,0.0,TD / INT
+11:47,BUF @ DEN,Josh Allen,BUF,pass_int,0.5,-130,103.0,1.0,1.0,0.625,0.534318687993521,0.0,,0.0,TD / INT
+11:47,BUF @ DEN,Josh Allen,BUF,pass_tds,1.5,-166,130.0,2.5,1.7,0.706,0.5893794380981784,3.0,,1.0,TD / INT
+11:47,BUF @ DEN,Bo Nix,DEN,pass_tds,1.5,-154,120.0,1.7,1.4,0.52,0.5715249662618084,1.0,,0.0,TD / INT
+11:47,BUF @ DEN,Bo Nix,DEN,pass_yds,241.5,-112,-112.0,268.6,215.9,0.65,0.5,311.0,,1.0,QB volume / yards
+11:47,BUF @ DEN,Josh Allen,BUF,pass_yds,238.5,-113,-111.0,243.3,241.2,0.53,0.5021058838394474,291.0,,1.0,QB volume / yards
+11:47,BUF @ DEN,Pat Bryant,DEN,rec_yds,60.5,-111,-113.0,74.9,54.1,0.657,0.4978941161605526,131.0,low volume,1.0,receiving
+11:47,BUF @ DEN,DJ Moore,BUF,rec_yds,55.5,-113,-111.0,68.0,60.6,0.629,0.5021058838394474,70.0,,1.0,receiving
+11:47,BUF @ DEN,Khalil Shakir,BUF,rec_yds,54.5,-113,-111.0,74.0,61.4,0.704,0.5021058838394474,103.0,low volume,1.0,receiving
+11:47,BUF @ DEN,Dalton Kincaid,BUF,rec_yds,41.5,-114,-111.0,37.7,45.0,0.447,0.5031375502008032,51.0,low volume,1.0,receiving
+11:47,BUF @ DEN,Jaylen Waddle,DEN,rec_yds,39.5,-111,-113.0,42.7,40.4,0.545,0.4978941161605526,49.0,low volume,1.0,receiving
+11:47,BUF @ DEN,RJ Harvey,DEN,rec_yds,34.5,-114,-111.0,48.8,41.2,0.728,0.5031375502008032,49.0,low volume,1.0,receiving
+11:47,BUF @ DEN,Courtland Sutton,DEN,rec_yds,21.5,-108,-116.0,20.2,22.2,0.466,0.49157113958192844,8.0,low volume,0.0,receiving
+11:47,BUF @ DEN,Keon Coleman,BUF,rec_yds,19.5,-114,-110.0,21.8,28.5,0.541,0.5042122999157539,12.0,low volume,0.0,receiving
+11:47,BUF @ DEN,Evan Engram,DEN,rec_yds,15.5,-112,-112.0,22.0,21.4,0.647,0.5,0.0,low volume,0.0,receiving
+11:47,BUF @ DEN,Ty Johnson,BUF,rec_yds,14.5,-113,-111.0,20.1,26.3,0.635,0.5021058838394474,15.0,low volume,1.0,receiving
+11:47,BUF @ DEN,Jonah Coleman,DEN,rec_yds,11.5,-111,-113.0,20.1,22.9,0.712,0.4978941161605526,22.0,low volume,1.0,receiving
+11:47,BUF @ DEN,Adam Trautman,DEN,rec_yds,8.5,-110,-114.0,18.9,11.1,0.788,0.495787700084246,0.0,low volume,0.0,receiving
+11:47,BUF @ DEN,James Cook,BUF,rec_yds,8.5,-105,-120.0,10.5,10.9,0.576,0.48427672955974843,40.0,low volume,1.0,receiving
+11:47,BUF @ DEN,Troy Franklin,DEN,rec_yds,6.5,-116,-108.0,23.1,14.1,0.882,0.5084288604180714,37.0,low volume,1.0,receiving
+11:47,BUF @ DEN,Pat Bryant,DEN,rec,4.5,-127,100.0,5.1,3.9,0.541,0.528066528066528,10.0,low volume,1.0,receiving
+11:47,BUF @ DEN,Khalil Shakir,BUF,rec,4.5,-122,-104.0,5.0,4.3,0.528,0.5187593796898449,7.0,low volume,1.0,receiving
+11:47,BUF @ DEN,DJ Moore,BUF,rec,4.5,111,-142.0,4.7,4.2,0.479,0.4468077249732284,3.0,,0.0,receiving
+11:47,BUF @ DEN,RJ Harvey,DEN,rec,4.5,114,-146.0,5.5,4.8,0.596,0.440512857245183,5.0,low volume,1.0,receiving
+11:47,BUF @ DEN,Jaylen Waddle,DEN,rec,3.5,-122,-105.0,3.9,3.6,0.522,0.517591059602649,5.0,low volume,1.0,receiving
+11:47,BUF @ DEN,Dalton Kincaid,BUF,rec,3.5,103,-131.0,3.1,3.3,0.378,0.46485420481757994,7.0,low volume,1.0,receiving
+11:47,BUF @ DEN,Courtland Sutton,DEN,rec,2.5,132,-169.0,1.7,2.1,0.254,0.4069099050039329,1.0,low volume,0.0,receiving
+11:47,BUF @ DEN,Ty Johnson,BUF,rec,1.5,-153,120.0,2.1,2.6,0.582,0.5708955223880597,4.0,low volume,1.0,receiving
+11:47,BUF @ DEN,Evan Engram,DEN,rec,1.5,-152,119.0,1.6,1.9,0.457,0.5691423881821912,0.0,low volume,0.0,receiving
+11:47,BUF @ DEN,Jonah Coleman,DEN,rec,1.5,-140,110.0,2.8,3.1,0.729,0.550561797752809,3.0,low volume,1.0,receiving
+11:47,BUF @ DEN,Keon Coleman,BUF,rec,1.5,-133,104.0,1.9,2.3,0.541,0.5379917512690355,1.0,low volume,0.0,receiving
+11:47,BUF @ DEN,James Cook,BUF,rec,1.5,107,-137.0,1.5,1.4,0.43,0.45525269405866414,4.0,low volume,1.0,receiving
+11:47,BUF @ DEN,Adam Trautman,DEN,rec,1.5,148,-190.0,1.5,1.1,0.435,0.3809774040987914,0.0,low volume,0.0,receiving
+11:47,BUF @ DEN,Troy Franklin,DEN,rec,0.5,-213,165.0,1.6,1.1,0.765,0.6432845176363325,2.0,low volume,1.0,receiving
+11:47,BUF @ DEN,James Cook,BUF,rush_att,18.5,-126,-101.0,18.9,20.4,0.532,0.5259594617046021,16.0,,0.0,rushing
+11:47,BUF @ DEN,Jonah Coleman,DEN,rush_att,13.5,-105,-122.0,10.2,10.2,0.199,0.48240894039735105,10.0,low volume,0.0,rushing
+11:47,BUF @ DEN,Josh Allen,BUF,rush_att,7.5,-125,-102.0,7.6,7.0,0.514,0.5238589211618258,4.0,low volume,0.0,rushing
+11:47,BUF @ DEN,RJ Harvey,DEN,rush_att,5.5,105,-134.0,3.3,3.8,0.075,0.45999606840967167,8.0,low volume,1.0,rushing
+11:47,BUF @ DEN,Bo Nix,DEN,rush_att,3.5,121,-155.0,3.3,3.9,0.453,0.4267425320056899,1.0,low volume,0.0,rushing
+11:47,BUF @ DEN,James Cook,BUF,rush_yds,95.5,-111,-113.0,101.6,96.0,0.566,0.4978941161605526,56.0,,0.0,rushing
+11:47,BUF @ DEN,Jonah Coleman,DEN,rush_yds,48.5,-112,-112.0,45.5,46.2,0.451,0.5,30.0,low volume,0.0,rushing
+11:47,BUF @ DEN,Josh Allen,BUF,rush_yds,40.5,-114,-110.0,47.6,35.6,0.603,0.5042122999157539,25.0,low volume,0.0,rushing
+11:47,BUF @ DEN,RJ Harvey,DEN,rush_yds,19.5,-116,-108.0,13.3,14.0,0.126,0.5084288604180714,33.0,low volume,1.0,rushing
+11:47,BUF @ DEN,Bo Nix,DEN,rush_yds,8.5,-113,-111.0,6.0,9.6,0.402,0.5021058838394474,0.0,low volume,0.0,rushing
+11:47,BUF @ DEN,Ray Davis,BUF,rush_yds,2.5,-110,-114.0,3.4,4.6,0.582,0.495787700084246,3.0,low volume,1.0,rushing
+11:47,BUF @ DEN,Ty Johnson,BUF,rush_yds,2.5,-110,-114.0,2.1,1.7,0.393,0.495787700084246,-2.0,low volume,0.0,rushing
+11:47,LA @ SEA,Jaxon Smith-Njigba,SEA,anytime_td,0.5,-105,,0.8,1.1,0.498,0.5121951219512195,1.0,TD = single only,1.0,TD / INT
+11:47,LA @ SEA,Blake Corum,LA,anytime_td,0.5,130,,0.3,0.6,0.263,0.4347826086956522,1.0,TD = single only,1.0,TD / INT
+11:47,LA @ SEA,Emanuel Wilson,SEA,anytime_td,0.5,140,,0.2,0.4,0.165,0.4166666666666667,0.0,TD = single only,0.0,TD / INT
+11:47,LA @ SEA,AJ Barner,SEA,anytime_td,0.5,205,,0.3,0.4,0.265,0.3278688524590164,1.0,TD = single only,1.0,TD / INT
+11:47,LA @ SEA,Kyren Williams,LA,anytime_td,0.5,275,,0.3,0.6,0.28,0.26666666666666666,0.0,TD = single only,0.0,TD / INT
+11:47,LA @ SEA,Cooper Kupp,SEA,anytime_td,0.5,370,,0.3,0.4,0.282,0.2127659574468085,0.0,TD = single only,0.0,TD / INT
+11:47,LA @ SEA,Colby Parkinson,LA,anytime_td,0.5,390,,0.0,0.1,0.074,0.2040816326530612,0.0,TD = single only,0.0,TD / INT
+11:47,LA @ SEA,Tyler Higbee,LA,anytime_td,0.5,400,,0.1,0.1,0.087,0.2,0.0,TD = single only,0.0,TD / INT
+11:47,LA @ SEA,Konata Mumpfield,LA,anytime_td,0.5,400,,0.1,0.1,0.151,0.2,0.0,TD = single only,0.0,TD / INT
+11:47,LA @ SEA,Rashid Shaheed,SEA,anytime_td,0.5,500,,0.0,0.1,0.074,0.16666666666666666,0.0,TD = single only,0.0,TD / INT
+11:47,LA @ SEA,Max Klare,LA,anytime_td,0.5,850,,0.1,0.1,0.162,0.10526315789473684,0.0,TD = single only,0.0,TD / INT
+11:47,LA @ SEA,Tutu Atwell,LA,anytime_td,0.5,1000,,0.0,0.0,0.052,0.09090909090909091,0.0,TD = single only,0.0,TD / INT
+11:47,LA @ SEA,CJ Daniels,LA,anytime_td,0.5,1000,,0.0,0.0,0.066,0.09090909090909091,0.0,TD = single only,0.0,TD / INT
+11:47,LA @ SEA,Xavier Smith,LA,anytime_td,0.5,1200,,0.2,0.2,0.186,0.07692307692307693,0.0,TD = single only,0.0,TD / INT
+11:47,LA @ SEA,Sam Darnold,SEA,anytime_td,0.5,1500,,0.0,0.0,0.052,0.0625,0.0,TD = single only,0.0,TD / INT
+11:47,LA @ SEA,Velus Jones Jr.,SEA,anytime_td,0.5,2000,,0.0,0.0,0.072,0.047619047619047616,0.0,TD = single only,0.0,TD / INT
+11:47,LA @ SEA,Matthew Stafford,LA,anytime_td,0.5,2200,,0.0,0.0,0.043,0.043478260869565216,0.0,TD = single only,0.0,TD / INT
+11:47,LA @ SEA,Brady Russell,SEA,anytime_td,0.5,3000,,0.0,0.0,0.043,0.03225806451612903,0.0,TD = single only,0.0,TD / INT
+11:47,LA @ SEA,Ronnie Rivers,LA,anytime_td,0.5,3000,,0.0,0.0,0.08,0.03225806451612903,0.0,TD = single only,0.0,TD / INT
+11:47,LA @ SEA,Matthew Stafford,LA,pass_att,30.5,-115,-111.0,29.9,34.2,0.47,0.5041554124246832,41.0,,1.0,QB volume / yards
+11:47,LA @ SEA,Sam Darnold,SEA,pass_att,29.5,-103,-124.0,24.6,29.6,0.26,0.47823563551944287,23.0,,0.0,QB volume / yards
+11:47,LA @ SEA,Matthew Stafford,LA,pass_cmp,19.5,-101,-126.0,19.7,23.0,0.515,0.47404053829539783,24.0,,1.0,QB volume / yards
+11:47,LA @ SEA,Sam Darnold,SEA,pass_cmp,18.5,-127,100.0,16.1,19.0,0.297,0.528066528066528,19.0,,1.0,QB volume / yards
+11:47,LA @ SEA,Sam Darnold,SEA,pass_int,0.5,-144,113.0,0.7,1.1,0.524,0.5569436374201047,0.0,,0.0,TD / INT
+11:47,LA @ SEA,Matthew Stafford,LA,pass_int,0.5,-155,121.0,1.0,0.9,0.619,0.5732574679943101,2.0,,1.0,TD / INT
+11:47,LA @ SEA,Sam Darnold,SEA,pass_tds,1.5,125,-159.0,1.4,1.9,0.4,0.4199432509120389,1.0,,0.0,TD / INT
+11:47,LA @ SEA,Matthew Stafford,LA,pass_tds,0.5,-250,192.0,0.9,1.6,0.59,0.6759259259259259,0.0,,0.0,TD / INT
+11:47,LA @ SEA,Sam Darnold,SEA,pass_yds,219.5,-112,-112.0,190.0,226.8,0.308,0.5,173.0,,0.0,QB volume / yards
+11:47,LA @ SEA,Matthew Stafford,LA,pass_yds,197.5,-113,-111.0,165.0,236.1,0.309,0.5021058838394474,191.0,,0.0,QB volume / yards
+11:47,LA @ SEA,Jaxon Smith-Njigba,SEA,rec_yds,96.5,-112,-112.0,91.0,111.4,0.452,0.5,121.0,,1.0,receiving
+11:47,LA @ SEA,Konata Mumpfield,LA,rec_yds,40.5,-114,-110.0,27.3,31.2,0.279,0.5042122999157539,73.0,low volume,1.0,receiving
+11:47,LA @ SEA,Colby Parkinson,LA,rec_yds,30.5,-113,-111.0,25.1,22.4,0.379,0.5021058838394474,30.0,low volume,0.0,receiving
+11:47,LA @ SEA,Tyler Higbee,LA,rec_yds,26.5,-115,-109.0,20.6,28.0,0.37,0.5063197809142617,24.0,low volume,0.0,receiving
+11:47,LA @ SEA,AJ Barner,SEA,rec_yds,19.5,-116,-108.0,26.3,29.0,0.663,0.5084288604180714,12.0,low volume,0.0,receiving
+11:47,LA @ SEA,Cooper Kupp,SEA,rec_yds,19.5,-115,-109.0,20.4,24.9,0.524,0.5063197809142617,12.0,low volume,0.0,receiving
+11:47,LA @ SEA,Rashid Shaheed,SEA,rec_yds,16.5,-113,-111.0,14.3,18.1,0.434,0.5021058838394474,11.0,low volume,0.0,receiving
+11:47,LA @ SEA,Kyren Williams,LA,rec_yds,15.5,-111,-113.0,11.6,21.6,0.388,0.4978941161605526,32.0,low volume,1.0,receiving
+11:47,LA @ SEA,Emanuel Wilson,SEA,rec_yds,14.5,-108,-117.0,13.9,14.6,0.48,0.4905802562170309,6.0,low volume,0.0,receiving
+11:47,LA @ SEA,Blake Corum,LA,rec_yds,10.5,-111,-113.0,8.1,11.8,0.397,0.4978941161605526,9.0,low volume,0.0,receiving
+11:47,LA @ SEA,Max Klare,LA,rec_yds,10.5,-107,-117.0,8.8,7.4,0.405,0.48945992664108945,0.0,low volume,0.0,receiving
+11:47,LA @ SEA,Tutu Atwell,LA,rec_yds,9.5,-112,-112.0,14.0,17.2,0.638,0.5,15.0,low volume,1.0,receiving
+11:47,LA @ SEA,CJ Daniels,LA,rec_yds,6.5,-109,-115.0,6.4,6.8,0.494,0.4936802190857383,3.0,low volume,0.0,receiving
+11:47,LA @ SEA,Xavier Smith,LA,rec_yds,2.5,-111,-113.0,5.0,7.4,0.623,0.4978941161605526,5.0,low volume,1.0,receiving
+11:47,LA @ SEA,Jaxon Smith-Njigba,SEA,rec,6.5,-147,115.0,5.5,6.8,0.33,0.5613178225734837,9.0,,1.0,receiving
+11:47,LA @ SEA,Colby Parkinson,LA,rec,3.5,-137,107.0,3.7,3.2,0.481,0.5447473059413358,4.0,low volume,1.0,receiving
+11:47,LA @ SEA,Konata Mumpfield,LA,rec,3.5,-105,-122.0,3.0,2.3,0.344,0.48240894039735105,6.0,low volume,1.0,receiving
+11:47,LA @ SEA,Tyler Higbee,LA,rec,2.5,-158,124.0,2.2,2.7,0.377,0.5783762583344229,2.0,low volume,0.0,receiving
+11:47,LA @ SEA,Kyren Williams,LA,rec,2.5,-109,-117.0,2.3,3.3,0.394,0.4916850288945246,6.0,low volume,1.0,receiving
+11:47,LA @ SEA,AJ Barner,SEA,rec,2.5,102,-130.0,2.1,2.7,0.353,0.46691027202598456,3.0,low volume,1.0,receiving
+11:47,LA @ SEA,Emanuel Wilson,SEA,rec,2.5,112,-143.0,1.2,1.2,0.128,0.44492456423026217,2.0,low volume,0.0,receiving
+11:47,LA @ SEA,Cooper Kupp,SEA,rec,2.5,130,-166.0,2.5,2.7,0.441,0.41062056190182156,1.0,low volume,0.0,receiving
+11:47,LA @ SEA,Blake Corum,LA,rec,1.5,-126,-101.0,1.4,1.4,0.397,0.5259594617046021,3.0,low volume,1.0,receiving
+11:47,LA @ SEA,Rashid Shaheed,SEA,rec,1.5,-122,-105.0,1.5,1.8,0.426,0.517591059602649,2.0,low volume,1.0,receiving
+11:47,LA @ SEA,Max Klare,LA,rec,1.5,164,-211.0,0.8,0.6,0.194,0.3582784203492927,0.0,low volume,0.0,receiving
+11:47,LA @ SEA,CJ Daniels,LA,rec,0.5,-189,147.0,0.5,0.4,0.356,0.6176388870513211,1.0,low volume,1.0,receiving
+11:47,LA @ SEA,Tutu Atwell,LA,rec,0.5,-183,142.0,1.1,1.1,0.644,0.6101176535420053,1.0,low volume,1.0,receiving
+11:47,LA @ SEA,Xavier Smith,LA,rec,0.5,-136,107.0,0.8,0.8,0.527,0.543978976657907,1.0,low volume,1.0,receiving
+11:47,LA @ SEA,Blake Corum,LA,rush_att,17.5,-111,-115.0,15.0,13.7,0.319,0.4958445875753168,13.0,,0.0,rushing
+11:47,LA @ SEA,Emanuel Wilson,SEA,rush_att,13.5,-130,102.0,11.8,14.4,0.347,0.5330897279740154,24.0,,1.0,rushing
+11:47,LA @ SEA,Kyren Williams,LA,rush_att,5.5,-108,-118.0,8.8,11.9,0.884,0.48960239560805185,4.0,low volume,0.0,rushing
+11:47,LA @ SEA,Sam Darnold,SEA,rush_att,1.5,-132,104.0,0.9,1.2,0.345,0.5371848068943506,2.0,low volume,1.0,rushing
+11:47,LA @ SEA,Matthew Stafford,LA,rush_att,1.5,118,-151.0,1.7,1.7,0.563,0.4326243579578752,1.0,low volume,0.0,rushing
+11:47,LA @ SEA,Blake Corum,LA,rush_yds,73.5,-114,-110.0,74.6,77.1,0.511,0.5042122999157539,56.0,,0.0,rushing
+11:47,LA @ SEA,Emanuel Wilson,SEA,rush_yds,44.5,-110,-114.0,55.8,61.1,0.656,0.495787700084246,113.0,,1.0,rushing
+11:47,LA @ SEA,Kyren Williams,LA,rush_yds,20.5,-110,-114.0,34.5,53.2,0.758,0.495787700084246,14.0,low volume,0.0,rushing
+11:47,LA @ SEA,Sam Darnold,SEA,rush_yds,5.5,-108,-116.0,4.2,6.6,0.383,0.49157113958192844,3.0,low volume,0.0,rushing
+11:47,LA @ SEA,Matthew Stafford,LA,rush_yds,0.5,-107,-117.0,1.4,1.6,0.621,0.48945992664108945,0.0,low volume,0.0,rushing
+pre-tip,BUF @ DEN,James Cook,BUF,anytime_td,0.5,-170,,0.8,1.0,0.521,0.6296296296296295,0.0,TD = single only,0.0,TD / INT
+pre-tip,BUF @ DEN,Josh Allen,BUF,anytime_td,0.5,-145,,0.5,0.9,0.389,0.5918367346938775,0.0,TD = single only,0.0,TD / INT
+pre-tip,BUF @ DEN,Jonah Coleman,DEN,anytime_td,0.5,-130,,0.9,0.9,0.537,0.5652173913043479,0.0,TD = single only,0.0,TD / INT
+pre-tip,BUF @ DEN,DJ Moore,BUF,anytime_td,0.5,150,,0.6,0.6,0.425,0.4,1.0,TD = single only,1.0,TD / INT
+pre-tip,BUF @ DEN,Pat Bryant,DEN,anytime_td,0.5,175,,0.9,0.6,0.52,0.36363636363636365,1.0,TD = single only,1.0,TD / INT
+pre-tip,BUF @ DEN,RJ Harvey,DEN,anytime_td,0.5,215,,0.3,0.3,0.266,0.31746031746031744,0.0,TD = single only,0.0,TD / INT
+pre-tip,BUF @ DEN,Khalil Shakir,BUF,anytime_td,0.5,235,,0.5,0.3,0.355,0.29850746268656714,1.0,TD = single only,1.0,TD / INT
+pre-tip,BUF @ DEN,Dalton Kincaid,BUF,anytime_td,0.5,240,,0.2,0.2,0.207,0.29411764705882354,1.0,TD = single only,1.0,TD / INT
+pre-tip,BUF @ DEN,Jaylen Waddle,DEN,anytime_td,0.5,265,,0.3,0.2,0.226,0.273972602739726,0.0,TD = single only,0.0,TD / INT
+pre-tip,BUF @ DEN,Courtland Sutton,DEN,anytime_td,0.5,310,,0.1,0.1,0.107,0.24390243902439027,0.0,TD = single only,0.0,TD / INT
+pre-tip,BUF @ DEN,Keon Coleman,BUF,anytime_td,0.5,360,,0.3,0.3,0.232,0.2173913043478261,0.0,TD = single only,0.0,TD / INT
+pre-tip,BUF @ DEN,Bo Nix,DEN,anytime_td,0.5,400,,0.1,0.1,0.107,0.2,0.0,TD = single only,0.0,TD / INT
+pre-tip,BUF @ DEN,Evan Engram,DEN,anytime_td,0.5,425,,0.2,0.1,0.199,0.19047619047619047,0.0,TD = single only,0.0,TD / INT
+pre-tip,BUF @ DEN,Ty Johnson,BUF,anytime_td,0.5,700,,0.0,0.0,0.049,0.125,0.0,TD = single only,0.0,TD / INT
+pre-tip,BUF @ DEN,Troy Franklin,DEN,anytime_td,0.5,750,,0.2,0.1,0.171,0.11764705882352941,0.0,TD = single only,0.0,TD / INT
+pre-tip,BUF @ DEN,Adam Trautman,DEN,anytime_td,0.5,750,,0.0,0.1,0.076,0.11764705882352941,0.0,TD = single only,0.0,TD / INT
+pre-tip,BUF @ DEN,Marvin Mims Jr.,DEN,anytime_td,0.5,900,,0.0,0.0,0.049,0.1,0.0,TD = single only,0.0,TD / INT
+pre-tip,BUF @ DEN,Tyrell Shavers,BUF,anytime_td,0.5,1100,,0.2,0.2,0.203,0.08333333333333333,0.0,TD = single only,0.0,TD / INT
+pre-tip,BUF @ DEN,Tyler Badie,DEN,anytime_td,0.5,1300,,0.0,0.0,0.061,0.07142857142857142,0.0,TD = single only,0.0,TD / INT
+pre-tip,BUF @ DEN,Adam Prentice,DEN,anytime_td,0.5,1800,,0.0,0.0,0.043,0.05263157894736842,0.0,TD = single only,0.0,TD / INT
+pre-tip,BUF @ DEN,Ray Davis,BUF,anytime_td,0.5,2200,,0.0,0.0,0.043,0.043478260869565216,0.0,TD = single only,0.0,TD / INT
+pre-tip,BUF @ DEN,Greg Dortch,BUF,anytime_td,0.5,3000,,0.0,0.0,0.043,0.03225806451612903,0.0,TD = single only,0.0,TD / INT
+pre-tip,BUF @ DEN,Bo Nix,DEN,pass_att,34.5,-121,-106.0,37.4,33.4,0.687,0.5155112508272668,46.0,,1.0,QB volume / yards
+pre-tip,BUF @ DEN,Josh Allen,BUF,pass_att,29.5,-127,-101.0,32.1,29.7,0.666,0.5268295703141123,39.0,,1.0,QB volume / yards
+pre-tip,BUF @ DEN,Bo Nix,DEN,pass_cmp,23.5,-103,-124.0,23.9,20.9,0.535,0.47823563551944287,28.0,,1.0,QB volume / yards
+pre-tip,BUF @ DEN,Josh Allen,BUF,pass_cmp,20.5,-108,-118.0,19.5,19.1,0.414,0.48960239560805185,26.0,,1.0,QB volume / yards
+pre-tip,BUF @ DEN,Bo Nix,DEN,pass_int,0.5,101,-128.0,0.7,0.7,0.519,0.4698318496538082,0.0,,0.0,TD / INT
+pre-tip,BUF @ DEN,Josh Allen,BUF,pass_int,0.5,-130,103.0,1.0,1.0,0.625,0.534318687993521,0.0,,0.0,TD / INT
+pre-tip,BUF @ DEN,Josh Allen,BUF,pass_tds,1.5,-166,130.0,2.5,1.7,0.706,0.5893794380981784,3.0,,1.0,TD / INT
+pre-tip,BUF @ DEN,Bo Nix,DEN,pass_tds,1.5,-154,120.0,1.7,1.4,0.52,0.5715249662618084,1.0,,0.0,TD / INT
+pre-tip,BUF @ DEN,Bo Nix,DEN,pass_yds,240.5,-113,-111.0,268.6,215.9,0.655,0.5021058838394474,311.0,,1.0,QB volume / yards
+pre-tip,BUF @ DEN,Josh Allen,BUF,pass_yds,238.5,-111,-113.0,243.3,241.2,0.53,0.4978941161605526,291.0,,1.0,QB volume / yards
+pre-tip,BUF @ DEN,Pat Bryant,DEN,rec_yds,60.5,-111,-113.0,74.9,54.1,0.657,0.4978941161605526,131.0,low volume,1.0,receiving
+pre-tip,BUF @ DEN,DJ Moore,BUF,rec_yds,55.5,-113,-111.0,68.0,60.6,0.629,0.5021058838394474,70.0,,1.0,receiving
+pre-tip,BUF @ DEN,Khalil Shakir,BUF,rec_yds,52.5,-111,-113.0,74.0,61.4,0.723,0.4978941161605526,103.0,low volume,1.0,receiving
+pre-tip,BUF @ DEN,Dalton Kincaid,BUF,rec_yds,41.5,-114,-111.0,37.7,45.0,0.447,0.5031375502008032,51.0,low volume,1.0,receiving
+pre-tip,BUF @ DEN,Jaylen Waddle,DEN,rec_yds,39.5,-111,-113.0,42.7,40.4,0.545,0.4978941161605526,49.0,low volume,1.0,receiving
+pre-tip,BUF @ DEN,RJ Harvey,DEN,rec_yds,34.5,-110,-114.0,48.8,41.2,0.728,0.495787700084246,49.0,low volume,1.0,receiving
+pre-tip,BUF @ DEN,Courtland Sutton,DEN,rec_yds,21.5,-108,-116.0,20.2,22.2,0.466,0.49157113958192844,8.0,low volume,0.0,receiving
+pre-tip,BUF @ DEN,Keon Coleman,BUF,rec_yds,20.5,-110,-114.0,21.8,28.5,0.523,0.495787700084246,12.0,low volume,0.0,receiving
+pre-tip,BUF @ DEN,Evan Engram,DEN,rec_yds,15.5,-112,-112.0,22.0,21.4,0.647,0.5,0.0,low volume,0.0,receiving
+pre-tip,BUF @ DEN,Ty Johnson,BUF,rec_yds,14.5,-117,-107.0,20.1,26.3,0.635,0.5105400733589106,15.0,low volume,1.0,receiving
+pre-tip,BUF @ DEN,Jonah Coleman,DEN,rec_yds,11.5,-115,-110.0,20.1,22.9,0.712,0.5052301255230126,22.0,low volume,1.0,receiving
+pre-tip,BUF @ DEN,Adam Trautman,DEN,rec_yds,8.5,-110,-114.0,18.9,11.1,0.788,0.495787700084246,0.0,low volume,0.0,receiving
+pre-tip,BUF @ DEN,James Cook,BUF,rec_yds,8.5,-109,-115.0,10.5,10.9,0.576,0.4936802190857383,40.0,low volume,1.0,receiving
+pre-tip,BUF @ DEN,Troy Franklin,DEN,rec_yds,6.5,-116,-108.0,23.1,14.1,0.882,0.5084288604180714,37.0,low volume,1.0,receiving
+pre-tip,BUF @ DEN,Pat Bryant,DEN,rec,4.5,-127,100.0,5.1,3.9,0.541,0.528066528066528,10.0,low volume,1.0,receiving
+pre-tip,BUF @ DEN,Khalil Shakir,BUF,rec,4.5,-111,-114.0,5.0,4.3,0.528,0.4968624497991968,7.0,low volume,1.0,receiving
+pre-tip,BUF @ DEN,DJ Moore,BUF,rec,4.5,111,-142.0,4.7,4.2,0.479,0.4468077249732284,3.0,,0.0,receiving
+pre-tip,BUF @ DEN,RJ Harvey,DEN,rec,4.5,114,-146.0,5.5,4.8,0.596,0.440512857245183,5.0,low volume,1.0,receiving
+pre-tip,BUF @ DEN,Jaylen Waddle,DEN,rec,3.5,-118,-108.0,3.9,3.6,0.522,0.510397604391948,5.0,low volume,1.0,receiving
+pre-tip,BUF @ DEN,Dalton Kincaid,BUF,rec,3.5,103,-131.0,3.1,3.3,0.378,0.46485420481757994,7.0,low volume,1.0,receiving
+pre-tip,BUF @ DEN,Courtland Sutton,DEN,rec,2.5,137,-176.0,1.7,2.1,0.254,0.3981994459833795,1.0,low volume,0.0,receiving
+pre-tip,BUF @ DEN,Ty Johnson,BUF,rec,1.5,-158,124.0,2.1,2.6,0.582,0.5783762583344229,4.0,low volume,1.0,receiving
+pre-tip,BUF @ DEN,Evan Engram,DEN,rec,1.5,-152,119.0,1.6,1.9,0.457,0.5691423881821912,0.0,low volume,0.0,receiving
+pre-tip,BUF @ DEN,Jonah Coleman,DEN,rec,1.5,-140,110.0,2.8,3.1,0.729,0.550561797752809,3.0,low volume,1.0,receiving
+pre-tip,BUF @ DEN,Keon Coleman,BUF,rec,1.5,-133,104.0,1.9,2.3,0.541,0.5379917512690355,1.0,low volume,0.0,receiving
+pre-tip,BUF @ DEN,James Cook,BUF,rec,1.5,107,-137.0,1.5,1.4,0.43,0.45525269405866414,4.0,low volume,1.0,receiving
+pre-tip,BUF @ DEN,Adam Trautman,DEN,rec,1.5,142,-182.0,1.5,1.1,0.435,0.3903438347821273,0.0,low volume,0.0,receiving
+pre-tip,BUF @ DEN,Troy Franklin,DEN,rec,0.5,-213,165.0,1.6,1.1,0.765,0.6432845176363325,2.0,low volume,1.0,receiving
+pre-tip,BUF @ DEN,James Cook,BUF,rush_att,18.5,-121,-105.0,18.9,20.4,0.532,0.5166631951676735,16.0,,0.0,rushing
+pre-tip,BUF @ DEN,Jonah Coleman,DEN,rush_att,13.5,-105,-122.0,10.2,10.2,0.199,0.48240894039735105,10.0,low volume,0.0,rushing
+pre-tip,BUF @ DEN,Josh Allen,BUF,rush_att,7.5,-121,-106.0,7.6,7.0,0.514,0.5155112508272668,4.0,low volume,0.0,rushing
+pre-tip,BUF @ DEN,RJ Harvey,DEN,rush_att,5.5,108,-138.0,3.3,3.8,0.075,0.45329879628218805,8.0,low volume,1.0,rushing
+pre-tip,BUF @ DEN,Bo Nix,DEN,rush_att,3.5,121,-155.0,3.3,3.9,0.453,0.4267425320056899,1.0,low volume,0.0,rushing
+pre-tip,BUF @ DEN,James Cook,BUF,rush_yds,95.5,-111,-113.0,101.6,96.0,0.566,0.4978941161605526,56.0,,0.0,rushing
+pre-tip,BUF @ DEN,Jonah Coleman,DEN,rush_yds,48.5,-112,-112.0,45.5,46.2,0.451,0.5,30.0,low volume,0.0,rushing
+pre-tip,BUF @ DEN,Josh Allen,BUF,rush_yds,41.5,-109,-115.0,47.6,35.6,0.589,0.4936802190857383,25.0,low volume,0.0,rushing
+pre-tip,BUF @ DEN,RJ Harvey,DEN,rush_yds,19.5,-116,-108.0,13.3,14.0,0.126,0.5084288604180714,33.0,low volume,1.0,rushing
+pre-tip,BUF @ DEN,Bo Nix,DEN,rush_yds,8.5,-109,-115.0,6.0,9.6,0.402,0.4936802190857383,0.0,low volume,0.0,rushing
+pre-tip,BUF @ DEN,Ty Johnson,BUF,rush_yds,2.5,-110,-114.0,2.1,1.7,0.393,0.495787700084246,-2.0,low volume,0.0,rushing
+pre-tip,BUF @ DEN,Ray Davis,BUF,rush_yds,2.5,-105,-119.0,3.4,4.6,0.582,0.4852289512555392,3.0,low volume,1.0,rushing
+pre-tip,LA @ SEA,Jaxon Smith-Njigba,SEA,anytime_td,0.5,100,,0.8,1.1,0.498,0.5,1.0,TD = single only,1.0,TD / INT
+pre-tip,LA @ SEA,Blake Corum,LA,anytime_td,0.5,125,,0.3,0.6,0.263,0.4444444444444444,1.0,TD = single only,1.0,TD / INT
+pre-tip,LA @ SEA,Emanuel Wilson,SEA,anytime_td,0.5,160,,0.2,0.4,0.165,0.3846153846153846,0.0,TD = single only,0.0,TD / INT
+pre-tip,LA @ SEA,AJ Barner,SEA,anytime_td,0.5,200,,0.3,0.4,0.265,0.3333333333333333,1.0,TD = single only,1.0,TD / INT
+pre-tip,LA @ SEA,Kyren Williams,LA,anytime_td,0.5,275,,0.3,0.6,0.28,0.26666666666666666,0.0,TD = single only,0.0,TD / INT
+pre-tip,LA @ SEA,Cooper Kupp,SEA,anytime_td,0.5,350,,0.3,0.4,0.282,0.2222222222222222,0.0,TD = single only,0.0,TD / INT
+pre-tip,LA @ SEA,Tyler Higbee,LA,anytime_td,0.5,380,,0.1,0.1,0.087,0.20833333333333334,0.0,TD = single only,0.0,TD / INT
+pre-tip,LA @ SEA,Colby Parkinson,LA,anytime_td,0.5,400,,0.0,0.1,0.074,0.2,0.0,TD = single only,0.0,TD / INT
+pre-tip,LA @ SEA,Konata Mumpfield,LA,anytime_td,0.5,425,,0.1,0.1,0.151,0.19047619047619047,0.0,TD = single only,0.0,TD / INT
+pre-tip,LA @ SEA,Rashid Shaheed,SEA,anytime_td,0.5,550,,0.0,0.1,0.074,0.15384615384615385,0.0,TD = single only,0.0,TD / INT
+pre-tip,LA @ SEA,Max Klare,LA,anytime_td,0.5,900,,0.1,0.1,0.162,0.1,0.0,TD = single only,0.0,TD / INT
+pre-tip,LA @ SEA,Tutu Atwell,LA,anytime_td,0.5,1000,,0.0,0.0,0.052,0.09090909090909091,0.0,TD = single only,0.0,TD / INT
+pre-tip,LA @ SEA,CJ Daniels,LA,anytime_td,0.5,1000,,0.0,0.0,0.066,0.09090909090909091,0.0,TD = single only,0.0,TD / INT
+pre-tip,LA @ SEA,Sam Darnold,SEA,anytime_td,0.5,1200,,0.0,0.0,0.052,0.07692307692307693,0.0,TD = single only,0.0,TD / INT
+pre-tip,LA @ SEA,Xavier Smith,LA,anytime_td,0.5,1200,,0.2,0.2,0.186,0.07692307692307693,0.0,TD = single only,0.0,TD / INT
+pre-tip,LA @ SEA,Matthew Stafford,LA,anytime_td,0.5,2200,,0.0,0.0,0.043,0.043478260869565216,0.0,TD = single only,0.0,TD / INT
+pre-tip,LA @ SEA,Velus Jones Jr.,SEA,anytime_td,0.5,3000,,0.0,0.0,0.072,0.03225806451612903,0.0,TD = single only,0.0,TD / INT
+pre-tip,LA @ SEA,Brady Russell,SEA,anytime_td,0.5,3000,,0.0,0.0,0.043,0.03225806451612903,0.0,TD = single only,0.0,TD / INT
+pre-tip,LA @ SEA,Ronnie Rivers,LA,anytime_td,0.5,4000,,0.0,0.0,0.08,0.024390243902439025,0.0,TD = single only,0.0,TD / INT
+pre-tip,LA @ SEA,Matthew Stafford,LA,pass_att,30.5,-115,-111.0,29.9,34.2,0.47,0.5041554124246832,41.0,,1.0,QB volume / yards
+pre-tip,LA @ SEA,Sam Darnold,SEA,pass_att,29.5,-104,-123.0,24.6,29.6,0.26,0.480324745257228,23.0,,0.0,QB volume / yards
+pre-tip,LA @ SEA,Sam Darnold,SEA,pass_cmp,19.5,-107,-119.0,16.1,19.0,0.225,0.487517163899638,19.0,,0.0,QB volume / yards
+pre-tip,LA @ SEA,Matthew Stafford,LA,pass_cmp,19.5,-101,-127.0,19.7,23.0,0.515,0.47317042968588763,24.0,,1.0,QB volume / yards
+pre-tip,LA @ SEA,Sam Darnold,SEA,pass_int,0.5,-144,113.0,0.7,1.1,0.524,0.5569436374201047,0.0,,0.0,TD / INT
+pre-tip,LA @ SEA,Matthew Stafford,LA,pass_int,0.5,-162,126.0,1.0,0.9,0.619,0.5828822517990193,2.0,,1.0,TD / INT
+pre-tip,LA @ SEA,Sam Darnold,SEA,pass_tds,1.5,129,-166.0,1.4,1.9,0.4,0.41167548828427275,1.0,,0.0,TD / INT
+pre-tip,LA @ SEA,Matthew Stafford,LA,pass_tds,0.5,-254,195.0,0.9,1.6,0.59,0.6791443850267379,0.0,,0.0,TD / INT
+pre-tip,LA @ SEA,Sam Darnold,SEA,pass_yds,224.5,-112,-111.0,190.0,226.8,0.278,0.501060130608091,173.0,,0.0,QB volume / yards
+pre-tip,LA @ SEA,Matthew Stafford,LA,pass_yds,197.5,-112,-112.0,165.0,236.1,0.309,0.5,191.0,,0.0,QB volume / yards
+pre-tip,LA @ SEA,Jaxon Smith-Njigba,SEA,rec_yds,94.5,-113,-111.0,91.0,111.4,0.47,0.5021058838394474,121.0,,1.0,receiving
+pre-tip,LA @ SEA,Konata Mumpfield,LA,rec_yds,42.5,-113,-111.0,27.3,31.2,0.25,0.5021058838394474,73.0,low volume,1.0,receiving
+pre-tip,LA @ SEA,Colby Parkinson,LA,rec_yds,30.5,-115,-109.0,25.1,22.4,0.379,0.5063197809142617,30.0,low volume,0.0,receiving
+pre-tip,LA @ SEA,Tyler Higbee,LA,rec_yds,27.5,-108,-116.0,20.6,28.0,0.349,0.49157113958192844,24.0,low volume,0.0,receiving
+pre-tip,LA @ SEA,Cooper Kupp,SEA,rec_yds,20.5,-114,-110.0,20.4,24.9,0.496,0.5042122999157539,12.0,low volume,0.0,receiving
+pre-tip,LA @ SEA,AJ Barner,SEA,rec_yds,19.5,-115,-109.0,26.3,29.0,0.663,0.5063197809142617,12.0,low volume,0.0,receiving
+pre-tip,LA @ SEA,Rashid Shaheed,SEA,rec_yds,16.5,-113,-111.0,14.3,18.1,0.434,0.5021058838394474,11.0,low volume,0.0,receiving
+pre-tip,LA @ SEA,Kyren Williams,LA,rec_yds,15.5,-111,-113.0,11.6,21.6,0.388,0.4978941161605526,32.0,low volume,1.0,receiving
+pre-tip,LA @ SEA,Emanuel Wilson,SEA,rec_yds,11.5,-115,-109.0,13.9,14.6,0.586,0.5063197809142617,6.0,low volume,0.0,receiving
+pre-tip,LA @ SEA,Max Klare,LA,rec_yds,11.5,-108,-116.0,8.8,7.4,0.351,0.49157113958192844,0.0,low volume,0.0,receiving
+pre-tip,LA @ SEA,Blake Corum,LA,rec_yds,10.5,-111,-113.0,8.1,11.8,0.397,0.4978941161605526,9.0,low volume,0.0,receiving
+pre-tip,LA @ SEA,Tutu Atwell,LA,rec_yds,9.5,-112,-112.0,14.0,17.2,0.638,0.5,15.0,low volume,1.0,receiving
+pre-tip,LA @ SEA,CJ Daniels,LA,rec_yds,5.5,-116,-108.0,6.4,6.8,0.557,0.5084288604180714,3.0,low volume,0.0,receiving
+pre-tip,LA @ SEA,Xavier Smith,LA,rec_yds,2.5,-113,-111.0,5.0,7.4,0.623,0.5021058838394474,5.0,low volume,1.0,receiving
+pre-tip,LA @ SEA,Jaxon Smith-Njigba,SEA,rec,7.5,113,-144.0,5.5,6.8,0.228,0.44305636257989545,9.0,,1.0,receiving
+pre-tip,LA @ SEA,Colby Parkinson,LA,rec,3.5,-134,105.0,3.7,3.2,0.481,0.5400039315903282,4.0,low volume,1.0,receiving
+pre-tip,LA @ SEA,Konata Mumpfield,LA,rec,3.5,-105,-122.0,3.0,2.3,0.344,0.48240894039735105,6.0,low volume,1.0,receiving
+pre-tip,LA @ SEA,Tyler Higbee,LA,rec,2.5,-157,123.0,2.2,2.7,0.377,0.5766829734315034,2.0,low volume,0.0,receiving
+pre-tip,LA @ SEA,Kyren Williams,LA,rec,2.5,-109,-117.0,2.3,3.3,0.394,0.4916850288945246,6.0,low volume,1.0,receiving
+pre-tip,LA @ SEA,AJ Barner,SEA,rec,2.5,-103,-124.0,2.1,2.7,0.353,0.47823563551944287,3.0,low volume,1.0,receiving
+pre-tip,LA @ SEA,Cooper Kupp,SEA,rec,2.5,114,-146.0,2.5,2.7,0.441,0.440512857245183,1.0,low volume,0.0,receiving
+pre-tip,LA @ SEA,Emanuel Wilson,SEA,rec,2.5,130,-166.0,1.2,1.2,0.128,0.41062056190182156,2.0,low volume,0.0,receiving
+pre-tip,LA @ SEA,Rashid Shaheed,SEA,rec,1.5,-133,104.0,1.5,1.8,0.426,0.5379917512690355,2.0,low volume,1.0,receiving
+pre-tip,LA @ SEA,Blake Corum,LA,rec,1.5,-124,-103.0,1.4,1.4,0.397,0.5217643644805572,3.0,low volume,1.0,receiving
+pre-tip,LA @ SEA,Max Klare,LA,rec,1.5,146,-188.0,0.8,0.6,0.194,0.383754397185801,0.0,low volume,0.0,receiving
+pre-tip,LA @ SEA,CJ Daniels,LA,rec,0.5,-189,147.0,0.5,0.4,0.356,0.6176388870513211,1.0,low volume,1.0,receiving
+pre-tip,LA @ SEA,Tutu Atwell,LA,rec,0.5,-183,142.0,1.1,1.1,0.644,0.6101176535420053,1.0,low volume,1.0,receiving
+pre-tip,LA @ SEA,Xavier Smith,LA,rec,0.5,-136,107.0,0.8,0.8,0.527,0.543978976657907,1.0,low volume,1.0,receiving
+pre-tip,LA @ SEA,Blake Corum,LA,rush_att,17.5,-108,-117.0,15.0,13.7,0.319,0.4905802562170309,13.0,,0.0,rushing
+pre-tip,LA @ SEA,Emanuel Wilson,SEA,rush_att,14.5,-101,-126.0,11.8,14.4,0.267,0.47404053829539783,24.0,,1.0,rushing
+pre-tip,LA @ SEA,Kyren Williams,LA,rush_att,5.5,-112,-114.0,8.8,11.9,0.884,0.4979225527671597,4.0,low volume,0.0,rushing
+pre-tip,LA @ SEA,Sam Darnold,SEA,rush_att,1.5,-132,104.0,0.9,1.2,0.345,0.5371848068943506,2.0,low volume,1.0,rushing
+pre-tip,LA @ SEA,Matthew Stafford,LA,rush_att,1.5,118,-151.0,1.7,1.7,0.563,0.4326243579578752,1.0,low volume,0.0,rushing
+pre-tip,LA @ SEA,Blake Corum,LA,rush_yds,74.5,-110,-115.0,74.6,77.1,0.501,0.4947698744769875,56.0,,0.0,rushing
+pre-tip,LA @ SEA,Emanuel Wilson,SEA,rush_yds,46.5,-113,-111.0,55.8,61.1,0.63,0.5021058838394474,113.0,,1.0,rushing
+pre-tip,LA @ SEA,Kyren Williams,LA,rush_yds,21.5,-109,-116.0,34.5,53.2,0.742,0.4926759856030803,14.0,low volume,0.0,rushing
+pre-tip,LA @ SEA,Sam Darnold,SEA,rush_yds,5.5,-108,-116.0,4.2,6.6,0.383,0.49157113958192844,3.0,low volume,0.0,rushing
+pre-tip,LA @ SEA,Matthew Stafford,LA,rush_yds,0.5,-107,-117.0,1.4,1.6,0.621,0.48945992664108945,0.0,low volume,0.0,rushing

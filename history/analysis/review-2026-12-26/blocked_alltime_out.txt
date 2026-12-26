@@ -1,0 +1,192 @@
+dates: 2026-12-06 to 2026-12-25 rows 458
+             n      W    hit  n_priced  units    roi  break_even
+verdict                                                         
+BLOCK    341.0  161.0  0.472     297.0 -44.38 -0.149       0.529
+PASS      14.0    7.0  0.500      14.0  -0.94 -0.067       0.532
+WAIT      28.0   15.0  0.536      26.0   3.87  0.149       0.518
+WARN      75.0   36.0  0.480      67.0  -9.45 -0.141       0.518
+                   n      W    hit  n_priced  units    roi  break_even
+verdict side                                                          
+BLOCK   over   136.0   60.0  0.441     111.0 -24.15 -0.218       0.522
+        under  205.0  101.0  0.493     186.0 -20.23 -0.109       0.533
+PASS    over     2.0    2.0  1.000       2.0   1.80  0.899       0.527
+        under   12.0    5.0  0.417      12.0  -2.74 -0.228       0.533
+WAIT    over     1.0    0.0  0.000       1.0  -1.00 -1.000       0.478
+        under   27.0   15.0  0.556      25.0   4.87  0.195       0.519
+WARN    over    11.0   11.0  1.000       6.0   5.28  0.880       0.534
+        under   64.0   25.0  0.391      61.0 -14.73 -0.241       0.517
+
+not logged as a pick:
+             n      W    hit  n_priced  units    roi  break_even
+verdict                                                         
+BLOCK    288.0  140.0  0.486     249.0 -32.06 -0.129       0.529
+PASS       9.0    4.0  0.444       9.0  -1.48 -0.164       0.527
+WAIT      21.0   12.0  0.571      19.0   5.07  0.267       0.506
+WARN      42.0   21.0  0.500      36.0  -5.64 -0.157       0.511
+
+by flag (a side can carry several):
+                                    flag  side     n    W   hit  n_priced  units    roi  break_even
+      raw edge (over BLOCK / under 20%+)  over 103.0 44.0 0.427      89.0 -23.29 -0.262       0.521
+      raw edge (over BLOCK / under 20%+) under  92.0 47.0 0.511      80.0  -7.90 -0.099       0.532
+              line vs season (role/news)  over  11.0  7.0 0.636      10.0   0.97  0.097       0.547
+              line vs season (role/news) under  55.0 25.0 0.455      50.0  -9.54 -0.191       0.541
+                       model vs line gap  over  34.0 17.0 0.500      30.0  -2.46 -0.082       0.535
+                       model vs line gap under  36.0 21.0 0.583      34.0   0.65  0.019       0.549
+                            market check  over  51.0 25.0 0.490      41.0  -6.75 -0.165       0.528
+                            market check under  69.0 38.0 0.551      60.0   0.38  0.006       0.539
+                  role changed (minutes)  over  11.0  6.0 0.545       8.0  -0.54 -0.067       0.531
+                  role changed (minutes) under  81.0 41.0 0.506      76.0  -5.98 -0.079       0.526
+rule (role player/not a star/low volume)  over 111.0 52.0 0.468      94.0 -16.76 -0.178       0.520
+                            bet type off  over   3.0  3.0 1.000       2.0   2.41  1.205       0.455
+                            bet type off under 120.0 56.0 0.467     109.0 -18.33 -0.168       0.534
+         WARN line vs season: check role  over  25.0 12.0 0.480      19.0  -3.52 -0.185       0.522
+         WARN line vs season: check role under  58.0 25.0 0.431      53.0 -11.00 -0.208       0.532
+                 WARN under the 1.5% bar  over 100.0 48.0 0.480      80.0 -13.80 -0.173       0.517
+                 WARN under the 1.5% bar under 170.0 81.0 0.476     152.0 -17.26 -0.114       0.527
+                            WARN hot run  over  40.0 12.0 0.300      34.0 -16.47 -0.484       0.515
+                           WARN cold run under  34.0 19.0 0.559      30.0   1.17  0.039       0.528
+
+Dec 25 sides: {'n': 2.0, 'W': 2.0, 'hit': 1.0, 'n_priced': 2.0, 'units': 1.8, 'roi': 0.902, 'break_even': 0.526}
+
+line-vs-season WARN, already BLOCKed=False: {'n': 16.0, 'W': 7.0, 'hit': 0.438, 'n_priced': 14.0, 'units': -2.67, 'roi': -0.19, 'break_even': 0.538}  95% 0.19-0.68
+
+line-vs-season WARN, already BLOCKed=True: {'n': 67.0, 'W': 30.0, 'hit': 0.448, 'n_priced': 58.0, 'units': -11.86, 'roi': -0.204, 'break_even': 0.528}  95% 0.33-0.57
+      date            player stat  side  line  price  final   won  logged verdict
+2026-12-06       Jalen Suggs  pts under  11.5 -126.0   13.0 False    True    WARN
+2026-12-12        Nate Ament  pts under   8.5 -126.0    4.0  True    True    WARN
+2026-12-12 Kingston Flemings  pts under   8.5 -130.0   16.0 False    True    WARN
+2026-12-12         Ja Morant  ast under   5.5  112.0    7.0 False    True    WARN
+2026-12-12       Ayo Dosunmu  ast under   4.5 -161.0    8.0 False    True    WAIT
+2026-12-08       Cam Spencer  pts under  14.5 -123.0   15.0 False    True    WAIT
+2026-12-07   Mikel Brown Jr.  ast under   4.5 -118.0    3.0  True   False    WAIT
+2026-12-07   Mikel Brown Jr.  pts under  15.5 -104.0   12.0  True   False    WAIT
+2026-12-14     Derrick White  pts under  16.5    NaN   23.0 False    True    WARN
+2026-12-14     Cedric Coward  pts under  19.5 -110.0   44.0 False    True    WARN
+2026-12-14         Josh Hart  pts under  10.5 -124.0    4.0  True    True    WAIT
+2026-12-18    Maxime Raynaud  reb under   5.5  107.0    4.0  True    True    WARN
+2026-12-16     Austin Reaves  reb under   4.5 -140.0   10.0 False    True    WARN
+2026-12-14      Cooper Flagg  ast  over   7.5    NaN   11.0  True   False    WARN
+2026-12-10     Austin Reaves  ast under   5.5  108.0    7.0 False   False    WARN
+2026-12-10       Jalen Suggs  pts under  11.5 -117.0    3.0  True   False    WARN
+                     n     W    hit  n_priced  units    roi  break_even
+side  ratio                                                            
+over  (0.0, 0.8]  24.0  11.0  0.458      19.0  -3.52 -0.185       0.522
+      (1.2, 1.4]   1.0   1.0  1.000       0.0   0.00    NaN         NaN
+under (1.2, 1.4]  58.0  25.0  0.431      53.0 -11.00 -0.208       0.532
+
+cold-run WARN sides:
+      date            player stat  side  line  price  final   won verdict  logged
+2026-12-11  Payton Pritchard  reb under   2.5  128.0    1.0  True    WARN    True
+2026-12-12        Nate Ament  pts under   8.5 -126.0    4.0  True    WARN    True
+2026-12-08 Kingston Flemings  pts under   7.5 -104.0    5.0  True    WARN    True
+2026-12-20       Brook Lopez  pts under  11.5 -126.0   21.0 False   BLOCK   False
+2026-12-20   Andrew Nembhard  pts under  12.5 -105.0   21.0 False   BLOCK   False
+2026-12-19          Naz Reid  pts under  17.5 -126.0   28.0 False   BLOCK   False
+2026-12-14   Anfernee Simons  pts under   9.5 -114.0    8.0  True    WAIT    True
+2026-12-14   Jaden McDaniels  pts under  17.5 -109.0   21.0 False    WARN    True
+2026-12-18       Jalen Smith  pts under  11.5 -119.0   13.0 False   BLOCK   False
+2026-12-18 Julian Champagnie  pts under  10.5 -123.0   14.0 False   BLOCK    True
+2026-12-18     Fred VanVleet  pts under  11.5 -106.0    9.0  True   BLOCK   False
+2026-12-18         Max Strus  pts under   8.5 -105.0    8.0  True   BLOCK    True
+2026-12-18   Dennis Schroder  reb under   2.5  123.0    1.0  True   BLOCK   False
+2026-12-18      Jared McCain  reb under   2.5  107.0    1.0  True   BLOCK   False
+2026-12-18      Allen Graves  pts under   9.5 -129.0   12.0 False   BLOCK    True
+2026-12-18   Dennis Schroder  pts under  10.5 -110.0    6.0  True   BLOCK    True
+2026-12-17   Andrew Nembhard  pts under  14.5    NaN   10.0  True   BLOCK   False
+2026-12-17    Trevon Brazile  reb under   5.5    NaN    9.0 False   BLOCK   False
+2026-12-16 Julian Champagnie  pts under  10.5    NaN    6.0  True   BLOCK   False
+2026-12-16   Andrew Nembhard  pts under  13.5    NaN    8.0  True   BLOCK   False
+2026-12-20     Luguentz Dort  pts under  12.5 -121.0   15.0 False   BLOCK   False
+2026-12-18 Julian Champagnie  pts under   9.5 -103.0   14.0 False   BLOCK   False
+2026-12-18     Fred VanVleet  pts under  12.5 -121.0    9.0  True   BLOCK   False
+2026-12-19          Naz Reid  pts under  15.5 -116.0   28.0 False   BLOCK   False
+2026-12-20     Pascal Siakam  reb under   5.5 -123.0    5.0  True   BLOCK   False
+2026-12-20   Andrew Nembhard  pts under  13.5 -126.0   21.0 False   BLOCK   False
+2026-12-20 Julian Champagnie  pts under  10.5 -114.0   24.0 False   BLOCK   False
+2026-12-21      Jordan Poole  pts under  12.5 -116.0   17.0 False   BLOCK   False
+2026-12-16      Ryan Rollins  reb under   3.5 -113.0    3.0  True    WAIT   False
+2026-12-21       Luke Kornet  reb under   6.5 -108.0    5.0  True   BLOCK   False
+2026-12-21      Aaron Gordon  pts under  12.5 -125.0   13.0 False   BLOCK   False
+2026-12-16 Julian Champagnie  pts under   9.5 -105.0    6.0  True    WARN   False
+2026-12-15 Julian Champagnie  pts under  11.5 -119.0    6.0  True   BLOCK   False
+2026-12-16   Andrew Nembhard  pts under  12.5 -110.0    8.0  True   BLOCK   False
+
+hot-run WARN overs, already BLOCKed=True: {'n': 40.0, 'W': 12.0, 'hit': 0.3, 'n_priced': 34.0, 'units': -16.47, 'roi': -0.484, 'break_even': 0.515}
+      date             player stat  line  price  final   won verdict  logged
+2026-12-23  Baylor Scheierman  pts   6.5  107.0    6.0 False   BLOCK   False
+2026-12-25  Baylor Scheierman  pts   6.5 -103.0   13.0  True   BLOCK   False
+2026-12-20         Tari Eason  pts   9.5  101.0   13.0  True   BLOCK   False
+2026-12-18   Brice Sensabaugh  reb   3.5 -108.0    1.0 False   BLOCK    True
+2026-12-14  Immanuel Quickley  ast   8.5    NaN    2.0 False   BLOCK   False
+2026-12-18        Zach LaVine  reb   3.5  103.0    2.0 False   BLOCK   False
+2026-12-18      Dillon Brooks  pts  19.5 -117.0    6.0 False   BLOCK   False
+2026-12-18         OG Anunoby  reb   5.5 -107.0    2.0 False   BLOCK    True
+2026-12-18     Bennett Stirtz  pts   7.5 -102.0    7.0 False   BLOCK    True
+2026-12-18          Aday Mara  pts  10.5 -109.0    6.0 False   BLOCK   False
+2026-12-18     Moussa Diabate  pts   8.5 -113.0    7.0 False   BLOCK    True
+2026-12-16        Zach LaVine  reb   3.5 -109.0    3.0 False   BLOCK   False
+2026-12-16       Ryan Conwell  pts   7.5 -110.0   14.0  True   BLOCK    True
+2026-12-16         Danny Wolf  reb   5.5  111.0    4.0 False   BLOCK    True
+2026-12-15        Deni Avdija  reb   8.5    NaN    3.0 False   BLOCK    True
+2026-12-16      Anthony Black  reb   4.5  116.0    3.0 False   BLOCK   False
+2026-12-16     Daniss Jenkins  pts  15.5 -125.0   14.0 False   BLOCK   False
+2026-12-16    Jaden McDaniels  ast   3.5 -113.0    4.0  True   BLOCK    True
+2026-12-16  Baylor Scheierman  reb   4.5    NaN    7.0  True   BLOCK    True
+2026-12-20         Yves Missi  pts   4.5  105.0    9.0  True   BLOCK   False
+2026-12-20    De'Andre Hunter  pts  14.5 -112.0   18.0  True   BLOCK   False
+2026-12-20       Ryan Conwell  pts   8.5 -115.0    3.0 False   BLOCK   False
+2026-12-20   Brice Sensabaugh  pts  12.5 -113.0    9.0 False   BLOCK   False
+2026-12-20     Svi Mykhailiuk  pts   6.5  106.0    3.0 False   BLOCK   False
+2026-12-18       Noah Clowney  pts   7.5 -114.0    6.0 False   BLOCK   False
+2026-12-18         Danny Wolf  pts   8.5 -121.0    5.0 False   BLOCK   False
+2026-12-19 Christian Anderson  pts   6.5 -108.0    2.0 False   BLOCK   False
+2026-12-16  Baylor Scheierman  pts   7.5    NaN   14.0  True   BLOCK   False
+2026-12-23         Sam Hauser  pts   6.5  112.0    0.0 False   BLOCK   False
+2026-12-20   Brice Sensabaugh  pts  11.5 -105.0    9.0 False   BLOCK   False
+2026-12-23  Baylor Scheierman  pts   5.5 -113.0    6.0  True   BLOCK   False
+2026-12-16     Moussa Diabate  pts   9.5    NaN   10.0  True   BLOCK   False
+2026-12-20       Ryan Conwell  pts   7.5 -122.0    3.0 False   BLOCK   False
+2026-12-15     Stephon Castle  reb   6.5    NaN    6.0 False   BLOCK   False
+2026-12-16    Jaden McDaniels  reb   5.5 -128.0    5.0 False   BLOCK    True
+2026-12-16        Rudy Gobert  ast   1.5 -150.0    3.0  True   BLOCK    True
+2026-12-16      Landry Shamet  reb   2.5  126.0    3.0  True   BLOCK   False
+2026-12-16       Marcus Smart  reb   2.5  129.0    1.0 False   BLOCK    True
+2026-12-16        Jamal Shead  pts   6.5 -112.0    3.0 False   BLOCK   False
+2026-12-16        Tre Johnson  pts   6.5 -117.0    0.0 False   BLOCK   False
+Dec 6-23              n      W    hit  n_priced  units    roi  break_even
+verdict                                                         
+BLOCK    339.0  159.0  0.469     295.0 -46.18 -0.157       0.529
+PASS      14.0    7.0  0.500      14.0  -0.94 -0.067       0.532
+WAIT      28.0   15.0  0.536      26.0   3.87  0.149       0.518
+WARN      75.0   36.0  0.480      67.0  -9.45 -0.141       0.518
+Dec 25            n    W  hit  n_priced  units    roi  break_even
+verdict                                                   
+BLOCK    2.0  2.0  1.0       2.0    1.8  0.902       0.526
+
+BLOCK by night:
+               n     W    hit  n_priced  units    roi  break_even
+date                                                             
+2026-12-06   1.0   0.0  0.000       1.0  -1.00 -1.000       0.524
+2026-12-07   1.0   0.0  0.000       1.0  -1.00 -1.000       0.495
+2026-12-08   8.0   3.0  0.375       8.0  -2.43 -0.303       0.548
+2026-12-10   7.0   2.0  0.286       7.0  -2.89 -0.413       0.516
+2026-12-11   6.0   3.0  0.500       6.0  -0.51 -0.085       0.537
+2026-12-12   7.0   3.0  0.429       5.0  -1.18 -0.237       0.521
+2026-12-13   3.0   2.0  0.667       3.0   0.67  0.223       0.540
+2026-12-14  12.0   6.0  0.500       5.0   1.13  0.226       0.518
+2026-12-15  17.0  11.0  0.647      11.0   4.33  0.393       0.515
+2026-12-16  87.0  42.0  0.483      66.0 -16.37 -0.248       0.524
+2026-12-17  13.0   5.0  0.385       5.0  -5.00 -1.000       0.530
+2026-12-18  60.0  25.0  0.417      60.0 -13.32 -0.222       0.533
+2026-12-19  26.0  17.0  0.654      26.0   6.04  0.232       0.538
+2026-12-20  65.0  30.0  0.462      65.0  -8.07 -0.124       0.532
+2026-12-21  14.0   5.0  0.357      14.0  -4.40 -0.314       0.535
+2026-12-22   1.0   0.0  0.000       1.0  -1.00 -1.000       0.474
+2026-12-23  11.0   5.0  0.455      11.0  -1.18 -0.108       0.509
+2026-12-25   2.0   2.0  1.000       2.0   1.80  0.902       0.526
+WATCH fresh absence under: all {'n': 140.0, 'W': 65.0, 'hit': 0.464, 'n_priced': 129.0, 'units': -13.59, 'roi': -0.105, 'break_even': 0.526} | decided {'n': 32.0, 'W': 14.0, 'hit': 0.438, 'n_priced': 30.0, 'units': -1.83, 'roi': -0.061, 'break_even': 0.511} | Dec 6-22 all 62-73, decided 14-18 | Dec 23 all 3-2, decided 0-0
+WATCH season base (edge from the last 5 only) under: all {'n': 60.0, 'W': 32.0, 'hit': 0.533, 'n_priced': 53.0, 'units': -1.1, 'roi': -0.021, 'break_even': 0.522} | decided {'n': 17.0, 'W': 5.0, 'hit': 0.294, 'n_priced': 17.0, 'units': -6.77, 'roi': -0.398, 'break_even': 0.507} | Dec 6-22 all 30-27, decided 5-12 | Dec 23 all 2-1, decided 0-0
+WATCH cold run under: all {'n': 34.0, 'W': 19.0, 'hit': 0.559, 'n_priced': 30.0, 'units': 1.17, 'roi': 0.039, 'break_even': 0.528} | decided {'n': 7.0, 'W': 6.0, 'hit': 0.857, 'n_priced': 7.0, 'units': 4.75, 'roi': 0.679, 'break_even': 0.515} | Dec 6-22 all 19-15, decided 6-1 | Dec 23 all 0-0, decided 0-0
+WATCH replacement starter (#35) under: all {'n': 82.0, 'W': 44.0, 'hit': 0.537, 'n_priced': 76.0, 'units': -0.55, 'roi': -0.007, 'break_even': 0.532} | decided {'n': 11.0, 'W': 6.0, 'hit': 0.545, 'n_priced': 11.0, 'units': 0.8, 'roi': 0.072, 'break_even': 0.497} | Dec 6-22 all 40-36, decided 6-5 | Dec 23 all 3-2, decided 0-0
+WATCH line vs season: check role over: all {'n': 25.0, 'W': 12.0, 'hit': 0.48, 'n_priced': 19.0, 'units': -3.52, 'roi': -0.185, 'break_even': 0.522} | decided {'n': 1.0, 'W': 1.0, 'hit': 1.0, 'n_priced': 0.0, 'units': 0.0, 'roi': nan, 'break_even': nan} | Dec 6-22 all 11-12, decided 1-0 | Dec 23 all 1-1, decided 0-0
+WATCH line vs season: check role under: all {'n': 58.0, 'W': 25.0, 'hit': 0.431, 'n_priced': 53.0, 'units': -11.0, 'roi': -0.208, 'break_even': 0.532} | decided {'n': 15.0, 'W': 6.0, 'hit': 0.4, 'n_priced': 14.0, 'units': -2.67, 'roi': -0.19, 'break_even': 0.538} | Dec 6-22 all 24-32, decided 6-9 | Dec 23 all 1-1, decided 0-0

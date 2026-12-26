@@ -1,0 +1,89 @@
+1. Passing + receiving overs, weather homes, by game:
+   2026-12-06 CIN @ CLE: 26 of 48 (54.2%); DK 49.7%, model 59.3%
+   2026-12-06 HOU @ PIT: 25 of 36 (69.4%); DK 50.5%, model 61.0%
+   2026-12-06 JAX @ CHI: 17 of 38 (44.7%); DK 49.4%, model 52.7%
+   2026-12-06 WAS @ TEN: 19 of 44 (43.2%); DK 50.4%, model 65.8%
+   2026-12-13 ATL @ CLE: 17 of 23 (73.9%); DK 50.3%, model 61.5%
+   2026-12-13 KC @ CIN: 13 of 38 (34.2%); DK 49.6%, model 54.0%
+   2026-12-13 NYG @ SEA: 8 of 28 (28.6%); DK 49.3%, model 43.3%
+   2026-12-20 MIA @ GB: 10 of 28 (35.7%); DK 50.1%, model 35.8%
+   2026-12-21 NE @ KC: 16 of 34 (47.1%); DK 49.3%, model 57.5%
+   2026-12-24 HOU @ PHI: 14 of 49 (28.6%); DK 48.9%, model 60.4%
+   2026-12-25 GB @ CHI: 11 of 37 (29.7%); DK 50.8%, model 50.9%
+   ALL weather homes (11 games): 176 of 403 (43.7%); DK 49.8%, model 55.6%
+     QB volume / yards: 26 of 72 (36.1%); DK 50.0%, model 57.1%
+     receiving: 150 of 331 (45.3%); DK 49.8%, model 55.3%
+     before Dec 25: 165 of 366 (45.1%); DK 49.7%, model 56.1%
+     games where passing / receiving overs hit under DK's price: 8 of 11
+   every other game (50 games): 935 of 1718 (54.4%); DK 49.5%, model 50.5%
+   rushing overs, weather homes: 62 of 121 (51.2%); DK 49.7%, model 43.6%; other games: 237 of 514 (46.1%); DK 49.8%, model 49.7%
+   weather minus other: -10.8% (z -3.89); DK priced the difference at +0.3%
+
+2. Weather BLOCK sides: 7-15, -8.58u (22 graded, 22 priced; DK expected 10.9 wins, model 19.0)
+   2026-12-13: 1-0, +0.88u (1 graded, 1 priced; DK expected 0.5 wins, model 0.4)
+   2026-12-20: 3-2, +0.87u (5 graded, 5 priced; DK expected 2.4 wins, model 4.5)
+   2026-12-21: 0-1, -1.00u (1 graded, 1 priced; DK expected 0.5 wins, model 0.8)
+   2026-12-24: 3-12, -9.34u (15 graded, 15 priced; DK expected 7.5 wins, model 13.3)
+   passing / receiving overs: 4-8, -4.39u (12 graded, 12 priced; DK expected 5.9 wins, model 9.7)
+   rushing unders: 3-7, -4.19u (10 graded, 10 priced; DK expected 5.0 wins, model 9.3)
+      date             player     stat  side  line  price  model_p  final result  profit
+2026-12-13 Jaxon Smith-Njigba  rec_yds  over 102.5 -113.0    0.438  171.0      W   0.885
+2026-12-20       Greg Dulcich  rec_yds  over  21.5 -110.0    0.738   22.0      W   0.909
+2026-12-20      Kaytron Allen rush_att under  11.5  108.0    0.980    5.0      W   1.080
+2026-12-20        Josh Jacobs rush_yds under  68.5 -112.0    0.816   82.0      L  -1.000
+2026-12-20      Kaytron Allen rush_yds under  45.5 -113.0    0.953    7.0      W   0.885
+2026-12-20      Jaylen Wright rush_yds under  21.5 -108.0    0.976   36.0      L  -1.000
+2026-12-21          Noah Gray  rec_yds  over  10.5 -117.0    0.842   10.0      L  -1.000
+2026-12-24        C.J. Stroud pass_att  over  32.5 -115.0    0.842   28.0      L  -1.000
+2026-12-24       Tanner McKee pass_att  over  30.5 -111.0    0.852   26.0      L  -1.000
+2026-12-24        C.J. Stroud pass_cmp  over  20.5  102.0    0.845   16.0      L  -1.000
+2026-12-24       Tanner McKee pass_yds  over 171.5 -112.0    0.890  119.0      L  -1.000
+2026-12-24     Dallas Goedert  rec_yds  over  25.5 -111.0    0.847   39.0      W   0.901
+2026-12-24        Tank Bigsby rush_att under  16.5 -119.0    0.999   12.0      W   0.840
+2026-12-24        Tank Bigsby rush_yds under  55.5 -114.0    0.993   69.0      L  -1.000
+2026-12-24          AJ Dillon rush_yds under  17.5 -117.0    0.911   44.0      L  -1.000
+2026-12-24       Tanner McKee pass_cmp  over  18.5  101.0    0.804   14.0      L  -1.000
+2026-12-24       Tanner McKee pass_yds  over 168.5 -113.0    0.908  119.0      L  -1.000
+2026-12-24     Dallas Goedert  rec_yds  over  27.5 -109.0    0.820   39.0      W   0.917
+2026-12-24     Kayshon Boutte  rec_yds  over  14.5 -114.0    0.860    0.0      L  -1.000
+2026-12-24        Woody Marks rush_att under  15.5 -119.0    0.861   17.0      L  -1.000
+2026-12-24        Tank Bigsby rush_yds under  56.5 -114.0    0.994   69.0      L  -1.000
+2026-12-24          AJ Dillon rush_yds under  14.5 -111.0    0.829   44.0      L  -1.000
+
+3. QB-change sides: 12-15, -4.33u (27 graded, 27 priced; DK expected 13.3 wins, model 22.1)
+   2026-12-06: 0-1, -1.00u (1 graded, 1 priced; DK expected 0.5 wins, model 0.6)
+   2026-12-14: 0-1, -1.00u (1 graded, 1 priced; DK expected 0.5 wins, model 0.7)
+   2026-12-20: 8-8, -0.56u (16 graded, 16 priced; DK expected 7.9 wins, model 12.7)
+   2026-12-24: 4-5, -1.77u (9 graded, 9 priced; DK expected 4.5 wins, model 8.1)
+   overs: 5-9, -4.31u (14 graded, 14 priced; DK expected 6.8 wins, model 11.1)
+   unders: 7-6, -0.03u (13 graded, 13 priced; DK expected 6.5 wins, model 11.0)
+   the QB's own lines: 0-5, -5.00u (5 graded, 5 priced; DK expected 2.4 wins, model 4.1)
+   receivers / backs: 12-10, +0.67u (22 graded, 22 priced; DK expected 10.8 wins, model 18.0)
+      date            player     stat  side  line  price  model_p  final result  profit
+2026-12-06       Chris Olave      rec  over   5.5 -105.0    0.624    1.0      L  -1.000
+2026-12-14     Mason Rudolph pass_cmp under  17.5 -105.0    0.694   19.0      L  -1.000
+2026-12-20        Chris Bell  rec_yds under  26.5 -109.0    0.725   19.0      W   0.917
+2026-12-20      Greg Dulcich  rec_yds  over  21.5 -110.0    0.738   22.0      W   0.909
+2026-12-20 Kevin Coleman Jr.  rec_yds under  17.5 -109.0    0.708   43.0      L  -1.000
+2026-12-20     Jaylen Wright  rec_yds under   6.5 -115.0    1.000    0.0      W   0.870
+2026-12-20 Kevin Coleman Jr.      rec under   1.5  117.0    0.724    2.0      L  -1.000
+2026-12-20     Jaylen Wright      rec under   1.5 -138.0    1.000    0.0      W   0.725
+2026-12-20     Jalen Tolbert      rec under   0.5  150.0    0.565    0.0      W   1.500
+2026-12-20 Parker Washington  rec_yds  over  53.5 -112.0    0.769   33.0      L  -1.000
+2026-12-20     Jakobi Meyers  rec_yds  over  31.5 -115.0    0.870    0.0      L  -1.000
+2026-12-20      Josh Cameron  rec_yds  over  11.5 -113.0    0.851   25.0      W   0.885
+2026-12-20    Bhayshul Tuten  rec_yds  over  10.5 -106.0    0.716   -1.0      L  -1.000
+2026-12-20     Jakobi Meyers      rec  over   3.5  108.0    0.736    0.0      L  -1.000
+2026-12-20      Josh Cameron      rec  over   1.5  108.0    0.713    2.0      W   1.080
+2026-12-20       Simi Fehoko  rec_yds under  20.5 -109.0    0.835   22.0      L  -1.000
+2026-12-20       Simi Fehoko      rec under   2.5 -182.0    0.894    2.0      W   0.549
+2026-12-20     Reggie Virgil      rec under   1.5 -115.0    0.888    5.0      L  -1.000
+2026-12-24      Tanner McKee pass_att  over  30.5 -111.0    0.852   26.0      L  -1.000
+2026-12-24      Tanner McKee pass_yds  over 171.5 -112.0    0.890  119.0      L  -1.000
+2026-12-24    Dallas Goedert  rec_yds  over  25.5 -111.0    0.847   39.0      W   0.901
+2026-12-24       Tank Bigsby  rec_yds under   9.5 -115.0    1.000  -12.0      W   0.870
+2026-12-24       Tank Bigsby      rec under   1.5  142.0    0.966    2.0      L  -1.000
+2026-12-24      Tanner McKee pass_cmp  over  18.5  101.0    0.804   14.0      L  -1.000
+2026-12-24      Tanner McKee pass_yds  over 168.5 -113.0    0.908  119.0      L  -1.000
+2026-12-24    Dallas Goedert  rec_yds  over  27.5 -109.0    0.820   39.0      W   0.917
+2026-12-24       Tank Bigsby      rec under   2.5 -184.0    0.996    2.0      W   0.543

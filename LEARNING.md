@@ -913,3 +913,24 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   2,532 to 1,766 props, NBA BLOCK record 3 prices). Restored from history and tracked; a hygiene test now fails if a
   dated board is untracked. 240 tests pass.
 - **Nothing changed:** stakes, caps, weight, bet types and every BLOCK as on Dec 24.
+
+## Learning coach review 2026-12-26 (Fri Dec 25, Christmas: 5 NBA, 3 NFL; full write-up: history/reviews/2026-12-26.md)
+- **No bet of any kind.** Bank $443.34 (Challenge 6-8). All 29 staked side-rows BLOCK (20 at 11:47, 9 pre-tip, right
+  boards). As if bet the 21 distinct sides went 3-17, -14.17u: NFL 1-17 (TDs 0-9; the rest 1-8, DK expected 4.3 wins,
+  the model 7.5), NBA 2-0. The NFL losses were old roles the market had (Kyren Williams behind Corum, Jonnu Smith with
+  Kraft out, Harvey's bigger share), all caught by line-vs-season / model-vs-line BLOCKs.
+- **Chicago wind (--wx CHI):** passing and receiving overs 11 of 37 against DK's 51%; Caleb Williams 120 yards. Weather
+  homes since Dec 6: 43.7% on 403 props against 54.4% elsewhere, 8 of 11 games under DK's price. No staked side needed
+  the rule at 0.10; at 0.20 it would have stopped 7 receiving overs (3-4).
+- **Halftime:** 5 of 5 games. Bassey's $0 playbook over lost (BLOCK right: 1 more minute). Score-filter lines 0-7
+  (three by one). Up 6+ now 39 lines, 27-12, +28% with a team-game interval of -1% to +57%: decision 9 down to low.
+  Down 6+ 22 lines, -43% (interval below zero).
+- **Live model:** DK better in 4 of 5 games (0.2708 against 0.2520). Pooled 2,677 lines: model alone 0.2533, DK 0.2444,
+  best blend 0.13. **NFL board:** 2,756 props, 14 slates, best weight 0.00 (bootstrap 0.00-0.05).
+- **Is there an edge? No bucket shows one.** 599 graded logged picks, -3.4% (95% by night -11% to +3%). Live +0.8%
+  (-8% to +9%, 303), "under" picks +2.4% (-11% to +21%, 85), NFL +0.9% (-20% to +19%, 145): none can be told from zero or
+  from the -4.5% vig drag. "Pregame" picks -20.8% (-29% to -10%, 112) are the one clear result, and it's a loss. A +3%
+  edge needs about 3,800 picks to show against zero. The gate's NBA BLOCKs lost -14.9% on 297: it filters out the model's
+  worst ideas, it doesn't find winners. No pick has cleared the gate since the weight fell to 0.10 (Dec 21).
+- **No new mistakes, no code change, 240 tests pass. Nothing changed:** stakes, caps, weight, bet types and every BLOCK
+  as on Dec 25.

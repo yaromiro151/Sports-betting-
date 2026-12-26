@@ -1,0 +1,46 @@
+rows by date: {'2026-12-14': 31, '2026-12-15': 5, '2026-12-16': 64, '2026-12-17': 6, '2026-12-18': 46, '2026-12-19': 8, '2026-12-20': 26, '2026-12-21': 31, '2026-12-22': 12, '2026-12-23': 48, '2026-12-25': 17} | ungraded: 8 ['Terrence Shannon Jr.', 'Landry Shamet', 'Landry Shamet', 'Baylor Scheierman', 'Victor Wembanyama', 'Dillon Brooks', 'Bones Hyland', 'Patrick Williams']
+             n   W    hit        ci95  break_even    roi  units  model  books
+date                                                                         
+2026-12-14  31  16  0.516   0.34-0.69       0.574 -0.084  -2.60  0.621  0.537
+2026-12-15   5   2  0.400  -0.03-0.83       0.586 -0.324  -1.62  0.614  0.553
+2026-12-16  63  26  0.413   0.29-0.53       0.564 -0.273 -17.20  0.622  0.530
+2026-12-17   6   3  0.500   0.10-0.90       0.583 -0.121  -0.73  0.590  0.549
+2026-12-18  43  23  0.535   0.39-0.68       0.576 -0.082  -3.51  0.623  0.538
+2026-12-19   8   4  0.500   0.15-0.85       0.583 -0.113  -0.90  0.645  0.547
+2026-12-20  26  12  0.462   0.27-0.65       0.561 -0.171  -4.45  0.599  0.524
+2026-12-21  28  14  0.500   0.31-0.69       0.562 -0.119  -3.34  0.620  0.531
+2026-12-22  12   8  0.667   0.40-0.93       0.597  0.111   1.33  0.587  0.560
+2026-12-23  47  23  0.489   0.35-0.63       0.582 -0.163  -7.65  0.605  0.542
+2026-12-25  17  12  0.706   0.49-0.92       0.566  0.288   4.90  0.631  0.527
+             n   W    hit       ci95  break_even    roi  units  model  books
+stat clean                                                                  
+ast  False  77  40  0.519  0.41-0.63       0.583 -0.102  -7.83  0.612  0.549
+     True   92  45  0.489  0.39-0.59       0.578 -0.157 -14.40  0.600  0.542
+reb  False  47  24  0.511  0.37-0.65       0.559 -0.092  -4.32  0.632  0.518
+     True   70  34  0.486  0.37-0.60       0.561 -0.132  -9.22  0.630  0.524
+        n   W    hit       ci95  break_even    roi  units  model  books
+stat                                                                   
+ast   169  85  0.503  0.43-0.58        0.58 -0.132 -22.23  0.606  0.546
+reb   117  58  0.496  0.41-0.59        0.56 -0.116 -13.54  0.631  0.522
+all {'n': 286, 'W': 143, 'hit': 0.5, 'ci95': '0.44-0.56', 'break_even': 0.572, 'roi': -0.125, 'units': -35.77, 'model': 0.616, 'books': 0.536}
+     game             player stat  line  over  mu  model_over  cons_over  clean  actual result  profit
+  SA @ NY         OG Anunoby  ast   1.5  -182 2.3       0.635   0.595268   True     3.0      W   0.549
+  SA @ NY  Julian Champagnie  reb   4.5  -150 5.6       0.626   0.563240  False     5.0      W   0.667
+  SA @ NY         OG Anunoby  reb   4.5  -130 5.4       0.597   0.511792   True     6.0      W   0.769
+  SA @ NY      Tobias Harris  reb   4.5   103 6.5       0.725   0.476744   True     8.0      W   1.030
+MIA @ BOS      Neemias Queta  ast   2.5   140 3.0       0.546   0.388740  False     3.0      W   1.400
+MIA @ BOS  Baylor Scheierman  reb   3.5  -142 6.0       0.805   0.538772  False     4.0      W   0.704
+PHI @ LAL       VJ Edgecombe  ast   3.5  -154 4.8       0.658   0.578370   True     4.0      W   0.649
+PHI @ LAL    Ziaire Williams  reb   2.5  -166 3.2       0.595   0.564047  False     2.0      L  -1.000
+OKC @ MIN        Rudy Gobert  ast   1.5  -195 2.6       0.699   0.611364  False     5.0      W   0.513
+OKC @ MIN     Bennett Stirtz  ast   1.5  -156 2.1       0.592   0.562797  False     2.0      W   0.641
+OKC @ MIN   Kenrich Williams  ast   1.5  -135 1.9       0.542   0.525752  False     3.0      W   0.741
+OKC @ MIN       Jared McCain  ast   1.5  -105 1.9       0.539   0.486555  False     1.0      L  -1.000
+OKC @ MIN    Jaden McDaniels  reb   5.5  -144 7.2       0.674   0.534788   True     5.0      L  -1.000
+ DEN @ GS    Yaxel Lendeborg  ast   4.5   126 5.4       0.577   0.420637  False     8.0      W   1.260
+ DEN @ GS Brandin Podziemski  ast   3.5  -157 4.5       0.620   0.569404  False     3.0      L  -1.000
+ DEN @ GS      Stephen Curry  reb   3.5  -137 4.6       0.639   0.550549  False     3.0      L  -1.000
+ DEN @ GS  Derrick Jones Jr.  reb   3.5  -102 4.7       0.659   0.477536   True     8.0      W   0.980
+nights: 11 lost: 9
+before Dec 25: {'n': 269, 'W': 131, 'hit': 0.487, 'ci95': '0.43-0.55', 'break_even': 0.572, 'roi': -0.151, 'units': -40.68, 'model': 0.615, 'books': 0.536}
+Dec 25: {'n': 17, 'W': 12, 'hit': 0.706, 'ci95': '0.49-0.92', 'break_even': 0.566, 'roi': 0.288, 'units': 4.9, 'model': 0.631, 'books': 0.527}

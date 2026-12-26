@@ -1,0 +1,40 @@
+graded logged picks: 599, 310-289, -20.49u, ROI -3.42%; dates 2026-11-25 to 2026-12-20
+ALL: n 599 (25 nights), 310-289, -20.49u, ROI -3.4%; hit 51.8% vs break-even 53.5%; 95% by pick -11.0% to +4.2%, by night -11.1% to +3.1% (normal SE 3.9%); vig drag -4.5% -> not distinguishable from 0; not distinguishable from the vig drag
+
+the buckets named this morning:
+live (NBA + NFL): n 303 (18 nights), 164-139, +2.27u, ROI +0.8%; hit 54.1% vs break-even 53.8%; 95% by pick -9.9% to +11.3%, by night -7.8% to +9.4% (normal SE 5.4%); vig drag -4.5% -> not distinguishable from 0; not distinguishable from the vig drag
+  live NBA: n 237 (17 nights), 126-111, -1.69u, ROI -0.7%; hit 53.2% vs break-even 53.4%; 95% by pick -12.9% to +11.2%, by night -8.6% to +7.1% (normal SE 6.2%); vig drag -4.5% -> not distinguishable from 0; not distinguishable from the vig drag
+  live NBA, halftime era (Dec 10 on): n 34 (9 nights), 21-13, +3.33u, ROI +9.8%; hit 61.8% vs break-even 55.5%; 95% by pick -20.2% to +38.4%, by night -23.9% to +57.9% (normal SE 15.2%); vig drag -4.5% -> not distinguishable from 0; not distinguishable from the vig drag
+  live NFL: n 66 (4 nights), 38-28, +3.97u, ROI +6.0%; hit 57.6% vs break-even 55.2%; 95% by pick -16.3% to +28.2%, by night -12.9% to +34.0% (normal SE 11.4%); vig drag -4.5% -> not distinguishable from 0; not distinguishable from the vig drag
+unders (kind 'under', NBA + NFL): n 85 (11 nights), 47-38, +2.00u, ROI +2.4%; hit 55.3% vs break-even 54.1%; 95% by pick -17.5% to +22.8%, by night -10.7% to +20.5% (normal SE 10.2%); vig drag -4.5% -> not distinguishable from 0; not distinguishable from the vig drag
+  every under-side pick: n 207 (21 nights), 103-104, -12.18u, ROI -5.9%; hit 49.8% vs break-even 53.3%; 95% by pick -19.0% to +7.0%, by night -15.8% to +4.2% (normal SE 6.7%); vig drag -4.5% -> not distinguishable from 0; not distinguishable from the vig drag
+NFL (all kinds): n 145 (10 nights), 79-66, +1.35u, ROI +0.9%; hit 54.5% vs break-even 53.6%; 95% by pick -14.3% to +16.0%, by night -19.5% to +18.6% (normal SE 7.8%); vig drag -4.5% -> not distinguishable from 0; not distinguishable from the vig drag
+kind 'pregame' (NBA + NFL): n 112 (11 nights), 46-66, -23.30u, ROI -20.8%; hit 41.1% vs break-even 51.8%; 95% by pick -38.3% to -3.1%, by night -28.6% to -10.3% (normal SE 9.1%); vig drag -4.5% -> below 0; below the vig drag
+  kind 'pregame', NBA only: n 97 (11 nights), 42-55, -16.86u, ROI -17.4%; hit 43.3% vs break-even 52.9%; 95% by pick -36.0% to +1.9%, by night -26.2% to -4.8% (normal SE 9.7%); vig drag -4.5% -> below 0; below the vig drag
+NBA pregame, every kind (card, pregame, single, under): n 217 (21 nights), 105-112, -20.14u, ROI -9.3%; hit 48.4% vs break-even 53.6%; 95% by pick -21.9% to +3.3%, by night -21.4% to +3.3% (normal SE 6.4%); vig drag -4.5% -> not distinguishable from 0; not distinguishable from the vig drag
+placed=True (the user's bets that were logged): n 44 (8 nights), 23-21, +0.20u, ROI +0.5%; hit 52.3% vs break-even 52.2%; 95% by pick -28.4% to +29.2%, by night -18.3% to +36.9% (normal SE 14.7%); vig drag -4.5% -> not distinguishable from 0; not distinguishable from the vig drag
+
+by week (Mon-Sun):
+  2026-11-23/2026-11-29: n 285, -5.53u, ROI -1.9%
+  2026-11-30/2026-12-06: n 157, -6.08u, ROI -3.9%
+  2026-12-07/2026-12-13: n 77, -4.32u, ROI -5.6%
+  2026-12-14/2026-12-20: n 80, -4.56u, ROI -5.7%
+
+by kind and sport:
+  card nba: n 23, -6.43u, ROI -28.0%
+  card nfl: n 29, +4.75u, ROI +16.4%
+  live nba: n 237, -1.69u, ROI -0.7%
+  live nfl: n 66, +3.97u, ROI +6.0%
+  pregame nba: n 97, -16.86u, ROI -17.4%
+  pregame nfl: n 15, -6.44u, ROI -42.9%
+  single nba: n 31, -0.26u, ROI -0.8%
+  single nfl: n 16, +0.48u, ROI +3.0%
+  under nba: n 66, +3.41u, ROI +5.2%
+  under nfl: n 19, -1.41u, ROI -7.4%
+
+picks needed for a 95% interval of half-width 3% (to tell a +3% edge from 0): 3,813; to tell it from the -4.5% vig drag: 610 (SD per pick 0.95)
+
+picks needed for a 95% interval of half-width 5% (to tell a +5% edge from 0): 1,373; to tell it from the -4.5% vig drag: 380 (SD per pick 0.95)
+
+NBA pregame BLOCK sides, Dec 6-25: 297 priced, 133-164, -44.38u, ROI -14.9%; 95% by night -24.4% to -1.3% (18 nights)
+  of which never logged as a pick: 249, -32.06u, ROI -12.9%; 95% by night -23.9% to +1.4%

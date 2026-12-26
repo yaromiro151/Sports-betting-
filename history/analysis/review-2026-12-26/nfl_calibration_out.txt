@@ -1,0 +1,38 @@
+props by date: {'2026-11-29': 578, '2026-11-30': 43, '2026-12-03': 63, '2026-12-06': 542, '2026-12-07': 35, '2026-12-10': 64, '2026-12-13': 527, '2026-12-14': 43, '2026-12-17': 40, '2026-12-19': 90, '2026-12-20': 466, '2026-12-21': 41, '2026-12-24': 61, '2026-12-25': 163} total 2756
+Nov 29 - Dec 21 (the Dec 22 review had 2,532): 2532
+all: n 2756, Brier model 0.2826 DK 0.2459, best weight 0.00 (0.24593; 0.00 0.24593, 0.10 0.24636, 0.20 0.24750)
+Nov 29 - Dec 21: n 2532, Brier model 0.2812 DK 0.2461, best weight 0.00 (0.24612; 0.00 0.24612, 0.10 0.24640, 0.20 0.24740)
+  2026-11-29: n 578, Brier model 0.2801 DK 0.2466, best weight 0.05 (0.24651; 0.00 0.24664, 0.10 0.24658, 0.20 0.24727)
+  2026-11-30: n 43, Brier model 0.3041 DK 0.2452, best weight 0.00 (0.24524; 0.00 0.24524, 0.10 0.24861, 0.20 0.25254)
+  2026-12-03: n 63, Brier model 0.2626 DK 0.2504, best weight 0.30 (0.24796; 0.00 0.25044, 0.10 0.24903, 0.20 0.24820)
+  2026-12-06: n 542, Brier model 0.2890 DK 0.2483, best weight 0.00 (0.24835; 0.00 0.24835, 0.10 0.24901, 0.20 0.25044)
+  2026-12-07: n 35, Brier model 0.2986 DK 0.2470, best weight 0.00 (0.24700; 0.00 0.24700, 0.10 0.24915, 0.20 0.25197)
+  2026-12-10: n 64, Brier model 0.2584 DK 0.2465, best weight 0.35 (0.24258; 0.00 0.24651, 0.10 0.24450, 0.20 0.24320)
+  2026-12-13: n 527, Brier model 0.2835 DK 0.2452, best weight 0.00 (0.24520; 0.00 0.24520, 0.10 0.24567, 0.20 0.24689)
+  2026-12-14: n 43, Brier model 0.3086 DK 0.2416, best weight 0.00 (0.24160; 0.00 0.24160, 0.10 0.24519, 0.20 0.24946)
+  2026-12-17: n 40, Brier model 0.2771 DK 0.2384, best weight 0.00 (0.23843; 0.00 0.23843, 0.10 0.24063, 0.20 0.24320)
+  2026-12-19: n 90, Brier model 0.2924 DK 0.2462, best weight 0.00 (0.24615; 0.00 0.24615, 0.10 0.24781, 0.20 0.25013)
+  2026-12-20: n 466, Brier model 0.2664 DK 0.2442, best weight 0.20 (0.24303; 0.00 0.24416, 0.10 0.24325, 0.20 0.24303)
+  2026-12-21: n 41, Brier model 0.3095 DK 0.2487, best weight 0.00 (0.24870; 0.00 0.24870, 0.10 0.25255, 0.20 0.25690)
+  2026-12-24: n 61, Brier model 0.3697 DK 0.2386, best weight 0.00 (0.23860; 0.00 0.23860, 0.10 0.24556, 0.20 0.25388)
+  2026-12-25: n 163, Brier model 0.2713 DK 0.2457, best weight 0.00 (0.24569; 0.00 0.24569, 0.10 0.24599, 0.20 0.24680)
+  Dec 25 pass_att: n 6, Brier model 0.1926 DK 0.2351, best weight 1.00 (0.19258; 0.00 0.23509, 0.10 0.22878, 0.20 0.22292)
+  Dec 25 pass_cmp: n 7, Brier model 0.2374 DK 0.2523, best weight 0.85 (0.23686; 0.00 0.25227, 0.10 0.24883, 0.20 0.24582)
+  Dec 25 pass_yds: n 8, Brier model 0.1462 DK 0.2499, best weight 1.00 (0.14623; 0.00 0.24987, 0.10 0.23737, 0.20 0.22534)
+  Dec 25 rec: n 47, Brier model 0.2605 DK 0.2420, best weight 0.00 (0.24204; 0.00 0.24204, 0.10 0.24219, 0.20 0.24272)
+  Dec 25 rec_yds: n 55, Brier model 0.2695 DK 0.2482, best weight 0.10 (0.24806; 0.00 0.24821, 0.10 0.24806, 0.20 0.24842)
+  Dec 25 rush_att: n 16, Brier model 0.3206 DK 0.2451, best weight 0.00 (0.24515; 0.00 0.24515, 0.10 0.24930, 0.20 0.25420)
+  Dec 25 rush_yds: n 24, Brier model 0.3347 DK 0.2468, best weight 0.00 (0.24679; 0.00 0.24679, 0.10 0.25285, 0.20 0.25953)
+all: model leans over, gap <10%: n 597, lean won 0.479, ROI -0.096
+all: model leans over, gap 10%+: n 942, lean won 0.529, ROI +0.002
+all: model leans under, gap <10%: n 517, lean won 0.453, ROI -0.156
+all: model leans under, gap 10%+: n 700, lean won 0.510, ROI -0.055
+Dec 25: model leans over, gap <10%: n 43, lean won 0.326, ROI -0.403
+Dec 25: model leans over, gap 10%+: n 46, lean won 0.587, ROI +0.097
+Dec 25: model leans under, gap <10%: n 30, lean won 0.600, ROI +0.160
+Dec 25: model leans under, gap 10%+: n 44, lean won 0.545, ROI +0.019
+by-slate bootstrap (14 slates, 2000 draws): best weight 95% 0.00-0.05; share at 0.00: 0.82
+  Dec 25 BUF @ DEN: n 53, Brier model 0.2281 DK 0.2433, best weight 0.85 (0.22753; 0.00 0.24326, 0.10 0.23976, 0.20 0.23670)
+  Dec 25 GB @ CHI: n 50, Brier model 0.3029 DK 0.2556, best weight 0.00 (0.25555; 0.00 0.25555, 0.10 0.25786, 0.20 0.26070)
+  Dec 25 LA @ SEA: n 60, Brier model 0.2831 DK 0.2396, best weight 0.00 (0.23963; 0.00 0.23963, 0.10 0.24162, 0.20 0.24413)
+Nov 29 - Dec 24 (the Dec 25 review had 2,593): n 2593, Brier model 0.2833 DK 0.2459, best weight 0.00 (0.24595; 0.00 0.24595, 0.10 0.24638, 0.20 0.24755)

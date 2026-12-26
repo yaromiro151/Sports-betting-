@@ -1,0 +1,53 @@
+ESPN box vs nflverse week 16 (3 games): 55 ESPN players with a stat, 82 nflverse rows; stat differences: 0
+
+== daily1225: {'n': 19.0, 'W': 3.0, 'L': 16.0, 'units': -13.17, 'exp_W_DK': 5.89, 'exp_W_model': 10.64}; without TDs: {'n': 11.0, 'W': 3.0, 'L': 8.0, 'units': -5.17, 'exp_W_DK': 5.29, 'exp_W_model': 9.19}
+sport      game                player       stat  side  line  price   mu  model_p  dk_nv  final  off_snaps result  profit
+  nfl  GB @ CHI           Jordan Love anytime_td  over   0.5  650.0  0.4    0.322  0.133    0.0       63.0      L  -1.000
+  nfl  GB @ CHI          Chris Brooks anytime_td  over   0.5  850.0  0.2    0.186  0.105    0.0       19.0      L  -1.000
+  nfl  GB @ CHI         Zavion Thomas anytime_td  over   0.5 1100.0  0.2    0.187  0.083    0.0       24.0      L  -1.000
+  nfl  GB @ CHI          Qadir Ismail anytime_td  over   0.5 1900.0  0.0    0.118  0.050    0.0       34.0      L  -1.000
+  nfl  GB @ CHI             Bo Melton anytime_td  over   0.5 2000.0  0.2    0.167  0.048    0.0       10.0      L  -1.000
+  nfl  GB @ CHI        MarShawn Lloyd anytime_td  over   0.5 2000.0  0.2    0.173  0.048    NaN        NaN   VOID     NaN
+  nfl  GB @ CHI J. Michael Sturdivant anytime_td  over   0.5 3500.0  0.0    0.079  0.028    0.0        4.0      L  -1.000
+  nfl  GB @ CHI           Jonnu Smith    rec_yds under  15.5 -108.0  7.0    0.833  0.492   35.0       51.0      L  -1.000
+  nfl  GB @ CHI           Jonnu Smith        rec under   1.5  112.0  0.6    0.877  0.445    5.0       51.0      L  -1.000
+  nfl  GB @ CHI           Josh Jacobs   rush_yds  over  57.5 -115.0 74.6    0.811  0.506   29.0       47.0      L  -1.000
+  nfl  GB @ CHI          Chris Brooks   rush_yds  over   7.5 -104.0 13.5    0.801  0.482    0.0       19.0      L  -1.000
+  nfl BUF @ DEN        Tyrell Shavers anytime_td  over   0.5 1200.0  0.2    0.203  0.077    0.0       19.0      L  -1.000
+  nfl BUF @ DEN         Troy Franklin    rec_yds  over   6.5 -116.0 23.1    0.882  0.508   37.0       30.0      W   0.862
+  nfl BUF @ DEN             RJ Harvey   rush_att under   5.5 -134.0  3.3    0.925  0.540    8.0       34.0      L  -1.000
+  nfl BUF @ DEN             RJ Harvey   rush_yds under  19.5 -108.0 13.3    0.874  0.492   33.0       34.0      L  -1.000
+  nfl  LA @ SEA          Xavier Smith anytime_td  over   0.5 1200.0  0.2    0.186  0.077    0.0       13.0      L  -1.000
+  nfl  LA @ SEA            CJ Daniels        rec under   0.5  147.0  0.5    0.644  0.382    1.0       31.0      L  -1.000
+  nfl  LA @ SEA        Kyren Williams   rush_att  over   5.5 -108.0  8.8    0.884  0.490    4.0       43.0      L  -1.000
+  nba MIA @ BOS     Baylor Scheierman        pts  over   6.5  106.0  9.3    0.767  0.458   13.0        NaN      W   1.060
+  nba PHI @ LAL             Adem Bona        pts under   5.5 -110.0  3.1    0.891  0.494    4.0        NaN      W   0.909
+
+== pretip1225: {'n': 9.0, 'W': 2.0, 'L': 7.0, 'units': -5.3, 'exp_W_DK': 3.13, 'exp_W_model': 5.57}; without TDs: {'n': 6.0, 'W': 2.0, 'L': 4.0, 'units': -2.3, 'exp_W_DK': 2.94, 'exp_W_model': 5.1}
+sport      game         player       stat  side  line  price   mu  model_p  dk_nv  final  off_snaps result  profit
+  nfl BUF @ DEN Tyrell Shavers anytime_td  over   0.5 1100.0  0.2    0.203  0.083    0.0       19.0      L  -1.000
+  nfl BUF @ DEN  Troy Franklin    rec_yds  over   6.5 -116.0 23.1    0.882  0.508   37.0       30.0      W   0.862
+  nfl BUF @ DEN      RJ Harvey   rush_att under   5.5 -138.0  3.3    0.925  0.547    8.0       34.0      L  -1.000
+  nfl BUF @ DEN      RJ Harvey   rush_yds under  19.5 -108.0 13.3    0.874  0.492   33.0       34.0      L  -1.000
+  nfl  LA @ SEA   Xavier Smith anytime_td  over   0.5 1200.0  0.2    0.186  0.077    0.0       13.0      L  -1.000
+  nfl  LA @ SEA  Ronnie Rivers anytime_td  over   0.5 4000.0  0.0    0.080  0.024    0.0        0.0      L  -1.000
+  nfl  LA @ SEA     CJ Daniels        rec under   0.5  147.0  0.5    0.644  0.382    1.0       31.0      L  -1.000
+  nfl  LA @ SEA Kyren Williams   rush_att  over   5.5 -112.0  8.8    0.884  0.498    4.0       43.0      L  -1.000
+  nba PHI @ LAL      Adem Bona        pts under   5.5 -120.0  3.1    0.891  0.515    4.0        NaN      W   0.833
+
+== distinct sides (first verdict, 11:47 first): 21: {'n': 20.0, 'W': 3.0, 'L': 17.0, 'units': -14.17, 'exp_W_DK': 5.91, 'exp_W_model': 10.72}
+   nba: {'n': 2.0, 'W': 2.0, 'L': 0.0, 'units': 1.97, 'exp_W_DK': 0.95, 'exp_W_model': 1.66}; without TDs {'n': 2.0, 'W': 2.0, 'L': 0.0, 'units': 1.97, 'exp_W_DK': 0.95, 'exp_W_model': 1.66}; TDs {'n': 0.0, 'W': 0.0, 'L': 0.0, 'units': 0.0, 'exp_W_DK': 0.0, 'exp_W_model': 0.0}
+   nfl: {'n': 18.0, 'W': 1.0, 'L': 17.0, 'units': -16.14, 'exp_W_DK': 4.96, 'exp_W_model': 9.06}; without TDs {'n': 9.0, 'W': 1.0, 'L': 8.0, 'units': -7.14, 'exp_W_DK': 4.34, 'exp_W_model': 7.53}; TDs {'n': 9.0, 'W': 0.0, 'L': 9.0, 'units': -9.0, 'exp_W_DK': 0.63, 'exp_W_model': 1.53}
+
+by flag (distinct sides; a side can carry several):
+  TD single only: {'n': 9.0, 'W': 0.0, 'L': 9.0, 'units': -9.0, 'exp_W_DK': 0.63, 'exp_W_model': 1.53}
+  raw edge (BLOCK): {'n': 7.0, 'W': 3.0, 'L': 4.0, 'units': -1.17, 'exp_W_DK': 3.07, 'exp_W_model': 5.36}
+  raw edge (WARN): {'n': 5.0, 'W': 0.0, 'L': 5.0, 'units': -5.0, 'exp_W_DK': 2.35, 'exp_W_model': 4.15}
+  line vs season: {'n': 7.0, 'W': 2.0, 'L': 5.0, 'units': -3.23, 'exp_W_DK': 3.5, 'exp_W_model': 6.09}
+  model vs line: {'n': 8.0, 'W': 3.0, 'L': 5.0, 'units': -2.17, 'exp_W_DK': 3.91, 'exp_W_model': 6.86}
+  market check: {'n': 1.0, 'W': 0.0, 'L': 1.0, 'units': -1.0, 'exp_W_DK': 0.38, 'exp_W_model': 0.64}
+  rule: low volume / edge too big: {'n': 4.0, 'W': 1.0, 'L': 3.0, 'units': -2.14, 'exp_W_DK': 1.99, 'exp_W_model': 3.38}
+  role changed: {'n': 1.0, 'W': 1.0, 'L': 0.0, 'units': 1.06, 'exp_W_DK': 0.46, 'exp_W_model': 0.77}
+  bet type off: {'n': 1.0, 'W': 1.0, 'L': 0.0, 'units': 0.91, 'exp_W_DK': 0.49, 'exp_W_model': 0.89}
+
+NFL BLOCKs, Dec 19-25: 90.0-139.0, -10.72u (229.0); TDs 10.0-50.0, +6.45u (60.0); without TDs 80.0-89.0, -17.17u (169.0)
