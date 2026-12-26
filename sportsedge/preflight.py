@@ -1310,13 +1310,21 @@ def board_path(date: str, sport: str = "nba", data_dir: Path | None = None, boar
     check, the 1.5% bar and stake, and the #69 late-line-move BLOCK, which compares a held pick with "today's board")
     used prices about 7 hours old; on Dec 21, 8 of 15 NBA pre-tip sides came out "not on today's priced board" while all
     8 were on the pre-tip board, and Poole U2.5 ast got a WAIT instead of the raw-edge BLOCK. The pre-tip board wins
-    when it exists (NFL: nfl_priced_<date>-pretip.csv); `board` (the --board / --nfl-board option) overrides."""
+    when it exists (NFL: nfl_priced_<date>-pretip.csv); `board` (the --board / --nfl-board option) overrides.
+    A later re-price (-pretip2, -pretip3, ...) beats an earlier one (MISTAKES #76)."""
     if board:
         return Path(board)
     d = Path(data_dir) if data_dir is not None else ROOT / "data"
     stem = "nfl_priced" if sport == "nfl" else "priced"
-    pre = d / f"{stem}_{date}-pretip.csv"
-    return pre if pre.exists() else d / f"{stem}_{date}.csv"
+    # MISTAKES #76 (Dec 26): a second pre-tip re-price for later games was saved as -pretip2 and the gate read the
+    # 11:47 NFL board (Perine's carries line 6.5 there, 14.5 after Chase Brown was ruled out): the newest wins.
+    import re
+    best, best_n = None, 0
+    for f in d.glob(f"{stem}_{date}-pretip*.csv"):
+        m = re.fullmatch(rf"{stem}_{re.escape(date)}-pretip(\d*)\.csv", f.name)
+        if m and int(m.group(1) or 1) > best_n:
+            best, best_n = f, int(m.group(1) or 1)
+    return best if best is not None else d / f"{stem}_{date}.csv"
 
 
 def out_path(date: str, today: str | None = None, extra_csv: str | None = None, live_csv: str | None = None) -> Path:

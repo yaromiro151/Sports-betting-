@@ -119,3 +119,15 @@ def test_the_first_game_at_halftime_fires_the_row_so_a_slow_game_cannot_cost_it_
     code, lines = H.due_report([_g("WSH", "BKN", 2, 24.0, "Halftime"), _g("HOU", "TOR", 2, 13.0, "11:00 - 2nd")],
                                ["WSH", "BKN", "HOU", "TOR"])
     assert code == 0 and any("HOU @ TOR" in ln and "separate wave" in ln for ln in lines)
+
+
+def test_board_path_takes_the_newest_pretip_board_mistake76(tmp_path):
+    """Dec 26: -pretip2 (the later-games re-price) must beat -pretip and the 11:47 board, for NBA and NFL."""
+    d = tmp_path
+    for n in (f"priced_{DATE}.csv", f"priced_{DATE}-pretip.csv", f"priced_{DATE}-pretip2.csv", f"nfl_priced_{DATE}.csv",
+              f"nfl_priced_{DATE}-pretip2.csv", f"priced_{DATE}-pretip-old.csv"):
+        (d / n).write_text("x\n")
+    assert PF.board_path(DATE, "nba", data_dir=d).name == f"priced_{DATE}-pretip2.csv"
+    assert PF.board_path(DATE, "nfl", data_dir=d).name == f"nfl_priced_{DATE}-pretip2.csv"
+    (d / f"priced_{DATE}-pretip10.csv").write_text("x\n")
+    assert PF.board_path(DATE, "nba", data_dir=d).name == f"priced_{DATE}-pretip10.csv"
