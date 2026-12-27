@@ -934,3 +934,10 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   worst ideas, it doesn't find winners. No pick has cleared the gate since the weight fell to 0.10 (Dec 21).
 - **No new mistakes, no code change, 240 tests pass. Nothing changed:** stakes, caps, weight, bet types and every BLOCK
   as on Dec 25.
+
+## Dec 27: user OK on decisions 1-9, and the DK-lag test
+- Applied: gap-overs shadow closed; official injury report as a WARN; held overs whose line fell 1+ are a BLOCK; pregame
+  NFL weight 0.00; a fresh absence BLOCKs an NBA pregame under. Kept: 0.10, no Rotowire minutes, the up-6+ BLOCK (RULES Dec 27).
+- DK against Pinnacle (1%+ edge, 330 bets): -5.5% (-15.5% to +5.8%), the same as every prop's better side (-5.3%). NBA
+  +2.2%, NFL -20.2%. Against 3+ US books at 1%+: +7.6% on 98, -17% to +35%. Not a bet; re-run at 300
+  (history/analysis/dk-lag-2026-12-27).
