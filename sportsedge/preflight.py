@@ -313,6 +313,21 @@ def ruled_out(inj: pd.DataFrame, now=None, hours: float = 36) -> pd.DataFrame:
     return inj.assign(status=inj.status.where(~hit, "Out"))
 
 
+def may_return(inj: pd.DataFrame, now=None, hours: float = 36) -> pd.Series:
+    """MISTAKES #78 (Dec 27): the other half of `ruled_out`. ESPN can keep a player "Out" while its own recent comment
+    has him questionable for today (Shamet; 22 of 34 such players played, Dec 27 review). The comment wins."""
+    if inj.empty or "comment" not in inj.columns:
+        return pd.Series(False, index=inj.index)
+    c = inj.comment.fillna("")
+    hit = (inj.status == "Out") & c.str.contains(r"listed as (?:questionable|probable)|game-time decision", case=False,
+                                                 regex=True) & ~c.str.contains("ruled out", case=False)
+    if "date" in inj.columns:
+        now = pd.Timestamp.now(tz="UTC") if now is None else pd.Timestamp(now)
+        when = pd.to_datetime(inj.date, utc=True, errors="coerce")
+        hit &= (when >= now - pd.Timedelta(hours=hours)) | when.isna()
+    return hit
+
+
 COLD_THREES = 0.7   # Dec 9 review: was 0.6. Tatum (Dec 8) missed it at 0.61x and made 7 of 11
 
 
@@ -845,7 +860,7 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
     exits = in_game_exits(inj, now) if live is not None else pd.DataFrame()
     exits = exits.assign(abbr=exits.team_name.map(full2abbr)) if not exits.empty else exits
     inj = ruled_out(inj)
-    inj = inj.assign(abbr=inj.team_name.map(full2abbr)) if not inj.empty else inj
+    inj = inj.assign(abbr=inj.team_name.map(full2abbr), may_return=may_return(inj, now)) if not inj.empty else inj
     status = {_norm(p): s for p, s in zip(inj.player, inj.status)} if not inj.empty else {}
     box = box.assign(_n=box.player.map(_norm)).sort_values("game_date")
     res = []
@@ -939,7 +954,7 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
                 # MISTAKES #37 (Dec 12): Shamet O10.5 pts was priced from a season mean that mixes two roles (10.2
                 # pts in 26 min with Anunoby, 15.2 in 34 without); Anunoby, questionable, had sat NY's last 2. For
                 # an over, a regular who sat the last game and may return cuts the minutes the over depends on.
-                if (q.status in ("Questionable", "Day-To-Day") and avg_min >= 20 and not played_last
+                if ((q.status in ("Questionable", "Day-To-Day") or q.may_return) and avg_min >= 20 and not played_last
                         and p.side == "over"):
                     out.append(("WAIT", f"teammate {q.player} questionable ({avg_min:.0f} min) sat the last game: "
                                         "if he returns, the minutes this over depends on drop; wait for his status"))

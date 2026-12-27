@@ -13,4 +13,4 @@ id,date,sport,game,player,stat,side,line,price,stake,model_p,why,status,final,pr
 2026-12-06-3,2026-12-06,nfl,GB @ NO,Chris Olave,rec,over,5.5,-105.0,9.0,0.624,Model 62% vs DK 51%; hit 73% this season,lost,1.0,-9.0
 2026-12-13-5,2026-12-13,nfl,NO @ CAR,Bryce Young,pass_yds,over,249.5,-112.0,9.0,0.675,Model 68% vs DK 53%; hit 75% this season,won,312.0,8.04
 2026-12-14-1,2026-12-14,nba,PHI @ ORL,Wendell Carter Jr,reb,over,7.5,-129.0,9.0,0.725,Model 72% vs DK 58%; hit 70% of last 10; usage +7% from injuries,lost,7.0,-9.0
-2026-12-27-1,2026-12-27,nba,POR @ DET,Donovan Clingan,reb,under,11.5,-138.0,111.0,,Fun mode: DK -138 (58.0%) vs 59.2% fair at the other books; no bet below -145,pending,,
+2026-12-27-1,2026-12-27,nba,OKC @ HOU,Kevin Durant,ast,under,3.5,-102.0,111.0,,Fun mode: DK -102 (50.5%) vs 51.8% fair at the other books; no bet below -107,pending,,

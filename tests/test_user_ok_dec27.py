@@ -84,6 +84,24 @@ def test_a_team_that_has_not_filed_is_a_warning_mistake77():
     assert PF.nba_checks(*args, unfiled={"ZZZ"})[0][2] == PF.nba_checks(*args)[0][2]
 
 
+def test_out_with_a_questionable_comment_holds_an_over_mistake78():
+    now = datetime(2026, 12, 27, 19, 0, tzinfo=timezone.utc)
+    row = lambda status, comment, d="2026-12-27T15:00Z": dict(team_name="X", player="P", status=status, comment=comment, date=d)
+    inj = pd.DataFrame([row("Out", "Shamet (calf) is listed as questionable for Sunday's game."),
+                        row("Out", "He was listed as questionable but has been ruled out for Sunday's game."),
+                        row("Out", "Listed as questionable for Wednesday's game.", "2026-12-23T15:00Z"),
+                        row("Out", "Out for the season."), row("Questionable", "Listed as questionable.")])
+    assert PF.may_return(inj, now).tolist() == [True, False, False, False, False]
+    game = _pick().game.iloc[0].split(" @ ")
+    team = _box(star_sat_last=True).query("player == 'Big Star'").team.iloc[0]
+    assert team in game
+    over = _pick().assign(side="over")
+    star = lambda c: pd.DataFrame([dict(team_name=NAMES[team], player="Big Star", status="Out", comment=c)])
+    msgs = lambda c: PF.nba_checks(over, _priced(), _box(star_sat_last=True), star(c), NAMES)[0][2]
+    assert any(l == "WAIT" and "if he returns" in m for l, m in msgs("Star is listed as questionable for Sunday's game."))
+    assert not any("if he returns" in m for _, m in msgs("Star has been ruled out for Sunday's game."))
+
+
 def test_the_gap_overs_shadow_is_closed():
     r = subprocess.run([sys.executable, "-m", "sportsedge.shadow", "log", "2026-12-27"], capture_output=True, text=True)
     assert r.returncode == 0 and "closed 2026-12-27" in r.stdout

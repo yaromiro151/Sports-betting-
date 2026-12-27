@@ -1,0 +1,3 @@
+day,ts,source,game,event_id,commence,team,player,old,new,avg_min,fresh
+2026-12-27,2026-12-27T18:15:40Z,official,POR @ DET,c15b99332759d26013dbcfb249f371cb,2026-12-28T00:10:00Z,DET,John Collins,q,out,29.0,True
+2026-12-27,2026-12-27T18:24:40Z,espn,CHA @ MIA,6096ed1bf26268622d4bc6f3da0f0c7d,2026-12-27T23:10:00Z,CHA,Grayson Allen,out,in,31.5,True
