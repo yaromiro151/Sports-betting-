@@ -523,3 +523,13 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 - Applies to the Challenge Account only. It waives the 2%-5% stake, the 20% day cap, the drawdown brake, the 1.5% bar and
   the caution-only BLOCKs there. News and role BLOCKs and WAITs still drop a pick, and the auditor still runs.
 - Fun-mode bets are left out of the weekly learn. Every other pick keeps its stakes and rules.
+
+## Dec 27 (user OK): the news-speed test, paper only
+- The user bets only on DraftKings, so other books aren't for shopping. They show whether DK is late.
+- `sportsedge/newslag.py` watches ESPN's injury list and the official report from about 2.5 hours before the first tip.
+  When a 20+ minute player is ruled out or cleared, it saves all 8 books' props for that game at once, +3 and +10 minutes
+  and 5 minutes before the tip. At most 240 credits a day.
+- T1 (main): DK 2+ points better than the other books' fair price right after the news. T2: a teammate's over that DK
+  hasn't moved after a fresh absence. Rules were fixed before any data. Judge T1 at 150 paper bets or Jan 17, 2027.
+- No bets and no alerts from it. It continues past the test only if both the return and the closing price are positive.
+- `consensus` now gets all 8 books in one call (4 credits a game, was 8) and saves every book's price in history/books/.

@@ -31,6 +31,7 @@ SPORTS = {
     "nfl": ("americanfootball_nfl", oddsapi_nfl.MARKETS, None),
 }
 OUT = config.HISTORY_DIR / "consensus"
+RAW = config.HISTORY_DIR / "books"
 
 
 def _fetch(sport: str, event_ids: list[str] | None = None) -> tuple[pd.DataFrame, int | None]:
@@ -42,15 +43,13 @@ def _fetch(sport: str, event_ids: list[str] | None = None) -> tuple[pd.DataFrame
     rows, remaining = [], None
     name = (lambda t: abbr.get(t, t)) if abbr else (lambda t: t)
     for e in evs:
-        books = []
-        for region, keys in (("us", BOOKS), ("eu", [SHARP])):     # Pinnacle (the sharp book) lists in the EU region
-            r = requests.get(f"{base}/events/{e['id']}/odds", timeout=30, params=dict(
-                apiKey=oddsapi._key(), regions=region, bookmakers=",".join(keys), markets=",".join(markets),
-                oddsFormat="american"))
-            if r.status_code != 200:
-                continue
-            remaining = r.headers.get("x-requests-remaining", remaining)
-            books += r.json().get("bookmakers", [])
+        # one call for all 8 books: up to 10 named books bill as one region (Dec 27: 4 credits a game, was 8)
+        r = requests.get(f"{base}/events/{e['id']}/odds", timeout=30, params=dict(
+            apiKey=oddsapi._key(), bookmakers=",".join(BOOKS + [SHARP]), markets=",".join(markets), oddsFormat="american"))
+        if r.status_code != 200:
+            continue
+        remaining = r.headers.get("x-requests-remaining", remaining)
+        books = r.json().get("bookmakers", [])
         for b in books:
             for m in b["markets"]:
                 if m["key"] not in markets:
@@ -132,6 +131,10 @@ def snapshot(sport: str) -> tuple[pd.DataFrame, int | None]:
         OUT.mkdir(parents=True, exist_ok=True)
         stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H%M")
         out.assign(snapshot=stamp).to_csv(OUT / f"{sport}_{stamp}.csv", index=False)
+        # every book's own price (Dec 27): shows which book moves first, and what DK had before the news (newslag)
+        RAW.mkdir(parents=True, exist_ok=True)
+        raw.assign(ts=datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")).to_csv(
+            RAW / f"{sport}_{stamp}.csv.gz", index=False)
     return out, credits
 
 
