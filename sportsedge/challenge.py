@@ -141,6 +141,9 @@ def select(day: str, nba: pd.DataFrame | None = None, nfl: pd.DataFrame | None =
     df = load()
     if (df.date == day).any():
         return df[df.date == day]
+    from . import funmode
+    if day >= funmode.START:
+        raise RuntimeError("the Challenge Account is in fun mode since Dec 27: use `python -m sportsedge.funmode`")
     stale = learn_stale(day)
     if stale:
         raise RuntimeError(stale)

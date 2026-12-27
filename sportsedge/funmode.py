@@ -1,0 +1,164 @@
+"""Fun mode for the Challenge Account (user OK Dec 27): $443 to $1,500 by Feb 27, 2027, or lose it all.
+
+No edge is claimed. My NBA/NFL prop model has none (reviews to Dec 26) and neither does betting DK's lagging prices
+(history/analysis/dk-lag-2026-12-27). Fun mode bets where DK takes the smallest cut and sizes the bets to have a real
+chance at the goal: with no edge, small bets can't get there, they just pay DK's margin more often.
+
+- NBA props only (against Pinnacle NBA was +2%, NFL -20%), one single a day.
+- A side qualifies when DK's price is at least fair by the other books at DK's line. Fair = the average of Pinnacle and
+  the 3+ other US books (either alone will do); when both price it, neither may be worse than -1%.
+- DK price -150 to +130. Best edge first.
+- Preflight still runs. News and role problems (its INFORMATION BLOCKs and any WAIT) drop a pick; caution-only BLOCKs
+  (bet-type switches, raw edge, rule, the 1.5% bar) are about the model and don't apply.
+- Stake: STAKE_F of the balance, never more than the goal needs. No drawdown brake. No top-ups.
+- Stops at the goal, below MIN_BANK, or after END.
+- Why one bigger bet: simulated for 62 days at -3% a bet, 1 a day at 25-30% reaches the goal more often than 2 a day at
+  20% for about the same risk of going broke (fewer bets pay less margin). 2% stakes never got there.
+- On the saved midday snapshots (Dec 4-25) the day's top side went 6-12: small sample, and no sign of an edge.
+
+    python -m sportsedge.funmode status
+    python -m sportsedge.funmode shortlist <day> [snapshot.csv]    # -> history/fun/<day>.csv
+    python -m sportsedge.preflight <day> --csv history/fun/<day>.csv
+    python -m sportsedge.funmode select <day>                      # logs to history/challenge_bets.csv
+"""
+from __future__ import annotations
+
+import sys
+
+import numpy as np
+import pandas as pd
+
+from . import challenge, config
+from .pricing import decimal, implied_prob
+from .props import _norm
+
+START, END, GOAL, MIN_BANK = "2026-12-27", "2027-02-27", 1500.0, 10.0
+STAKE_F, MAX_BETS = 0.25, 1
+MIN_EDGE, WORST_READ, MIN_BOOKS = 0.0, -0.01, 3
+PRICE_LO, PRICE_HI = -150, 130
+SHORTLIST = 14
+TAG = "Fun mode"                      # `why` starts with it: learn.py leaves these bets out of the model's record
+DIR = config.HISTORY_DIR / "fun"
+
+
+def status(df: pd.DataFrame | None = None, day: str | None = None) -> dict:
+    bank = challenge.bankroll(df)
+    state = ("goal" if bank >= GOAL else "bust" if bank < MIN_BANK else "ended" if day and day > END else "on")
+    return dict(bankroll=bank, goal=GOAL, end=END, state=state, stake=stake(bank))
+
+
+def stake(bank: float, price: float = -110) -> float:
+    """STAKE_F of the balance in whole dollars, capped at what the goal still needs at this price."""
+    if bank < MIN_BANK or bank >= GOAL:
+        return 0.0
+    need = np.ceil((GOAL - bank) / (decimal(price) - 1))
+    return float(min(max(1.0, round(STAKE_F * bank)), need, np.floor(bank)))
+
+
+def candidates(cons: pd.DataFrame, now: pd.Timestamp | None = None) -> pd.DataFrame:
+    """Every qualifying side on a consensus snapshot, best edge first. `now` drops games already started."""
+    d = cons[cons.over.notna() & cons.under.notna()].copy()
+    if now is not None:
+        d = d[pd.to_datetime(d.commence, utc=True) > now]
+    books = d.cons_over.where(d.n_books.fillna(0) >= MIN_BOOKS)
+    rows = []
+    for r, b in zip(d.itertuples(index=False), books):
+        for side in ("over", "under"):
+            price = getattr(r, side)
+            if not PRICE_LO <= price <= PRICE_HI:
+                continue
+            reads = [x if side == "over" else 1 - x for x in (r.sharp_over, b) if pd.notna(x)]
+            if not reads:
+                continue
+            imp = implied_prob(price)
+            fair = float(np.mean(reads))
+            if fair - imp < MIN_EDGE or min(reads) - imp < WORST_READ:
+                continue
+            rows.append(dict(sport="nba", game=r.game, player=r.player, stat=r.stat, side=side, line=r.line, price=price,
+                             fair=round(fair, 4), edge=round(fair - imp, 4), reads=len(reads),
+                             n_books=int(r.n_books) if pd.notna(r.n_books) else 0, commence=r.commence))
+    c = pd.DataFrame(rows)
+    return c.sort_values(["edge", "reads"], ascending=False).reset_index(drop=True) if len(c) else c
+
+
+def worst_price(fair: float) -> int:
+    """The lowest American price still at least fair: don't bet below it if DK has moved."""
+    a = -100 * fair / (1 - fair) if fair >= 0.5 else 100 * (1 - fair) / fair
+    return int(np.ceil(a))
+
+
+def news_problem(reasons: str) -> bool:
+    """Preflight found news or a role change (an INFORMATION BLOCK) or a WAIT."""
+    parts = [p.strip() for p in str(reasons).split(" | ")]
+    return any("INFORMATION BLOCK" in p or p.startswith("WAIT") for p in parts)
+
+
+def choose(c: pd.DataFrame, bank: float, gate: pd.DataFrame | None = None, n: int = MAX_BETS) -> list[dict]:
+    """The day's bets: best edge first, one per player and per game, news problems dropped. A side missing from the
+    gate record is dropped too: nothing is bet unchecked."""
+    ok = None
+    if gate is not None:
+        ok = {(_norm(g.player), g.stat, g.side, float(g.line)) for g in gate.itertuples(index=False)
+              if not news_problem(g.reasons)}
+    out, players, games, left = [], set(), set(), bank
+    for r in c.to_dict("records") if len(c) else []:
+        k = (_norm(r["player"]), r["stat"], r["side"], float(r["line"]))
+        if len(out) >= n or k[0] in players or r["game"] in games or (ok is not None and k not in ok):
+            continue
+        s = min(stake(bank, r["price"]), left)
+        if s < 1:
+            continue
+        players.add(k[0]), games.add(r["game"])
+        left -= s
+        out.append({**r, "stake": s})
+    return out
+
+
+def select(day: str, c: pd.DataFrame, gate: pd.DataFrame) -> pd.DataFrame:
+    """Pick, size and log the day's bets in the Challenge ledger (once a day)."""
+    df = challenge.load()
+    if (df.date == day).any():
+        return df[df.date == day]
+    if (df.status == "pending").any():
+        raise RuntimeError("grade the pending Challenge bets first: the stake depends on the balance")
+    st = status(df, day)
+    if day < START or st["state"] != "on":
+        print(f"fun mode is not betting: {st}")
+        return df.iloc[0:0]
+    new = pd.DataFrame([{**r, "date": day, "status": "pending", "why":
+                         f"{TAG}: DK {r['price']:+.0f} ({implied_prob(r['price']):.1%}) vs {r['fair']:.1%} fair at the "
+                         f"other books; no bet below {worst_price(r['fair']):+d}"} for r in choose(c, st["bankroll"], gate)]).reindex(columns=challenge.COLS)
+    if len(new):
+        new["id"] = [f"{day}-{i + 1}" for i in range(len(new))]
+        challenge.save(pd.concat([df, new], ignore_index=True))
+    return new
+
+
+def latest_snapshot(day: str):
+    fs = sorted((config.HISTORY_DIR / "consensus").glob(f"nba_{day}T*.csv"))
+    return fs[-1] if fs else None
+
+
+if __name__ == "__main__":
+    cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
+    if cmd == "status":
+        print(status(day=pd.Timestamp.now(tz="America/New_York").strftime("%Y-%m-%d")))
+    elif cmd == "shortlist":
+        day = sys.argv[2]
+        f = sys.argv[3] if len(sys.argv) > 3 else latest_snapshot(day)
+        if f is None:
+            sys.exit(f"no NBA consensus snapshot for {day}: run `python -m sportsedge.consensus nba` first")
+        snap = pd.read_csv(f)
+        tip = pd.to_datetime(snap.commence, utc=True).dt.tz_convert("America/New_York").dt.strftime("%Y-%m-%d")
+        c = candidates(snap[tip == day], pd.Timestamp.now(tz="UTC"))
+        DIR.mkdir(parents=True, exist_ok=True)
+        c.head(SHORTLIST).to_csv(DIR / f"{day}.csv", index=False)
+        print(f"{len(c)} qualifying sides from {f}; top {min(len(c), SHORTLIST)} -> history/fun/{day}.csv")
+        print(c.head(SHORTLIST).drop(columns=["sport", "commence"]).to_string(index=False) if len(c) else "none")
+    elif cmd == "select":
+        day = sys.argv[2]
+        gate = pd.read_csv(config.HISTORY_DIR / "preflight" / f"{day}-extra-{day}.csv")
+        new = select(day, pd.read_csv(DIR / f"{day}.csv"), gate)
+        print(status(day=day))
+        print(new[["id", "game", "player", "stat", "side", "line", "price", "stake", "status", "why"]].to_string(index=False)
+              if len(new) else "no bets")

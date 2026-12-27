@@ -516,3 +516,10 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
   #42 (Challenge unders at the 1% cap) and the early-3rd-foul test each need their own decision.
 - **9. The halftime score filter for teams up 6+ stays a BLOCK,** as the review advised (39 lines, 27-12, the interval
   touches zero). Re-test at 60 lines.
+
+## Dec 27 (user OK): the Challenge Account is in fun mode
+- $443.34 to $1,500 by Feb 27, 2027, or lose it all, in the user's words. One NBA prop a day at 25% of the balance, picked
+  by price, not by the model (`sportsedge/funmode.py`, CHALLENGE.md). No edge is claimed. No top-ups.
+- Applies to the Challenge Account only. It waives the 2%-5% stake, the 20% day cap, the drawdown brake, the 1.5% bar and
+  the caution-only BLOCKs there. News and role BLOCKs and WAITs still drop a pick, and the auditor still runs.
+- Fun-mode bets are left out of the weekly learn. Every other pick keeps its stakes and rules.

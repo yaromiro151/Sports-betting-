@@ -1,0 +1,72 @@
+"""Fun mode for the Challenge Account (user OK Dec 27): price-picked, one bet a day, 25% of the balance."""
+import numpy as np
+import pandas as pd
+import pytest
+
+from sportsedge import challenge, funmode as F, learn
+
+
+def _cons(**kw):
+    base = dict(game="A @ B", commence="2026-12-28T00:00:00Z", player="P One", stat="reb", line=5.5, over=100, under=-125,
+                n_books=5, cons_over=0.52, sharp_over=np.nan)
+    return pd.DataFrame([{**base, **kw}])
+
+
+def test_stake_is_a_quarter_and_never_more_than_the_goal_needs():
+    assert F.stake(443.34) == 111
+    assert F.stake(1450, -110) == 55                      # wins exactly the last $50
+    assert F.stake(1500) == 0 and F.stake(9) == 0
+    assert F.stake(12) == 3
+
+
+def test_a_side_needs_a_fair_price_from_solid_reads():
+    c = F.candidates(_cons())
+    assert len(c) == 1 and c.side[0] == "over" and c.edge[0] == 0.02
+    assert F.candidates(_cons(n_books=2)).empty            # thin: fewer than 3 books and no Pinnacle
+    assert F.candidates(_cons(cons_over=0.49)).empty       # DK is worse than fair on both sides
+    assert F.candidates(_cons(sharp_over=0.48)).empty      # Pinnacle more than 1 point against it
+    assert F.candidates(_cons(over=200, under=-250, cons_over=0.40)).empty        # longer than +130
+    assert F.candidates(_cons(), now=pd.Timestamp("2026-12-28T01:00Z")).empty        # already started
+
+
+def test_choose_takes_the_best_checked_side():
+    c = pd.concat([F.candidates(_cons(player=p, game=g, cons_over=f)) for p, g, f in
+                   (("P One", "A @ B", 0.54), ("P Two", "C @ D", 0.53), ("P Three", "E @ F", 0.52))], ignore_index=True)
+    row = dict(stat="reb", side="over", line=5.5)
+    gate = pd.DataFrame([dict(player="P One", reasons="BLOCK: x | PASS: if overridden: INFORMATION BLOCK, not caution (y).", **row),
+                         dict(player="P Two", reasons="BLOCK: rule: low volume | PASS: if overridden: caution only (z)", **row)])
+    got = F.choose(c, 443.34, gate)
+    assert [(g["player"], g["stake"]) for g in got] == [("P Two", 111)]        # One has news, Three was never checked
+    assert F.news_problem("WAIT: player is Questionable") and not F.news_problem("WARN: thin")
+
+
+def test_worst_price_is_the_fair_price():
+    assert F.worst_price(0.5) == -100 and F.worst_price(0.52) == -108 and F.worst_price(0.48) == 109
+
+
+def test_select_logs_once_and_needs_graded_bets(tmp_path, monkeypatch):
+    monkeypatch.setattr(challenge, "PATH", tmp_path / "c.csv")
+    c = F.candidates(_cons())
+    gate = pd.DataFrame([dict(player="P One", stat="reb", side="over", line=5.5, reasons="")])
+    new = F.select("2026-12-27", c, gate)
+    assert len(new) == 1 and new.stake.iloc[0] == 125 and new.why.iloc[0].startswith("Fun mode")
+    assert len(F.select("2026-12-27", c, gate)) == 1 and len(challenge.load()) == 1
+    with pytest.raises(RuntimeError, match="grade the pending"):
+        F.select("2026-12-28", c, gate)
+
+
+def test_the_model_never_learns_from_fun_mode(tmp_path, monkeypatch):
+    monkeypatch.setattr(challenge, "PATH", tmp_path / "c.csv")
+    row = {**dict.fromkeys(challenge.COLS), "sport": "nba", "stat": "reb", "side": "over", "price": -110, "stake": 10,
+           "status": "won", "profit": 9.1, "model_p": 0.6}
+    before = pd.DataFrame([{**row, "id": "a", "date": "2026-12-01", "why": "Model 60%"}])
+    challenge.save(before)
+    n = len(learn._graded())
+    challenge.save(pd.concat([before, pd.DataFrame([{**row, "id": "b", "date": "2026-12-27", "why": "Fun mode: x"}])]))
+    assert len(learn._graded()) == n
+
+
+def test_the_old_selector_is_off_in_fun_mode(tmp_path, monkeypatch):
+    monkeypatch.setattr(challenge, "PATH", tmp_path / "c.csv")
+    with pytest.raises(RuntimeError, match="fun mode"):
+        challenge.select("2026-12-27")

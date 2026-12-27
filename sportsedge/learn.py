@@ -55,7 +55,8 @@ def _graded() -> pd.DataFrame:
     a = tracker.load()
     a = a[a.result.isin(["W", "L"])].assign(win=lambda d: (d.result == "W").astype(float))
     b = challenge.load()
-    b = b[b.status.isin(["won", "lost"])].assign(win=lambda d: (d.status == "won").astype(float))
+    # fun mode (Dec 27) picks by price, not by the model: its bets say nothing about the model's weight or bet types
+    b = b[b.status.isin(["won", "lost"]) & ~b.why.fillna("").astype(str).str.startswith("Fun mode")].assign(win=lambda d: (d.status == "won").astype(float))
     a = a.assign(phase=np.where(a.kind.eq("live"), "live", "pre"))
     b = b.assign(phase="pre")
     cols = ["date", "sport", "stat", "side", "phase", "price", "model_p", "win"]

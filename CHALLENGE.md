@@ -5,6 +5,19 @@ at the stakes shown. It is kept apart from every other pick: ledger `history/cha
 code `sportsedge/challenge.py`, dashboard https://claude.ai/artifact/79ftw532kd7bqfmADK2Nhu
 (its store: `data/challenge/bets/<id>` and `data/challenge/days/<date>`).
 
+## Fun mode (user OK Dec 27, 2026): $1,500 by Feb 27, 2027, or lose it all
+The user's words: "make that part of the challenge account ... I want to see if we can get to 1500$ in the next two
+months or lose it all". It started at $443.34. It replaces step 5 and the Rules section below; the rest of the routine stays.
+- **One NBA prop a day, 25% of the balance** (never more than the goal still needs). No top-ups, no drawdown brake.
+- **The pick:** the side where DK's price is best against the other books' fair price (`sportsedge/funmode.py`). No edge
+  is claimed. No qualifying side, no bet.
+- **Still checked:** preflight and the pick-auditor. A news or role problem (INFORMATION BLOCK or WAIT) drops the pick;
+  caution-only BLOCKs about the model don't apply.
+- **Steps:** grade, then `consensus nba`, `newsfeed snapshot`, `funmode shortlist <day>`, `preflight <day> --csv
+  history/fun/<day>.csv`, `funmode select <day>`, auditor, dashboard, message with the lowest price to accept.
+- **Stops** at $1,500, below $10, or after Feb 27.
+- **Honest odds** (simulated, 3% lost per bet): about 1 in 5 to reach $1,500, about 1 in 2 to end under $50.
+
 ## Daily routine (about 11:50am ET)
 1. `git checkout claude/sports-prediction-setup-lbls46 && git pull`; ODDS_API_KEY comes from the
    environment (never write it to a file).
