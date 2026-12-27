@@ -69,6 +69,21 @@ def test_official_status_takes_the_latest_snapshot_of_the_day():
     assert newsfeed.official_status("2026-12-27", log, now) == {}
 
 
+def test_a_team_that_has_not_filed_is_a_warning_mistake77():
+    log = pd.DataFrame([
+        dict(ts_utc="2026-12-27T16:48Z", day="2026-12-27", source="official_unfiled", team="POR"),
+        dict(ts_utc="2026-12-27T16:48Z", day="2026-12-27", source="official_unfiled", team="DET"),
+        dict(ts_utc="2026-12-27T18:45Z", day="2026-12-27", source="official_unfiled", team="DET"),
+        dict(ts_utc="2026-12-27T18:45Z", day="2026-12-27", source="official", team="POR")])
+    assert newsfeed.unfiled("2026-12-27", log) == {"DET"} and newsfeed.unfiled("2026-12-28", log) == set()
+    none = pd.DataFrame(columns=["team_name", "player", "status", "comment"])
+    args = (_pick(), _priced(), _box(star_sat_last=False), none, NAMES)
+    game = args[0].game.iloc[0].split(" @ ")
+    new = [x for x in PF.nba_checks(*args, unfiled={game[1]})[0][2] if x not in PF.nba_checks(*args)[0][2]]
+    assert [lvl for lvl, _ in new] == ["WARN"] and game[1] in new[0][1]
+    assert PF.nba_checks(*args, unfiled={"ZZZ"})[0][2] == PF.nba_checks(*args)[0][2]
+
+
 def test_the_gap_overs_shadow_is_closed():
     r = subprocess.run([sys.executable, "-m", "sportsedge.shadow", "log", "2026-12-27"], capture_output=True, text=True)
     assert r.returncode == 0 and "closed 2026-12-27" in r.stdout

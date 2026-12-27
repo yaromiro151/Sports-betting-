@@ -836,10 +836,11 @@ def official_notes(player: str, team: str, tb: pd.DataFrame, status: dict, offic
 
 def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj: pd.DataFrame,
                names: dict, rosters: dict | None = None, live: pd.DataFrame | None = None,
-               now=None, official: dict | None = None) -> list[list]:
+               now=None, official: dict | None = None, unfiled: set | None = None) -> list[list]:
     """`live`: a live snapshot. Extra picks ("extra" source) are then live picks, priced from it (MISTAKES #20).
     `now`: the time for the in-game exit read (default: the clock).
-    `official`: the day's official injury report (`newsfeed.official_status`), WARN only."""
+    `official`: the day's official injury report (`newsfeed.official_status`), WARN only.
+    `unfiled`: teams that haven't filed theirs yet (`newsfeed.unfiled`), WARN only."""
     full2abbr = {v: k for k, v in names.items()}
     exits = in_game_exits(inj, now) if live is not None else pd.DataFrame()
     exits = exits.assign(abbr=exits.team_name.map(full2abbr)) if not exits.empty else exits
@@ -869,6 +870,10 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
         dates = sorted(tb.game_date.unique())
         last2 = set(dates[-2:])
         out += official_notes(p.player, team, tb, status, official or {})
+        late = [t for t in p.game.split(" @ ") if t in (unfiled or set())]
+        if late and live is None:      # MISTAKES #77: the second night of a back-to-back is filed the same afternoon
+            out.append(("WARN", f"no official injury report yet from {' or '.join(late)}: \"not listed\" proves nothing. "
+                                "Hold until it's filed, then re-run the news snapshot and this check"))
         if p.side == "under" and len(g) >= 6 and "starter" in g.columns and dates:
             # Dec 6, Gillespie: started the last game in place of an absent starter; his history is a bench role
             if g.game_date.iloc[-1] == dates[-1] and g.starter.iloc[-1] == 1 and g.starter.iloc[:-1].mean() < 0.5:
@@ -1231,6 +1236,7 @@ INFO_FLAGS = [
     (r"^returning teammate", "a returning teammate"),
     (r"has no DK props today", "a teammate with no DK props"),
     (r"^official injury report", "the official injury report disagrees with ESPN"),
+    (r"^no official injury report yet", "no injury report filed yet"),
     (r"^late line move", "late line move"),
     (r"QB change|stale", "QB change or stale row"),
     (r"^data says he plays for", "team mismatch"),
@@ -1324,11 +1330,12 @@ def run(date: str, wx_homes: set | None = None, extra_csv: str | None = None,
         teams = {t for g in nba.game for t in g.split(" @ ")}
         # rosters are today's: only meaningful on the day (a re-run can't see the roster as it was)
         rosters = nba_rosters(teams) if not out_path(date).name.endswith("-rerun.csv") else {}
-        from .newsfeed import official_status
+        from .newsfeed import official_status, unfiled
         official = official_status(date)
         if not official:
             print(f"official injury report: none saved for {date} (run `python -m sportsedge.newsfeed snapshot` first)")
-        results += nba_checks(nba, priced, box, P.load_injuries(), U.NBA_TEAM_NAMES, rosters, live, official=official)
+        results += nba_checks(nba, priced, box, P.load_injuries(), U.NBA_TEAM_NAMES, rosters, live, official=official,
+                              unfiled=unfiled(date))
         minutes_warn = minutes_assumption_checks(nba, box)      # MISTAKES #67: a `proj_min` column in --csv
         if live is not None:     # MISTAKES #68: the team's rest comes from the box, not from memory (PASS-level fact)
             for i, msgs in rest_checks(nba, box, date).items():

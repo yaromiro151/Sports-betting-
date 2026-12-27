@@ -242,6 +242,9 @@ def _get(url: str) -> str | None:
         return None
 
 
+UNFILED = "official_unfiled"
+
+
 def snapshot(day: date | None = None, now: datetime | None = None, save: bool = True) -> pd.DataFrame:
     now = now or datetime.now(timezone.utc)
     day = day or now.astimezone(ET).date()
@@ -251,9 +254,10 @@ def snapshot(day: date | None = None, now: datetime | None = None, save: bool = 
     if rep:
         url, content = rep
         d = parse_report(pdf_text(content))
-        d = d[d.player.notna() & (d.gdate == str(day))].assign(source="official",
-                                                              report=url.split("Injury-Report_")[-1][:-4])
-        parts.append(d)
+        d = d[d.gdate == str(day)].assign(report=url.split("Injury-Report_")[-1][:-4])
+        parts.append(d[d.player.notna()].assign(source="official"))
+        # teams that haven't filed yet: "not listed" says nothing about them (MISTAKES #77)
+        parts.append(d[d.status == "Not submitted"].assign(source=UNFILED))
     html = _get(LINEUPS_URL)
     if html:
         parts.append(parse_lineups(html).assign(source="lineups", report="rotowire"))
@@ -273,6 +277,18 @@ def snapshot(day: date | None = None, now: datetime | None = None, save: bool = 
     if save and len(out):
         out.to_csv(LOG, mode="a", header=not LOG.exists(), index=False)
     return out
+
+
+def unfiled(day: str, log: pd.DataFrame | None = None) -> set:
+    """Teams playing on `day` that hadn't filed an official injury report at the day's latest snapshot (MISTAKES #77)."""
+    if log is None:
+        if not LOG.exists():
+            return set()
+        log = pd.read_csv(LOG)
+    d = log[log.day == day]
+    if d.empty:
+        return set()
+    return set(d[(d.ts_utc == d.ts_utc.max()) & (d.source == UNFILED)].team.dropna())
 
 
 def official_status(day: str, log: pd.DataFrame | None = None, now: datetime | None = None) -> dict:

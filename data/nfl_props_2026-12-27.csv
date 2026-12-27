@@ -1,0 +1,649 @@
+event_id,commence,home,away,player,stat,line,over,under
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Travis Etienne Jr.,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Chris Olave,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Trey McBride,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Tyler Allgeier,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Audric Estime,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Juwan Johnson,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Jordyn Tyson,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Jeremiyah Love,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Spencer Rattler,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Devaughn Vele,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Harrison Wallace III,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,New Orleans Saints D/ST,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Noah Fant,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Reggie Virgil,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Simi Fehoko,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Alvin Kamara,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Arizona Cardinals D/ST,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Zonovan Knight,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Elijah Higgins,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Carson Beck,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Cedric Tillman,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Oscar Delp,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Hunter Long,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Jalen Moreno-Cropper,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Zamir White,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Phillip Dorsett II,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Ke'Shawn Williams,anytime_td,,,
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Carson Beck,pass_att,32.5,-107.0,-119.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Spencer Rattler,pass_att,31.5,-114.0,-112.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Spencer Rattler,pass_cmp,21.5,102.0,-130.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Carson Beck,pass_cmp,18.5,-125.0,-102.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Spencer Rattler,pass_int,0.5,-111.0,-115.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Carson Beck,pass_int,1.5,164.0,-212.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Spencer Rattler,pass_tds,1.5,-128.0,100.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Carson Beck,pass_tds,1.5,189.0,-245.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Spencer Rattler,pass_yds,240.5,-113.0,-111.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Carson Beck,pass_yds,208.5,-112.0,-112.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Chris Olave,rec_yds,70.5,-110.0,-114.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Trey McBride,rec_yds,60.5,-114.0,-110.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Harrison Wallace III,rec_yds,51.5,-110.0,-114.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Jordyn Tyson,rec_yds,37.5,-114.0,-110.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Juwan Johnson,rec_yds,35.5,-111.0,-112.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Reggie Virgil,rec_yds,34.5,-114.0,-110.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Devaughn Vele,rec_yds,27.5,-112.0,-112.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Simi Fehoko,rec_yds,18.5,-109.0,-116.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Travis Etienne Jr.,rec_yds,13.5,-113.0,-111.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Noah Fant,rec_yds,10.5,-110.0,-114.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Tyler Allgeier,rec_yds,6.5,-108.0,-116.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Jeremiyah Love,rec_yds,5.5,-111.0,-113.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Trey McBride,rec,6.5,-103.0,-124.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Chris Olave,rec,5.5,115.0,-147.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Harrison Wallace III,rec,4.5,-130.0,102.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Jordyn Tyson,rec,3.5,-113.0,-113.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Juwan Johnson,rec,3.5,119.0,-151.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Reggie Virgil,rec,2.5,-113.0,-113.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Devaughn Vele,rec,2.5,-110.0,-116.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Travis Etienne Jr.,rec,2.5,100.0,-128.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Simi Fehoko,rec,1.5,-155.0,121.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Noah Fant,rec,1.5,102.0,-130.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Tyler Allgeier,rec,1.5,107.0,-137.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Jeremiyah Love,rec,1.5,134.0,-171.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Travis Etienne Jr.,rush_att,13.5,-116.0,-110.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Tyler Allgeier,rush_att,11.5,-130.0,102.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Jeremiyah Love,rush_att,8.5,-109.0,-117.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Audric Estime,rush_att,7.5,106.0,-135.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Travis Etienne Jr.,rush_yds,51.5,-112.0,-112.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Tyler Allgeier,rush_yds,44.5,-115.0,-109.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Jeremiyah Love,rush_yds,29.5,-115.0,-109.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Audric Estime,rush_yds,29.5,-110.0,-114.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Spencer Rattler,rush_yds,15.5,-112.0,-112.0
+8fd00347b6d77ce384d83cba814430d7,2026-12-27T18:00:00Z,New Orleans Saints,Arizona Cardinals,Carson Beck,rush_yds,4.5,-116.0,-108.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Sean Tucker,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Brian Robinson Jr.,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Kyle Pitts,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Emeka Egbuka,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Ted Hurst III,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Jalen McMillan,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Cade Otton,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Jahan Dotson,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Zachariah Branch,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Tampa Bay Buccaneers D/ST,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Atlanta Falcons D/ST,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Khalil Herbert,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Baker Mayfield,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Josh Williams,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Daniel Jones,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Chris Blair,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Chris Godwin,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Charlie Woerner,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Jam Miller,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Tez Johnson,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Olamide Zaccheaus,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Bauer Sharp,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Craig Reynolds,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Nick Muse,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Payne Durham,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Ko Kieft,anytime_td,,,
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Daniel Jones,pass_att,31.5,-115.0,-111.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Baker Mayfield,pass_att,31.5,-101.0,-126.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Baker Mayfield,pass_cmp,19.5,-118.0,-108.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Daniel Jones,pass_cmp,18.5,-132.0,103.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Baker Mayfield,pass_int,0.5,-125.0,-102.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Daniel Jones,pass_int,0.5,-181.0,141.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Baker Mayfield,pass_tds,1.5,136.0,-175.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Daniel Jones,pass_tds,1.5,178.0,-231.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Baker Mayfield,pass_yds,209.5,-113.0,-111.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Daniel Jones,pass_yds,197.5,-111.0,-113.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Kyle Pitts,rec_yds,43.5,-112.0,-112.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Jahan Dotson,rec_yds,41.5,-110.0,-114.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Emeka Egbuka,rec_yds,38.5,-113.0,-111.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Ted Hurst III,rec_yds,37.5,-115.0,-109.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Zachariah Branch,rec_yds,32.5,-111.0,-113.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Jalen McMillan,rec_yds,28.5,-115.0,-109.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Cade Otton,rec_yds,25.5,-114.0,-110.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Josh Williams,rec_yds,19.5,-113.0,-111.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Chris Blair,rec_yds,17.5,-113.0,-111.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Chris Godwin,rec_yds,10.5,-111.0,-113.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Brian Robinson Jr.,rec_yds,10.5,-106.0,-118.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Khalil Herbert,rec_yds,8.5,-118.0,-107.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Sean Tucker,rec_yds,5.5,-104.0,-121.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Tez Johnson,rec_yds,2.5,-112.0,-112.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Kyle Pitts,rec,4.5,-114.0,-112.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Emeka Egbuka,rec,3.5,-137.0,107.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Zachariah Branch,rec,3.5,108.0,-138.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Ted Hurst III,rec,3.5,124.0,-158.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Cade Otton,rec,3.5,130.0,-166.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Jahan Dotson,rec,3.5,137.0,-176.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Jalen McMillan,rec,2.5,-120.0,-106.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Josh Williams,rec,2.5,-114.0,-112.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Brian Robinson Jr.,rec,1.5,-138.0,108.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Chris Blair,rec,1.5,-124.0,-103.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Chris Godwin,rec,1.5,-119.0,-107.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Khalil Herbert,rec,1.5,-119.0,-107.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Sean Tucker,rec,0.5,-235.0,181.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Tez Johnson,rec,0.5,-137.0,107.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Sean Tucker,rush_att,19.5,-109.0,-117.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Brian Robinson Jr.,rush_att,16.5,-101.0,-126.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Sean Tucker,rush_yds,79.5,-111.0,-113.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Brian Robinson Jr.,rush_yds,64.5,-114.0,-110.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Baker Mayfield,rush_yds,15.5,-114.0,-110.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Daniel Jones,rush_yds,9.5,-108.0,-116.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Josh Williams,rush_yds,8.5,-116.0,-108.0
+bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27T18:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers,Khalil Herbert,rush_yds,8.5,-112.0,-112.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Derrick Henry,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Quinshon Judkins,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Zay Flowers,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Harold Fannin Jr.,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Denzel Boston,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Justice Hill,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Ja'Kobi Lane,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,KC Concepcion,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Mark Andrews,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Cleveland Browns D/ST,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Shedeur Sanders,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Baltimore Ravens D/ST,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Dylan Sampson,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Jerry Jeudy,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Raheim Sanders,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Jacoby Brissett,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Matthew Hibner,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Josh Cuevas,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Elijah Sarratt,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Rasheen Ali,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Blake Whiteheart,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Malachi Corley,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Nick Vannett,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Devin Duvernay,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Carsen Ryan,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Tylan Wallace,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Gage Larvadain,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Zaire Mitchell-Paden,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Dillon Bell,anytime_td,,,
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Jacoby Brissett,pass_att,33.5,-114.0,-112.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Shedeur Sanders,pass_att,32.5,-106.0,-121.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Shedeur Sanders,pass_cmp,20.5,-106.0,-120.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Jacoby Brissett,pass_cmp,19.5,-107.0,-119.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Jacoby Brissett,pass_int,0.5,-132.0,103.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Shedeur Sanders,pass_int,0.5,-132.0,103.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Jacoby Brissett,pass_tds,1.5,127.0,-162.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Shedeur Sanders,pass_tds,1.5,164.0,-212.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Jacoby Brissett,pass_yds,230.5,-113.0,-111.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Shedeur Sanders,pass_yds,214.5,-112.0,-112.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Zay Flowers,rec_yds,70.5,-112.0,-112.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Harold Fannin Jr.,rec_yds,55.5,-113.0,-111.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,KC Concepcion,rec_yds,46.5,-109.0,-115.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Ja'Kobi Lane,rec_yds,41.5,-111.0,-113.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Denzel Boston,rec_yds,36.5,-111.0,-112.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Mark Andrews,rec_yds,23.5,-109.0,-116.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Dylan Sampson,rec_yds,20.5,-116.0,-108.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Justice Hill,rec_yds,17.5,-111.0,-113.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Jerry Jeudy,rec_yds,17.5,-110.0,-114.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Elijah Sarratt,rec_yds,10.5,-110.0,-114.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Matthew Hibner,rec_yds,10.5,-107.0,-117.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Derrick Henry,rec_yds,8.5,-111.0,-113.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Josh Cuevas,rec_yds,7.5,-117.0,-107.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Quinshon Judkins,rec_yds,7.5,-109.0,-115.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Zay Flowers,rec,5.5,-120.0,-106.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Harold Fannin Jr.,rec,5.5,112.0,-143.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,KC Concepcion,rec,4.5,126.0,-161.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Denzel Boston,rec,2.5,-150.0,117.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Ja'Kobi Lane,rec,2.5,-139.0,109.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Dylan Sampson,rec,2.5,-133.0,104.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Mark Andrews,rec,2.5,-120.0,-106.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Justice Hill,rec,2.5,-115.0,-111.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Jerry Jeudy,rec,1.5,-152.0,119.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Derrick Henry,rec,1.5,-106.0,-120.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Quinshon Judkins,rec,1.5,124.0,-159.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Matthew Hibner,rec,1.5,134.0,-171.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Elijah Sarratt,rec,1.5,137.0,-176.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Josh Cuevas,rec,1.5,174.0,-225.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Derrick Henry,rush_att,15.5,-113.0,-112.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Quinshon Judkins,rush_att,12.5,-106.0,-120.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Justice Hill,rush_att,5.5,-122.0,-104.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Derrick Henry,rush_yds,60.5,-114.0,-110.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Quinshon Judkins,rush_yds,38.5,-115.0,-109.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Shedeur Sanders,rush_yds,26.5,-111.0,-113.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Justice Hill,rush_yds,25.5,-111.0,-113.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Dylan Sampson,rush_yds,13.5,-111.0,-113.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Raheim Sanders,rush_yds,11.5,-107.0,-117.0
+0f23afce92c2f0af28973c0a7533763e,2026-12-27T18:00:00Z,Baltimore Ravens,Cleveland Browns,Jacoby Brissett,rush_yds,5.5,-117.0,-107.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Chuba Hubbard,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Jaylen Warren,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Tetairoa McMillan,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Rico Dowdle,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,DK Metcalf,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Jalen Coker,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Tommy Tremble,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Will Howard,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Darnell Washington,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Germie Bernard,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Carolina Panthers D/ST,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Pittsburgh Steelers D/ST,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Jonathon Brooks,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Mitchell Evans,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Michael Pittman Jr.,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Roman Wilson,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Max Hurleman,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Robert Tonyan,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,John Metchie III,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Bryce Young,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Brycen Tremayne,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Ja'Tavion Sanders,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Riley Nowakowski,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,David Moore,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Anthony Tyus III,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Trevor Etienne,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Lew Nichols,anytime_td,,,
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Bryce Young,pass_att,32.5,-126.0,-101.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Will Howard,pass_att,28.5,-117.0,-109.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Bryce Young,pass_cmp,21.5,-106.0,-120.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Will Howard,pass_cmp,17.5,-113.0,-113.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Bryce Young,pass_int,0.5,100.0,-127.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Will Howard,pass_int,0.5,-149.0,116.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Bryce Young,pass_tds,1.5,-103.0,-123.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Will Howard,pass_tds,1.5,195.0,-253.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Bryce Young,pass_yds,236.5,-112.0,-112.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Will Howard,pass_yds,177.5,-112.0,-112.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Tetairoa McMillan,rec_yds,67.5,-110.0,-114.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,DK Metcalf,rec_yds,43.5,-114.0,-110.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Jalen Coker,rec_yds,40.5,-111.0,-114.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Tommy Tremble,rec_yds,36.5,-115.0,-109.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Germie Bernard,rec_yds,26.5,-111.0,-113.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Darnell Washington,rec_yds,22.5,-109.0,-115.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Chuba Hubbard,rec_yds,19.5,-116.0,-108.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Jaylen Warren,rec_yds,17.5,-110.0,-114.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Mitchell Evans,rec_yds,14.5,-117.0,-108.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Michael Pittman Jr.,rec_yds,8.5,-110.0,-114.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Rico Dowdle,rec_yds,8.5,-109.0,-115.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Roman Wilson,rec_yds,5.5,-114.0,-110.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Tetairoa McMillan,rec,5.5,100.0,-128.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Tommy Tremble,rec,3.5,-137.0,107.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,DK Metcalf,rec,3.5,-103.0,-124.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Jalen Coker,rec,3.5,101.0,-128.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Chuba Hubbard,rec,3.5,118.0,-151.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Germie Bernard,rec,3.5,133.0,-170.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Jaylen Warren,rec,2.5,-129.0,101.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Darnell Washington,rec,2.5,108.0,-138.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Mitchell Evans,rec,1.5,-149.0,116.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Rico Dowdle,rec,1.5,-118.0,-108.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Michael Pittman Jr.,rec,1.5,156.0,-201.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Roman Wilson,rec,0.5,-152.0,119.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Chuba Hubbard,rush_att,18.5,-125.0,-102.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Jaylen Warren,rush_att,12.5,-125.0,-102.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Rico Dowdle,rush_att,9.5,-112.0,-114.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Chuba Hubbard,rush_yds,80.5,-114.0,-110.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Jaylen Warren,rush_yds,53.5,-114.0,-110.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Rico Dowdle,rush_yds,37.5,-113.0,-111.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Will Howard,rush_yds,19.5,-108.0,-116.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Jonathon Brooks,rush_yds,17.5,-117.0,-107.0
+74cb0e112d069cdbda1671ae85531f43,2026-12-27T18:00:00Z,Pittsburgh Steelers,Carolina Panthers,Bryce Young,rush_yds,2.5,-111.0,-113.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Omarion Hampton,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Ollie Gordon II,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Ladd McConkey,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Caleb Douglas,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Quentin Johnston,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Malik Willis,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,David Njoku,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Greg Dulcich,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Chris Bell,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Justin Herbert,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Los Angeles Chargers D/ST,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Charlie Kolar,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Kevin Coleman Jr.,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Derius Davis,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Miami Dolphins D/ST,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Jaylen Wright,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Oronde Gadsden II,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Kimani Vidal,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Keaton Mitchell,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Will Kacmarek,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,KeAndre Lambert-Smith,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Kaytron Allen,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Jalen Tolbert,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,DJ Herman,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Scott Matlock,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Luke Grimm,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Justin Joly,anytime_td,,,
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Justin Herbert,pass_att,30.5,-113.0,-113.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Malik Willis,pass_att,26.5,-117.0,-109.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Justin Herbert,pass_cmp,20.5,-118.0,-108.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Malik Willis,pass_cmp,17.5,-112.0,-114.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Justin Herbert,pass_int,0.5,-109.0,-117.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Malik Willis,pass_int,0.5,-147.0,115.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Justin Herbert,pass_tds,1.5,-107.0,-119.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Malik Willis,pass_tds,1.5,210.0,-275.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Justin Herbert,pass_yds,225.5,-111.0,-113.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Malik Willis,pass_yds,191.5,-111.0,-113.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Ladd McConkey,rec_yds,59.5,-112.0,-112.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Caleb Douglas,rec_yds,46.5,-111.0,-113.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Quentin Johnston,rec_yds,45.5,-114.0,-110.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Chris Bell,rec_yds,30.5,-113.0,-111.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Greg Dulcich,rec_yds,29.5,-114.0,-110.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,David Njoku,rec_yds,22.5,-114.0,-110.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Charlie Kolar,rec_yds,15.5,-112.0,-111.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Kevin Coleman Jr.,rec_yds,14.5,-110.0,-115.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Ollie Gordon II,rec_yds,11.5,-113.0,-111.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Omarion Hampton,rec_yds,9.5,-112.0,-112.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Ladd McConkey,rec,4.5,-122.0,-105.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Caleb Douglas,rec,3.5,102.0,-131.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Quentin Johnston,rec,3.5,113.0,-145.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,David Njoku,rec,2.5,-164.0,128.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Greg Dulcich,rec,2.5,-142.0,111.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Chris Bell,rec,2.5,-119.0,-107.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Ollie Gordon II,rec,2.5,139.0,-178.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Omarion Hampton,rec,1.5,-189.0,147.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Charlie Kolar,rec,1.5,-120.0,-106.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Kevin Coleman Jr.,rec,1.5,-107.0,-119.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Omarion Hampton,rush_att,18.5,-116.0,-110.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Ollie Gordon II,rush_att,15.5,-109.0,-117.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Omarion Hampton,rush_yds,76.5,-114.0,-110.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Ollie Gordon II,rush_yds,57.5,-114.0,-110.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Malik Willis,rush_yds,25.5,-115.0,-109.0
+fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27T18:00:00Z,Miami Dolphins,Los Angeles Chargers,Justin Herbert,rush_yds,21.5,-107.0,-117.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Rhamondre Stevenson,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Breece Hall,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Braelon Allen,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Garrett Wilson,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Hunter Henry,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Adonai Mitchell,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Omar Cooper Jr.,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Mack Hollins,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Eli Raridon,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Mason Taylor,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Kenyon Sadiq,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Romeo Doubs,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,New York Jets D/ST,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,New England Patriots D/ST,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,DeMario Douglas,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Corey Kiner,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Tommy DeVito,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Geno Smith,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Andrew Beck,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Kyle Williams,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Lan Larison,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Isaiah Williams,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Jeremy Ruckert,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Efton Chism III,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Cameron Latu,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Isaiah Davis,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Jack Westover,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Malik McClain,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Kene Nwangwu,anytime_td,,,
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Geno Smith,pass_att,30.5,-117.0,-109.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Tommy DeVito,pass_att,29.5,100.0,-127.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Geno Smith,pass_cmp,19.5,-123.0,-103.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Tommy DeVito,pass_cmp,18.5,104.0,-132.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Geno Smith,pass_int,0.5,110.0,-140.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Tommy DeVito,pass_int,0.5,-107.0,-119.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Geno Smith,pass_tds,1.5,130.0,-166.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Tommy DeVito,pass_tds,1.5,174.0,-225.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Geno Smith,pass_yds,215.5,-112.0,-112.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Tommy DeVito,pass_yds,194.5,-111.0,-113.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Garrett Wilson,rec_yds,56.5,-110.0,-114.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Mack Hollins,rec_yds,32.5,-111.0,-113.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Adonai Mitchell,rec_yds,32.5,-110.0,-114.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Hunter Henry,rec_yds,32.5,-109.0,-115.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Omar Cooper Jr.,rec_yds,28.5,-110.0,-114.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Romeo Doubs,rec_yds,27.5,-113.0,-111.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,DeMario Douglas,rec_yds,24.5,-112.0,-112.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Mason Taylor,rec_yds,23.5,-109.0,-115.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Kenyon Sadiq,rec_yds,22.5,-111.0,-113.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Eli Raridon,rec_yds,22.5,-109.0,-115.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Rhamondre Stevenson,rec_yds,20.5,-111.0,-113.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Breece Hall,rec_yds,18.5,-113.0,-111.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Braelon Allen,rec_yds,8.5,-113.0,-111.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Garrett Wilson,rec,4.5,-137.0,108.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Mack Hollins,rec,3.5,109.0,-140.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Hunter Henry,rec,3.5,112.0,-143.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Rhamondre Stevenson,rec,3.5,131.0,-167.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,DeMario Douglas,rec,2.5,-111.0,-115.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Mason Taylor,rec,2.5,-106.0,-121.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Omar Cooper Jr.,rec,2.5,-104.0,-123.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Adonai Mitchell,rec,2.5,103.0,-132.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Breece Hall,rec,2.5,104.0,-133.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Romeo Doubs,rec,2.5,106.0,-136.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Kenyon Sadiq,rec,2.5,108.0,-138.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Eli Raridon,rec,2.5,116.0,-147.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Braelon Allen,rec,1.5,100.0,-127.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Rhamondre Stevenson,rush_att,16.5,-120.0,-106.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Braelon Allen,rush_att,13.5,-117.0,-109.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Breece Hall,rush_att,11.5,-107.0,-119.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Rhamondre Stevenson,rush_yds,65.5,-114.0,-110.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Braelon Allen,rush_yds,58.5,-112.0,-112.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Breece Hall,rush_yds,42.5,-115.0,-109.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Corey Kiner,rush_yds,20.5,-113.0,-111.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Tommy DeVito,rush_yds,11.5,-119.0,-106.0
+669a7b568c2a64f9a136dadb0eda1da8,2026-12-27T18:00:00Z,New York Jets,New England Patriots,Geno Smith,rush_yds,4.5,-115.0,-109.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Tony Pollard,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Ashton Jeanty,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Brock Bowers,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Xavier Restrepo,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Gunnar Helm,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Elic Ayomanor,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Mike Washington Jr.,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Tre Tucker,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Fernando Mendoza,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Cam Ward,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Jack Bech,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Calvin Ridley,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Jalen Nailor,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Daniel Bellinger,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Las Vegas Raiders D/ST,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Tennessee Titans D/ST,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Ian Thomas,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Carter Runyon,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Kalel Mullings,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Nicholas Singleton,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Dareke Young,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,David Martin-Robinson,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Kylen Granson,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Dylan Laube,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Connor Heyward,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,K.J. Osborn,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Malik Benson,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Dont'e Thornton Jr.,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Julius Chestnut,anytime_td,,,
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Cam Ward,pass_att,34.5,-105.0,-121.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Fernando Mendoza,pass_att,31.5,-109.0,-117.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Cam Ward,pass_cmp,22.5,-122.0,-104.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Fernando Mendoza,pass_cmp,21.5,-103.0,-123.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Fernando Mendoza,pass_int,0.5,118.0,-150.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Cam Ward,pass_int,0.5,117.0,-149.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Fernando Mendoza,pass_tds,1.5,-153.0,120.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Cam Ward,pass_tds,1.5,-132.0,103.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Cam Ward,pass_yds,239.5,-111.0,-113.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Fernando Mendoza,pass_yds,232.5,-111.0,-113.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Brock Bowers,rec_yds,81.5,-112.0,-111.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Elic Ayomanor,rec_yds,53.5,-114.0,-110.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Xavier Restrepo,rec_yds,48.5,-110.0,-114.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Tre Tucker,rec_yds,38.5,-113.0,-111.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Gunnar Helm,rec_yds,37.5,-109.0,-115.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Ashton Jeanty,rec_yds,35.5,-113.0,-111.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Calvin Ridley,rec_yds,27.5,-109.0,-115.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Jack Bech,rec_yds,22.5,-114.0,-110.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Tony Pollard,rec_yds,16.5,-108.0,-116.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Jalen Nailor,rec_yds,14.5,-110.0,-114.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Daniel Bellinger,rec_yds,10.5,-108.0,-116.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Ian Thomas,rec_yds,8.5,-106.0,-119.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Brock Bowers,rec,6.5,104.0,-132.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Xavier Restrepo,rec,5.5,100.0,-127.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Elic Ayomanor,rec,4.5,109.0,-140.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Gunnar Helm,rec,4.5,119.0,-153.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Ashton Jeanty,rec,3.5,-151.0,118.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Tony Pollard,rec,2.5,-171.0,134.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Tre Tucker,rec,2.5,-138.0,108.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Jack Bech,rec,2.5,117.0,-150.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Calvin Ridley,rec,2.5,137.0,-175.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Daniel Bellinger,rec,1.5,-125.0,-102.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Jalen Nailor,rec,1.5,-104.0,-123.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Ian Thomas,rec,1.5,160.0,-206.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Tony Pollard,rush_att,20.5,-123.0,-104.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Ashton Jeanty,rush_att,12.5,-125.0,-102.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Tony Pollard,rush_yds,90.5,-113.0,-111.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Ashton Jeanty,rush_yds,46.5,-110.0,-114.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Mike Washington Jr.,rush_yds,36.5,-111.0,-113.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Fernando Mendoza,rush_yds,19.5,-114.0,-110.0
+29425f5c68826d615277cf9be2b82e00,2026-12-27T21:05:00Z,Las Vegas Raiders,Tennessee Titans,Cam Ward,rush_yds,14.5,-112.0,-112.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Kenneth Walker III,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Christian McCaffrey,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,George Kittle,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Travis Kelce,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Keenan Allen,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Rashee Rice,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Josh Downs,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Kaelon Black,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Jordan Watkins,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Cyrus Allen,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Demarcus Robinson,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Brock Purdy,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,San Francisco 49ers D/ST,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Noah Gray,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Emmett Johnson,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Patrick Mahomes,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Kansas City Chiefs D/ST,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Xavier Worthy,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Kyle Juszczyk,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Jacob Cowing,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Brandin Cooks,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Luke Farrell,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,James Jordan,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Jake Briningstool,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Andrew Armstrong,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Jaydn Ott,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Brayden Willis,anytime_td,,,
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Patrick Mahomes,pass_att,34.5,-109.0,-117.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Brock Purdy,pass_att,31.5,-114.0,-112.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Patrick Mahomes,pass_cmp,23.5,-104.0,-123.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Brock Purdy,pass_cmp,22.5,101.0,-129.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Patrick Mahomes,pass_int,0.5,100.0,-128.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Brock Purdy,pass_int,0.5,-102.0,-125.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Brock Purdy,pass_tds,1.5,-150.0,118.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Patrick Mahomes,pass_tds,1.5,100.0,-127.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Brock Purdy,pass_yds,256.5,-113.0,-111.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Patrick Mahomes,pass_yds,246.5,-111.0,-113.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,George Kittle,rec_yds,68.5,-110.0,-114.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Travis Kelce,rec_yds,59.5,-111.0,-113.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Keenan Allen,rec_yds,44.5,-112.0,-112.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Christian McCaffrey,rec_yds,43.5,-110.0,-114.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Rashee Rice,rec_yds,37.5,-115.0,-109.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Josh Downs,rec_yds,37.5,-110.0,-114.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Jordan Watkins,rec_yds,31.5,-114.0,-110.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Cyrus Allen,rec_yds,18.5,-114.0,-110.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Demarcus Robinson,rec_yds,18.5,-108.0,-116.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Kenneth Walker III,rec_yds,17.5,-107.0,-117.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Noah Gray,rec_yds,13.5,-115.0,-109.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Xavier Worthy,rec_yds,13.5,-110.0,-114.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Emmett Johnson,rec_yds,9.5,-111.0,-113.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Kyle Juszczyk,rec_yds,7.5,-115.0,-109.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Brandin Cooks,rec_yds,4.5,-109.0,-115.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,George Kittle,rec,5.5,-111.0,-115.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Travis Kelce,rec,5.5,122.0,-155.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Keenan Allen,rec,4.5,-108.0,-118.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Christian McCaffrey,rec,4.5,-103.0,-124.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Rashee Rice,rec,3.5,-126.0,-102.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Josh Downs,rec,3.5,104.0,-133.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Kenneth Walker III,rec,2.5,-156.0,122.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Jordan Watkins,rec,2.5,102.0,-130.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Noah Gray,rec,1.5,-137.0,107.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Demarcus Robinson,rec,1.5,-120.0,-106.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Cyrus Allen,rec,1.5,-116.0,-110.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Emmett Johnson,rec,1.5,116.0,-148.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Xavier Worthy,rec,1.5,119.0,-152.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Kyle Juszczyk,rec,1.5,152.0,-195.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Brandin Cooks,rec,0.5,-153.0,120.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Kenneth Walker III,rush_att,18.5,-113.0,-113.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Christian McCaffrey,rush_att,14.5,-103.0,-124.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Kaelon Black,rush_att,7.5,112.0,-143.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Brock Purdy,rush_att,3.5,-144.0,113.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Kenneth Walker III,rush_yds,77.5,-110.0,-114.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Christian McCaffrey,rush_yds,59.5,-110.0,-114.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Kaelon Black,rush_yds,27.5,-116.0,-108.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Brock Purdy,rush_yds,16.5,-118.0,-106.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Patrick Mahomes,rush_yds,13.5,-106.0,-118.0
+fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,Emmett Johnson,rush_yds,9.5,-118.0,-107.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Javonte Williams,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Bhayshul Tuten,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,CeeDee Lamb,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Parker Washington,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,George Pickens,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Jakobi Meyers,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,J.K. Dobbins,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Brenton Strange,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Ryan Flournoy,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Trevor Lawrence,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Josh Cameron,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Brian Thomas Jr,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Brevyn Spann-Ford,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Dak Prescott,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Nate Boerkircher,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Jacksonville Jaguars D/ST,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Chris Rodriguez Jr.,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Dallas Cowboys D/ST,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Tyler Goodson,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Travis Hunter,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,CJ Williams,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,KaVontae Turpin,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Ameer Abdullah,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Jonathan Mingo,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Luke Schoonmaker,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,James Mitchell,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Tanner Koziol,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Quintin Morris,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Hunter Luepke,anytime_td,,,
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Dak Prescott,pass_att,35.5,-104.0,-123.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Trevor Lawrence,pass_att,30.5,-113.0,-113.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Dak Prescott,pass_cmp,23.5,-106.0,-120.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Trevor Lawrence,pass_cmp,20.5,-104.0,-122.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Trevor Lawrence,pass_int,0.5,121.0,-155.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Dak Prescott,pass_int,0.5,-123.0,-104.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Trevor Lawrence,pass_tds,1.5,-196.0,152.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Dak Prescott,pass_tds,1.5,-174.0,136.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Dak Prescott,pass_yds,264.5,-112.0,-112.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Trevor Lawrence,pass_yds,255.5,-112.0,-112.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,CeeDee Lamb,rec_yds,89.5,-110.0,-114.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Parker Washington,rec_yds,76.5,-112.0,-112.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,George Pickens,rec_yds,74.5,-110.0,-114.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Jakobi Meyers,rec_yds,47.5,-114.0,-110.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Brenton Strange,rec_yds,29.5,-113.0,-111.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Ryan Flournoy,rec_yds,29.5,-109.0,-115.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Brevyn Spann-Ford,rec_yds,16.5,-113.0,-111.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Josh Cameron,rec_yds,15.5,-113.0,-111.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Bhayshul Tuten,rec_yds,13.5,-117.0,-107.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Brian Thomas Jr,rec_yds,13.5,-116.0,-108.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Javonte Williams,rec_yds,12.5,-112.0,-112.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Nate Boerkircher,rec_yds,8.5,-110.0,-114.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,KaVontae Turpin,rec_yds,6.5,-112.0,-112.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,CeeDee Lamb,rec,7.5,117.0,-149.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,George Pickens,rec,5.5,-108.0,-118.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Parker Washington,rec,4.5,-149.0,117.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Jakobi Meyers,rec,3.5,-157.0,123.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Ryan Flournoy,rec,3.5,133.0,-170.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Brenton Strange,rec,2.5,-128.0,100.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Javonte Williams,rec,2.5,-108.0,-118.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Brevyn Spann-Ford,rec,2.5,124.0,-158.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Bhayshul Tuten,rec,1.5,-151.0,118.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Josh Cameron,rec,1.5,-117.0,-109.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Brian Thomas Jr,rec,1.5,129.0,-166.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Nate Boerkircher,rec,1.5,173.0,-224.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,KaVontae Turpin,rec,0.5,-176.0,137.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Javonte Williams,rush_att,15.5,-115.0,-111.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Bhayshul Tuten,rush_att,15.5,-109.0,-117.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,J.K. Dobbins,rush_att,7.5,-107.0,-119.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Bhayshul Tuten,rush_yds,66.5,-114.0,-110.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Javonte Williams,rush_yds,53.5,-114.0,-110.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,J.K. Dobbins,rush_yds,31.5,-110.0,-114.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Dak Prescott,rush_yds,13.5,-115.0,-109.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Trevor Lawrence,rush_yds,11.5,-107.0,-117.0
+b1c4ec04c3398a9efa25492000858384,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,Chris Rodriguez Jr.,rush_yds,8.5,-117.0,-108.0
