@@ -25,6 +25,7 @@ GAP = 1.2            # model mean at 1.2x+ the line
 CLEAN_USAGE = 1.05   # "clean" = no big injury boost ...
 CLEAN_HOT = 1.25     # ... and last 5 under 1.25x the season
 REVISIT = 100        # graded rows before this is judged
+CLOSED = "2026-12-27"  # user OK, decision 1: 286 graded, 50.0% against a 57.2% break-even, -12.5%. No new rows
 COLS = ["date", "game", "player", "team", "stat", "line", "over", "under", "mu", "season", "l5", "usage",
         "model_over", "cons_over", "gap", "clean", "actual", "result", "profit"]
 
@@ -104,6 +105,9 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "report"
     if cmd == "log":
         day = sys.argv[2]
+        if CLOSED and day >= CLOSED:
+            print(f"shadow: closed {CLOSED} (not a bet: 50.0% against a 57.2% break-even on 286); nothing logged")
+            sys.exit(0)
         rows = log(pd.read_csv(ROOT / "data" / f"priced_{day}.csv"), day)
         print(f"shadow: {len(rows)} assists/rebounds overs at {GAP}x+ the line logged for {day}")
     elif cmd == "grade":

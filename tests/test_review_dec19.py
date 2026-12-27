@@ -24,8 +24,8 @@ def test_late_line_move_warns_on_the_other_moves_and_ignores_small_ones():
     assert lvl == "WARN" and "toward it" in msg and "fell 22.5 -> 20.5" in msg
     lvl, msg = PF.late_line_move("over", 5.5, 6.5)            # Hauser: toward the over
     assert lvl == "WARN" and "toward it" in msg
-    lvl, msg = PF.late_line_move("over", 7.5, 6.5)            # against an over: RULES covers unders only, so a WARN
-    assert lvl == "WARN" and "against it" in msg and "37%" in msg
+    lvl, msg = PF.late_line_move("over", 7.5, 6.5)            # against an over: a BLOCK since Dec 27 (user OK)
+    assert lvl == "BLOCK" and "against it" in msg and "37.6%" in msg
     assert PF.late_line_move("under", 8.5, 8.5) is None
     assert PF.late_line_move("under", 8.5, float("nan")) is None
     assert PF.late_line_move("under", 8.5, None) is None

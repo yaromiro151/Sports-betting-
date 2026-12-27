@@ -57,7 +57,7 @@ def _ratio_checks(r, out: list, live: bool = False) -> None:
 MIN_SHRUNK_EDGE = 0.015   # CHALLENGE.md's bar; the Dec 8 11:47 audit dropped White's under at +1.4% on it
 
 
-def stake_check(r, side: str) -> dict | None:
+def stake_check(r, side: str, sport: str | None = None) -> dict | None:
     """The edge and stake `staking.single` gives this pick at the board's DK prices: the learned model weight
     blended with DK's own no-vig price. Dec 8, Tatum U2.5 threes: the pick came in at +3.2% and $4 from a hand blend
     toward Pinnacle's fair price; the function gives +0.9% and $2. These are the numbers to quote."""
@@ -69,7 +69,7 @@ def stake_check(r, side: str) -> dict | None:
         return None
     from .staking import single
     mp = r["model_over"] if side == "over" else 1 - r["model_over"]
-    return single(mp, price, other=None if other is None or pd.isna(other) else other, side=side)
+    return single(mp, price, other=None if other is None or pd.isna(other) else other, side=side, sport=sport)
 
 
 # Dec 13 review (user OK Dec 13): NBA pregame unders with a 20%+ raw model edge went 15-17, -4.1u (model 79%, hit 47%,
@@ -90,7 +90,8 @@ def off_board_line(r: dict, line: float) -> list:
                      f"{float(bl):g} line; price the {line:g} rung with staking.single at its own DK price")]
 
 
-def _market_edge(r, side: str, out: list, live: bool = False, block_under_at: float | None = None) -> None:
+def _market_edge(r, side: str, out: list, live: bool = False, block_under_at: float | None = None,
+                 sport: str | None = None) -> None:
     ok = r.get(f"mkt_ok_{side[0]}")
     if ok is not None and pd.notna(ok) and not bool(ok):
         out.append(("BLOCK", "pregame market check: DK was 3+ pts worse than a solid read before tip (no live market "
@@ -121,7 +122,7 @@ def _market_edge(r, side: str, out: list, live: bool = False, block_under_at: fl
                                      "betting"))
         elif e >= 0.15:
             out.append(("WARN", f"raw edge {e:.0%}: too big, find the reason before betting"))
-    s = stake_check(r, side)
+    s = stake_check(r, side, sport)
     if s is not None and s["edge"] < MIN_SHRUNK_EDGE:
         out.append(("WARN", f"shrunk edge {s['edge']:+.1%} at DK {price:+.0f} is under the {MIN_SHRUNK_EDGE:.1%} bar "
                             f"(staking.single: p {s['p_shrunk']:.3f}, stake ${s['stake']:.0f}); quote these, "
@@ -222,7 +223,7 @@ def nfl_checks(picks: pd.DataFrame, priced: pd.DataFrame, w: pd.DataFrame, inj: 
             if p.side == "over" and not bool(r.get("rule_ok", True)):
                 out.append(("BLOCK", f"{'pregame ' if is_live else ''}rule: {r.get('note') or 'not rule-ok'}"))
             _ratio_checks(r, out, live=is_live)
-            _market_edge(r, p.side, out, live=is_live)
+            _market_edge(r, p.side, out, live=is_live, sport="nfl")
         else:
             out.append(("WARN", "not on today's priced board: can't re-check model or market"))
         if is_live:
@@ -795,11 +796,50 @@ def ungated_live(date: str, picks: pd.DataFrame | None = None, pre_dir: Path | N
     return lv[keep]
 
 
+PLAYABLE = ("Available", "Probable", "Questionable")
+
+
+def official_disagrees(espn: str, official: str) -> bool:
+    """The official report and ESPN point different ways on whether he plays. A player ESPN doesn't list ("") is
+    treated as playing; Questionable against unlisted counts, because the pick's own check would stay silent."""
+    if espn in OUT:
+        return official in PLAYABLE
+    if official in ("Out", "Doubtful"):
+        return True
+    return official == "Questionable" and espn not in ("Questionable", "Day-To-Day", "Doubtful")
+
+
+def official_notes(player: str, team: str, tb: pd.DataFrame, status: dict, official: dict) -> list[tuple[str, str]]:
+    """Dec 27 (user OK, decision 2): the official NBA injury report as a second source, WARN only. Where it and ESPN
+    clearly disagreed it was right 51 of 55 times, and nobody it listed Out played (0 of 667). The pick's own status,
+    then teammates averaging 20+ minutes. It never sets a verdict above WARN and isn't used in pricing."""
+    if not official:
+        return []
+    from .newsfeed import name_key
+    out = []
+    mine = official.get(name_key(player))
+    if mine and official_disagrees(status.get(_norm(player), ""), mine[0]):
+        out.append(("WARN", f"official injury report ({mine[1]:.0f}h old) has {player} {mine[0]}; ESPN has him "
+                            f"{status.get(_norm(player)) or 'not listed'}: check before betting"))
+    if len(tb):
+        for n, qg in tb.groupby("_n"):
+            who = qg.player.iloc[-1]
+            hit = official.get(name_key(who))
+            if n == _norm(player) or not hit or regular_minutes(qg) < 20:
+                continue
+            if official_disagrees(status.get(n, ""), hit[0]):
+                out.append(("WARN", f"official injury report ({hit[1]:.0f}h old) has teammate {who} {hit[0]} "
+                                    f"({regular_minutes(qg):.0f} min); ESPN has him {status.get(n) or 'not listed'}: "
+                                    "his minutes may be priced wrong"))
+    return out
+
+
 def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj: pd.DataFrame,
                names: dict, rosters: dict | None = None, live: pd.DataFrame | None = None,
-               now=None) -> list[list]:
+               now=None, official: dict | None = None) -> list[list]:
     """`live`: a live snapshot. Extra picks ("extra" source) are then live picks, priced from it (MISTAKES #20).
-    `now`: the time for the in-game exit read (default: the clock)."""
+    `now`: the time for the in-game exit read (default: the clock).
+    `official`: the day's official injury report (`newsfeed.official_status`), WARN only."""
     full2abbr = {v: k for k, v in names.items()}
     exits = in_game_exits(inj, now) if live is not None else pd.DataFrame()
     exits = exits.assign(abbr=exits.team_name.map(full2abbr)) if not exits.empty else exits
@@ -828,6 +868,7 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
         tb = box[box.team == team]
         dates = sorted(tb.game_date.unique())
         last2 = set(dates[-2:])
+        out += official_notes(p.player, team, tb, status, official or {})
         if p.side == "under" and len(g) >= 6 and "starter" in g.columns and dates:
             # Dec 6, Gillespie: started the last game in place of an absent starter; his history is a bench role
             if g.game_date.iloc[-1] == dates[-1] and g.starter.iloc[-1] == 1 and g.starter.iloc[:-1].mean() < 0.5:
@@ -906,7 +947,10 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
                                          f"of {team}'s last 2 games and is out tonight; such unders went 32-46, -24% "
                                          "(user OK Dec 15)"))
                 if q.status == "Out" and avg_min >= 25 and qg.game_date.max() in last2 and p.side == "under":
-                    out.append(("WARN", fresh_absence_note(q.player, avg_min, qg, g, dates)))
+                    # Dec 27 (user OK, decision 6): a pregame under is a BLOCK. 14-18 where it decided (32, low
+                    # confidence). Live unders keep the WARN here (30+ minute absences BLOCK above).
+                    pre = live is None or getattr(p, "source", "") != "extra"
+                    out.append(("BLOCK" if pre else "WARN", fresh_absence_note(q.player, avg_min, qg, g, dates)))
                     rs = replacement_starter(g, qg, dates)
                     if rs:     # MISTAKES #35: the start that hasn't happened yet
                         out.append(("WARN", f"likely replacement starter: he started {rs[0]} of the {rs[1]} {team} games "
@@ -1124,7 +1168,8 @@ def late_line_move(side: str, logged: float, dk_line: float) -> tuple[str, str] 
     Out of sample (Dec 19 review, DK snapshots Dec 7-18, 289 props): when the line rose 1+ by pre-tip, the morning under
     won 40.5% against 46.5% priced, and the under at the new line 52.2% against 53.2%. A fall of 1+ (308): the under at
     the new line won 47.1% against 45.8%, about fair, so a move toward the pick is a WARN to re-price, not a drop.
-    Overs mirror the unders (a 1+ fall: the morning over won 37% against 46%), but RULES covers unders only: WARN."""
+    Dec 27 (user OK, decision 4): the under BLOCK stays (43.1% against 46.4% priced, 469 props) and held overs get the
+    mirror BLOCK: a 1+ fall, the morning over won 37.6% against 46.0% priced (484 props)."""
     if dk_line is None or logged is None or pd.isna(dk_line) or pd.isna(logged):
         return None
     move = float(dk_line) - float(logged)
@@ -1138,9 +1183,9 @@ def late_line_move(side: str, logged: float, dk_line: float) -> tuple[str, str] 
                          "it. Out of sample (Dec 7-18, 289 props) the morning under won 40.5% against 46.5% priced; "
                          "at the new line 52.2% against 53.2%")
     if against >= LATE_MOVE:
-        return ("WARN", f"late line move: DK's line {way} {float(logged):g} -> {float(dk_line):g} since this over was "
-                        "logged (1+ against it). The mirror of the Dec 7 under study: the morning over won 37% "
-                        "against 46% priced (308 props, Dec 7-18). Re-price at DK's line or drop it")
+        return ("BLOCK", f"late line move: DK's line {way} {float(logged):g} -> {float(dk_line):g} since this over was "
+                         "logged (1+ against it). Drop it: such morning overs won 37.6% against 46.0% priced "
+                         "(484 props; user OK Dec 27)")
     return ("WARN", f"late line move: DK's line {way} {float(logged):g} -> {float(dk_line):g} since this {side} was "
                     "logged (toward it): the number left to bet is worse. Re-price at DK's line with staking.single "
                     "(out of sample the new line was about fair, Dec 7-18)")
@@ -1185,6 +1230,7 @@ INFO_FLAGS = [
     (r"no longer on the roster|^new teammate", "a trade or roster change"),
     (r"^returning teammate", "a returning teammate"),
     (r"has no DK props today", "a teammate with no DK props"),
+    (r"^official injury report", "the official injury report disagrees with ESPN"),
     (r"^late line move", "late line move"),
     (r"QB change|stale", "QB change or stale row"),
     (r"^data says he plays for", "team mismatch"),
@@ -1278,7 +1324,11 @@ def run(date: str, wx_homes: set | None = None, extra_csv: str | None = None,
         teams = {t for g in nba.game for t in g.split(" @ ")}
         # rosters are today's: only meaningful on the day (a re-run can't see the roster as it was)
         rosters = nba_rosters(teams) if not out_path(date).name.endswith("-rerun.csv") else {}
-        results += nba_checks(nba, priced, box, P.load_injuries(), U.NBA_TEAM_NAMES, rosters, live)
+        from .newsfeed import official_status
+        official = official_status(date)
+        if not official:
+            print(f"official injury report: none saved for {date} (run `python -m sportsedge.newsfeed snapshot` first)")
+        results += nba_checks(nba, priced, box, P.load_injuries(), U.NBA_TEAM_NAMES, rosters, live, official=official)
         minutes_warn = minutes_assumption_checks(nba, box)      # MISTAKES #67: a `proj_min` column in --csv
         if live is not None:     # MISTAKES #68: the team's rest comes from the box, not from memory (PASS-level fact)
             for i, msgs in rest_checks(nba, box, date).items():

@@ -275,6 +275,21 @@ def snapshot(day: date | None = None, now: datetime | None = None, save: bool = 
     return out
 
 
+def official_status(day: str, log: pd.DataFrame | None = None, now: datetime | None = None) -> dict:
+    """{name key: (status, hours old)} from the day's latest saved official injury report; {} when none was saved."""
+    if log is None:
+        if not LOG.exists():
+            return {}
+        log = pd.read_csv(LOG)
+    d = log[(log.source == "official") & (log.day == day)]
+    if d.empty:
+        return {}
+    d = d[d.ts_utc == d.ts_utc.max()]
+    now = now or datetime.now(timezone.utc)
+    age = (now - pd.to_datetime(d.ts_utc.iloc[0], utc=True).to_pydatetime()).total_seconds() / 3600
+    return {k: (s, round(age, 1)) for k, s in zip(d.key, d.status)}
+
+
 SCOREBOARD_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={d}"
 _INITIAL = re.compile(r"^([A-Za-z])\.\s*(.+)$")
 

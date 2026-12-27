@@ -1,5 +1,6 @@
 {
  "model_weight": 0.1,
+ "model_weight_nfl": 0.0,
  "disabled": [
   [
    "nba",

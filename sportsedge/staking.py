@@ -26,12 +26,18 @@ CAP_LIVE = 0.01           # Dec 9 (user OK): live bets at 1% of the bankroll (li
 CAP_PREGAME_UNDER = 0.01   # Dec 8 (user OK, Proposal C): pregame unders get the minimum stake (83 went 42-41 vs 73.5% claimed)
 
 
-def model_weight() -> float:
-    """The learned blend weight (history/learned.json), unless MODEL_WEIGHT is set in the environment."""
+def model_weight(sport: str | None = None, live: bool = False, learned: dict | None = None) -> float:
+    """The learned blend weight (history/learned.json), unless MODEL_WEIGHT is set in the environment.
+    Dec 27 (user OK, decision 5): pregame NFL props use `model_weight_nfl` (0.00). On 2,756 props over 14 slates the
+    best weight was 0.00 (bootstrap 0.00-0.05). Live NFL and every NBA price keep `model_weight`."""
     if _ENV_WEIGHT is not None:
         return float(_ENV_WEIGHT)
-    from .learn import load
-    return float(load()["model_weight"])
+    if learned is None:
+        from .learn import load
+        learned = load()
+    if sport == "nfl" and not live and learned.get("model_weight_nfl") is not None:
+        return float(learned["model_weight_nfl"])
+    return float(learned["model_weight"])
 
 
 def fair_prob(price: float, other: float | None = None) -> float:
@@ -56,17 +62,19 @@ def kelly_fraction(p: float, price: float) -> float:
 
 
 def single(model_p: float, price: float, bankroll: float = BANKROLL, other: float | None = None,
-           side: str | None = None, live: bool = False) -> dict:
-    """side="under" on a pregame bet caps the stake at the minimum (1% of bankroll)."""
-    p = shrunk(model_p, price, other=other)
+           side: str | None = None, live: bool = False, sport: str | None = None) -> dict:
+    """side="under" on a pregame bet caps the stake at the minimum (1% of bankroll). Pass sport="nfl" for NFL props:
+    their pregame weight is separate (`model_weight`)."""
+    p = shrunk(model_p, price, model_weight(sport, live), other)
     cap = CAP_LIVE if live else (CAP_PREGAME_UNDER if side == "under" else CAP_SINGLE)
     f = min(KELLY * kelly_fraction(p, price), cap)
     return dict(p_shrunk=round(p, 3), edge=round(p - implied_prob(price), 3), stake=round(f * bankroll))
 
 
-def parlay(legs: list[tuple[float, float]], bankroll: float = BANKROLL, same_game_haircut: float = 0.0) -> dict:
+def parlay(legs: list[tuple[float, float]], bankroll: float = BANKROLL, same_game_haircut: float = 0.0,
+           sport: str | None = None) -> dict:
     """legs: [(model_p, price), ...]. Treats legs as independent (minus an optional haircut)."""
-    p = float(np.prod([shrunk(m, pr) for m, pr in legs])) * (1 - same_game_haircut)
+    p = float(np.prod([shrunk(m, pr, model_weight(sport)) for m, pr in legs])) * (1 - same_game_haircut)
     dec = float(np.prod([decimal(pr) for _, pr in legs]))
     american = (dec - 1) * 100 if dec >= 2 else -100 / (dec - 1)
     f = min(KELLY * kelly_fraction(p, american), CAP_PARLAY)
@@ -139,7 +147,7 @@ def parlay_script(legs: list[dict], spread: float, bankroll: float = BANKROLL, n
     p_script = float(joint.mean())
     p_indep = float(np.prod([float(_leg_prob(leg, np.ones(1))[0]) for leg in legs]))
     factor = p_script / p_indep if p_indep > 0 else 0.0
-    p = float(np.prod([shrunk(l["model_p"], l["price"], other=l.get("other")) for l in legs])) * factor
+    p = float(np.prod([shrunk(l["model_p"], l["price"], model_weight("nfl"), l.get("other")) for l in legs])) * factor
     dec = float(np.prod([decimal(l["price"]) for l in legs]))
     american = (dec - 1) * 100 if dec >= 2 else -100 / (dec - 1)
     f = min(KELLY * kelly_fraction(p, american), CAP_PARLAY)

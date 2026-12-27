@@ -496,3 +496,23 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 - Unchanged: stakes, the 5% / 20% caps and the live 1% cap, the model weight (0.10), the bet-type switches, the market
   check, LIVE_MIN_EDGE, the playbook, props anyway, the fresh-absence BLOCK, the minutes blend, the late-line-move
   BLOCK, the wind rule and the injury re-check.
+
+## Dec 27 (user OK on review decisions 1-9; history/reviews/2026-12-26.md)
+- **1. The gap-overs shadow is closed.** 286 graded, 50.0% against a 57.2% break-even, -12.5%. `shadow log` prints
+  "closed" and adds nothing; the file and `report` stay.
+- **2. The official NBA injury report is a second source, WARN only.** `preflight.official_notes` compares the day's last
+  saved report (`newsfeed snapshot`) with ESPN, for the player and for teammates averaging 20+ minutes. Where they
+  clearly disagreed it was right 51 of 55 times. It never BLOCKs and isn't used in pricing. Run `newsfeed snapshot`
+  before every gate run; preflight says so when no report is saved for the day.
+- **3. Rotowire minutes stay out of the model:** they miss by 4.96 minutes against 4.70 for last-10 (786).
+- **4. Late line moves.** (a) The held-under BLOCK stays. (b) A held over whose DK line fell 1+ is now a BLOCK too (such
+  morning overs won 37.6% against 46.0% priced, 484 props).
+- **5. Pregame NFL props use a model weight of 0.00** (`model_weight_nfl` in history/learned.json; 2,756 props, 14 slates).
+  At 0.00 the price is DK's own no-vig number, so no pregame NFL prop gets a coded stake. Live NFL stays at the shared
+  weight. Pass `sport="nfl"` to `staking.single` / `staking.parlay`. The weekly learn keeps the setting.
+- **6. A fresh absence BLOCKs an NBA pregame under** (was a WARN; 14-18 where it decided, low confidence). Live is unchanged.
+- **7. The NBA model weight stays at 0.10.**
+- **8. Open items: no change.** #41 (points-overs exception), #35 (replacement-starter WARN: 44-38 as a bet, so no BLOCK),
+  #42 (Challenge unders at the 1% cap) and the early-3rd-foul test each need their own decision.
+- **9. The halftime score filter for teams up 6+ stays a BLOCK,** as the review advised (39 lines, 27-12, the interval
+  touches zero). Re-test at 60 lines.

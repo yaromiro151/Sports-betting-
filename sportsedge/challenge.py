@@ -22,7 +22,7 @@ import pandas as pd
 from . import config
 from .pricing import decimal, implied_prob
 from .props import _norm
-from .staking import kelly_fraction, shrunk
+from .staking import kelly_fraction, model_weight, shrunk
 
 START_BANKROLL = 500.0
 START_DATE = "2026-11-29"
@@ -57,10 +57,10 @@ def pick_text(r) -> str:
     return f"{r['player']} under {r['line']} {STAT_WORDS.get(r['stat'], r['stat'])}"
 
 
-def _stake(model_p: float, price: float, bank: float, other: float | None = None) -> float:
+def _stake(model_p: float, price: float, bank: float, other: float | None = None, sport: str | None = None) -> float:
     from .learn import load as learned
     L = learned()
-    p = shrunk(model_p, price, L["model_weight"], other)
+    p = shrunk(model_p, price, model_weight(sport, learned=L), other)
     if p - implied_prob(price) < 0.015:
         return 0.0
     f = float(np.clip(0.25 * kelly_fraction(p, price), MIN_F, MAX_F)) * L["stake_mult"]   # drawdown brake
@@ -107,7 +107,7 @@ def candidates(nba: pd.DataFrame | None, nfl: pd.DataFrame | None, windy_homes: 
     c = c[[not is_disabled(sp, st, sd, L) for sp, st, sd in zip(c.sport, c.stat, c.side)]]
     if c.empty:
         return c
-    c["p_shrunk"] = [shrunk(m, p, L["model_weight"], o) for m, p, o in zip(c.model_p, c.price, c.other)]
+    c["p_shrunk"] = [shrunk(m, p, model_weight(sp, learned=L), o) for m, p, o, sp in zip(c.model_p, c.price, c.other, c.sport)]
     c["edge"] = c.p_shrunk - [implied_prob(p) for p in c.price]
     return c.sort_values("edge", ascending=False)
 
@@ -153,7 +153,7 @@ def select(day: str, nba: pd.DataFrame | None = None, nfl: pd.DataFrame | None =
             continue
         if r["side"] == "under" and unders >= MAX_UNDERS:
             continue
-        stake = _stake(r["model_p"], r["price"], bank, r.get("other"))
+        stake = _stake(r["model_p"], r["price"], bank, r.get("other"), r.get("sport"))
         if stake <= 0 or risk + stake > DAY_CAP * bank:
             continue
         used.add(_norm(r["player"]))

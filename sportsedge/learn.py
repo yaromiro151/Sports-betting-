@@ -116,7 +116,7 @@ def review(write: bool = True) -> dict:
         changes.append(f"model weight {wmsg}")
     if mult != learned["stake_mult"]:
         changes.append(f"drawdown brake: {dmsg}")
-    out = {"model_weight": w, "disabled": disabled, "stake_mult": mult,
+    out = {**learned, "model_weight": w, "disabled": disabled, "stake_mult": mult,     # keeps model_weight_nfl (Dec 27)
            "updated": datetime.now(timezone.utc).strftime("%Y-%m-%d")}
     summary = (df.dropna(subset=["profit"]).groupby(["sport", "stat", "side", "phase"])
                .agg(n=("win", "size"), hit=("win", "mean"), roi=("profit", "mean")).round(3))
