@@ -14,9 +14,9 @@ def test_play_class():
 
 def test_flips_fire_once_per_piece_of_news():
     known = L.merge_known({"a": "q", "b": "out"}, {"b": "q", "c": "out"})
-    assert known == {"a": "q", "b": "out", "c": "out"}
+    assert known == {"a": "q", "b": "q", "c": "out"}                              # the official report wins on b
     assert L.flips({"a": "q", "b": "out"}, {"a": "out", "b": "out"}, known, False) == [("a", "q", "out")]
-    assert L.flips({"b": "q", "c": "out"}, {"a": "out", "b": "q", "c": "out"}, known, True) == []     # already known
+    assert L.flips({"b": "q", "c": "out"}, {"a": "out", "b": "out", "c": "out"}, known, True) == [("b", "q", "out")]
     assert L.flips({"a": "out", "b": "out"}, {"a": "out"}, known, False) == [("b", "out", "in")]     # off ESPN's list
     assert L.flips({}, {"d": "q"}, known, False) == [] and known["d"] == "q"                 # questionable settles nothing
 

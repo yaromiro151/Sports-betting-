@@ -74,14 +74,10 @@ def flips(prev: dict, cur: dict, known: dict, listed_only: bool) -> list[tuple[s
     return out
 
 
-def merge_known(*sources: dict) -> dict:
-    """The starting picture: the worst class any source has for a player."""
-    rank, out = {"in": 0, "q": 1, "out": 2}, {}
-    for s in sources:
-        for k, c in s.items():
-            if rank[c] >= rank[out.get(k, "in")]:
-                out[k] = c
-    return out
+def merge_known(espn: dict, official: dict) -> dict:
+    """The starting picture: the official report where it lists a player, else ESPN. ESPN lists some questionable
+    players as Out (23 of 33 such players played, Dec 27 review); starting them as out would miss a later ruling."""
+    return {**espn, **official}
 
 
 def espn_classes() -> dict:
