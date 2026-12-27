@@ -1,0 +1,42 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,foul3_late,period,starter,team_lead
+True,"TOR @ ORL (3:32 - 2nd, 43-40)",Immanuel Quickley,TOR,ast,6.5,-120,-110,2.0,13.0,18.2,5.0,3.3,0.264,-0.282,0.213,False,False,1.0,False,1.0,False,2,1,3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Desmond Bane,ORL,ast,4.5,-175,135,3.0,14.0,19.7,2.0,2.0,0.544,-0.093,0.031,False,False,2.0,True,2.0,False,2,1,-3.0
+True,"TOR @ ORL (3:32 - 2nd, 43-40)",Jalen Suggs,ORL,ast,4.5,-130,100,1.0,16.0,19.8,4.0,2.6,0.282,-0.283,0.218,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Anthony Black,ORL,ast,4.5,-115,-115,2.0,13.0,16.9,3.0,2.4,0.414,-0.121,0.051,False,True,1.0,False,2.0,False,2,0,-3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Jamal Shead,TOR,ast,3.5,-160,124,1.0,8.0,11.7,3.0,2.4,0.407,-0.208,0.147,False,True,1.0,False,0.0,False,2,0,3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",R.J. Barrett,TOR,ast,3.5,140,-180,1.0,15.0,20.3,3.0,2.0,0.313,-0.103,0.044,False,False,1.27,False,2.0,False,2,1,3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Collin Murray-Boyles,TOR,ast,2.5,150,-195,1.0,12.0,15.0,2.0,1.0,0.279,-0.121,0.06,False,True,2.16,True,3.0,True,2,1,3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Desmond Bane,ORL,pts,29.5,-120,-110,16.0,14.0,19.7,14.0,13.4,0.448,-0.097,0.028,False,False,2.0,True,2.0,False,2,1,-3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",R.J. Barrett,TOR,pts,25.5,-125,-105,11.0,15.0,20.3,15.0,12.4,0.31,-0.245,0.178,False,False,1.27,False,2.0,False,2,1,3.0
+True,"TOR @ ORL (3:32 - 2nd, 43-40)",Immanuel Quickley,TOR,pts,18.5,-110,-120,6.0,13.0,18.2,13.0,9.8,0.245,-0.279,0.21,False,False,1.0,False,1.0,False,2,1,3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Collin Murray-Boyles,TOR,pts,18.5,105,-135,12.0,12.0,15.0,7.0,8.3,0.646,0.158,-0.22,False,True,2.16,True,3.0,True,2,1,3.0
+True,"TOR @ ORL (3:32 - 2nd, 43-40)",Jalen Suggs,ORL,pts,15.5,-125,-105,5.0,16.0,19.8,11.0,8.6,0.285,-0.27,0.202,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Tristan da Silva,ORL,pts,15.5,-115,-115,8.0,15.0,19.7,8.0,9.3,0.632,0.097,-0.167,False,True,1.0,False,1.0,False,2,1,-3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Anthony Black,ORL,pts,13.5,100,-130,5.0,13.0,16.9,9.0,7.1,0.304,-0.196,0.13,False,True,1.0,False,2.0,False,2,0,-3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Wendell Carter Jr,ORL,pts,9.5,-130,100,3.0,16.0,19.9,7.0,6.7,0.482,-0.083,0.018,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Ja'Kobe Walter,TOR,pts,9.5,-110,-120,3.0,12.0,17.3,7.0,5.9,0.373,-0.15,0.081,False,True,1.0,False,1.0,False,2,1,3.0
+True,"TOR @ ORL (3:32 - 2nd, 43-40)",Nikola Vucevic,ORL,pts,7.5,-125,-105,0.0,13.0,14.9,8.0,4.3,0.104,-0.451,0.384,False,True,1.0,False,1.0,False,2,1,-3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Jakob Poeltl,TOR,pts,6.5,100,-130,0.0,10.0,14.6,7.0,5.1,0.275,-0.225,0.159,False,False,1.0,False,0.0,False,2,1,3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Allen Graves,TOR,pts,5.5,-135,105,2.0,11.0,14.0,4.0,3.9,0.519,-0.056,-0.007,False,True,1.0,False,0.0,False,2,0,3.0
+True,"TOR @ ORL (3:32 - 2nd, 43-40)",Jamal Shead,TOR,pts,4.5,-125,-105,0.0,8.0,11.7,5.0,3.5,0.282,-0.274,0.206,False,True,1.0,False,0.0,False,2,0,3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Nikola Vucevic,ORL,reb,11.5,-125,-105,7.0,13.0,14.9,5.0,5.0,0.523,-0.033,-0.035,False,True,1.0,False,1.0,False,2,1,-3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Wendell Carter Jr,ORL,reb,8.5,-105,-125,4.0,16.0,19.9,5.0,5.0,0.52,0.008,-0.075,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",R.J. Barrett,TOR,reb,7.5,-105,-125,4.0,15.0,20.3,4.0,3.9,0.511,-0.001,-0.066,False,False,1.27,False,2.0,False,2,1,3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Jakob Poeltl,TOR,reb,7.5,120,-154,3.0,10.0,14.6,5.0,3.9,0.358,-0.097,0.036,False,False,1.0,False,0.0,False,2,1,3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Immanuel Quickley,TOR,reb,7.5,130,-166,4.0,13.0,18.2,4.0,2.8,0.317,-0.118,0.059,False,False,1.0,False,1.0,False,2,1,3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Jalen Suggs,ORL,reb,6.5,-154,120,4.0,16.0,19.8,3.0,3.9,0.695,0.089,-0.15,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Anthony Black,ORL,reb,5.5,-115,-115,3.0,13.0,16.9,3.0,2.8,0.511,-0.024,-0.045,False,True,1.0,False,2.0,False,2,0,-3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Collin Murray-Boyles,TOR,reb,4.5,-130,100,2.0,12.0,15.0,3.0,3.0,0.548,-0.017,-0.048,False,True,2.16,True,3.0,True,2,1,3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Allen Graves,TOR,reb,3.5,105,-135,1.0,11.0,14.0,3.0,2.4,0.419,-0.069,0.006,False,True,1.0,False,0.0,False,2,0,3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Tristan da Silva,ORL,reb,3.5,110,-140,1.0,15.0,19.7,3.0,2.0,0.325,-0.151,0.091,False,True,1.0,False,1.0,False,2,1,-3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Desmond Bane,ORL,reb,3.5,135,-175,1.0,14.0,19.7,3.0,1.8,0.266,-0.16,0.098,False,False,2.0,True,2.0,False,2,1,-3.0
+True,"TOR @ ORL (3:32 - 2nd, 43-40)",Ja'Kobe Walter,TOR,reb,2.5,114,-145,0.0,12.0,17.3,3.0,1.5,0.212,-0.255,0.196,False,True,1.0,False,1.0,False,2,1,3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Desmond Bane,ORL,3pm,4.5,120,-154,2.0,14.0,19.7,3.0,2.4,0.387,-0.068,0.007,False,False,2.0,True,2.0,False,2,1,-3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Tristan da Silva,ORL,3pm,3.5,-115,-115,2.0,15.0,19.7,2.0,2.1,0.539,0.004,-0.074,False,True,1.0,False,1.0,False,2,1,-3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Ja'Kobe Walter,TOR,3pm,2.5,150,-195,1.0,12.0,17.3,2.0,1.1,0.302,-0.098,0.037,False,True,1.0,False,1.0,False,2,1,3.0
+True,"TOR @ ORL (3:32 - 2nd, 43-40)",R.J. Barrett,TOR,3pm,1.5,-210,160,0.0,15.0,20.3,2.0,0.6,0.148,-0.529,0.467,False,False,1.27,False,2.0,False,2,1,3.0
+True,"TOR @ ORL (3:32 - 2nd, 43-40)",Immanuel Quickley,TOR,3pm,1.5,-120,-110,0.0,13.0,18.2,2.0,1.1,0.294,-0.252,0.182,False,False,1.0,False,1.0,False,2,1,3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Jalen Suggs,ORL,3pm,1.5,130,-166,0.0,16.0,19.8,2.0,0.9,0.234,-0.201,0.142,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Anthony Black,ORL,3pm,0.5,-130,100,0.0,13.0,16.9,1.0,0.7,0.448,-0.117,0.052,False,True,1.0,False,2.0,False,2,0,-3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Jamal Shead,TOR,3pm,0.5,-105,-125,0.0,8.0,11.7,1.0,0.4,0.289,-0.223,0.155,False,True,1.0,False,0.0,False,2,0,3.0
+False,"TOR @ ORL (3:32 - 2nd, 43-40)",Allen Graves,TOR,3pm,0.5,110,-140,0.0,11.0,14.0,1.0,0.4,0.329,-0.147,0.088,False,True,1.0,False,0.0,False,2,0,3.0
