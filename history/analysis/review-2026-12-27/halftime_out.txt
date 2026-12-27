@@ -1,0 +1,64 @@
+r1 POR @ WSH (3:54 - 2nd, 49-53) 3.90 min left
+r2 CHA @ ATL (3:19 - 2nd, 56-53) 3.32 min left
+r3 IND @ UTAH (3:53 - 2nd, 48-40) 3.88 min left
+r4 NO @ BKN (3:48 - 2nd, 41-48) 3.80 min left
+r5 TOR @ ORL (3:32 - 2nd, 43-40) 3.53 min left
+r6 DET @ CHI (3:03 - 2nd, 53-52) 3.05 min left
+r6 PHX @ DAL (3:57 - 2nd, 46-43) 3.95 min left
+r7 MEM @ LAC (3:57 - 2nd, 62-37) 3.95 min left
+
+8 games, 319 lines, 287 not stale
+Brier model 0.2513 DK 0.2433; claimed model 0.454 DK 0.493 actual 0.495
+  CHA @ ATL  n  35 model 0.2677 DK 0.2651 DK better
+  DET @ CHI  n  29 model 0.2644 DK 0.2603 DK better
+  IND @ UTAH n  41 model 0.2580 DK 0.2317 DK better
+  MEM @ LAC  n  43 model 0.2451 DK 0.2492 model better
+  NO @ BKN   n  39 model 0.2618 DK 0.2330 DK better
+  PHX @ DAL  n  36 model 0.2539 DK 0.2334 DK better
+  POR @ WSH  n  32 model 0.2214 DK 0.2483 model better
+  TOR @ ORL  n  32 model 0.2353 DK 0.2299 DK better
+  weight 0.00: Brier 0.2433
+  weight 0.10: Brier 0.2430
+  weight 0.20: Brier 0.2429
+  weight 0.30: Brier 0.2430
+  weight 0.50: Brier 0.2441
+  model under 40%: n 108, model 0.321, DK 0.446, hit 0.407
+
+10%+ edge overs: 23, 12-11, units -0.38
+10%+ edge unders: 56, 32-24, units +2.88
+
+playbook overs (coded): 7, 4-3, units +0.60
+file     gname               player stat  line  over  under  now  need  exp_left  final  model_over  dk_over  edge_over  team_lead  mins  final_min  stake_010  stake_020
+  r1 POR @ WSH      Donovan Clingan  reb  11.5  -110   -120  7.0   5.0       7.0   14.0       0.736 0.489879      0.212       -4.0  12.0       24.0          0          4
+  r1 POR @ WSH            Alex Sarr  pts  21.5  -110   -120 15.0   7.0       9.4   24.0       0.731 0.489879      0.207        4.0  14.0       32.0          0          4
+  r5 TOR @ ORL Collin Murray-Boyles  pts  18.5   105   -135 12.0   7.0       8.3   12.0       0.646 0.459209      0.158        3.0  12.0       27.0          0          2
+  r6 PHX @ DAL     Collin Gillespie  pts  19.5  -120   -110 14.0   6.0       8.1   14.0       0.734 0.510121      0.188        3.0  11.0       27.0          0          3
+  r6 DET @ CHI            Tre Jones  pts  13.5  -110   -120  8.0   6.0       7.3   15.0       0.659 0.489879      0.135       -1.0   9.0       24.0          0          0
+  r6 DET @ CHI        Matas Buzelis  pts  15.5  -135    105  9.0   7.0       9.4   15.0       0.732 0.540791      0.158       -1.0  12.0       27.0          0          1
+  r6 PHX @ DAL         Caleb Martin  pts  10.5  -115   -115  6.0   5.0       6.2   13.0       0.676 0.500000      0.141       -3.0  14.0       34.0          0          0
+
+props anyway (fail only the score filter): 5, 4-1, units +2.19
+file     gname        player stat  line  over  now  need  exp_left  final  model_over  edge_over  team_lead    filt  over_profit  stake_010  stake_020  final_min
+  r4  NO @ BKN    Saddiq Bey  pts  14.5  -105  9.0   6.0       7.6   17.0       0.692      0.180       -7.0 down 6+     0.952381          0          3       25.0
+  r4  NO @ BKN Julius Randle  pts  28.5  -110 16.0  13.0      15.3   33.0       0.640      0.117        7.0   up 6+     0.909091          0          0       39.0
+  r7 MEM @ LAC  Jerami Grant  pts  10.5  -120  6.0   5.0       6.7    7.0       0.728      0.182       25.0   up 6+    -1.000000          0          2       19.0
+  r7 MEM @ LAC   Cam Spencer  pts  18.5  -130 12.0   7.0       9.0   20.0       0.706      0.140       25.0   up 6+     0.769231          0          0       31.0
+  r7 MEM @ LAC  Jerami Grant  reb   3.5  -180  3.0   1.0       1.6    4.0       0.764      0.122       25.0   up 6+     0.555556          0          0       19.0
+  down 6+: 1, 1-0, units +0.95
+  up 6+: 4, 3-1, units +1.23
+
+rest of game / projection (not stale, one per player-stat)
+  3pm: n 72, actual 64 / projected 73.1 = 0.88
+  ast: n 49, actual 126 / projected 111.3 = 1.13
+  pts: n 87, actual 702 / projected 686.4 = 1.02
+  reb: n 79, actual 255 / projected 232.6 = 1.10
+minutes left, starter=0: n 28, bias +0.2, MAE 3.0
+minutes left, starter=1: n 75, bias +1.3, MAE 2.9
+
+pooled Dec 16-26 (no NBA Dec 24): 2964 lines
+  weight 0.00: Brier 0.24430
+  weight 0.10: Brier 0.24408
+  weight 0.20: Brier 0.24411
+  weight 0.30: Brier 0.24438
+  best weight (0.05 grid): 0.15 (0.24407)
+  model under 40%: n 983, model 0.329, DK 0.450, hit 0.424

@@ -1,0 +1,26 @@
+exit / short POR  Gary Trent Jr. 11 min (last-10 18), starter 0: no listing
+exit / short POR  Sidy Cissoko 12 min (last-10 25), starter 0: no listing
+back / new   POR  Ja Morant 36 min: official 16:49 Available; official 17:31 Available
+new absence  WSH  Kyshawn George (34 min, last played 2026-12-23): official 16:49 Questionable; espn 16:49 Day-To-Day; official 17:31 Out; espn 17:31 Out
+back / new   WSH  John Ukomadu 17 min: no listing
+new absence  CHA  Grayson Allen (30 min, last played 2026-12-23): official 16:49 Questionable; espn 16:49 Day-To-Day; official 17:31 Questionable; espn 17:31 Day-To-Day
+new absence  CHA  Coby White (29 min, last played 2026-12-23): official 16:49 Out; espn 16:49 Out; official 17:31 Out; espn 17:31 Out
+new absence  UTAH  Jusuf Nurkic (21 min, last played 2026-12-23): official 16:49 Questionable; espn 16:49 Day-To-Day; official 17:31 Questionable; espn 17:31 Day-To-Day
+exit / short UTAH  Isaiah Collier 6 min (last-10 16), starter 0: no listing
+exit / short BKN  Noah Clowney 9 min (last-10 23), starter 0: no listing
+exit / short BKN  Jordan Poole 4 min (last-10 17), starter 0: no listing
+exit / short NO  Jalen Green 19 min (last-10 31), starter 1: no listing
+exit / short NO  Trendon Watford 7 min (last-10 17), starter 0: no listing
+back / new   NO  Zion Williamson 39 min: no listing
+exit / short ORL  Kevin Porter Jr. 5 min (last-10 18), starter 0: no listing
+new absence  TOR  Tyreke Key (18 min, last played 2026-12-23): no listing
+back / new   TOR  Jakob Poeltl 24 min: official 16:49 Questionable; espn 16:49 Out; official 17:31 Questionable; espn 17:31 Out
+new absence  CHI  Jordan Hawkins (17 min, last played 2026-12-23): no listing
+back / new   CHI  Caleb Wilson 22 min: official 16:49 Questionable; espn 16:49 Out; official 17:31 Probable; espn 17:31 Out
+exit / short DET  John Collins 1 min (last-10 27), starter 1: no listing
+exit / short DET  Javonte Green 7 min (last-10 16), starter 0: no listing
+back / new   DAL  Naji Marshall 15 min: official 16:49 Questionable; espn 16:49 Day-To-Day; official 17:31 Probable; espn 17:31 Day-To-Day
+back / new   PHX  Collin Gillespie 27 min: official 16:49 Questionable; espn 16:49 Out; official 17:31 Questionable; espn 17:31 Out
+new absence  LAC  Darius Garland (29 min, last played 2026-12-23): official 16:49 Out; espn 16:49 Out; official 17:31 Out; espn 17:31 Out
+back / new   LAC  Keaton Wagler 17 min: no listing
+exit / short MEM  Isaiah Stewart 12 min (last-10 19), starter 0: no listing

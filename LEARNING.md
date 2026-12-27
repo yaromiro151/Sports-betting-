@@ -941,3 +941,28 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 - DK against Pinnacle (1%+ edge, 330 bets): -5.5% (-15.5% to +5.8%), the same as every prop's better side (-5.3%). NBA
   +2.2%, NFL -20.2%. Against 3+ US books at 1%+: +7.6% on 98, -17% to +35%. Not a bet; re-run at 300
   (history/analysis/dk-lag-2026-12-27).
+
+## Learning coach review 2026-12-27 (Sat Dec 26: 8 NBA, 2 NFL indoors; full write-up: history/reviews/2026-12-27.md)
+- **No bet of any kind.** Bank $443.34 (Challenge 6-8). As if bet, the 34 distinct gate sides went 13-19, -6.52u (2 VOID;
+  DK expected 14.5 wins, the model 26). BLOCKs 11-19, -9.18u; the two 11:47 WARN-only sides 2-0. NFL 12-16, NBA 1-3.
+  - The losses were old roles the market had: Riley in George's spot (24 and 9), Perine with Chase Brown out (20 for 137),
+    Dulin, Rachaad White, Taylor's catches. All BLOCKed. #76's stale board would have passed two Perine unders ($10 lost).
+- **Halftime:** 8 of 8 games. Playbook overs at $0 went 4-3, +0.60u; the $0 drops are 11-8, +1.42u (19) and the playbook
+  since the minutes blend 25-27, -6.48u (52). Score filter, up 6+: 43 lines, 30-13, +29% (+2% to +55% by team-game), +11%
+  with the build sample (-11% to +34%). Down 6+: 8-15, -37% (23). Both stay BLOCKs.
+- **Live model:** 0.2513 against DK's 0.2433 (287). Pooled Dec 16-26, 2,964 lines: 0.2531 against 0.2443, best weight
+  0.14; 0.10 scores the same. No drift.
+- **NFL model vs DK:** 2,885 props, 15 slates, best weight 0.00 (0.00-0.05). NFL BLOCKs Dec 19-26: 100-155, -17.70u.
+  NBA BLOCKs Dec 6-26: 162-183, -46.58u on 301 priced.
+- **News:** official Out 0 of 735 played; ESPN Out 26 of 573; ESPN Out with the official report playable 23 of 33; clear
+  disagreements, official right 53 of 59.
+  - **ESPN's own note splits its "Out":** with "questionable / probable / doubtful" in the note 22 of 34 played (18 of 22 at
+    15+ minutes); otherwise 4 of 539, all four on day-old notes.
+  - **It doesn't make prices better.** Re-pricing 11 nights with the official list changed 175 props (15 team-games): average
+    miss 2.619 to 2.635 (-0.009 to +0.039). By ESPN's note: 177 props, 2.589 to 2.601 (-0.014 to +0.035). One staked side
+    flips in 11 nights, a bet type that's off. On Dec 26 it moved 52-55 props by up to 1.4 and no side. The official report
+    stays a WARN; re-test at 30 team-games.
+  - Fresh 25+ minute "Outs" (the new BLOCK's trigger): 1 of 67 played, with a soft note.
+- **Rotowire minutes:** 4.98 against 4.67 for the last 10 (870).
+- **No new mistakes, no proposals, no code change. Nothing changed:** stakes, caps, weights, bet types and every BLOCK as
+  set on Dec 27.

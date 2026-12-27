@@ -1,0 +1,263 @@
+board,game,player,team,stat,line,over,under,mu,season,model_over,dk_over,final,note,over_won,grp
+11:47,CIN @ IND,Ja'Marr Chase,CIN,anytime_td,0.5,-190,,0.5,0.6,0.357,0.6551724137931035,1.0,TD = single only,1.0,TD / INT
+11:47,CIN @ IND,Jonathan Taylor,IND,anytime_td,0.5,-150,,0.8,0.8,0.508,0.6000000000000001,1.0,TD = single only,1.0,TD / INT
+11:47,CIN @ IND,Tee Higgins,CIN,anytime_td,0.5,-130,,0.7,0.7,0.446,0.5652173913043479,1.0,TD = single only,1.0,TD / INT
+11:47,CIN @ IND,Anthony Richardson,IND,anytime_td,0.5,140,,0.5,0.4,0.321,0.4166666666666667,1.0,TD = single only,1.0,TD / INT
+11:47,CIN @ IND,Samaje Perine,CIN,anytime_td,0.5,150,,0.3,0.3,0.258,0.4,2.0,TD = single only,1.0,TD / INT
+11:47,CIN @ IND,Tyler Warren,IND,anytime_td,0.5,205,,0.1,0.2,0.149,0.3278688524590164,1.0,TD = single only,1.0,TD / INT
+11:47,CIN @ IND,Mike Gesicki,CIN,anytime_td,0.5,295,,0.3,0.4,0.228,0.2531645569620253,1.0,TD = single only,1.0,TD / INT
+11:47,CIN @ IND,Seth McGowan,IND,anytime_td,0.5,310,,0.4,0.2,0.302,0.24390243902439027,0.0,TD = single only,0.0,TD / INT
+11:47,CIN @ IND,Joe Burrow,CIN,anytime_td,0.5,320,,0.4,0.4,0.284,0.23809523809523808,0.0,TD = single only,0.0,TD / INT
+11:47,CIN @ IND,Laquon Treadwell,IND,anytime_td,0.5,450,,0.0,0.1,0.074,0.18181818181818182,0.0,TD = single only,0.0,TD / INT
+11:47,CIN @ IND,Jack Endries,CIN,anytime_td,0.5,475,,0.1,0.1,0.099,0.17391304347826086,0.0,TD = single only,0.0,TD / INT
+11:47,CIN @ IND,Anthony Gould,IND,anytime_td,0.5,500,,0.2,0.1,0.173,0.16666666666666666,0.0,TD = single only,0.0,TD / INT
+11:47,CIN @ IND,Dohnte Meyers,CIN,anytime_td,0.5,750,,0.0,0.1,0.077,0.11764705882352941,0.0,TD = single only,0.0,TD / INT
+11:47,CIN @ IND,Ashton Dulin,IND,anytime_td,0.5,800,,0.1,0.1,0.096,0.1111111111111111,0.0,TD = single only,0.0,TD / INT
+11:47,CIN @ IND,Drew Sample,CIN,anytime_td,0.5,850,,0.1,0.1,0.109,0.10526315789473684,0.0,TD = single only,0.0,TD / INT
+11:47,CIN @ IND,Deion Burks,IND,anytime_td,0.5,1300,,0.0,0.0,0.046,0.07142857142857142,0.0,TD = single only,0.0,TD / INT
+11:47,CIN @ IND,Mitchell Tinsley,CIN,anytime_td,0.5,1800,,0.0,0.0,0.066,0.05263157894736842,0.0,TD = single only,0.0,TD / INT
+11:47,CIN @ IND,Tahj Brooks,CIN,anytime_td,0.5,1900,,0.0,0.0,0.046,0.05,0.0,TD = single only,0.0,TD / INT
+11:47,CIN @ IND,Quez Watkins,IND,anytime_td,0.5,2500,,0.3,0.2,0.227,0.038461538461538464,0.0,TD = single only,0.0,TD / INT
+11:47,CIN @ IND,Joe Burrow,CIN,pass_att,35.5,-125,-102.0,33.3,36.6,0.385,0.5238589211618258,23.0,,0.0,QB volume / yards
+11:47,CIN @ IND,Anthony Richardson,IND,pass_att,30.5,-103,-124.0,29.9,29.3,0.46,0.47823563551944287,33.0,,1.0,QB volume / yards
+11:47,CIN @ IND,Joe Burrow,CIN,pass_cmp,25.5,-110,-116.0,21.3,25.6,0.223,0.4937655860349127,17.0,,0.0,QB volume / yards
+11:47,CIN @ IND,Anthony Richardson,IND,pass_cmp,17.5,100,-127.0,16.9,17.0,0.449,0.47193347193347185,18.0,,1.0,QB volume / yards
+11:47,CIN @ IND,Joe Burrow,CIN,pass_int,0.5,156,-200.0,0.5,0.6,0.363,0.3694581280788178,0.0,,0.0,TD / INT
+11:47,CIN @ IND,Anthony Richardson,IND,pass_int,0.5,-160,125.0,0.3,0.3,0.256,0.5806451612903226,4.0,,1.0,TD / INT
+11:47,CIN @ IND,Joe Burrow,CIN,pass_tds,2.5,-134,105.0,1.8,2.3,0.266,0.5400039315903282,4.0,,1.0,TD / INT
+11:47,CIN @ IND,Anthony Richardson,IND,pass_tds,1.5,194,-252.0,0.9,1.0,0.246,0.3220847668545494,1.0,,0.0,TD / INT
+11:47,CIN @ IND,Joe Burrow,CIN,pass_yds,300.5,-111,-113.0,271.5,286.9,0.363,0.4978941161605526,117.0,,0.0,QB volume / yards
+11:47,CIN @ IND,Anthony Richardson,IND,pass_yds,195.5,-113,-111.0,195.7,184.3,0.502,0.5021058838394474,203.0,,1.0,QB volume / yards
+11:47,CIN @ IND,Ja'Marr Chase,CIN,rec_yds,100.5,-111,-113.0,103.6,92.6,0.52,0.4978941161605526,30.0,,0.0,receiving
+11:47,CIN @ IND,Tee Higgins,CIN,rec_yds,74.5,-111,-113.0,73.9,84.1,0.494,0.4978941161605526,3.0,,0.0,receiving
+11:47,CIN @ IND,Tyler Warren,IND,rec_yds,44.5,-112,-112.0,57.3,54.0,0.713,0.5,83.0,edge too big: check role/news,1.0,receiving
+11:47,CIN @ IND,Anthony Gould,IND,rec_yds,33.5,-111,-113.0,39.3,37.0,0.618,0.4978941161605526,53.0,low volume,1.0,receiving
+11:47,CIN @ IND,Laquon Treadwell,IND,rec_yds,26.5,-113,-111.0,28.3,26.7,0.54,0.5021058838394474,33.0,low volume,1.0,receiving
+11:47,CIN @ IND,Jonathan Taylor,IND,rec_yds,23.5,-116,-108.0,36.8,34.7,0.826,0.5084288604180714,3.0,low volume,0.0,receiving
+11:47,CIN @ IND,Mike Gesicki,CIN,rec_yds,22.5,-116,-108.0,23.5,28.6,0.52,0.5084288604180714,11.0,low volume,0.0,receiving
+11:47,CIN @ IND,Ashton Dulin,IND,rec_yds,15.5,-116,-108.0,5.7,5.3,0.002,0.5084288604180714,23.0,low volume,1.0,receiving
+11:47,CIN @ IND,Jack Endries,CIN,rec_yds,10.5,-111,-113.0,8.6,10.5,0.422,0.4978941161605526,12.0,low volume,1.0,receiving
+11:47,CIN @ IND,Dohnte Meyers,CIN,rec_yds,8.5,-105,-119.0,15.2,20.1,0.671,0.4852289512555392,2.0,low volume,0.0,receiving
+11:47,CIN @ IND,Samaje Perine,CIN,rec_yds,7.5,-111,-113.0,10.1,13.1,0.586,0.4978941161605526,29.0,low volume,1.0,receiving
+11:47,CIN @ IND,Deion Burks,IND,rec_yds,2.5,-113,-111.0,12.4,11.7,0.953,0.5021058838394474,10.0,low volume,1.0,receiving
+11:47,CIN @ IND,Ja'Marr Chase,CIN,rec,7.5,-103,-124.0,7.0,7.0,0.395,0.47823563551944287,5.0,,0.0,receiving
+11:47,CIN @ IND,Tee Higgins,CIN,rec,4.5,-139,109.0,4.1,5.3,0.386,0.5486393080395082,1.0,,0.0,receiving
+11:47,CIN @ IND,Tyler Warren,IND,rec,4.5,-132,104.0,5.6,5.7,0.611,0.5371848068943506,7.0,,1.0,receiving
+11:47,CIN @ IND,Jonathan Taylor,IND,rec,3.5,110,-140.0,4.0,4.0,0.532,0.44943820224719105,1.0,low volume,0.0,receiving
+11:47,CIN @ IND,Anthony Gould,IND,rec,2.5,-121,-105.0,2.0,2.0,0.321,0.5166631951676735,5.0,low volume,1.0,receiving
+11:47,CIN @ IND,Laquon Treadwell,IND,rec,2.5,-102,-125.0,2.3,2.3,0.401,0.47614107883817425,2.0,low volume,0.0,receiving
+11:47,CIN @ IND,Mike Gesicki,CIN,rec,1.5,-174,136.0,1.4,2.1,0.413,0.5997896704837579,1.0,low volume,0.0,receiving
+11:47,CIN @ IND,Jack Endries,CIN,rec,1.5,-101,-126.0,1.0,1.3,0.277,0.47404053829539783,2.0,low volume,1.0,receiving
+11:47,CIN @ IND,Samaje Perine,CIN,rec,1.5,125,-160.0,1.1,1.4,0.288,0.4193548387096774,3.0,low volume,1.0,receiving
+11:47,CIN @ IND,Ashton Dulin,IND,rec,1.5,131,-168.0,0.7,0.7,0.147,0.408486769906109,2.0,low volume,1.0,receiving
+11:47,CIN @ IND,Dohnte Meyers,CIN,rec,1.5,181,-234.0,1.1,1.7,0.312,0.33684974887548663,1.0,low volume,0.0,receiving
+11:47,CIN @ IND,Deion Burks,IND,rec,0.5,-133,105.0,1.0,1.0,0.613,0.539206961336893,1.0,low volume,1.0,receiving
+11:47,CIN @ IND,Jonathan Taylor,IND,rush_att,14.5,-103,-124.0,14.3,16.4,0.476,0.47823563551944287,13.0,,0.0,rushing
+11:47,CIN @ IND,Anthony Richardson,IND,rush_att,8.5,-122,-104.0,7.6,6.6,0.384,0.5187593796898449,10.0,low volume,1.0,rushing
+11:47,CIN @ IND,Samaje Perine,CIN,rush_att,6.5,-131,103.0,6.0,6.3,0.412,0.5351457951824201,20.0,low volume,1.0,rushing
+11:47,CIN @ IND,Seth McGowan,IND,rush_att,5.5,-104,-122.0,5.4,5.2,0.481,0.4812406203101551,5.0,low volume,0.0,rushing
+11:47,CIN @ IND,Jonathan Taylor,IND,rush_yds,58.5,-111,-113.0,58.9,61.6,0.505,0.4978941161605526,62.0,,1.0,rushing
+11:47,CIN @ IND,Anthony Richardson,IND,rush_yds,51.5,-110,-114.0,45.8,33.2,0.402,0.495787700084246,83.0,low volume,1.0,rushing
+11:47,CIN @ IND,Samaje Perine,CIN,rush_yds,25.5,-110,-114.0,21.4,22.8,0.39,0.495787700084246,137.0,low volume,1.0,rushing
+11:47,CIN @ IND,Seth McGowan,IND,rush_yds,20.5,-116,-108.0,39.9,28.9,0.831,0.5084288604180714,21.0,low volume,1.0,rushing
+11:47,CIN @ IND,Joe Burrow,CIN,rush_yds,6.5,-116,-108.0,9.8,9.9,0.678,0.5084288604180714,8.0,low volume,1.0,rushing
+11:47,WAS @ MIN,Justin Jefferson,MIN,anytime_td,0.5,-130,,0.6,0.5,0.406,0.5652173913043479,0.0,TD = single only,0.0,TD / INT
+11:47,WAS @ MIN,Jacory Croskey-Merritt,WAS,anytime_td,0.5,115,,0.3,0.6,0.251,0.46511627906976744,1.0,TD = single only,1.0,TD / INT
+11:47,WAS @ MIN,Aaron Jones,MIN,anytime_td,0.5,155,,0.4,0.4,0.322,0.3921568627450981,0.0,TD = single only,0.0,TD / INT
+11:47,WAS @ MIN,Jordan Mason,MIN,anytime_td,0.5,160,,0.5,0.4,0.378,0.3846153846153846,0.0,TD = single only,0.0,TD / INT
+11:47,WAS @ MIN,T.J. Hockenson,MIN,anytime_td,0.5,185,,0.4,0.4,0.305,0.3508771929824561,0.0,TD = single only,0.0,TD / INT
+11:47,WAS @ MIN,Jordan Addison,MIN,anytime_td,0.5,195,,0.3,0.2,0.234,0.3389830508474576,0.0,TD = single only,0.0,TD / INT
+11:47,WAS @ MIN,Stefon Diggs,WAS,anytime_td,0.5,290,,0.2,0.5,0.168,0.25641025641025644,0.0,TD = single only,0.0,TD / INT
+11:47,WAS @ MIN,Antonio Williams,WAS,anytime_td,0.5,390,,0.2,0.2,0.171,0.2040816326530612,1.0,TD = single only,1.0,TD / INT
+11:47,WAS @ MIN,Chig Okonkwo,WAS,anytime_td,0.5,425,,0.0,0.0,0.049,0.19047619047619047,0.0,TD = single only,0.0,TD / INT
+11:47,WAS @ MIN,Jayden Daniels,WAS,anytime_td,0.5,425,,0.1,0.2,0.094,0.19047619047619047,0.0,TD = single only,0.0,TD / INT
+11:47,WAS @ MIN,Myles Price,MIN,anytime_td,0.5,600,,0.1,0.1,0.089,0.14285714285714285,0.0,TD = single only,0.0,TD / INT
+11:47,WAS @ MIN,Austin Ekeler,WAS,anytime_td,0.5,600,,0.1,0.1,0.134,0.14285714285714285,0.0,TD = single only,0.0,TD / INT
+11:47,WAS @ MIN,Rachaad White,WAS,anytime_td,0.5,850,,0.1,0.2,0.109,0.10526315789473684,0.0,TD = single only,0.0,TD / INT
+11:47,WAS @ MIN,Ben Yurosek,MIN,anytime_td,0.5,1000,,0.0,0.0,0.056,0.09090909090909091,0.0,TD = single only,0.0,TD / INT
+11:47,WAS @ MIN,Cody White,MIN,anytime_td,0.5,1200,,0.1,0.2,0.146,0.07692307692307693,0.0,TD = single only,0.0,TD / INT
+11:47,WAS @ MIN,Kirk Cousins,MIN,anytime_td,0.5,1500,,0.1,0.1,0.107,0.0625,1.0,TD = single only,1.0,TD / INT
+11:47,WAS @ MIN,Ben Sinnott,WAS,anytime_td,0.5,1800,,0.0,0.1,0.063,0.05263157894736842,0.0,TD = single only,0.0,TD / INT
+11:47,WAS @ MIN,Tai Felton,MIN,anytime_td,0.5,2500,,0.0,0.0,0.046,0.038461538461538464,0.0,TD = single only,0.0,TD / INT
+11:47,WAS @ MIN,DeeJay Dallas,MIN,anytime_td,0.5,2500,,0.0,0.0,0.043,0.038461538461538464,0.0,TD = single only,0.0,TD / INT
+11:47,WAS @ MIN,Colson Yankoff,WAS,anytime_td,0.5,3500,,0.0,0.0,0.049,0.027777777777777776,0.0,TD = single only,0.0,TD / INT
+11:47,WAS @ MIN,Kirk Cousins,MIN,pass_att,34.5,-102,-125.0,42.6,35.8,0.86,0.47614107883817425,36.0,edge too big: check role/news,1.0,QB volume / yards
+11:47,WAS @ MIN,Jayden Daniels,WAS,pass_att,29.5,-119,-107.0,23.7,28.8,0.167,0.5124828361003619,19.0,,0.0,QB volume / yards
+11:47,WAS @ MIN,Kirk Cousins,MIN,pass_cmp,23.5,-105,-121.0,29.7,23.7,0.893,0.4833368048323266,27.0,edge too big: check role/news,1.0,QB volume / yards
+11:47,WAS @ MIN,Jayden Daniels,WAS,pass_cmp,18.5,102,-131.0,15.1,19.0,0.225,0.466082886082079,13.0,,0.0,QB volume / yards
+11:47,WAS @ MIN,Jayden Daniels,WAS,pass_int,0.5,-114,-112.0,0.8,0.5,0.561,0.5020774472328402,0.0,,0.0,TD / INT
+11:47,WAS @ MIN,Kirk Cousins,MIN,pass_int,0.5,-139,109.0,1.4,1.1,0.756,0.5486393080395082,1.0,edge too big: check role/news,1.0,TD / INT
+11:47,WAS @ MIN,Kirk Cousins,MIN,pass_tds,1.5,-160,125.0,2.3,1.9,0.667,0.5806451612903226,0.0,,0.0,TD / INT
+11:47,WAS @ MIN,Jayden Daniels,WAS,pass_tds,0.5,-230,177.0,0.6,1.2,0.44,0.6587736531899493,1.0,,1.0,TD / INT
+11:47,WAS @ MIN,Kirk Cousins,MIN,pass_yds,246.5,-112,-112.0,308.9,258.5,0.805,0.5,231.0,edge too big: check role/news,0.0,QB volume / yards
+11:47,WAS @ MIN,Jayden Daniels,WAS,pass_yds,187.5,-111,-113.0,149.5,201.7,0.249,0.4978941161605526,218.0,,1.0,QB volume / yards
+11:47,WAS @ MIN,Justin Jefferson,MIN,rec_yds,81.5,-112,-112.0,119.0,98.3,0.733,0.5,59.0,edge too big: check role/news,0.0,receiving
+11:47,WAS @ MIN,Jordan Addison,MIN,rec_yds,50.5,-114,-110.0,64.1,57.3,0.664,0.5042122999157539,24.0,,0.0,receiving
+11:47,WAS @ MIN,T.J. Hockenson,MIN,rec_yds,49.5,-114,-110.0,59.1,55.2,0.657,0.5042122999157539,54.0,,1.0,receiving
+11:47,WAS @ MIN,Antonio Williams,WAS,rec_yds,43.5,-114,-110.0,47.0,49.0,0.552,0.5042122999157539,103.0,low volume,1.0,receiving
+11:47,WAS @ MIN,Stefon Diggs,WAS,rec_yds,41.5,-114,-110.0,48.7,55.1,0.638,0.5042122999157539,7.0,,0.0,receiving
+11:47,WAS @ MIN,Chig Okonkwo,WAS,rec_yds,29.5,-114,-110.0,24.2,37.3,0.383,0.5042122999157539,26.0,low volume,0.0,receiving
+11:47,WAS @ MIN,Aaron Jones,MIN,rec_yds,16.5,-111,-113.0,25.9,19.5,0.78,0.4978941161605526,24.0,low volume,1.0,receiving
+11:47,WAS @ MIN,Myles Price,MIN,rec_yds,13.5,-107,-117.0,22.8,23.8,0.732,0.48945992664108945,23.0,low volume,1.0,receiving
+11:47,WAS @ MIN,Austin Ekeler,WAS,rec_yds,7.5,-108,-116.0,5.5,8.6,0.368,0.49157113958192844,16.0,low volume,1.0,receiving
+11:47,WAS @ MIN,Rachaad White,WAS,rec_yds,6.5,-107,-117.0,12.5,15.5,0.699,0.48945992664108945,22.0,low volume,1.0,receiving
+11:47,WAS @ MIN,Jacory Croskey-Merritt,WAS,rec_yds,3.5,-112,-112.0,2.8,4.0,0.444,0.5,14.0,low volume,1.0,receiving
+11:47,WAS @ MIN,Ben Yurosek,MIN,rec_yds,0.5,-112,-112.0,14.6,11.2,0.939,0.5,0.0,low volume,0.0,receiving
+11:47,WAS @ MIN,Jordan Mason,MIN,rec_yds,0.5,-104,-120.0,1.7,1.7,0.752,0.4831081081081081,13.0,low volume,1.0,receiving
+11:47,WAS @ MIN,Cody White,MIN,rec_yds,0.5,106,-133.0,6.0,5.3,0.844,0.4595842045051087,23.0,low volume,1.0,receiving
+11:47,WAS @ MIN,Justin Jefferson,MIN,rec,7.5,102,-131.0,10.3,8.7,0.706,0.466082886082079,6.0,edge too big: check role/news,0.0,receiving
+11:47,WAS @ MIN,T.J. Hockenson,MIN,rec,4.5,-120,-106.0,5.9,5.2,0.64,0.5145711906744379,6.0,,1.0,receiving
+11:47,WAS @ MIN,Jordan Addison,MIN,rec,4.5,116,-149.0,5.8,5.0,0.624,0.43619928526382173,5.0,edge too big: check role/news,1.0,receiving
+11:47,WAS @ MIN,Stefon Diggs,WAS,rec,3.5,-156,122.0,4.2,4.7,0.567,0.5749767565413734,1.0,,0.0,receiving
+11:47,WAS @ MIN,Antonio Williams,WAS,rec,3.5,-154,120.0,4.0,4.0,0.527,0.5715249662618084,5.0,low volume,1.0,receiving
+11:47,WAS @ MIN,Chig Okonkwo,WAS,rec,3.5,107,-137.0,2.8,3.7,0.31,0.45525269405866414,2.0,low volume,0.0,receiving
+11:47,WAS @ MIN,Aaron Jones,MIN,rec,2.5,104,-132.0,3.0,2.3,0.546,0.46281519310564956,3.0,low volume,1.0,receiving
+11:47,WAS @ MIN,Myles Price,MIN,rec,1.5,-109,-116.0,3.0,2.8,0.756,0.4926759856030803,1.0,low volume,0.0,receiving
+11:47,WAS @ MIN,Austin Ekeler,WAS,rec,1.5,108,-137.0,1.1,1.6,0.31,0.454057782205533,1.0,low volume,0.0,receiving
+11:47,WAS @ MIN,Rachaad White,WAS,rec,1.5,152,-195.0,1.5,2.0,0.421,0.3751271617497457,1.0,low volume,0.0,receiving
+11:47,WAS @ MIN,Jacory Croskey-Merritt,WAS,rec,1.5,176,-228.0,0.8,1.0,0.211,0.3426374728397126,1.0,low volume,0.0,receiving
+11:47,WAS @ MIN,Jordan Mason,MIN,rec,0.5,-123,-104.0,0.8,0.7,0.523,0.519675254742772,2.0,low volume,1.0,receiving
+11:47,WAS @ MIN,Ben Yurosek,MIN,rec,0.5,-117,-109.0,1.3,1.0,0.707,0.5083149711054754,0.0,low volume,0.0,receiving
+11:47,WAS @ MIN,Cody White,MIN,rec,0.5,102,-130.0,0.8,0.7,0.523,0.46691027202598456,2.0,low volume,1.0,receiving
+11:47,WAS @ MIN,Jacory Croskey-Merritt,WAS,rush_att,14.5,102,-130.0,13.4,13.5,0.345,0.46691027202598456,23.0,,1.0,rushing
+11:47,WAS @ MIN,Jordan Mason,MIN,rush_att,12.5,105,-134.0,11.9,11.7,0.412,0.45999606840967167,10.0,low volume,0.0,rushing
+11:47,WAS @ MIN,Aaron Jones,MIN,rush_att,9.5,-120,-106.0,9.4,8.7,0.471,0.5145711906744379,13.0,low volume,1.0,rushing
+11:47,WAS @ MIN,Jayden Daniels,WAS,rush_att,5.5,119,-152.0,5.4,5.8,0.484,0.4308576118178088,4.0,low volume,0.0,rushing
+11:47,WAS @ MIN,Jacory Croskey-Merritt,WAS,rush_yds,49.5,-109,-115.0,57.1,51.6,0.603,0.4936802190857383,128.0,,1.0,rushing
+11:47,WAS @ MIN,Jordan Mason,MIN,rush_yds,47.5,-115,-109.0,38.6,45.6,0.294,0.5063197809142617,52.0,low volume,1.0,rushing
+11:47,WAS @ MIN,Aaron Jones,MIN,rush_yds,34.5,-112,-112.0,32.9,34.3,0.452,0.5,71.0,low volume,1.0,rushing
+11:47,WAS @ MIN,Jayden Daniels,WAS,rush_yds,26.5,-112,-112.0,35.4,38.5,0.654,0.5,7.0,low volume,0.0,rushing
+11:47,WAS @ MIN,Austin Ekeler,WAS,rush_yds,15.5,-114,-110.0,19.7,21.5,0.65,0.5042122999157539,9.0,low volume,0.0,rushing
+11:47,WAS @ MIN,Rachaad White,WAS,rush_yds,4.5,-119,-106.0,16.5,23.7,0.834,0.5136188400938652,0.0,low volume,0.0,rushing
+11:47,WAS @ MIN,Kirk Cousins,MIN,rush_yds,0.5,-106,-118.0,2.1,2.5,0.722,0.4873460435296103,1.0,low volume,1.0,rushing
+pretip2,CIN @ IND,Ja'Marr Chase,CIN,anytime_td,0.5,-195,,0.5,0.6,0.357,0.6610169491525424,1.0,TD = single only,1.0,TD / INT
+pretip2,CIN @ IND,Samaje Perine,CIN,anytime_td,0.5,-190,,0.3,0.3,0.258,0.6551724137931035,2.0,TD = single only,1.0,TD / INT
+pretip2,CIN @ IND,Tee Higgins,CIN,anytime_td,0.5,-130,,0.7,0.7,0.446,0.5652173913043479,1.0,TD = single only,1.0,TD / INT
+pretip2,CIN @ IND,Jonathan Taylor,IND,anytime_td,0.5,-125,,0.8,0.8,0.508,0.5555555555555556,1.0,TD = single only,1.0,TD / INT
+pretip2,CIN @ IND,Anthony Richardson,IND,anytime_td,0.5,130,,0.5,0.4,0.321,0.4347826086956522,1.0,TD = single only,1.0,TD / INT
+pretip2,CIN @ IND,Tyler Warren,IND,anytime_td,0.5,210,,0.1,0.2,0.149,0.3225806451612903,1.0,TD = single only,1.0,TD / INT
+pretip2,CIN @ IND,Mike Gesicki,CIN,anytime_td,0.5,255,,0.3,0.4,0.228,0.28169014084507044,1.0,TD = single only,1.0,TD / INT
+pretip2,CIN @ IND,Seth McGowan,IND,anytime_td,0.5,300,,0.4,0.2,0.302,0.25,0.0,TD = single only,0.0,TD / INT
+pretip2,CIN @ IND,Joe Burrow,CIN,anytime_td,0.5,340,,0.4,0.4,0.284,0.22727272727272727,0.0,TD = single only,0.0,TD / INT
+pretip2,CIN @ IND,Anthony Gould,IND,anytime_td,0.5,475,,0.2,0.1,0.173,0.17391304347826086,0.0,TD = single only,0.0,TD / INT
+pretip2,CIN @ IND,Jack Endries,CIN,anytime_td,0.5,475,,0.1,0.1,0.099,0.17391304347826086,0.0,TD = single only,0.0,TD / INT
+pretip2,CIN @ IND,Laquon Treadwell,IND,anytime_td,0.5,500,,0.0,0.1,0.074,0.16666666666666666,0.0,TD = single only,0.0,TD / INT
+pretip2,CIN @ IND,Tahj Brooks,CIN,anytime_td,0.5,550,,0.0,0.0,0.046,0.15384615384615385,0.0,TD = single only,0.0,TD / INT
+pretip2,CIN @ IND,Ashton Dulin,IND,anytime_td,0.5,800,,0.1,0.1,0.096,0.1111111111111111,0.0,TD = single only,0.0,TD / INT
+pretip2,CIN @ IND,Dohnte Meyers,CIN,anytime_td,0.5,850,,0.0,0.1,0.077,0.10526315789473684,0.0,TD = single only,0.0,TD / INT
+pretip2,CIN @ IND,Drew Sample,CIN,anytime_td,0.5,900,,0.1,0.1,0.109,0.1,0.0,TD = single only,0.0,TD / INT
+pretip2,CIN @ IND,Mitchell Tinsley,CIN,anytime_td,0.5,1300,,0.0,0.0,0.066,0.07142857142857142,0.0,TD = single only,0.0,TD / INT
+pretip2,CIN @ IND,Deion Burks,IND,anytime_td,0.5,1500,,0.0,0.0,0.046,0.0625,0.0,TD = single only,0.0,TD / INT
+pretip2,CIN @ IND,Quez Watkins,IND,anytime_td,0.5,2000,,0.3,0.2,0.227,0.047619047619047616,0.0,TD = single only,0.0,TD / INT
+pretip2,CIN @ IND,Joe Burrow,CIN,pass_att,35.5,-128,100.0,33.3,36.6,0.385,0.5289256198347108,23.0,,0.0,QB volume / yards
+pretip2,CIN @ IND,Anthony Richardson,IND,pass_att,30.5,-103,-124.0,29.9,29.3,0.46,0.47823563551944287,33.0,,1.0,QB volume / yards
+pretip2,CIN @ IND,Joe Burrow,CIN,pass_cmp,25.5,-114,-112.0,21.3,25.6,0.223,0.5020774472328402,17.0,,0.0,QB volume / yards
+pretip2,CIN @ IND,Anthony Richardson,IND,pass_cmp,16.5,-130,102.0,16.9,17.0,0.538,0.5330897279740154,18.0,,1.0,QB volume / yards
+pretip2,CIN @ IND,Joe Burrow,CIN,pass_int,0.5,140,-180.0,0.5,0.6,0.363,0.39325842696629215,0.0,,0.0,TD / INT
+pretip2,CIN @ IND,Anthony Richardson,IND,pass_int,0.5,-168,132.0,0.3,0.3,0.256,0.5925565555825832,4.0,,1.0,TD / INT
+pretip2,CIN @ IND,Joe Burrow,CIN,pass_tds,2.5,-139,109.0,1.8,2.3,0.266,0.5486393080395082,4.0,,1.0,TD / INT
+pretip2,CIN @ IND,Anthony Richardson,IND,pass_tds,1.5,196,-256.0,0.9,1.0,0.246,0.3196379830484126,1.0,,0.0,TD / INT
+pretip2,CIN @ IND,Joe Burrow,CIN,pass_yds,299.5,-113,-111.0,271.5,286.9,0.367,0.5021058838394474,117.0,,0.0,QB volume / yards
+pretip2,CIN @ IND,Anthony Richardson,IND,pass_yds,194.5,-111,-113.0,195.7,184.3,0.511,0.4978941161605526,203.0,,1.0,QB volume / yards
+pretip2,CIN @ IND,Ja'Marr Chase,CIN,rec_yds,98.5,-111,-113.0,103.6,92.6,0.534,0.4978941161605526,30.0,,0.0,receiving
+pretip2,CIN @ IND,Tee Higgins,CIN,rec_yds,73.5,-111,-113.0,73.9,84.1,0.503,0.4978941161605526,3.0,,0.0,receiving
+pretip2,CIN @ IND,Tyler Warren,IND,rec_yds,48.5,-113,-111.0,57.3,54.0,0.65,0.5021058838394474,83.0,,1.0,receiving
+pretip2,CIN @ IND,Anthony Gould,IND,rec_yds,31.5,-112,-112.0,39.3,37.0,0.656,0.5,53.0,low volume,1.0,receiving
+pretip2,CIN @ IND,Laquon Treadwell,IND,rec_yds,27.5,-114,-110.0,28.3,26.7,0.518,0.5042122999157539,33.0,low volume,1.0,receiving
+pretip2,CIN @ IND,Jonathan Taylor,IND,rec_yds,24.5,-108,-116.0,36.8,34.7,0.808,0.49157113958192844,3.0,low volume,0.0,receiving
+pretip2,CIN @ IND,Samaje Perine,CIN,rec_yds,23.5,-111,-113.0,10.1,13.1,0.133,0.4978941161605526,29.0,low volume,1.0,receiving
+pretip2,CIN @ IND,Mike Gesicki,CIN,rec_yds,22.5,-113,-111.0,23.5,28.6,0.52,0.5021058838394474,11.0,low volume,0.0,receiving
+pretip2,CIN @ IND,Ashton Dulin,IND,rec_yds,16.5,-108,-116.0,5.7,5.3,0.001,0.49157113958192844,23.0,low volume,1.0,receiving
+pretip2,CIN @ IND,Jack Endries,CIN,rec_yds,9.5,-107,-117.0,8.6,10.5,0.462,0.48945992664108945,12.0,low volume,1.0,receiving
+pretip2,CIN @ IND,Dohnte Meyers,CIN,rec_yds,7.5,-111,-113.0,15.2,20.1,0.695,0.4978941161605526,2.0,low volume,0.0,receiving
+pretip2,CIN @ IND,Deion Burks,IND,rec_yds,3.5,-112,-112.0,12.4,11.7,0.934,0.5,10.0,low volume,1.0,receiving
+pretip2,CIN @ IND,Ja'Marr Chase,CIN,rec,7.5,-102,-125.0,7.0,7.0,0.395,0.47614107883817425,5.0,,0.0,receiving
+pretip2,CIN @ IND,Tyler Warren,IND,rec,4.5,-148,116.0,5.6,5.7,0.611,0.5631341600901917,7.0,,1.0,receiving
+pretip2,CIN @ IND,Tee Higgins,CIN,rec,4.5,-143,112.0,4.1,5.3,0.386,0.555075435769738,1.0,,0.0,receiving
+pretip2,CIN @ IND,Jonathan Taylor,IND,rec,3.5,103,-131.0,4.0,4.0,0.532,0.46485420481757994,1.0,low volume,0.0,receiving
+pretip2,CIN @ IND,Samaje Perine,CIN,rec,3.5,104,-132.0,1.1,1.4,0.03,0.46281519310564956,3.0,low volume,0.0,receiving
+pretip2,CIN @ IND,Anthony Gould,IND,rec,2.5,-120,-107.0,2.0,2.0,0.321,0.5134353038445638,5.0,low volume,1.0,receiving
+pretip2,CIN @ IND,Laquon Treadwell,IND,rec,2.5,103,-131.0,2.3,2.3,0.401,0.46485420481757994,2.0,low volume,0.0,receiving
+pretip2,CIN @ IND,Mike Gesicki,CIN,rec,1.5,-177,138.0,1.4,2.1,0.413,0.6032996305101251,1.0,low volume,0.0,receiving
+pretip2,CIN @ IND,Jack Endries,CIN,rec,1.5,105,-133.0,1.0,1.3,0.277,0.46079303866310695,2.0,low volume,1.0,receiving
+pretip2,CIN @ IND,Ashton Dulin,IND,rec,1.5,127,-162.0,0.7,0.7,0.147,0.41604471686727856,2.0,low volume,1.0,receiving
+pretip2,CIN @ IND,Dohnte Meyers,CIN,rec,1.5,179,-232.0,1.1,1.7,0.312,0.33902458949432235,1.0,low volume,0.0,receiving
+pretip2,CIN @ IND,Deion Burks,IND,rec,0.5,-138,108.0,1.0,1.0,0.613,0.5467012037178121,1.0,low volume,1.0,receiving
+pretip2,CIN @ IND,Samaje Perine,CIN,rush_att,14.5,-106,-120.0,6.0,6.3,0.0,0.48542880932556204,20.0,low volume,1.0,rushing
+pretip2,CIN @ IND,Jonathan Taylor,IND,rush_att,13.5,-107,-119.0,14.3,16.4,0.58,0.487517163899638,13.0,,0.0,rushing
+pretip2,CIN @ IND,Anthony Richardson,IND,rush_att,8.5,-119,-107.0,7.6,6.6,0.384,0.5124828361003619,10.0,low volume,1.0,rushing
+pretip2,CIN @ IND,Seth McGowan,IND,rush_att,5.5,102,-130.0,5.4,5.2,0.481,0.46691027202598456,5.0,low volume,0.0,rushing
+pretip2,CIN @ IND,Samaje Perine,CIN,rush_yds,58.5,-111,-113.0,21.4,22.8,0.006,0.4978941161605526,137.0,low volume,1.0,rushing
+pretip2,CIN @ IND,Jonathan Taylor,IND,rush_yds,57.5,-110,-114.0,58.9,61.6,0.519,0.495787700084246,62.0,,1.0,rushing
+pretip2,CIN @ IND,Anthony Richardson,IND,rush_yds,51.5,-114,-110.0,45.8,33.2,0.402,0.5042122999157539,83.0,low volume,1.0,rushing
+pretip2,CIN @ IND,Seth McGowan,IND,rush_yds,21.5,-116,-108.0,39.9,28.9,0.818,0.5084288604180714,21.0,low volume,0.0,rushing
+pretip2,CIN @ IND,Joe Burrow,CIN,rush_yds,7.5,-110,-114.0,9.8,9.9,0.626,0.495787700084246,8.0,low volume,1.0,rushing
+pretip2,WAS @ MIN,Justin Jefferson,MIN,anytime_td,0.5,-130,,0.6,0.5,0.406,0.5652173913043479,0.0,TD = single only,0.0,TD / INT
+pretip2,WAS @ MIN,Jacory Croskey-Merritt,WAS,anytime_td,0.5,135,,0.3,0.6,0.251,0.425531914893617,1.0,TD = single only,1.0,TD / INT
+pretip2,WAS @ MIN,T.J. Hockenson,MIN,anytime_td,0.5,155,,0.4,0.4,0.305,0.3921568627450981,0.0,TD = single only,0.0,TD / INT
+pretip2,WAS @ MIN,Aaron Jones,MIN,anytime_td,0.5,160,,0.4,0.4,0.322,0.3846153846153846,0.0,TD = single only,0.0,TD / INT
+pretip2,WAS @ MIN,Jordan Mason,MIN,anytime_td,0.5,170,,0.5,0.4,0.378,0.37037037037037035,0.0,TD = single only,0.0,TD / INT
+pretip2,WAS @ MIN,Jordan Addison,MIN,anytime_td,0.5,210,,0.3,0.2,0.234,0.3225806451612903,0.0,TD = single only,0.0,TD / INT
+pretip2,WAS @ MIN,Stefon Diggs,WAS,anytime_td,0.5,270,,0.2,0.5,0.168,0.27027027027027023,0.0,TD = single only,0.0,TD / INT
+pretip2,WAS @ MIN,Antonio Williams,WAS,anytime_td,0.5,390,,0.2,0.2,0.171,0.2040816326530612,1.0,TD = single only,1.0,TD / INT
+pretip2,WAS @ MIN,Chig Okonkwo,WAS,anytime_td,0.5,425,,0.0,0.0,0.049,0.19047619047619047,0.0,TD = single only,0.0,TD / INT
+pretip2,WAS @ MIN,Jayden Daniels,WAS,anytime_td,0.5,475,,0.1,0.2,0.094,0.17391304347826086,0.0,TD = single only,0.0,TD / INT
+pretip2,WAS @ MIN,Myles Price,MIN,anytime_td,0.5,550,,0.1,0.1,0.089,0.15384615384615385,0.0,TD = single only,0.0,TD / INT
+pretip2,WAS @ MIN,Austin Ekeler,WAS,anytime_td,0.5,650,,0.1,0.1,0.134,0.13333333333333333,0.0,TD = single only,0.0,TD / INT
+pretip2,WAS @ MIN,Rachaad White,WAS,anytime_td,0.5,850,,0.1,0.2,0.109,0.10526315789473684,0.0,TD = single only,0.0,TD / INT
+pretip2,WAS @ MIN,Ben Yurosek,MIN,anytime_td,0.5,1300,,0.0,0.0,0.056,0.07142857142857142,0.0,TD = single only,0.0,TD / INT
+pretip2,WAS @ MIN,Kirk Cousins,MIN,anytime_td,0.5,1300,,0.1,0.1,0.107,0.07142857142857142,1.0,TD = single only,1.0,TD / INT
+pretip2,WAS @ MIN,Cody White,MIN,anytime_td,0.5,1400,,0.1,0.2,0.146,0.06666666666666667,0.0,TD = single only,0.0,TD / INT
+pretip2,WAS @ MIN,Ben Sinnott,WAS,anytime_td,0.5,1700,,0.0,0.1,0.063,0.05555555555555555,0.0,TD = single only,0.0,TD / INT
+pretip2,WAS @ MIN,DeeJay Dallas,MIN,anytime_td,0.5,2500,,0.0,0.0,0.043,0.038461538461538464,0.0,TD = single only,0.0,TD / INT
+pretip2,WAS @ MIN,Tai Felton,MIN,anytime_td,0.5,3500,,0.0,0.0,0.046,0.027777777777777776,0.0,TD = single only,0.0,TD / INT
+pretip2,WAS @ MIN,Colson Yankoff,WAS,anytime_td,0.5,4000,,0.0,0.0,0.049,0.024390243902439025,0.0,TD = single only,0.0,TD / INT
+pretip2,WAS @ MIN,Kirk Cousins,MIN,pass_att,33.5,100,-127.0,42.6,35.8,0.888,0.47193347193347185,36.0,edge too big: check role/news,1.0,QB volume / yards
+pretip2,WAS @ MIN,Jayden Daniels,WAS,pass_att,29.5,-105,-121.0,23.7,28.8,0.167,0.4833368048323266,19.0,,0.0,QB volume / yards
+pretip2,WAS @ MIN,Kirk Cousins,MIN,pass_cmp,22.5,-128,100.0,29.7,23.7,0.925,0.5289256198347108,27.0,edge too big: check role/news,1.0,QB volume / yards
+pretip2,WAS @ MIN,Jayden Daniels,WAS,pass_cmp,17.5,-124,-103.0,15.1,19.0,0.297,0.5217643644805572,13.0,,0.0,QB volume / yards
+pretip2,WAS @ MIN,Jayden Daniels,WAS,pass_int,0.5,-101,-126.0,0.8,0.5,0.561,0.47404053829539783,0.0,,0.0,TD / INT
+pretip2,WAS @ MIN,Kirk Cousins,MIN,pass_int,0.5,-151,118.0,1.4,1.1,0.756,0.5673756420421249,1.0,edge too big: check role/news,1.0,TD / INT
+pretip2,WAS @ MIN,Kirk Cousins,MIN,pass_tds,1.5,-139,109.0,2.3,1.9,0.667,0.5486393080395082,0.0,,0.0,TD / INT
+pretip2,WAS @ MIN,Jayden Daniels,WAS,pass_tds,0.5,-205,159.0,0.6,1.2,0.44,0.6351456426819786,1.0,,1.0,TD / INT
+pretip2,WAS @ MIN,Kirk Cousins,MIN,pass_yds,245.5,-111,-113.0,308.9,258.5,0.809,0.4978941161605526,231.0,edge too big: check role/news,0.0,QB volume / yards
+pretip2,WAS @ MIN,Jayden Daniels,WAS,pass_yds,182.5,-112,-112.0,149.5,201.7,0.278,0.5,218.0,,1.0,QB volume / yards
+pretip2,WAS @ MIN,Justin Jefferson,MIN,rec_yds,80.5,-113,-111.0,119.0,98.3,0.739,0.5021058838394474,59.0,edge too big: check role/news,0.0,receiving
+pretip2,WAS @ MIN,Jordan Addison,MIN,rec_yds,50.5,-110,-114.0,64.1,57.3,0.664,0.495787700084246,24.0,,0.0,receiving
+pretip2,WAS @ MIN,T.J. Hockenson,MIN,rec_yds,48.5,-114,-110.0,59.1,55.2,0.673,0.5042122999157539,54.0,,1.0,receiving
+pretip2,WAS @ MIN,Antonio Williams,WAS,rec_yds,41.5,-111,-113.0,47.0,49.0,0.581,0.4978941161605526,103.0,low volume,1.0,receiving
+pretip2,WAS @ MIN,Stefon Diggs,WAS,rec_yds,41.5,-110,-114.0,48.7,55.1,0.638,0.495787700084246,7.0,,0.0,receiving
+pretip2,WAS @ MIN,Chig Okonkwo,WAS,rec_yds,31.5,-114,-110.0,24.2,37.3,0.341,0.5042122999157539,26.0,low volume,0.0,receiving
+pretip2,WAS @ MIN,Aaron Jones,MIN,rec_yds,16.5,-113,-111.0,25.9,19.5,0.78,0.5021058838394474,24.0,low volume,1.0,receiving
+pretip2,WAS @ MIN,Myles Price,MIN,rec_yds,13.5,-112,-112.0,22.8,23.8,0.732,0.5,23.0,low volume,1.0,receiving
+pretip2,WAS @ MIN,Austin Ekeler,WAS,rec_yds,6.5,-119,-105.0,5.5,8.6,0.434,0.5147710487444609,16.0,low volume,1.0,receiving
+pretip2,WAS @ MIN,Rachaad White,WAS,rec_yds,5.5,-121,-104.0,12.5,15.5,0.729,0.5178316690442226,22.0,low volume,1.0,receiving
+pretip2,WAS @ MIN,Jacory Croskey-Merritt,WAS,rec_yds,3.5,-109,-115.0,2.8,4.0,0.444,0.4936802190857383,14.0,low volume,1.0,receiving
+pretip2,WAS @ MIN,Ben Yurosek,MIN,rec_yds,0.5,-109,-115.0,14.6,11.2,0.939,0.4936802190857383,0.0,low volume,0.0,receiving
+pretip2,WAS @ MIN,Jordan Mason,MIN,rec_yds,0.5,-109,-115.0,1.7,1.7,0.752,0.4936802190857383,13.0,low volume,1.0,receiving
+pretip2,WAS @ MIN,Cody White,MIN,rec_yds,0.5,117,-147.0,6.0,5.3,0.844,0.4364034700259722,23.0,low volume,1.0,receiving
+pretip2,WAS @ MIN,Justin Jefferson,MIN,rec,7.5,109,-139.0,10.3,8.7,0.706,0.4513606919604918,6.0,edge too big: check role/news,0.0,receiving
+pretip2,WAS @ MIN,T.J. Hockenson,MIN,rec,4.5,-125,-102.0,5.9,5.2,0.64,0.5238589211618258,6.0,,1.0,receiving
+pretip2,WAS @ MIN,Stefon Diggs,WAS,rec,3.5,-163,127.0,4.2,4.7,0.567,0.584524731046903,1.0,,0.0,receiving
+pretip2,WAS @ MIN,Antonio Williams,WAS,rec,3.5,-149,117.0,4.0,4.0,0.527,0.5649363129662957,5.0,low volume,1.0,receiving
+pretip2,WAS @ MIN,Jordan Addison,MIN,rec,3.5,-146,114.0,5.8,5.0,0.759,0.5594871427548169,5.0,edge too big: check role/news,1.0,receiving
+pretip2,WAS @ MIN,Chig Okonkwo,WAS,rec,3.5,-107,-119.0,2.8,3.7,0.31,0.487517163899638,2.0,low volume,0.0,receiving
+pretip2,WAS @ MIN,Aaron Jones,MIN,rec,2.5,101,-128.0,3.0,2.3,0.546,0.4698318496538082,3.0,low volume,1.0,receiving
+pretip2,WAS @ MIN,Myles Price,MIN,rec,1.5,-115,-111.0,3.0,2.8,0.756,0.5041554124246832,1.0,low volume,0.0,receiving
+pretip2,WAS @ MIN,Austin Ekeler,WAS,rec,1.5,107,-136.0,1.1,1.6,0.31,0.456021023342093,1.0,low volume,0.0,receiving
+pretip2,WAS @ MIN,Rachaad White,WAS,rec,1.5,151,-194.0,1.5,2.0,0.421,0.3764693830511947,1.0,low volume,0.0,receiving
+pretip2,WAS @ MIN,Jacory Croskey-Merritt,WAS,rec,0.5,-231,179.0,0.8,1.0,0.557,0.6606833488810752,1.0,low volume,1.0,receiving
+pretip2,WAS @ MIN,Jordan Mason,MIN,rec,0.5,-129,101.0,0.8,0.7,0.523,0.5310164041860369,2.0,low volume,1.0,receiving
+pretip2,WAS @ MIN,Ben Yurosek,MIN,rec,0.5,-118,-108.0,1.3,1.0,0.707,0.510397604391948,0.0,low volume,0.0,receiving
+pretip2,WAS @ MIN,Cody White,MIN,rec,0.5,113,-144.0,0.8,0.7,0.523,0.44305636257989545,2.0,low volume,1.0,receiving
+pretip2,WAS @ MIN,Jacory Croskey-Merritt,WAS,rush_att,14.5,104,-133.0,13.4,13.5,0.345,0.4620082487309644,23.0,,1.0,rushing
+pretip2,WAS @ MIN,Jordan Mason,MIN,rush_att,12.5,-104,-122.0,11.9,11.7,0.412,0.4812406203101551,10.0,low volume,0.0,rushing
+pretip2,WAS @ MIN,Aaron Jones,MIN,rush_att,9.5,-116,-110.0,9.4,8.7,0.471,0.5062344139650873,13.0,low volume,1.0,rushing
+pretip2,WAS @ MIN,Jayden Daniels,WAS,rush_att,4.5,-153,119.0,5.4,5.8,0.688,0.5697791079293282,4.0,low volume,0.0,rushing
+pretip2,WAS @ MIN,Jacory Croskey-Merritt,WAS,rush_yds,49.5,-114,-110.0,57.1,51.6,0.603,0.5042122999157539,128.0,,1.0,rushing
+pretip2,WAS @ MIN,Jordan Mason,MIN,rush_yds,46.5,-115,-109.0,38.6,45.6,0.315,0.5063197809142617,52.0,low volume,1.0,rushing
+pretip2,WAS @ MIN,Aaron Jones,MIN,rush_yds,33.5,-115,-109.0,32.9,34.3,0.482,0.5063197809142617,71.0,low volume,1.0,rushing
+pretip2,WAS @ MIN,Jayden Daniels,WAS,rush_yds,26.5,-113,-111.0,35.4,38.5,0.654,0.5021058838394474,7.0,low volume,0.0,rushing
+pretip2,WAS @ MIN,Austin Ekeler,WAS,rush_yds,15.5,-112,-112.0,19.7,21.5,0.65,0.5,9.0,low volume,0.0,rushing
+pretip2,WAS @ MIN,Rachaad White,WAS,rush_yds,4.5,-111,-113.0,16.5,23.7,0.834,0.4978941161605526,0.0,low volume,0.0,rushing
+pretip2,WAS @ MIN,Kirk Cousins,MIN,rush_yds,0.5,-106,-118.0,2.1,2.5,0.722,0.4873460435296103,1.0,low volume,1.0,rushing

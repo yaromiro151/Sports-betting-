@@ -1,0 +1,79 @@
+== 1. Dec 26 boards
+
+board 11:47: 'Out' with a questionable-type note: [('Caleb Wilson', np.float64(30.7)), ('Tarik Biberovic', nan), ('Karlo Matkovic', np.float64(16.0)), ('Bennedict Mathurin', np.float64(14.5)), ('Collin Gillespie', np.float64(25.7)), ('Jakob Poeltl', np.float64(25.9))]
+  reproduction: 317 props, mean equal on 314, usage equal on 313
+  props with a changed mean factor: 52 (19 players, teams ['CHI', 'NO', 'PHX', 'TOR']); max mean change 1.4; staked sides before 1, after 1
+  graded 52: abs error of the mean, as priced 2.575, fixed 2.612; sum of finals / means 0.993 -> 0.995
+      player team stat  line  over  under  mu  mu_fix  usage  usage_fix  model_over  model_over_fix  so_old  so_fix  su_old  su_fix  final
+Allen Graves  TOR  pts   8.5  -103   -123 5.6     5.6  1.014      1.021       0.137            0.14       0       0       1       1    9.0
+
+board -pretip: 'Out' with a questionable-type note: [('Caleb Wilson', np.float64(30.7)), ('Tarik Biberovic', nan), ('Karlo Matkovic', np.float64(16.0)), ('Bennedict Mathurin', np.float64(14.5)), ('Collin Gillespie', np.float64(25.7)), ('Jakob Poeltl', np.float64(25.9)), ('Deandre Ayton', np.float64(12.8))]
+  reproduction: 316 props, mean equal on 313, usage equal on 312
+  props with a changed mean factor: 52 (19 players, teams ['CHI', 'NO', 'PHX', 'TOR']); max mean change 1.4; staked sides before 1, after 1
+  graded 52: abs error of the mean, as priced 2.575, fixed 2.612; sum of finals / means 0.993 -> 0.995
+      player team stat  line  over  under  mu  mu_fix  usage  usage_fix  model_over  model_over_fix  so_old  so_fix  su_old  su_fix  final
+Allen Graves  TOR  pts   8.5  -103   -123 5.6     5.6  1.014      1.021       0.137            0.14       0       0       1       1    9.0
+
+board -pretip2: 'Out' with a questionable-type note: [('Caleb Wilson', np.float64(30.7)), ('Tarik Biberovic', nan), ('Karlo Matkovic', np.float64(16.0)), ('Bennedict Mathurin', np.float64(14.5)), ('Collin Gillespie', np.float64(25.7)), ('Jakob Poeltl', np.float64(25.9)), ('Deandre Ayton', np.float64(12.8))]
+  reproduction: 241 props, mean equal on 227, usage equal on 223
+  props with a changed mean factor: 55 (19 players, teams ['CHI', 'NO', 'PHX', 'TOR']); max mean change 1.4; staked sides before 1, after 1
+  graded 55: abs error of the mean, as priced 2.447, fixed 2.484; sum of finals / means 0.999 -> 1.001
+      player team stat  line  over  under  mu  mu_fix  usage  usage_fix  model_over  model_over_fix  so_old  so_fix  su_old  su_fix  final
+Allen Graves  TOR  pts   8.5  -105   -121 5.6     5.6  1.014      1.021       0.137            0.14       0       0       1       1    9.0
+
+== 2. pooled ESPN Out by its own note
+all, note out: played 4 of 539
+all, note questionable/probable/doubtful: played 22 of 34
+15+ min, note out: played 3 of 296
+15+ min, note questionable/probable/doubtful: played 18 of 22
+by official status (soft notes):
+              sum  size
+official               
+Available      11    14
+Doubtful        0     2
+Probable        2     4
+Questionable    9    13
+not listed      0     1
+by official status (note says out):
+              sum  size
+official               
+Available       1     1
+Out             0   533
+Questionable    0     1
+not listed      3     4
+
+== 1b. where the re-price didn't match the saved -pretip2 usage
+       n  usage  saved
+team                  
+CHI   14   1.01  1.038
+LAC    4   1.00  1.036
+
+== 3. three ways to read who is out, every night with both sources and a board (last snapshot of the day)
+nights: {'2026-12-15': 99, '2026-12-16': 600, '2026-12-17': 153, '2026-12-18': 516, '2026-12-19': 179, '2026-12-20': 402, '2026-12-21': 358, '2026-12-22': 126, '2026-12-23': 602, '2026-12-25': 210, '2026-12-26': 308}
+ESPN -> note, props that change: 177 props, 15 team-games; abs error 2.589 -> 2.601 (diff +0.012, 95% by team-game -0.014 to +0.035); finals / means 1.009 -> 1.016; Brier 0.2551 -> 0.2555
+    2026-12-20: 40 props, 3 team-games; abs error 2.333 -> 2.323 (diff -0.010, 95% by team-game -0.050 to +0.029); finals / means 1.161 -> 1.156; Brier 0.2778 -> 0.2780
+    2026-12-21: 11 props, 2 team-games; abs error 2.191 -> 2.245 (diff +0.055, 95% by team-game -0.200 to +0.080); finals / means 1.054 -> 1.065; Brier 0.3284 -> 0.3305
+    2026-12-22: 8 props, 1 team-games; abs error 4.888 -> 4.888 (diff +0.000, 95% by team-game +0.000 to +0.000); finals / means 1.188 -> 1.210; Brier 0.3036 -> 0.3077
+    2026-12-23: 52 props, 4 team-games; abs error 2.619 -> 2.619 (diff -0.000, 95% by team-game -0.064 to +0.041); finals / means 0.876 -> 0.890; Brier 0.2336 -> 0.2296
+    2026-12-25: 14 props, 1 team-games; abs error 2.257 -> 2.257 (diff +0.000, 95% by team-game +0.000 to +0.000); finals / means 0.954 -> 0.965; Brier 0.2090 -> 0.2138
+    2026-12-26: 52 props, 4 team-games; abs error 2.575 -> 2.612 (diff +0.037, 95% by team-game -0.006 to +0.070); finals / means 0.993 -> 0.995; Brier 0.2484 -> 0.2513
+      stake flips: 2026-12-23 Allen Graves pts 8.5 over/under staked (False, False) -> (False, True) final 3.0
+  staked sides that flip at the coded weight: 1
+ESPN -> official, props that change: 175 props, 15 team-games; abs error 2.619 -> 2.635 (diff +0.017, 95% by team-game -0.009 to +0.039); finals / means 1.021 -> 1.025; Brier 0.2503 -> 0.2518
+    2026-12-16: 8 props, 1 team-games; abs error 2.875 -> 2.950 (diff +0.075, 95% by team-game +0.075 to +0.075); finals / means 1.199 -> 1.202; Brier 0.2545 -> 0.2727
+    2026-12-18: 1 props, 1 team-games; abs error 1.200 -> 1.200 (diff +0.000, 95% by team-game +0.000 to +0.000); finals / means 1.316 -> 1.316; Brier 0.2411 -> 0.2362
+    2026-12-20: 40 props, 3 team-games; abs error 2.333 -> 2.323 (diff -0.010, 95% by team-game -0.050 to +0.029); finals / means 1.161 -> 1.156; Brier 0.2778 -> 0.2780
+    2026-12-22: 8 props, 1 team-games; abs error 4.888 -> 4.888 (diff +0.000, 95% by team-game +0.000 to +0.000); finals / means 1.188 -> 1.210; Brier 0.3036 -> 0.3077
+    2026-12-23: 52 props, 4 team-games; abs error 2.619 -> 2.619 (diff -0.000, 95% by team-game -0.064 to +0.041); finals / means 0.876 -> 0.890; Brier 0.2336 -> 0.2296
+    2026-12-25: 14 props, 1 team-games; abs error 2.257 -> 2.257 (diff +0.000, 95% by team-game +0.000 to +0.000); finals / means 0.954 -> 0.965; Brier 0.2090 -> 0.2138
+    2026-12-26: 52 props, 4 team-games; abs error 2.575 -> 2.627 (diff +0.052, 95% by team-game +0.033 to +0.075); finals / means 0.993 -> 0.987; Brier 0.2484 -> 0.2526
+      stake flips: 2026-12-23 Allen Graves pts 8.5 over/under staked (False, False) -> (False, True) final 3.0
+  staked sides that flip at the coded weight: 1
+
+== 4. false fresh absences: 'Out' with a soft note, 25+ minute regular who played one of the team's last 2 games
+       sum  size
+soft            
+False    0    66
+True     1     1
+       day         player team  soft  played official
+2026-12-25 Draymond Green   GS  True    True Probable

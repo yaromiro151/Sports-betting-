@@ -1,0 +1,74 @@
+ESPN box vs nflverse week 16 (3 games): 42 ESPN players with a stat, 58 nflverse rows; stat differences: 0
+
+== daily1226: {'n': 18.0, 'W': 8.0, 'L': 10.0, 'units': -1.75, 'exp_W_DK': 7.38, 'exp_W_model': 13.17}; without TDs: {'n': 15.0, 'W': 8.0, 'L': 7.0, 'units': 1.25, 'exp_W_DK': 7.23, 'exp_W_model': 12.67}
+sport      game             player       stat  side  line  price    mu  model_p  dk_nv  final  off_snaps result  profit
+  nfl CIN @ IND       Quez Watkins anytime_td  over   0.5 2500.0   0.3    0.227  0.038    0.0        6.0      L  -1.000
+  nfl CIN @ IND Anthony Richardson   pass_int under   0.5  125.0   0.3    0.744  0.419    4.0       63.0      L  -1.000
+  nfl CIN @ IND    Jonathan Taylor    rec_yds  over  23.5 -116.0  36.8    0.826  0.508    3.0       46.0      L  -1.000
+  nfl CIN @ IND       Ashton Dulin    rec_yds under  15.5 -108.0   5.7    0.998  0.492   23.0       35.0      L  -1.000
+  nfl CIN @ IND        Deion Burks    rec_yds  over   2.5 -113.0  12.4    0.953  0.502   10.0       34.0      W   0.885
+  nfl CIN @ IND       Seth McGowan   rush_yds  over  20.5 -116.0  39.9    0.831  0.508   21.0       22.0      W   0.862
+  nfl WAS @ MIN         Cody White anytime_td  over   0.5 1200.0   0.1    0.146  0.077    0.0       22.0      L  -1.000
+  nfl WAS @ MIN         John Bates anytime_td  over   0.5 2500.0   0.1    0.124  0.038    0.0       48.0      L  -1.000
+  nfl WAS @ MIN       Kirk Cousins   pass_att  over  34.5 -102.0  42.6    0.860  0.476   36.0       66.0      W   0.980
+  nfl WAS @ MIN     Jayden Daniels   pass_att under  29.5 -107.0  23.7    0.833  0.488   19.0       58.0      W   0.935
+  nfl WAS @ MIN       Kirk Cousins   pass_cmp  over  23.5 -105.0  29.7    0.893  0.483   27.0       66.0      W   0.952
+  nfl WAS @ MIN       Kirk Cousins   pass_yds  over 246.5 -112.0 308.9    0.805  0.500  231.0       66.0      L  -1.000
+  nfl WAS @ MIN      Jaden Bradley    rec_yds under   9.5 -118.0   5.6    0.834  0.513    0.0        3.0      W   0.847
+  nfl WAS @ MIN        Ben Yurosek    rec_yds  over   0.5 -112.0  14.6    0.939  0.500    0.0       34.0      L  -1.000
+  nfl WAS @ MIN         Cody White    rec_yds  over   0.5  106.0   6.0    0.844  0.460   23.0       22.0      W   1.060
+  nfl WAS @ MIN      Van Jefferson        rec under   0.5  173.0   0.5    0.617  0.346    0.0       15.0      W   1.730
+  nfl WAS @ MIN      Rachaad White   rush_yds  over   4.5 -119.0  16.5    0.834  0.514    0.0        5.0      L  -1.000
+  nba TOR @ ORL       Allen Graves        pts under   8.5 -123.0   5.6    0.863  0.521    9.0        NaN      L  -1.000
+
+== pretip1226: {'n': 4.0, 'W': 1.0, 'L': 3.0, 'units': -2.2, 'exp_W_DK': 2.04, 'exp_W_model': 3.65}; without TDs: {'n': 4.0, 'W': 1.0, 'L': 3.0, 'units': -2.2, 'exp_W_DK': 2.04, 'exp_W_model': 3.65}
+sport      game          player stat  side  line  price  mu  model_p  dk_nv  final  off_snaps result  profit
+  nba POR @ WSH      Will Riley  pts under  12.5 -114.0 6.6    0.966  0.502   24.0        NaN      L    -1.0
+  nba POR @ WSH Bilal Coulibaly  pts under  10.5 -125.0 6.8    0.885  0.524    0.0        NaN      W     0.8
+  nba POR @ WSH      Will Riley  reb under   3.5 -113.0 1.4    0.933  0.497    9.0        NaN      L    -1.0
+  nba TOR @ ORL    Allen Graves  pts under   8.5 -123.0 5.6    0.863  0.521    9.0        NaN      L    -1.0
+
+== pretip2_1226: {'n': 20.0, 'W': 6.0, 'L': 14.0, 'units': -7.74, 'exp_W_DK': 8.41, 'exp_W_model': 15.35}; without TDs: {'n': 17.0, 'W': 6.0, 'L': 11.0, 'units': -4.74, 'exp_W_DK': 8.27, 'exp_W_model': 14.85}
+sport      game             player       stat  side  line  price    mu  model_p  dk_nv  final  off_snaps result  profit
+  nfl CIN @ IND       Quez Watkins anytime_td  over   0.5 2000.0   0.3    0.227  0.048    0.0        6.0      L  -1.000
+  nfl CIN @ IND         DJ Giddens anytime_td  over   0.5 4000.0   0.0    0.089  0.024    NaN        NaN   VOID     NaN
+  nfl CIN @ IND Anthony Richardson   pass_int under   0.5  132.0   0.3    0.744  0.407    4.0       63.0      L  -1.000
+  nfl CIN @ IND    Jonathan Taylor    rec_yds  over  24.5 -108.0  36.8    0.808  0.492    3.0       46.0      L  -1.000
+  nfl CIN @ IND      Samaje Perine    rec_yds under  23.5 -113.0  10.1    0.867  0.502   29.0       44.0      L  -1.000
+  nfl CIN @ IND       Ashton Dulin    rec_yds under  16.5 -116.0   5.7    0.999  0.508   23.0       35.0      L  -1.000
+  nfl CIN @ IND        Deion Burks    rec_yds  over   3.5 -112.0  12.4    0.934  0.500   10.0       34.0      W   0.893
+  nfl CIN @ IND      Samaje Perine        rec under   3.5 -132.0   1.1    0.970  0.537    3.0       44.0      W   0.758
+  nfl CIN @ IND      Samaje Perine   rush_att under  14.5 -120.0   6.0    1.000  0.515   20.0       44.0      L  -1.000
+  nfl CIN @ IND      Samaje Perine   rush_yds under  58.5 -113.0  21.4    0.994  0.502  137.0       44.0      L  -1.000
+  nfl CIN @ IND       Seth McGowan   rush_yds  over  21.5 -116.0  39.9    0.818  0.508   21.0       22.0      L  -1.000
+  nfl WAS @ MIN         Cody White anytime_td  over   0.5 1400.0   0.1    0.146  0.067    0.0       22.0      L  -1.000
+  nfl WAS @ MIN         John Bates anytime_td  over   0.5 3500.0   0.1    0.124  0.028    0.0       48.0      L  -1.000
+  nfl WAS @ MIN      Jeshaun Jones anytime_td  over   0.5 5500.0   0.0    0.072  0.018    NaN        NaN   VOID     NaN
+  nfl WAS @ MIN       Kirk Cousins   pass_att  over  33.5  100.0  42.6    0.888  0.472   36.0       66.0      W   1.000
+  nfl WAS @ MIN       Kirk Cousins   pass_cmp  over  22.5 -128.0  29.7    0.925  0.529   27.0       66.0      W   0.781
+  nfl WAS @ MIN       Kirk Cousins   pass_yds  over 245.5 -111.0 308.9    0.809  0.498  231.0       66.0      L  -1.000
+  nfl WAS @ MIN        Ben Yurosek    rec_yds  over   0.5 -109.0  14.6    0.939  0.494    0.0       34.0      L  -1.000
+  nfl WAS @ MIN         Cody White    rec_yds  over   0.5  117.0   6.0    0.844  0.436   23.0       22.0      W   1.170
+  nfl WAS @ MIN      Van Jefferson        rec under   0.5  166.0   0.5    0.617  0.356    0.0       15.0      W   1.660
+  nfl WAS @ MIN      Rachaad White   rush_yds  over   4.5 -111.0  16.5    0.834  0.498    0.0        5.0      L  -1.000
+  nba TOR @ ORL       Allen Graves        pts under   8.5 -121.0   5.6    0.863  0.517    9.0        NaN      L  -1.000
+
+== distinct sides (first verdict, 11:47 first): 34: {'n': 32.0, 'W': 13.0, 'L': 19.0, 'units': -6.52, 'exp_W_DK': 14.47, 'exp_W_model': 25.97}
+   nba: {'n': 4.0, 'W': 1.0, 'L': 3.0, 'units': -2.2, 'exp_W_DK': 2.04, 'exp_W_model': 3.65}; without TDs {'n': 4.0, 'W': 1.0, 'L': 3.0, 'units': -2.2, 'exp_W_DK': 2.04, 'exp_W_model': 3.65}; TDs {'n': 0.0, 'W': 0.0, 'L': 0.0, 'units': 0.0, 'exp_W_DK': 0.0, 'exp_W_model': 0.0}
+   nfl: {'n': 28.0, 'W': 12.0, 'L': 16.0, 'units': -4.32, 'exp_W_DK': 12.43, 'exp_W_model': 22.32}; without TDs {'n': 25.0, 'W': 12.0, 'L': 13.0, 'units': -1.32, 'exp_W_DK': 12.27, 'exp_W_model': 21.82}; TDs {'n': 3.0, 'W': 0.0, 'L': 3.0, 'units': -3.0, 'exp_W_DK': 0.15, 'exp_W_model': 0.5}
+
+by flag (distinct sides; a side can carry several):
+  TD single only: {'n': 3.0, 'W': 0.0, 'L': 3.0, 'units': -3.0, 'exp_W_DK': 0.15, 'exp_W_model': 0.5}
+  raw edge (BLOCK): {'n': 20.0, 'W': 9.0, 'L': 11.0, 'units': -2.79, 'exp_W_DK': 9.53, 'exp_W_model': 16.84}
+  raw edge (WARN): {'n': 10.0, 'W': 4.0, 'L': 6.0, 'units': -1.73, 'exp_W_DK': 4.82, 'exp_W_model': 8.86}
+  line vs season: {'n': 15.0, 'W': 5.0, 'L': 10.0, 'units': -5.51, 'exp_W_DK': 7.56, 'exp_W_model': 13.74}
+  model vs line: {'n': 19.0, 'W': 7.0, 'L': 12.0, 'units': -5.9, 'exp_W_DK': 9.58, 'exp_W_model': 17.23}
+  market check: {'n': 7.0, 'W': 2.0, 'L': 5.0, 'units': -3.24, 'exp_W_DK': 3.45, 'exp_W_model': 6.04}
+  rule: low volume / edge too big: {'n': 15.0, 'W': 8.0, 'L': 7.0, 'units': 0.41, 'exp_W_DK': 7.45, 'exp_W_model': 12.97}
+  role changed: {'n': 3.0, 'W': 0.0, 'L': 3.0, 'units': -3.0, 'exp_W_DK': 1.52, 'exp_W_model': 2.76}
+  bet type off: {'n': 4.0, 'W': 1.0, 'L': 3.0, 'units': -2.2, 'exp_W_DK': 2.04, 'exp_W_model': 3.65}
+
+NFL BLOCKs, Dec 19-26: 100.0-155.0, -17.70u (255.0); TDs 10.0-53.0, +3.45u (63.0); without TDs 90.0-102.0, -21.15u (192.0)
+verdict ('nba', 'BLOCK') {'n': 4.0, 'W': 1.0, 'L': 3.0, 'units': -2.2, 'exp_W_DK': 2.04, 'exp_W_model': 3.65}
+verdict ('nfl', 'BLOCK') {'n': 26.0, 'W': 10.0, 'L': 16.0, 'units': -6.98, 'exp_W_DK': 11.59, 'exp_W_model': 20.87}
+verdict ('nfl', 'WARN') {'n': 2.0, 'W': 2.0, 'L': 0.0, 'units': 2.66, 'exp_W_DK': 0.83, 'exp_W_model': 1.45}
