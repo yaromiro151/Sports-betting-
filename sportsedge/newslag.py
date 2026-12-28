@@ -76,7 +76,7 @@ def flips(prev: dict, cur: dict, known: dict, listed_only: bool) -> list[tuple[s
 
 def merge_known(espn: dict, official: dict) -> dict:
     """The starting picture: the official report where it lists a player, else ESPN. ESPN lists some questionable
-    players as Out (23 of 33 such players played, Dec 27 review); starting them as out would miss a later ruling."""
+    players as Out (16 of 26 such players played, Dec 15-27); starting them as out would miss a later ruling."""
     return {**espn, **official}
 
 

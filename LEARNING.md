@@ -966,3 +966,32 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 - **Rotowire minutes:** 4.98 against 4.67 for the last 10 (870).
 - **No new mistakes, no proposals, no code change. Nothing changed:** stakes, caps, weights, bet types and every BLOCK as
   set on Dec 27.
+
+## Review 2026-12-28
+- Graded bets: 613; model weight 0.10 -> 0.10 (best fit 0.10 on 475 bets); bankroll $552 vs peak $552 (100%) -> stakes x1.0
+- No changes: not enough new evidence.
+
+## Learning coach review 2026-12-28 (Sun Dec 27: 12 NBA, 9 NFL; full write-up: history/reviews/2026-12-28.md)
+- **Fun-mode bet 1 won:** Durant U3.5 ast (3), $111 at -102, bank $552.16 (7-8). Process right (fair 51.8% then 51.9%
+  against 50.5% paid). The user hasn't confirmed the bet or the price. The two picks it replaced would have won too (Clingan
+  U11.5 reb: 10; Hart O4.5 ast: 6); both drops were right. The two shortlists as if bet: 3-5 and 7-7.
+- **As if bet, the 12 model sides went 4-6, -2.10u** (2 VOID), all BLOCK. Five of six losses were old roles the market had.
+  The fresh-absence BLOCK's first night: 2-2. NBA BLOCKs Dec 6-27: 166-189, -48.82u on 311 priced (fun-mode sides left out).
+- **Three mistakes, no cost, all coded (268 tests pass):**
+  - **#79: the injury-source record graded players a source had already dropped.** ESPN "Out" really played 17 of 647, not 30
+    of 661; clear disagreements, official right 15 of 18, not 55 of 62 (13 of 14 when decision 2 was made, not 51 of 55).
+    ESPN "Out" with a note that agrees: 0 of 618; with a questionable-type note 17 of 29. The pricing tests never used those
+    rows. **This replaces every earlier ESPN count in this log.** Decision 2 (WARN only) stands.
+  - **#80: the over WAIT for a returning teammate went quiet once he was cleared.** New WARN `cleared teammate`. DK prices
+    these returns: overs 48.6% against 49.4% (1,452 props, 85 team-games).
+  - **#81: the official-report WARN named a traded-away player** (Hachimura) as a teammate.
+- **Halftime:** 12 of 12 games. Playbook overs at $0 went 4-4, -0.50u; since the minutes blend 29-31, -6.98u (60). Score
+  filter up 6+: 52 lines, 36-16, +27% (+4% to +50%), +12% with the build sample (-8% to +32%). Down 6+ reached 30: 11-19,
+  -33% (-69% to -1%); that BLOCK is right.
+- **Live model:** 0.2484 against DK's 0.2406 (446). Pooled Dec 16-27, 3,410 lines: 0.2525 against 0.2438, best weight 0.14.
+- **NFL model vs DK:** 3,235 props, 16 slates, best weight 0.00 (0.00-0.05).
+- **Rotowire minutes:** 5.00 against 5.30 last night (113), 4.98 against 4.74 pooled (983). Stays out.
+- **Official list in pricing:** 200 props, 17 team-games, average miss 2.602 to 2.620 (-0.005 to +0.037). Re-test at 30.
+- **News-speed test, day 1:** 16 items, 192 of 240 credits, T1 3-2 (5), T2 17-18 (35). Mechanics sound; one stale starting
+  status (Grayson Allen, no bet from it) and one ruling just before the watch began (Naz Reid). No conclusion.
+- **No proposals. Nothing loosened:** stakes, caps, weights, bet types and every BLOCK as set on Dec 27.

@@ -1,0 +1,26 @@
+== 11:47 sides, 16:53Z lists
+  Luke Kornet ast under 1.5: WARN official injury report (0h old) has teammate Victor Wembanyama Doubtful (35 min); ESPN has him Day-To-Day: his minutes may be priced wrong
+  Luke Kornet ast under 1.5: WARN no official injury report yet from ATL: "not listed" proves nothing. Hold until it's filed, then re-run the news snapshot and this check
+  Dylan Harper pts under 23.5: WARN official injury report (0h old) has teammate Victor Wembanyama Doubtful (35 min); ESPN has him Day-To-Day: his minutes may be priced wrong
+  Dylan Harper pts under 23.5: WARN no official injury report yet from ATL: "not listed" proves nothing. Hold until it's filed, then re-run the news snapshot and this check
+  Luke Kornet pts under 6.5: WARN official injury report (0h old) has teammate Victor Wembanyama Doubtful (35 min); ESPN has him Day-To-Day: his minutes may be priced wrong
+  Luke Kornet pts under 6.5: WARN no official injury report yet from ATL: "not listed" proves nothing. Hold until it's filed, then re-run the news snapshot and this check
+  Isaiah Joe reb under 2.5: WARN no official injury report yet from POR or DET: "not listed" proves nothing. Hold until it's filed, then re-run the news snapshot and this check
+  Brandon Ingram pts under 18.5: WARN no official injury report yet from LAC: "not listed" proves nothing. Hold until it's filed, then re-run the news snapshot and this check
+  Keaton Wagler pts under 14.5: WARN no official injury report yet from LAC: "not listed" proves nothing. Hold until it's filed, then re-run the news snapshot and this check
+  Baba Miller pts under 10.5: WARN no official injury report yet from LAC: "not listed" proves nothing. Hold until it's filed, then re-run the news snapshot and this check
+  Quentin Grimes pts under 18.5: WARN official injury report (0h old) has teammate Luka Doncic Doubtful (36 min); ESPN has him Day-To-Day: his minutes may be priced wrong
+  Quentin Grimes pts under 18.5: WARN no official injury report yet from MEM: "not listed" proves nothing. Hold until it's filed, then re-run the news snapshot and this check
+== fun-mode list, 20:07Z lists
+  Josh Hart ast over 4.5: WARN official injury report (0h old) has teammate Landry Shamet Questionable (30 min); ESPN has him Out: his minutes may be priced wrong
+  Josh Hart ast over 4.5: WAIT teammate Landry Shamet questionable (30 min) sat the last game: if he returns, the minutes this over depends on drop; wait for his status
+  Tari Eason reb over 5.5: WARN cleared teammate: Jabari Smith Jr. (32 min) sat the last 1 and isn't listed out: he's likely back, so the minutes this over depends on drop. Over 5.5: 15 of 29 with him, 1 of 1 without. Price it from the games 
+  Karl-Anthony Towns 3pm under 1.5: WARN official injury report (0h old) has teammate Landry Shamet Questionable (30 min); ESPN has him Out: his minutes may be priced wrong
+  AJ Dybantsa ast over 3.5: WARN cleared teammate: Anthony Davis (36 min) sat the last 2 and isn't listed out: he's likely back, so the minutes this over depends on drop. Over 3.5: 9 of 22 with him, 2 of 6 without. Price it from the games with
+  Fred VanVleet ast over 5.5: WARN cleared teammate: Jabari Smith Jr. (32 min) sat the last 1 and isn't listed out: he's likely back, so the minutes this over depends on drop. Over 5.5: 13 of 24 with him, 0 of 1 without. Price it from the games 
+  OG Anunoby reb under 5.5: WARN official injury report (0h old) has teammate Landry Shamet Questionable (30 min); ESPN has him Out: his minutes may be priced wrong
+== the same, Shamet cleared
+  Josh Hart ast over 4.5: WARN cleared teammate: Landry Shamet (30 min) sat the last 4 and isn't listed out: he's likely back, so the minutes this over depends on drop. Over 4.5: 8 of 22 with him, 2 of 4 without. Price it from the games with
+  Tari Eason reb over 5.5: WARN cleared teammate: Jabari Smith Jr. (32 min) sat the last 1 and isn't listed out: he's likely back, so the minutes this over depends on drop. Over 5.5: 15 of 29 with him, 1 of 1 without. Price it from the games 
+  AJ Dybantsa ast over 3.5: WARN cleared teammate: Anthony Davis (36 min) sat the last 2 and isn't listed out: he's likely back, so the minutes this over depends on drop. Over 3.5: 9 of 22 with him, 2 of 6 without. Price it from the games with
+  Fred VanVleet ast over 5.5: WARN cleared teammate: Jabari Smith Jr. (32 min) sat the last 1 and isn't listed out: he's likely back, so the minutes this over depends on drop. Over 5.5: 13 of 24 with him, 0 of 1 without. Price it from the games 

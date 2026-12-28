@@ -346,17 +346,34 @@ def _resolve_initials(log: pd.DataFrame, box: pd.DataFrame) -> pd.DataFrame:
     return log.assign(key=keys)
 
 
+def _still_listed(log: pd.DataFrame, day_log: pd.DataFrame, tips: dict) -> pd.Series:
+    """MISTAKES #79 (Dec 28 review): ESPN and the official report clear a player by dropping him from the list. Grading each
+    player's last listing kept the dropped status: 14 "Out" rows Dec 15-27 (13 played), Grayson Allen and Anthony Davis on
+    Dec 27 (and Rotowire starters since replaced). True where the row comes from its source's last snapshot before that
+    team's tip. Rotowire minutes always pass (the free page shows other teams at other times)."""
+    t = lambda x: pd.to_datetime(x, utc=True, errors="coerce")
+    seen = {s: t(pd.Series(x.ts_utc.unique())) for s, x in day_log.groupby("source")}
+    tip_of = {k: t(v) for k, v in (tips or {}).items()}
+    last: dict = {}
+    for src, team in set(zip(log.source, log.team)):
+        x, tip = seen[src], tip_of.get(team)
+        last[(src, team)] = (x[x < tip] if tip is not None and pd.notna(tip) else x).max()
+    return pd.Series([s == "minutes" or ts >= last[(s, k)]
+                      for s, k, ts in zip(log.source, log.team, t(log.ts_utc))], index=log.index, dtype=bool)
+
+
 def grade(day: str, box: pd.DataFrame | None = None, log: pd.DataFrame | None = None,
           save: bool = True, tips: dict | None = None) -> dict:
     """Score the day's last snapshot per player and source against the box scores. With `tips` ({team: tip time,
     UTC}), only snapshots taken before that team's tip count: what we could have known before the game. Dec 17 review:
     the day's last snapshot (01:40Z on Dec 16) came after 12 of the 13 tips, which flattered the late sources."""
     log = log if log is not None else pd.read_csv(LOG)
-    log = log[log.day == day]
+    log = day_log = log[log.day == day]
     if tips:
         ts = pd.to_datetime(log.ts_utc, utc=True, errors="coerce")
         tip = pd.to_datetime(log.team.map(tips), utc=True, errors="coerce")
         log = log[tip.isna() | (ts < tip)]
+    log = log[_still_listed(log, day_log, tips)]
     if box is None:
         from .props import load_boxscores
         box = load_boxscores(int(day[:4]) + (1 if int(day[5:7]) >= 7 else 0))

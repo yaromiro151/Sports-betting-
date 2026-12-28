@@ -502,7 +502,8 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
   "closed" and adds nothing; the file and `report` stay.
 - **2. The official NBA injury report is a second source, WARN only.** `preflight.official_notes` compares the day's last
   saved report (`newsfeed snapshot`) with ESPN, for the player and for teammates averaging 20+ minutes. Where they
-  clearly disagreed it was right 51 of 55 times. It never BLOCKs and isn't used in pricing. Run `newsfeed snapshot`
+  clearly disagreed it was right 15 of 18 times (corrected Dec 28; the 51 of 55 first quoted counted players ESPN had already
+  cleared, MISTAKES #79). It never BLOCKs and isn't used in pricing. Run `newsfeed snapshot`
   before every gate run; preflight says so when no report is saved for the day.
 - **3. Rotowire minutes stay out of the model:** they miss by 4.96 minutes against 4.70 for last-10 (786).
 - **4. Late line moves.** (a) The held-under BLOCK stays. (b) A held over whose DK line fell 1+ is now a BLOCK too (such
@@ -533,3 +534,9 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
   hasn't moved after a fresh absence. Rules were fixed before any data. Judge T1 at 150 paper bets or Jan 17, 2027.
 - No bets and no alerts from it. It continues past the test only if both the return and the closing price are positive.
 - `consensus` now gets all 8 books in one call (4 credits a game, was 8) and saves every book's price in history/books/.
+
+## Dec 28 (review of Dec 27; no user decision needed, nothing loosened)
+- **A cleared teammate is a WARN on a pregame over** (`preflight.cleared_teammate`, MISTAKES #80): a 20+ minute regular sat
+  the last game and neither ESPN nor the official report has him out or questionable now. The questionable-teammate WAIT
+  (#37, #78) is unchanged; this takes over when he leaves the list.
+- Unchanged: stakes, caps, weights, bet types, every BLOCK and WAIT, fun mode.

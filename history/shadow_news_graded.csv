@@ -94,18 +94,6 @@ ts_utc,day,source,report,gdate,game,team,player,key,status,reason,starter,pct_pl
 2026-12-16T03:35Z,2026-12-15,espn,espn,,,POR,Toumani Camara,camaratoumani,Day-To-Day,Camara (illness) is listed as questionable for Tuesday's game against the Nuggets.,,,,True,35.0,33.7
 2026-12-16T03:35Z,2026-12-15,espn,espn,,,POR,Vit Krejci,krejcivit,Out,"Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",,,,False,0.0,10.285714285714286
 2026-12-16T03:35Z,2026-12-15,espn,espn,,,POR,Shaedon Sharpe,shaedonsharpe,Out,"Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",,,,False,0.0,
-2026-12-16T16:49Z,2026-12-16,lineups,rotowire,,PHX@DET,DET,John Collins,collinsjohn,,expected,True,100.0,,True,30.0,25.3
-2026-12-16T16:49Z,2026-12-16,lineups,rotowire,,UTAH@CHI,CHI,Leonard Miller,leonardmiller,Ques,expected,False,50.0,,True,7.0,10.4
-2026-12-16T16:49Z,2026-12-16,lineups,rotowire,,MIA@MEM,MIA,Nikola Jovic,jovicnikola,Ques,expected,False,50.0,,True,9.0,14.7
-2026-12-16T16:49Z,2026-12-16,espn,espn,,,BOS,Payton Pritchard,paytonpritchard,Day-To-Day,"Pritchard (personal) is listed as probable for Wednesday's game against Washington, per Zack Cox of the Boston Herald.",,,,False,0.0,29.8
-2026-12-16T16:49Z,2026-12-16,espn,espn,,,BKN,Day'Ron Sharpe,dayronsharpe,Day-To-Day,"Sharpe is probable to play Wednesday against the Mavs due to soreness in his left knee, Erik Slater of ClutchPoints.com reports.",,,,True,34.0,27.8
-2026-12-16T16:49Z,2026-12-16,espn,espn,,,CHI,Leonard Miller,leonardmiller,Out,Miller (illness) is questionable for Wednesday's game against the Jazz.,,,,True,7.0,10.4
-2026-12-16T16:49Z,2026-12-16,espn,espn,,,DAL,Kyrie Irving,irvingkyrie,Day-To-Day,Irving (thumb) is questionable for Wednesday's game against the Nets.,,,,True,20.0,32.0
-2026-12-16T16:49Z,2026-12-16,espn,espn,,,MIA,Nikola Jovic,jovicnikola,Day-To-Day,Jovic (elbow) is listed as questionable for Wednesday's game against the Grizzlies.,,,,True,9.0,14.7
-2026-12-16T16:49Z,2026-12-16,espn,espn,,,SAC,Keegan Murray,keeganmurray,Day-To-Day,Murray (ankle) is listed as questionable for Wednesday's game against the Thunder.,,,,True,12.0,34.8
-2026-12-16T16:49Z,2026-12-16,espn,espn,,,WSH,Alex Sarr,alexsarr,Day-To-Day,Sarr (foot) is questionable for Wednesday's game against the Celtics.,,,,True,18.0,25.5
-2026-12-16T20:59Z,2026-12-16,lineups,rotowire,,CLE@ORL,CLE,Meleek Thomas,meleekthomas,,expected,True,100.0,,True,18.0,21.3
-2026-12-16T20:59Z,2026-12-16,espn,espn,,,DET,Jalen Duren,durenjalen,Out,Duren (ankle/hamstring) is listed as questionable for Wednesday's game against the Suns.,,,,True,17.0,19.0
 2026-12-16T23:40Z,2026-12-16,official,2026-12-16_06_30PM,2026-12-16,CLE@ORL,CLE,Zack Austin,austinzack,Out,GLeague-Two-Way,,,,False,0.0,5.25
 2026-12-16T23:40Z,2026-12-16,official,2026-12-16_06_30PM,2026-12-16,CLE@ORL,CLE,Khalifa Diop,diopkhalifa,Out,GLeague-OnAssignment,,,,False,0.0,2.0
 2026-12-16T23:40Z,2026-12-16,official,2026-12-16_06_30PM,2026-12-16,CLE@ORL,CLE,Nae'Qwan Tomlin,naeqwantomlin,Out,Injury/Illness-LowBackStress Reaction,,,,False,0.0,
@@ -422,7 +410,6 @@ ts_utc,day,source,report,gdate,game,team,player,key,status,reason,starter,pct_pl
 2026-12-16T23:40Z,2026-12-16,lineups,rotowire,,MIL@HOU,HOU,Kevin Durant,durantkevin,,expected,True,100.0,,True,30.0,33.6
 2026-12-16T23:40Z,2026-12-16,lineups,rotowire,,MIL@HOU,HOU,Jabari Smith,jabarismith,,expected,True,100.0,,True,24.0,31.7
 2026-12-16T23:40Z,2026-12-16,lineups,rotowire,,MIL@HOU,HOU,Alperen Sengun,alperensengun,Ques,expected,True,50.0,,True,26.0,32.2
-2026-12-16T23:40Z,2026-12-16,lineups,rotowire,,LAL@MIN,MIN,Jaylen Clark,clarkjaylen,Ques,expected,False,50.0,,True,17.0,15.7
 2026-12-16T23:40Z,2026-12-16,minutes,rotowire,,,MIL,Tyler Herro,herrotyler,,,,,33.0,True,28.0,34.3
 2026-12-16T23:40Z,2026-12-16,minutes,rotowire,,,MIL,Ryan Rollins,rollinsryan,,,,,32.0,True,23.0,27.4
 2026-12-16T23:40Z,2026-12-16,minutes,rotowire,,,MIL,Kel'el Ware,kelelware,,,,,30.0,True,28.0,27.4
@@ -638,7 +625,6 @@ ts_utc,day,source,report,gdate,game,team,player,key,status,reason,starter,pct_pl
 2026-12-16T23:40Z,2026-12-16,espn,espn,,,LAC,Yanic Konan Niederhauser,konanniederhauseryanic,Out,The Clippers recalled Niederhauser (toe) from the G League's San Diego Clippers on Tuesday.,,,,False,0.0,12.6
 2026-12-16T23:40Z,2026-12-16,espn,espn,,,LAC,Bradley Beal,bealbradley,Out,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",,,,False,0.0,
 2026-12-16T23:40Z,2026-12-16,espn,espn,,,LAC,Jordan Miller,jordanmiller,Out,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",,,,False,0.0,
-2026-12-16T23:40Z,2026-12-16,espn,espn,,,LAL,Luka Doncic,doncicluka,Day-To-Day,Doncic (calf) is questionable for Wednesday's game in Minnesota.,,,,True,35.0,37.1
 2026-12-16T23:40Z,2026-12-16,espn,espn,,,MEM,Quinten Post,postquinten,Day-To-Day,Post (left ankle sprain) is questionable for Wednesday's game against the Heat.,,,,False,0.0,6.5
 2026-12-16T23:40Z,2026-12-16,espn,espn,,,MEM,Karim Lopez,karimlopez,Out,Lopez (hamstring) has been ruled out for Wednesday's game against the Heat.,,,,False,0.0,3.142857142857143
 2026-12-16T23:40Z,2026-12-16,espn,espn,,,MEM,Lawson Lovering,lawsonlovering,Day-To-Day,Lovering will come off the bench in Tuesday's tilt with the 76ers.,,,,False,0.0,7.714285714285714
@@ -651,7 +637,6 @@ ts_utc,day,source,report,gdate,game,team,player,key,status,reason,starter,pct_pl
 2026-12-16T23:40Z,2026-12-16,espn,espn,,,MIL,Kasparas Jakucionis,jakucioniskasparas,Out,Jakucionis was assigned to the G League's Wisconsin Herd on Friday.,,,,False,0.0,14.1
 2026-12-16T23:40Z,2026-12-16,espn,espn,,,MIL,Jaime Jaquez Jr.,jaimejaquez,Out,Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets.,,,,False,0.0,27.4
 2026-12-16T23:40Z,2026-12-16,espn,espn,,,MIL,Myles Turner,mylesturner,Out,"The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",,,,False,0.0,25.0
-2026-12-16T23:40Z,2026-12-16,espn,espn,,,MIN,Jaylen Clark,clarkjaylen,Out,Clark (hamstring) is questionable to play Wednesday against the Lakers.,,,,True,17.0,15.7
 2026-12-16T23:40Z,2026-12-16,espn,espn,,,NO,AJ Johnson,ajjohnson,Day-To-Day,New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.,,,,False,0.0,6.142857142857143
 2026-12-16T23:40Z,2026-12-16,espn,espn,,,NO,Karlo Matkovic,karlomatkovic,Out,Matkovic (Achilles) won't play in Wednesday's game against the Knicks.,,,,False,0.0,13.5
 2026-12-16T23:40Z,2026-12-16,espn,espn,,,NO,Bennedict Mathurin,bennedictmathurin,Out,Mathurin (foot) has been ruled out for Wednesday's game against the Knicks.,,,,False,0.0,13.6
@@ -740,10 +725,6 @@ ts_utc,day,source,report,gdate,game,team,player,key,status,reason,starter,pct_pl
 2026-12-17T01:40Z,2026-12-16,espn,espn,,,MIN,Joan Beringer,beringerjoan,Out,Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.,,,,False,0.0,18.1
 2026-12-17T01:40Z,2026-12-16,espn,espn,,,MIN,Donte DiVincenzo,divincenzodonte,Out,DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.,,,,False,0.0,
 2026-12-17T01:40Z,2026-12-16,espn,espn,,,MIN,Anthony Edwards,anthonyedwards,Out,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",,,,False,0.0,33.75
-2026-12-17T16:49Z,2026-12-17,lineups,rotowire,,POR@IND,IND,Braden Smith,bradensmith,,expected,True,100.0,,True,6.0,15.3
-2026-12-17T16:49Z,2026-12-17,lineups,rotowire,,DAL@PHI,PHI,Labaron Philon,labaronphilon,Ques,expected,False,50.0,,False,0.0,10.3
-2026-12-17T16:49Z,2026-12-17,lineups,rotowire,,DAL@PHI,PHI,Dean Wade,deanwade,Ques,expected,False,50.0,,True,23.0,26.2
-2026-12-17T16:49Z,2026-12-17,espn,espn,,,PHI,Labaron Philon Jr.,labaronphilon,Day-To-Day,"Philon (illness) is questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.",,,,False,0.0,10.3
 2026-12-17T23:31Z,2026-12-17,official,2026-12-17_06_30PM,2026-12-17,DAL@PHI,DAL,Tarik Biberovic,biberovictarik,Out,Injury/Illness-RightHeelBursitis,,,,False,0.0,
 2026-12-17T23:31Z,2026-12-17,official,2026-12-17_06_30PM,2026-12-17,DAL@PHI,DAL,Sergio deLarrea,delarreasergio,Out,Injury/Illness-RightKneeSprain,,,,False,0.0,11.75
 2026-12-17T23:31Z,2026-12-17,official,2026-12-17_06_30PM,2026-12-17,DAL@PHI,DAL,Jett Howard,howardjett,Out,Injury/Illness-RightKneeSprain,,,,False,0.0,3.75
@@ -916,17 +897,6 @@ ts_utc,day,source,report,gdate,game,team,player,key,status,reason,starter,pct_pl
 2026-12-17T23:31Z,2026-12-17,espn,espn,,,POR,Damian Lillard,damianlillard,Out,"Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",,,,False,0.0,29.5
 2026-12-17T23:31Z,2026-12-17,espn,espn,,,POR,Vit Krejci,krejcivit,Out,"Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",,,,False,0.0,10.285714285714286
 2026-12-17T23:31Z,2026-12-17,espn,espn,,,POR,Shaedon Sharpe,shaedonsharpe,Out,"Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",,,,False,0.0,
-2026-12-18T16:49Z,2026-12-18,lineups,rotowire,,GS@TOR,TOR,Ja'Kobe Walter,jakobewalter,,expected,True,100.0,,True,34.0,31.1
-2026-12-18T16:49Z,2026-12-18,lineups,rotowire,,GS@TOR,TOR,Collin Murray-Boyles,collinmurrayboyles,Ques,expected,True,50.0,,True,28.0,25.0
-2026-12-18T16:49Z,2026-12-18,lineups,rotowire,,OKC@CHA,OKC,Aday Mara,adaymara,,expected,True,100.0,,True,26.0,27.1
-2026-12-18T16:49Z,2026-12-18,lineups,rotowire,,UTAH@BOS,BOS,Payton Pritchard,paytonpritchard,Ques,expected,False,50.0,,True,31.0,29.8
-2026-12-18T16:49Z,2026-12-18,lineups,rotowire,,LAC@MIA,LAC,Kobe Sanders,kobesanders,,expected,True,100.0,,True,26.0,13.4
-2026-12-18T16:49Z,2026-12-18,lineups,rotowire,,LAL@MIN,MIN,Bones Hyland,boneshyland,Ques,expected,False,50.0,,True,19.0,24.4
-2026-12-18T16:49Z,2026-12-18,espn,espn,,,BOS,Payton Pritchard,paytonpritchard,Out,Pritchard (personal) is listed as questionable ahead of Friday's game against Utah.,,,,True,31.0,29.8
-2026-12-18T16:49Z,2026-12-18,espn,espn,,,MIL,Kyle Kuzma,kuzmakyle,Out,Kuzma (groin) is listed as probable for Friday's game against the Suns.,,,,True,34.0,27.6
-2026-12-18T16:49Z,2026-12-18,espn,espn,,,MIN,Jonathan Kuminga,jonathankuminga,Day-To-Day,Kuminga (foot) is listed as questionable for Friday's game against the Lakers.,,,,True,37.0,33.7
-2026-12-18T16:49Z,2026-12-18,espn,espn,,,MIN,Bones Hyland,boneshyland,Day-To-Day,Hyland (ankle) is listed as questionable for Friday's game against the Lakers.,,,,True,19.0,24.4
-2026-12-18T16:49Z,2026-12-18,espn,espn,,,TOR,Collin Murray-Boyles,collinmurrayboyles,Out,Murray-Boyles (shin) is questionable for Friday's game against the Warriors.,,,,True,28.0,25.0
 2026-12-18T23:40Z,2026-12-18,official,2026-12-18_06_30PM,2026-12-18,GS@TOR,GS,Jimmy ButlerIII,butlerjimmy,Out,Injury/Illness-RightACLRepair/ Surgery,,,,False,0.0,
 2026-12-18T23:40Z,2026-12-18,official,2026-12-18_06_30PM,2026-12-18,GS@TOR,GS,Stephen Curry,currystephen,Available,Injury/Illness-RightElbow Inflammation/Soreness,,,,True,34.0,27.6
 2026-12-18T23:40Z,2026-12-18,official,2026-12-18_06_30PM,2026-12-18,GS@TOR,GS,Draymond Green,draymondgreen,Out,Injury/Illness-LeftAbdominalInjury Management,,,,False,0.0,26.1
@@ -1523,12 +1493,6 @@ ts_utc,day,source,report,gdate,game,team,player,key,status,reason,starter,pct_pl
 2026-12-18T23:40Z,2026-12-18,espn,espn,,,WSH,Tristan Vukcevic,tristanvukcevic,Out,Vukcevic (hip) has been ruled out for Thursday's game at Miami.,,,,False,0.0,
 2026-12-18T23:40Z,2026-12-18,espn,espn,,,WSH,Justin Champagnie,champagniejustin,Out,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,,,False,0.0,18.5
 2026-12-18T23:40Z,2026-12-18,espn,espn,,,WSH,Jamir Watkins,jamirwatkins,Out,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,,,,False,0.0,
-2026-12-19T16:49Z,2026-12-19,lineups,rotowire,,POR@CHA,POR,Yang Hansen,hansenyang,Ques,expected,False,50.0,,False,0.0,8.1
-2026-12-19T16:49Z,2026-12-19,lineups,rotowire,,LAL@DEN,DEN,Kris Dunn,dunnkris,Ques,expected,False,50.0,,True,16.0,20.6
-2026-12-19T16:49Z,2026-12-19,lineups,rotowire,,LAL@DEN,DEN,Rui Hachimura,hachimurarui,Ques,expected,False,50.0,,True,33.0,30.4
-2026-12-19T16:49Z,2026-12-19,espn,espn,,,DEN,Derrick Jones Jr.,derrickjones,Day-To-Day,Jones (trade pending) is listed as questionable for Saturday's game against the Lakers.,,,,True,21.0,26.9
-2026-12-19T16:49Z,2026-12-19,espn,espn,,,DEN,Rui Hachimura,hachimurarui,Day-To-Day,Hachimura (trade pending) is listed as questionable for Saturday's game against the Lakers.,,,,True,33.0,30.4
-2026-12-19T16:49Z,2026-12-19,espn,espn,,,DEN,Kris Dunn,dunnkris,Day-To-Day,Dunn (trade) is questionable for Saturday's game against the Lakers.,,,,True,16.0,20.6
 2026-12-19T21:30Z,2026-12-19,official,2026-12-19_04_30PM,2026-12-19,POR@CHA,POR,Jrue Holiday,holidayjrue,Available,Injury/Illness-LeftShoulderStrain,,,,True,34.0,30.3
 2026-12-19T21:30Z,2026-12-19,official,2026-12-19_04_30PM,2026-12-19,POR@CHA,POR,Vit Krejci,krejcivit,Out,Injury/Illness-LeftAnkleFracture,,,,False,0.0,10.285714285714286
 2026-12-19T21:30Z,2026-12-19,official,2026-12-19_04_30PM,2026-12-19,POR@CHA,POR,Damian Lillard,damianlillard,Out,Injury/Illness-RightCalfInjury Management,,,,False,0.0,29.5
@@ -1757,16 +1721,7 @@ ts_utc,day,source,report,gdate,game,team,player,key,status,reason,starter,pct_pl
 2026-12-19T21:30Z,2026-12-19,espn,espn,,,POR,Damian Lillard,damianlillard,Out,"Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",,,,False,0.0,29.5
 2026-12-19T21:30Z,2026-12-19,espn,espn,,,POR,Vit Krejci,krejcivit,Out,"Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",,,,False,0.0,10.285714285714286
 2026-12-19T21:30Z,2026-12-19,espn,espn,,,POR,Shaedon Sharpe,shaedonsharpe,Out,"Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",,,,False,0.0,
-2026-12-20T16:51Z,2026-12-20,lineups,rotowire,,HOU@TOR,TOR,Ja'Kobe Walter,jakobewalter,,expected,True,100.0,,True,32.0,30.9
-2026-12-20T16:51Z,2026-12-20,lineups,rotowire,,HOU@TOR,TOR,Jamison Battle,battlejamison,Ques,expected,False,50.0,,True,22.0,22.6
-2026-12-20T16:51Z,2026-12-20,lineups,rotowire,,SAC@MIA,MIA,Andrew Wiggins,andrewwiggins,Ques,expected,False,50.0,,False,0.0,20.7
 2026-12-20T16:51Z,2026-12-20,minutes,rotowire,,,OKC,Ajay Mitchell,ajaymitchell,Out,,,,0.0,False,0.0,30.9
-2026-12-20T16:51Z,2026-12-20,espn,espn,,,MIA,Andrew Wiggins,andrewwiggins,Day-To-Day,Wiggins (personal) is listed as questionable for Sunday's game versus Sacramento.,,,,False,0.0,20.7
-2026-12-20T16:51Z,2026-12-20,espn,espn,,,MIA,Davion Mitchell,davionmitchell,Day-To-Day,Mitchell (hamstring) is probable for Sunday's game against the Kings.,,,,True,32.0,35.5
-2026-12-20T16:51Z,2026-12-20,espn,espn,,,TOR,Jamison Battle,battlejamison,Day-To-Day,Battle (back) is questionable for Sunday's game versus the Rockets.,,,,True,22.0,22.6
-2026-12-20T16:51Z,2026-12-20,espn,espn,,,TOR,Jamal Shead,jamalshead,Day-To-Day,Shead is questionable to play Saturday against the Rockets due to an illness.,,,,True,27.0,23.0
-2026-12-20T16:51Z,2026-12-20,espn,espn,,,TOR,Kevin McCullar Jr.,kevinmccullar,Day-To-Day,McCullar (illness) has been transferred from the G League's Raptors 905 to Toronto and is listed as available for Wednesday's game against the Wizards.,,,,False,0.0,
-2026-12-20T16:51Z,2026-12-20,espn,espn,,,WSH,Anthony Davis,anthonydavis,Day-To-Day,Davis (back) is questionable for Sunday's game in Brooklyn.,,,,True,35.0,35.5
 2026-12-20T19:41Z,2026-12-20,official,2026-12-20_02_30PM,2026-12-20,WSH@BKN,WSH,Justin Champagnie,champagniejustin,Out,Injury/Illness-RightFootSurgery,,,,False,0.0,18.5
 2026-12-20T19:41Z,2026-12-20,official,2026-12-20_02_30PM,2026-12-20,WSH@BKN,WSH,Anthony Davis,anthonydavis,Available,Injury/Illness-Mid/UpperBack Spasm,,,,True,35.0,35.5
 2026-12-20T19:41Z,2026-12-20,official,2026-12-20_02_30PM,2026-12-20,WSH@BKN,WSH,Tre Johnson,johnsontre,Out,Injury/Illness-RightKneeContusion /BoneBruise,,,,False,0.0,15.7
@@ -2283,25 +2238,7 @@ ts_utc,day,source,report,gdate,game,team,player,key,status,reason,starter,pct_pl
 2026-12-20T19:41Z,2026-12-20,espn,espn,,,WSH,Tristan Vukcevic,tristanvukcevic,Out,Vukcevic (hip) has been ruled out for Thursday's game at Miami.,,,,False,0.0,
 2026-12-20T19:41Z,2026-12-20,espn,espn,,,WSH,Justin Champagnie,champagniejustin,Out,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,,,False,0.0,18.5
 2026-12-20T19:41Z,2026-12-20,espn,espn,,,WSH,Jamir Watkins,jamirwatkins,Out,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,,,,False,0.0,
-2026-12-21T16:49Z,2026-12-21,lineups,rotowire,,NY@CLE,NY,Jose Alvarado,alvaradojose,,expected,True,100.0,,True,29.0,11.5
-2026-12-21T16:49Z,2026-12-21,lineups,rotowire,,SAC@ORL,ORL,Anthony Black,anthonyblack,,expected,True,100.0,,True,28.0,28.5
-2026-12-21T16:49Z,2026-12-21,lineups,rotowire,,PHI@CHA,PHI,Dominick Barlow,barlowdominick,Prob,expected,False,75.0,,True,14.0,18.5
-2026-12-21T16:49Z,2026-12-21,lineups,rotowire,,CHI@MIA,CHI,Noa Essengue,essenguenoa,Ques,expected,False,50.0,,True,14.0,14.5
-2026-12-21T16:49Z,2026-12-21,lineups,rotowire,,CHI@MIA,MIA,Andrew Wiggins,andrewwiggins,Ques,expected,False,50.0,,True,18.0,20.7
-2026-12-21T16:49Z,2026-12-21,lineups,rotowire,,POR@BKN,POR,Jrue Holiday,holidayjrue,Ques,expected,False,50.0,,True,28.0,31.2
-2026-12-21T16:49Z,2026-12-21,lineups,rotowire,,PHX@MIN,MIN,Terrence Shannon,shannonterrence,Ques,expected,False,50.0,,True,24.0,27.0
-2026-12-21T16:49Z,2026-12-21,lineups,rotowire,,MIL@SA,MIL,Nate Ament,amentnate,Ques,expected,False,50.0,,True,19.0,20.1
-2026-12-21T16:49Z,2026-12-21,lineups,rotowire,,DEN@LAC,LAC,Yanic Konan Niederhauser,konanniederhauseryanic,Ques,expected,False,50.0,,True,20.0,13.833333333333334
 2026-12-21T16:49Z,2026-12-21,minutes,rotowire,,,DEN,Bryce Hopkins,brycehopkins,,,,,0.0,False,0.0,13.444444444444445
-2026-12-21T16:49Z,2026-12-21,espn,espn,,,CHI,Noa Essengue,essenguenoa,Day-To-Day,Essengue (pelvis) is listed as questionable for Monday's game against Miami.,,,,True,14.0,14.5
-2026-12-21T16:49Z,2026-12-21,espn,espn,,,CHI,Nic Claxton,claxtonnic,Day-To-Day,Claxton is probable for Monday's game against the Heat due to right groin soreness.,,,,True,32.0,20.3
-2026-12-21T16:49Z,2026-12-21,espn,espn,,,LAC,Yanic Konan Niederhauser,konanniederhauseryanic,Out,"Niederhauser (toe) is listed as out for Sunday's game versus the Pacers, NBA writer Justin Russo reports.",,,,True,20.0,13.833333333333334
-2026-12-21T16:49Z,2026-12-21,espn,espn,,,LAC,Aaron Gordon,aarongordon,Out,Gordon (reconditioning) is out for Sunday's game against the Pacers.,,,,True,23.0,27.0
-2026-12-21T16:49Z,2026-12-21,espn,espn,,,MIA,Andrew Wiggins,andrewwiggins,Out,Wiggins (back) has been ruled out for Sunday's game against the Kings.,,,,True,18.0,20.7
-2026-12-21T16:49Z,2026-12-21,espn,espn,,,MIL,Nate Ament,amentnate,Out,Ament (back) has been ruled out for Sunday's game against Golden State.,,,,True,19.0,20.1
-2026-12-21T16:49Z,2026-12-21,espn,espn,,,MIN,Terrence Shannon Jr.,shannonterrence,Out,Shannon (wrist) is questionable for Monday's game against Phoenix.,,,,True,24.0,27.0
-2026-12-21T16:49Z,2026-12-21,espn,espn,,,PHI,Dominick Barlow,barlowdominick,Day-To-Day,Barlow (illness) is probable for Monday's game against the Hornets.,,,,True,14.0,18.5
-2026-12-21T16:49Z,2026-12-21,espn,espn,,,POR,Jrue Holiday,holidayjrue,Day-To-Day,Holiday is questionable for Monday's game against the Nets due to left shoulder soreness.,,,,True,28.0,31.2
 2026-12-21T23:41Z,2026-12-21,official,2026-12-21_06_30PM,2026-12-21,NY@CLE,NY,Jalen Brunson,brunsonjalen,Out,Injury/Illness-LeftWristSoreness,,,,False,0.0,36.8
 2026-12-21T23:41Z,2026-12-21,official,2026-12-21_06_30PM,2026-12-21,NY@CLE,NY,Jordan Clarkson,clarksonjordan,Out,Injury/Illness-RightPlantarFasciitis,,,,False,0.0,10.9
 2026-12-21T23:41Z,2026-12-21,official,2026-12-21_06_30PM,2026-12-21,NY@CLE,NY,Mohamed Diawara,diawaramohamed,Out,Injury/Illness-LeftCalfStrain,,,,False,0.0,10.7
@@ -2787,10 +2724,6 @@ ts_utc,day,source,report,gdate,game,team,player,key,status,reason,starter,pct_pl
 2026-12-21T23:41Z,2026-12-21,espn,espn,,,SA,Jayden Quaintance,jaydenquaintance,Out,"Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",,,,False,0.0,
 2026-12-21T23:41Z,2026-12-21,espn,espn,,,SA,De'Aaron Fox,deaaronfox,Out,"Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,,,False,0.0,30.1
 2026-12-21T23:41Z,2026-12-21,espn,espn,,,SA,Keldon Johnson,johnsonkeldon,Out,"Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,,,False,0.0,22.5
-2026-12-22T16:49Z,2026-12-22,lineups,rotowire,,TOR@WSH,WSH,Tre Johnson,johnsontre,Ques,expected,False,50.0,,True,13.0,15.7
-2026-12-22T16:49Z,2026-12-22,lineups,rotowire,,TOR@WSH,WSH,Will Riley,rileywill,Ques,expected,False,50.0,,True,26.0,20.7
-2026-12-22T16:49Z,2026-12-22,espn,espn,,,WSH,Will Riley,rileywill,Day-To-Day,Riley (toe) is listed as questionable for Tuesday's game against the Raptors.,,,,True,26.0,20.7
-2026-12-22T16:49Z,2026-12-22,espn,espn,,,WSH,Tre Johnson,johnsontre,Day-To-Day,Johnson (knee) is listed as questionable for Tuesday's game against the Raptors.,,,,True,13.0,15.7
 2026-12-22T23:41Z,2026-12-22,official,2026-12-22_06_30PM,2026-12-22,TOR@WSH,TOR,Scottie Barnes,barnesscottie,Out,Injury/Illness-RightKneeStrain,,,,False,0.0,36.2
 2026-12-22T23:41Z,2026-12-22,official,2026-12-22_06_30PM,2026-12-22,TOR@WSH,TOR,Jaden Bradley,bradleyjaden,Out,GLeague-OnAssignment,,,,False,0.0,5.3
 2026-12-22T23:41Z,2026-12-22,official,2026-12-22_06_30PM,2026-12-22,TOR@WSH,TOR,Trayce Jackson-Davis,jacksondavistrayce,Out,Injury/Illness-LeftAnkleSprain,,,,False,0.0,9.3
@@ -2936,7 +2869,7 @@ ts_utc,day,source,report,gdate,game,team,player,key,status,reason,starter,pct_pl
 2026-12-22T23:41Z,2026-12-22,minutes,rotowire,,,TOR,Jamison Battle,battlejamison,,,,,25.0,True,24.0,22.8
 2026-12-22T23:41Z,2026-12-22,minutes,rotowire,,,TOR,Alijah Martin,alijahmartin,,,,,17.0,True,16.0,14.9
 2026-12-22T23:41Z,2026-12-22,minutes,rotowire,,,TOR,Nate Bittle,bittlenate,,,,,11.0,True,4.0,9.2
-2026-12-22T23:41Z,2026-12-22,minutes,rotowire,,,TOR,Kyle Anderson,andersonkyle,,,,,3.0,False,0.0,6.0
+2026-12-22T23:41Z,2026-12-22,minutes,rotowire,,,TOR,Kyle Anderson,andersonkyle,,,,,3.0,False,0.0,6.8
 2026-12-22T23:41Z,2026-12-22,minutes,rotowire,,,TOR,Malachi Smith,malachismith,,,,,0.0,True,4.0,8.222222222222221
 2026-12-22T23:41Z,2026-12-22,minutes,rotowire,,,TOR,Tyreke Key,keytyreke,,,,,,False,0.0,
 2026-12-22T23:41Z,2026-12-22,minutes,rotowire,,,TOR,Scottie Barnes,barnesscottie,Out,,,,0.0,False,0.0,36.2
@@ -2977,24 +2910,7 @@ ts_utc,day,source,report,gdate,game,team,player,key,status,reason,starter,pct_pl
 2026-12-22T23:41Z,2026-12-22,espn,espn,,,WSH,Tristan Vukcevic,tristanvukcevic,Out,Vukcevic (hip) has been ruled out for Thursday's game at Miami.,,,,False,0.0,
 2026-12-22T23:41Z,2026-12-22,espn,espn,,,WSH,Justin Champagnie,champagniejustin,Out,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,,,False,0.0,18.5
 2026-12-22T23:41Z,2026-12-22,espn,espn,,,WSH,Jamir Watkins,jamirwatkins,Out,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,,,,False,0.0,
-2026-12-23T16:49Z,2026-12-23,lineups,rotowire,,CLE@WSH,CLE,Peyton Watson,peytonwatson,Ques,expected,False,50.0,,True,25.0,26.2
-2026-12-23T16:49Z,2026-12-23,lineups,rotowire,,POR@BOS,POR,Robert Williams,robertwilliams,Ques,expected,False,50.0,,True,19.0,16.2
-2026-12-23T16:49Z,2026-12-23,lineups,rotowire,,HOU@PHI,HOU,Tari Eason,easontari,Ques,expected,True,50.0,,True,28.0,23.9
-2026-12-23T16:49Z,2026-12-23,lineups,rotowire,,HOU@PHI,PHI,Rayan Rupert,rayanrupert,Doubt,expected,False,25.0,,True,5.0,7.8
-2026-12-23T16:49Z,2026-12-23,lineups,rotowire,,TOR@MEM,MEM,Kris Murray,krismurray,,expected,True,100.0,,True,22.0,27.7
-2026-12-23T16:49Z,2026-12-23,lineups,rotowire,,DAL@SAC,SAC,Daeqwon Plowden,daeqwonplowden,Ques,expected,False,50.0,,True,13.0,9.6
-2026-12-23T16:49Z,2026-12-23,lineups,rotowire,,GS@LAC,GS,Al Horford,alhorford,Ques,expected,False,50.0,,True,13.0,16.2
 2026-12-23T16:49Z,2026-12-23,minutes,rotowire,,,CLE,Norchad Omier,norchadomier,,,,,0.0,False,0.0,12.3
-2026-12-23T16:49Z,2026-12-23,espn,espn,,,BOS,Neemias Queta,neemiasqueta,Day-To-Day,"Queta (right knee contusion) is listed as probable for Wednesday's game against Portland, per Taylor Snow of the Celtics' official site.",,,,True,27.0,23.4
-2026-12-23T16:49Z,2026-12-23,espn,espn,,,CLE,Peyton Watson,peytonwatson,Day-To-Day,Watson (back) is listed as questionable for Wednesday's game against the Wizards.,,,,True,25.0,26.2
-2026-12-23T16:49Z,2026-12-23,espn,espn,,,GS,Al Horford,alhorford,Day-To-Day,Horford (back) is out for Tuesday's game against the Mavericks.,,,,True,13.0,16.2
-2026-12-23T16:49Z,2026-12-23,espn,espn,,,HOU,Marcus Smart,marcussmart,Day-To-Day,Smart (back) is questionable for Wednesday's game against the 76ers.,,,,True,29.0,23.7
-2026-12-23T16:49Z,2026-12-23,espn,espn,,,HOU,Tari Eason,easontari,Day-To-Day,Eason (right big toe inflammation) is questionable for Wednesday's game against the 76ers.,,,,True,28.0,23.9
-2026-12-23T16:49Z,2026-12-23,espn,espn,,,NY,Jalen Brunson,brunsonjalen,Day-To-Day,Brunson (wrist) is Ian Begley of SportsNet New York for Wednesday's game against the Jazz.,,,,True,38.0,36.8
-2026-12-23T16:49Z,2026-12-23,espn,espn,,,PHI,Rayan Rupert,rayanrupert,Day-To-Day,Rupert (personal) is doubtful to play Wednesday against the Rockets.,,,,True,5.0,7.8
-2026-12-23T16:49Z,2026-12-23,espn,espn,,,POR,Robert Williams III,robertwilliams,Day-To-Day,Williams (knee) is questionable for Wednesday's game in Boston.,,,,True,19.0,16.2
-2026-12-23T16:49Z,2026-12-23,espn,espn,,,SAC,Domantas Sabonis,domantassabonis,Day-To-Day,Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas.,,,,True,36.0,27.4
-2026-12-23T16:49Z,2026-12-23,espn,espn,,,SAC,Daeqwon Plowden,daeqwonplowden,Day-To-Day,Plowden is questionable to play Wednesday against the Mavs due to left shoulder soreness.,,,,True,13.0,9.6
 2026-12-23T23:41Z,2026-12-23,official,2026-12-23_06_30PM,2026-12-23,CHA@ORL,CHA,Moussa Diabate,diabatemoussa,Out,Injury/Illness-Concussion-Like Symptoms,,,,False,0.0,28.2
 2026-12-23T23:41Z,2026-12-23,official,2026-12-23_06_30PM,2026-12-23,CHA@ORL,CHA,Kon Knueppel,knueppelkon,Out,Injury/Illness-LeftHamstringStrain,,,,False,0.0,6.0
 2026-12-23T23:41Z,2026-12-23,official,2026-12-23_06_30PM,2026-12-23,CHA@ORL,ORL,Paolo Banchero,bancheropaolo,Out,Injury/Illness-RightHighAnkle Sprain,,,,False,0.0,33.5
@@ -3545,7 +3461,7 @@ ts_utc,day,source,report,gdate,game,team,player,key,status,reason,starter,pct_pl
 2026-12-23T23:41Z,2026-12-23,minutes,rotowire,,,TOR,Jamison Battle,battlejamison,Questionable,,,,18.0,False,0.0,23.9
 2026-12-23T23:41Z,2026-12-23,minutes,rotowire,,,TOR,Alijah Martin,alijahmartin,,,,,16.0,True,22.0,15.8
 2026-12-23T23:41Z,2026-12-23,minutes,rotowire,,,TOR,Nate Bittle,bittlenate,,,,,3.0,True,25.0,8.333333333333334
-2026-12-23T23:41Z,2026-12-23,minutes,rotowire,,,TOR,Kyle Anderson,andersonkyle,,,,,0.0,True,12.0,6.0
+2026-12-23T23:41Z,2026-12-23,minutes,rotowire,,,TOR,Kyle Anderson,andersonkyle,,,,,0.0,True,12.0,6.8
 2026-12-23T23:41Z,2026-12-23,minutes,rotowire,,,TOR,Malachi Smith,malachismith,,,,,0.0,True,15.0,7.8
 2026-12-23T23:41Z,2026-12-23,minutes,rotowire,,,TOR,Tyreke Key,keytyreke,,,,,,True,18.0,
 2026-12-23T23:41Z,2026-12-23,minutes,rotowire,,,TOR,Scottie Barnes,barnesscottie,Out,,,,0.0,False,0.0,36.2
@@ -3612,7 +3528,7 @@ ts_utc,day,source,report,gdate,game,team,player,key,status,reason,starter,pct_pl
 2026-12-23T23:41Z,2026-12-23,minutes,rotowire,,,MIN,Isaiah Evans,evansisaiah,,,,,0.0,False,0.0,3.111111111111111
 2026-12-23T23:41Z,2026-12-23,minutes,rotowire,,,MIN,T. Shannon,shannonterrence,Out,,,,0.0,False,0.0,27.3
 2026-12-23T23:41Z,2026-12-23,minutes,rotowire,,,MIN,Joan Beringer,beringerjoan,Out,,,,0.0,False,0.0,18.1
-2026-12-23T23:41Z,2026-12-23,minutes,rotowire,,,MIN,D. DiVincenzo,ddivincenzo,Out,,,,,False,0.0,
+2026-12-23T23:41Z,2026-12-23,minutes,rotowire,,,MIN,D. DiVincenzo,divincenzodonte,Out,,,,,False,0.0,
 2026-12-23T23:41Z,2026-12-23,minutes,rotowire,,,MIN,Anthony Edwards,anthonyedwards,Out,,,,,False,0.0,33.75
 2026-12-23T23:41Z,2026-12-23,minutes,rotowire,,,POR,Deni Avdija,avdijadeni,,,,,36.0,True,44.0,33.5
 2026-12-23T23:41Z,2026-12-23,minutes,rotowire,,,POR,Toumani Camara,camaratoumani,,,,,36.0,True,41.0,35.3
@@ -4393,16 +4309,6 @@ ts_utc,day,source,report,gdate,game,team,player,key,status,reason,starter,pct_pl
 2026-12-26T17:31Z,2026-12-26,espn,espn,,,WSH,Tristan Vukcevic,tristanvukcevic,Out,Vukcevic (hip) has been ruled out for Thursday's game at Miami.,,,,False,0.0,
 2026-12-26T17:31Z,2026-12-26,espn,espn,,,WSH,Justin Champagnie,champagniejustin,Out,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,,,False,0.0,18.5
 2026-12-26T17:31Z,2026-12-26,espn,espn,,,WSH,Jamir Watkins,jamirwatkins,Out,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,,,,False,0.0,
-2026-12-27T16:48Z,2026-12-27,espn,espn,,,MIL,Kel'el Ware,kelelware,Day-To-Day,Ware (hamstring) is listed as questionable for Sunday's game against the Magic.,,,,True,31.0,30.3
-2026-12-27T16:53Z,2026-12-27,lineups,rotowire,,MIL@ORL,MIL,Caris LeVert,carislevert,Prob,expected,False,100.0,,False,0.0,11.3
-2026-12-27T16:53Z,2026-12-27,espn,espn,,,CHA,Grayson Allen,allengrayson,Out,Allen (knee) has been ruled out for Saturday's game at Atlanta.,,,,True,34.0,29.9
-2026-12-27T16:53Z,2026-12-27,espn,espn,,,MIL,Caris LeVert,carislevert,Out,LeVert (knee) is probable for Sunday's game against Orlando.,,,,False,0.0,11.3
-2026-12-27T16:53Z,2026-12-27,espn,espn,,,WSH,Anthony Davis,anthonydavis,Out,Davis (back) has been ruled out for Saturday's game against the Trail Blazers.,,,,True,34.0,35.6
-2026-12-27T18:50Z,2026-12-27,lineups,rotowire,,OKC@HOU,OKC,Kenrich Williams,kenrichwilliams,,expected,True,100.0,,True,24.0,27.2
-2026-12-27T18:50Z,2026-12-27,lineups,rotowire,,POR@DET,POR,Scoot Henderson,hendersonscoot,,expected,True,100.0,,True,18.0,28.7
-2026-12-27T18:50Z,2026-12-27,lineups,rotowire,,IND@DEN,IND,Aaron Nesmith,aaronnesmith,,expected,True,100.0,,False,0.0,30.9
-2026-12-27T18:50Z,2026-12-27,lineups,rotowire,,PHI@LAC,LAC,Keaton Wagler,keatonwagler,,expected,True,100.0,,True,24.0,22.0
-2026-12-27T18:50Z,2026-12-27,espn,espn,,,HOU,Jabari Smith Jr.,jabarismith,Day-To-Day,Smith (ankle) is listed as probable for Sunday's game against the Thunder.,,,,True,29.0,29.0
 2026-12-27T20:07Z,2026-12-27,official,2026-12-27_03_00PM,2026-12-27,OKC@HOU,OKC,Alex Caruso,alexcaruso,Out,Injury/Illness-LeftAnkleSoreness,,,,False,0.0,23.7
 2026-12-27T20:07Z,2026-12-27,official,2026-12-27_03_00PM,2026-12-27,OKC@HOU,OKC,Shai Gilgeous-Alexander,gilgeousalexandershai,Out,Injury/Illness-RightAnkleSprain,,,,False,0.0,35.5
 2026-12-27T20:07Z,2026-12-27,official,2026-12-27_03_00PM,2026-12-27,OKC@HOU,OKC,Isaiah Hartenstein,hartensteinisaiah,Out,Injury/Illness-LowBackSoreness,,,,False,0.0,30.8

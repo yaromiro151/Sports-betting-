@@ -1,0 +1,4 @@
+returners: 101 in 85 team-games
+a teammate is back: 1452 props, 85 team-games, overs hit 0.486, DK 0.494, diff -0.008 (95% -0.035 to +0.021), return -0.078
+  he missed 2+: 630 props, 37 team-games, overs hit 0.479, DK 0.495, diff -0.016 (95% -0.055 to +0.023), return -0.098
+nobody back: 4612 props, 213 team-games, overs hit 0.477, DK 0.494, diff -0.016 (95% -0.034 to +0.002), return -0.092

@@ -1,0 +1,51 @@
+back / new   HOU  Jabari Smith Jr. 29 min: official 16:48 Probable; espn 16:48 Day-To-Day; official 16:53 Probable; espn 16:53 Day-To-Day; official 18:47 Probable; espn 18:47 Day-To-Day; official 18:50 Probable; espn 18:50 Day-To-Day; official 20:07 Available
+new absence  OKC  Isaiah Hartenstein (31 min, last played 2026-12-25): official 16:48 Out; espn 16:48 Out; official 16:53 Out; espn 16:53 Out; official 18:47 Out; espn 18:47 Out; official 18:50 Out; espn 18:50 Out; official 20:07 Out; espn 20:07 Out
+new absence  OKC  Alex Caruso (24 min, last played 2026-12-25): official 16:48 Out; espn 16:48 Out; official 16:53 Out; espn 16:53 Out; official 18:47 Out; espn 18:47 Out; official 18:50 Out; espn 18:50 Out; official 20:07 Out; espn 20:07 Out
+new absence  OKC  Shai Gilgeous-Alexander (36 min, last played 2026-12-25): official 16:48 Out; espn 16:48 Out; official 16:53 Out; espn 16:53 Out; official 18:47 Out; espn 18:47 Out; official 18:50 Out; espn 18:50 Out; official 20:07 Out; espn 20:07 Out
+back / new   OKC  Brooks Barnhizer 23 min: no listing
+back / new   OKC  Josh Dix 26 min: no listing
+exit / short CLE  Tyrese Proctor 2 min (last-10 16), starter 0: no listing
+back / new   WSH  Anthony Davis 34 min: espn 16:48 Out; espn 16:53 Out
+new absence  CHA  Naz Reid (36 min, last played 2026-12-26): official 18:47 Out; espn 18:47 Out; official 18:50 Out; espn 18:50 Out; official 20:07 Out; espn 20:07 Out
+exit / short CHA  Royce O'Neale 6 min (last-10 20), starter 0: no listing
+back / new   CHA  Grayson Allen 34 min: espn 16:48 Out; espn 16:53 Out
+exit / short MIA  Nikola Jovic 12 min (last-10 19), starter 0: no listing
+exit / short BKN  Jordan Poole 5 min (last-10 15), starter 0: no listing
+back / new   NY  Landry Shamet 23 min: official 16:48 Questionable; espn 16:48 Out; official 16:53 Questionable; espn 16:53 Out; official 18:47 Questionable; espn 18:47 Out; official 18:50 Questionable; espn 18:50 Out; official 20:07 Questionable; espn 20:07 Out
+new absence  MIL  Kyle Kuzma (28 min, last played 2026-12-23): official 16:48 Out; espn 16:48 Out; official 16:53 Out; espn 16:53 Out; official 18:47 Out; espn 18:47 Out; official 18:50 Out; espn 18:50 Out; official 20:07 Out; espn 20:07 Out
+new absence  MIL  Ousmane Dieng (21 min, last played 2026-12-23): official 16:48 Out; espn 16:48 Out; official 16:53 Out; espn 16:53 Out; official 18:47 Out; espn 18:47 Out; official 18:50 Out; espn 18:50 Out; official 20:07 Out; espn 20:07 Out
+back / new   MIL  Tyler Herro 30 min: no listing
+back / new   MIL  Nate Ament 18 min: no listing
+back / new   MIL  Kasparas Jakucionis 26 min: no listing
+exit / short UTAH  Brice Sensabaugh 10 min (last-10 25), starter 0: no listing
+new absence  DET  John Collins (25 min, last played 2026-12-26): espn 16:48 Day-To-Day; espn 16:53 Day-To-Day; official 18:47 Out; espn 18:47 Out; official 18:50 Out; espn 18:50 Out; official 20:07 Out; espn 20:07 Out
+new absence  DET  Tolu Smith (17 min, last played 2026-12-26): official 18:47 Questionable; espn 18:47 Day-To-Day; official 18:50 Questionable; espn 18:50 Day-To-Day; official 20:07 Questionable; espn 20:07 Day-To-Day
+new absence  POR  Robert Williams III (16 min, last played 2026-12-26): official 18:47 Out; espn 18:47 Out; official 18:50 Out; espn 18:50 Out; official 20:07 Out; espn 20:07 Out
+exit / short POR  Donovan Clingan 18 min (last-10 28), starter 1: no listing
+exit / short POR  Jayson Kent 8 min (last-10 18), starter 1: no listing
+exit / short POR  Scoot Henderson 18 min (last-10 29), starter 0: no listing
+new absence  ATL  Corey Kispert (22 min, last played 2026-12-26): official 20:07 Out; espn 20:07 Out
+back / new   ATL  Jalen Wilson 26 min: no listing
+new absence  SA  Victor Wembanyama (34 min, last played 2026-12-25): official 16:48 Doubtful; espn 16:48 Day-To-Day; official 16:53 Doubtful; espn 16:53 Day-To-Day; official 18:47 Out; espn 18:47 Out; official 18:50 Out; espn 18:50 Out; official 20:07 Out; espn 20:07 Out
+back / new   SA  Harrison Barnes 18 min: no listing
+back / new   SA  Tarris Reed Jr. 17 min: no listing
+new absence  IND  Pascal Siakam (31 min, last played 2026-12-26): official 20:07 Out
+new absence  IND  Aaron Nesmith (31 min, last played 2026-12-26): official 20:07 Out
+exit / short IND  T.J. McConnell 10 min (last-10 17), starter 0: official 20:07 Questionable
+back / new   IND  Jarace Walker 23 min: no listing
+back / new   IND  Jay Huff 23 min: no listing
+back / new   IND  Kobe Brown 15 min: no listing
+back / new   IND  Braden Smith 21 min: no listing
+exit / short GS  Georges Niang 11 min (last-10 17), starter 0: no listing
+exit / short GS  Charles Bassey 6 min (last-10 20), starter 0: no listing
+new absence  MIN  Jaylen Clark (16 min, last played 2026-12-25): official 16:48 Out; espn 16:48 Out; official 16:53 Out; espn 16:53 Out; official 18:47 Out; espn 18:47 Out; official 18:50 Out; espn 18:50 Out; official 20:07 Out; espn 20:07 Out
+new absence  MIN  Donte DiVincenzo (24 min, last played 2026-12-25): official 16:48 Out; espn 16:48 Out; official 16:53 Out; espn 16:53 Out; official 18:47 Out; espn 18:47 Out; official 18:50 Out; espn 18:50 Out; official 20:07 Out; espn 20:07 Out
+exit / short MIN  Jonathan Kuminga 17 min (last-10 34), starter 1: official 16:48 Questionable; espn 16:48 Day-To-Day; official 16:53 Questionable; espn 16:53 Day-To-Day; official 18:47 Questionable; espn 18:47 Day-To-Day; official 18:50 Questionable; espn 18:50 Day-To-Day; official 20:07 Questionable; espn 20:07 Day-To-Day
+back / new   MIN  Jonathan Kuminga 17 min: official 16:48 Questionable; espn 16:48 Day-To-Day; official 16:53 Questionable; espn 16:53 Day-To-Day; official 18:47 Questionable; espn 18:47 Day-To-Day; official 18:50 Questionable; espn 18:50 Day-To-Day; official 20:07 Questionable; espn 20:07 Day-To-Day
+back / new   MIN  Cody Williams 16 min: no listing
+back / new   MIN  Isaiah Evans 18 min: no listing
+new absence  LAC  Brandon Ingram (30 min, last played 2026-12-26): no listing
+new absence  LAC  Baba Miller (20 min, last played 2026-12-26): no listing
+new absence  PHI  LeBron James (33 min, last played 2026-12-25): no listing
+back / new   PHI  Joel Embiid 31 min: official 16:48 Doubtful; espn 16:48 Out; official 16:53 Doubtful; espn 16:53 Out; official 18:47 Doubtful; espn 18:47 Out; official 18:50 Doubtful; espn 18:50 Out; official 20:07 Doubtful; espn 20:07 Out
+new absence  MEM  Kris Murray (26 min, last played 2026-12-26): no listing

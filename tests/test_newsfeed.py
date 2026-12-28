@@ -107,6 +107,8 @@ def test_grade_scores_status_minutes_and_disagreements():
     log = pd.DataFrame([
         dict(ts_utc="2026-12-15T19:30Z", day=day, source="official", team="POR", player="Damian Lillard",
              key=N.name_key("Damian Lillard"), status="Doubtful"),
+        dict(ts_utc="2026-12-15T23:30Z", day=day, source="official", team="POR", player="Damian Lillard",
+             key=N.name_key("Damian Lillard"), status="Doubtful"),  # every report relists him (MISTAKES #79)
         dict(ts_utc="2026-12-15T19:30Z", day=day, source="espn", team="POR", player="Damian Lillard",
              key=N.name_key("Damian Lillard"), status="Out"),
         dict(ts_utc="2026-12-15T19:30Z", day=day, source="official", team="SA", player="Dylan Harper",

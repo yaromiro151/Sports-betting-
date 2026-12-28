@@ -1,0 +1,77 @@
+== 1. status -> played
+16:48Z official {'Available': '3/4', 'Doubtful': '1/4', 'Out': '0/53', 'Probable': '2/2', 'Questionable': '3/4'}
+16:48Z espn {'Day-To-Day': '5/13', 'Out': '4/83'}
+16:48Z lineups {'Doubt': '1/6', 'OFS': '0/5', 'Out': '0/63', 'Prob': '2/3', 'Ques': '6/16'}
+20:07Z official {'Available': '4/5', 'Doubtful': '1/4', 'Out': '0/95', 'Probable': '1/1', 'Questionable': '5/8'}
+20:07Z espn {'Day-To-Day': '4/12', 'Out': '2/85'}
+20:07Z lineups {'Doubt': '1/4', 'OFS': '0/5', 'Out': '0/76', 'Prob': '1/1', 'Ques': '4/10'}
+at tip  official {'Available': '14/15', 'Out': '0/114'}
+official Questionable / Doubtful at 11:45 or 3:00 PM ET, and where they ended:
+                             player team         first   n     at_tip   min
+key                                                                        
+austinreaves          Austin Reaves  LAL  Questionable   5  Available  36.0
+babamiller              Baba Miller  LAC  Questionable  13        Out   0.0
+cameroncarr            Cameron Carr  LAL  Questionable  37        Out   0.0
+castlestephon        Stephon Castle   SA  Questionable   9  Available  28.0
+doncicluka              Luka Doncic  LAL      Doubtful  37        Out   0.0
+embiidjoel              Joel Embiid  PHI      Doubtful  42  Available  31.0
+furphyjohnny          Johnny Furphy  IND  Questionable  16        Out   0.0
+hachimurarui          Rui Hachimura  DEN      Doubtful  36        Out   0.0
+jonathankuminga    Jonathan Kuminga  MIN  Questionable  40  Available  17.0
+jordanmclaughlin  Jordan McLaughlin   SA      Doubtful  10        Out   0.0
+kelelware               Kel'el Ware  MIL  Questionable   7  Available  31.0
+kevinporter         Kevin PorterJr.  ORL  Questionable  23  Available  24.0
+krismurray              Kris Murray  MEM  Questionable  17        Out   0.0
+landryshamet          Landry Shamet   NY  Questionable  25  Available  23.0
+mcconnelltj          T.J. McConnell  IND  Questionable  16  Available  10.0
+pippenscotty       Scotty PippenJr.  MEM  Questionable  17  Available  19.0
+rileywill                Will Riley  WSH  Questionable  19  Available  22.0
+smithtolu                Tolu Smith  DET  Questionable  16        Out   0.0
+victorwembanyama  Victor Wembanyama   SA      Doubtful  13        Out   0.0
+
+== 2. rows graded on a listing the source later dropped
+source      espn  official
+day                       
+2026-12-15     0         0
+2026-12-16    10         0
+2026-12-17     1         0
+2026-12-18     5         0
+2026-12-19     3         0
+2026-12-20     6         0
+2026-12-21     9         0
+2026-12-22     2         0
+2026-12-23    10         0
+2026-12-25     0         0
+2026-12-26     0         0
+2026-12-27     5         0
+                   size  sum
+source status               
+espn   Day-To-Day    37   33
+       Out           14   13
+as graded, official: {'Available': '76/96', 'Doubtful': '1/13', 'Out': '0/830', 'Probable': '15/17', 'Questionable': '46/84'}
+as graded, espn: {'Day-To-Day': '85/141', 'Out': '30/661'}
+without dropped rows, official: {'Available': '76/96', 'Doubtful': '1/13', 'Out': '0/830', 'Probable': '15/17', 'Questionable': '46/84'}
+without dropped rows, espn: {'Day-To-Day': '52/104', 'Out': '17/647'}
+source team           player     status            ts_utc  played  actual_min
+  espn  MIL      Kel'el Ware Day-To-Day 2026-12-27T16:48Z    True        31.0
+  espn  CHA    Grayson Allen        Out 2026-12-27T16:53Z    True        34.0
+  espn  MIL     Caris LeVert        Out 2026-12-27T16:53Z   False         0.0
+  espn  WSH    Anthony Davis        Out 2026-12-27T16:53Z    True        34.0
+  espn  HOU Jabari Smith Jr. Day-To-Day 2026-12-27T18:50Z    True        29.0
+
+== 3. ESPN Out against the official report (corrected rows)
+                    sum  size
+soft  official               
+False Out             0   608
+      Questionable    0     1
+      not listed      0     9
+True  Available       4     7
+      Doubtful        1     3
+      Probable        2     4
+      Questionable   10    14
+      not listed      0     1
+ESPN Out, official Available / Probable / Questionable: played 16 of 26 | last night 1 of 1
+ESPN Out who played last night:
+       player team     official                                                                          reason  actual_min
+Landry Shamet   NY Questionable     Shamet (calf) is listed as questionable for Sunday's game against the Nets.        23.0
+  Joel Embiid  PHI     Doubtful Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers.        31.0

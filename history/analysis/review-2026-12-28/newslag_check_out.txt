@@ -1,0 +1,88 @@
+last issue with the team still 'not submitted': {'ATL': '18:45', 'BKN': '17:45', 'CHA': '17:45', 'DET': '18:00', 'IND': '19:45', 'LAC': '21:00', 'MEM': '20:45', 'ORL': '16:30', 'POR': '18:00', 'UTAH': '17:45', 'WSH': '17:15'}
+
+18:15:40 official John Collins (DET) q->out | POR @ DET tip 00:10 team ok True | played 0 min
+    official: 18:15 Out
+    pulls: ['news+0@18:15', 'news+3@18:18', 'news+10@18:25', 'close@00:05']
+
+18:24:40 espn     Grayson Allen (CHA) out->in | CHA @ MIA tip 23:10 team ok True | played 34 min
+    official: never listed
+    pulls: ['news+0@18:24', 'news+3@18:27', 'news+10@18:34', 'close@23:05']
+
+19:00:40 official Corey Kispert (ATL) in->out | ATL @ SA tip 00:10 team ok True | played 0 min
+    official: 19:00 Out
+    pulls: ['news+0@19:00', 'news+3@19:03', 'news+10@19:10', 'news+0@23:00']
+
+20:00:40 official Aaron Nesmith (IND) in->out | IND @ DEN tip 01:10 team ok True | played 0 min
+    official: 20:00 Out
+    pulls: ['news+0@20:00', 'news+3@20:03', 'news+10@20:10', 'close@01:05']
+
+20:00:40 official Pascal Siakam (IND) in->out | IND @ DEN tip 01:10 team ok True | played 0 min
+    official: 20:00 Out
+    pulls: ['news+0@20:00', 'news+3@20:03', 'news+10@20:10', 'close@01:05']
+
+21:00:53 official LeBron James (PHI) in->out | PHI @ LAC tip 02:10 team ok True | played 0 min
+    official: 21:00 Out
+    pulls: ['news+0@21:00', 'news+3@21:03', 'news+10@21:10', 'news+0@21:16']
+
+21:16:53 official Brandon Ingram (LAC) in->out | PHI @ LAC tip 02:10 team ok True | played 0 min
+    official: 21:15 Out
+    pulls: ['news+0@21:16', 'news+3@21:19', 'news+10@21:26', 'news+0@00:20']
+
+21:16:53 official Darius Garland (LAC) q->out | PHI @ LAC tip 02:10 team ok True | played 0 min
+    official: 21:15 Out
+    pulls: ['news+0@21:16', 'news+3@21:19', 'news+10@21:26', 'news+0@00:20']
+
+21:16:53 official Landry Shamet (NY) q->in | BKN @ NY tip 23:10 team ok True | played 23 min
+    official: 15:00 Questionable, 21:15 Available
+    pulls: ['news+0@21:16', 'news+3@21:19', 'news+10@21:26', 'close@23:05']
+
+22:15:59 official Will Riley (WSH) q->in | WSH @ CLE tip 23:10 team ok True | played 22 min
+    official: 17:30 Questionable, 22:15 Available
+    pulls: ['news+0@22:15', 'news+3@22:18', 'news+10@22:25', 'close@23:06']
+
+23:00:59 official Stephon Castle (SA) q->in | ATL @ SA tip 00:10 team ok True | played 28 min
+    official: 20:45 Questionable, 23:00 Available
+    pulls: ['news+0@23:00', 'news+3@23:03', 'news+10@23:10', 'close@00:05']
+
+00:20:04 espn     Baba Miller (LAC) q->out | PHI @ LAC tip 02:10 team ok True | played 0 min
+    official: 21:15 Questionable, 00:30 Out
+    pulls: ['news+0@00:20', 'news+3@00:23', 'news+10@00:30', 'news+0@01:30']
+
+01:01:04 official Jonathan Kuminga (MIN) q->in | MIN @ GS tip 01:40 team ok True | played 17 min
+    official: 15:00 Questionable, 01:00 Available
+    pulls: ['news+0@01:01', 'news+3@01:04', 'news+10@01:11', 'close@01:35']
+
+01:16:04 official Austin Reaves (LAL) q->in | MEM @ LAL tip 02:10 team ok True | played 36 min
+    official: 00:00 Questionable, 01:15 Available
+    pulls: ['news+0@01:16', 'news+3@01:19', 'news+10@01:26', 'close@02:05']
+
+01:16:04 official Kris Murray (MEM) q->out | MEM @ LAL tip 02:10 team ok True | played 0 min
+    official: 21:00 Questionable, 01:15 Out
+    pulls: ['news+0@01:16', 'news+3@01:19', 'news+10@01:26', 'close@02:05']
+
+01:30:04 official Joel Embiid (PHI) q->in | PHI @ LAC tip 02:10 team ok True | played 31 min
+    official: 15:00 Doubtful, 00:30 Questionable, 01:30 Available
+    pulls: ['news+0@01:30', 'news+3@01:33', 'news+10@01:40', 'close@02:05']
+
+regulars whose official class changed or who were first listed Out / Available during the day, with no event:
+   ('Aaron Wiggins', 'ATL', 25.8, False) 19:00 Out | played 0
+   ('Paolo Banchero', 'ORL', 33.5, False) 16:45 Out | played 0
+   ('Goga Bitadze', 'ORL', 28.0, False) 16:45 Out | played 0
+   ('Cade Cunningham', 'DET', 36.0, False) 18:15 Out | played 0
+   ('Justin Champagnie', 'WSH', 22.0, False) 17:30 Out | played 0
+   ('CJ McCollum', 'ATL', 26.4, False) 19:00 Out | played 0
+   ('Coby White', 'CHA', 30.5, True) 18:00 Out | played 0
+   ('Damian Lillard', 'POR', 31.5, False) 18:15 Out | played 0
+   ('Darryn Peterson', 'UTAH', 33.5, False) 18:00 Out | played 0
+   ('Moussa Diabate', 'CHA', 30.0, False) 18:00 Out | played 0
+   ('Franz Wagner', 'ORL', 36.5, False) 16:45 Out | played 0
+   ('Kyshawn George', 'WSH', 33.8, True) 17:30 Out | played 0
+   ('Josh Green', 'UTAH', 21.0, False) 18:00 Out | played 0
+   ('Tyrese Haliburton', 'IND', 28.5, False) 20:00 Out | played 0
+   ('Quenton Jackson', 'IND', 21.0, False) 20:00 Out | played 0
+   ('Jalen Johnson', 'ATL', 34.0, False) 19:00 Out | played 0
+   ('Ty Jerome', 'MEM', 29.2, False) 21:00 Out | played 0
+   ('Jusuf Nurkic', 'UTAH', 21.5, True) 18:00 Out | played 0
+   ("Kel'el Ware", 'MIL', 31.0, True) 15:00 Questionable, 16:45 Available | played 31.0
+   ('Naz Reid', 'CHA', 36.0, True) 18:00 Out | played 0
+   ('Nolan Traore', 'BKN', 23.5, False) 18:00 Out | played 0

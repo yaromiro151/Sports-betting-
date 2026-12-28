@@ -315,7 +315,7 @@ def ruled_out(inj: pd.DataFrame, now=None, hours: float = 36) -> pd.DataFrame:
 
 def may_return(inj: pd.DataFrame, now=None, hours: float = 36) -> pd.Series:
     """MISTAKES #78 (Dec 27): the other half of `ruled_out`. ESPN can keep a player "Out" while its own recent comment
-    has him questionable for today (Shamet; 22 of 34 such players played, Dec 27 review). The comment wins."""
+    has him questionable for today (Shamet; 17 of 29 such players played, Dec 15-27). The comment wins."""
     if inj.empty or "comment" not in inj.columns:
         return pd.Series(False, index=inj.index)
     c = inj.comment.fillna("")
@@ -626,6 +626,34 @@ def returning_teammate(g: pd.DataFrame, tb: pd.DataFrame, stat: str, line: float
     return out
 
 
+def cleared_teammate(g: pd.DataFrame, tb: pd.DataFrame, stat: str, line: float, dates: list, status: dict,
+                     official: dict) -> list[str]:
+    """MISTAKES #80 (Dec 28 review): the over WAIT for a questionable teammate who sat (#37, #78) reads the injury list, so
+    it went silent when he was cleared and dropped off it: Hart O4.5 ast had a WAIT at 18:47Z and nothing after Shamet was
+    cleared at 21:16Z, when the minutes it depends on really dropped. WARN on an over when a 20+ minute teammate sat the
+    team's last game (and played one of its last 10) and neither list has him out or questionable now: 50 of 63 such
+    players played (Dec 15-27). WARN only: DK prices these returns (overs 48.6% against 49.4%, 1,452 props)."""
+    if not dates or not official or stat not in g.columns:
+        return []                                   # no official report saved: "not listed" proves nothing
+    from .newsfeed import name_key
+    out = []
+    for n, qg in tb.groupby("_n"):
+        qg = qg[qg["min"] > 0]
+        if n == _norm(g.player.iloc[-1]) or qg.empty or regular_minutes(qg) < 20:
+            continue
+        last, who = qg.game_date.max(), qg.player.iloc[-1]
+        if last == dates[-1] or last not in dates[-10:] or status.get(n, "") not in ("", "Available", "Probable") \
+                or official.get(name_key(who), ("",))[0] not in ("", "Available", "Probable"):
+            continue
+        on = g.game_date.isin(set(qg.game_date))
+        w, wo = g[on], g[~on]
+        out.append(f"cleared teammate: {who} ({regular_minutes(qg):.0f} min) sat the last {sum(d > last for d in dates)} and "
+                   f"isn't listed out: he's likely back, so the minutes this over depends on drop. Over {line:g}: "
+                   f"{int((w[stat] > line).sum())} of {len(w)} with him, {int((wo[stat] > line).sum())} of {len(wo)} "
+                   "without. Price it from the games with him")
+    return out
+
+
 def nba_rosters(teams) -> dict:
     """ESPN rosters {abbr: [names]} for the teams in today's picks (empty on any error: the check is skipped)."""
     from .sources.espn import get_json
@@ -826,8 +854,8 @@ def official_disagrees(espn: str, official: str) -> bool:
 
 def official_notes(player: str, team: str, tb: pd.DataFrame, status: dict, official: dict) -> list[tuple[str, str]]:
     """Dec 27 (user OK, decision 2): the official NBA injury report as a second source, WARN only. Where it and ESPN
-    clearly disagreed it was right 51 of 55 times, and nobody it listed Out played (0 of 667). The pick's own status,
-    then teammates averaging 20+ minutes. It never sets a verdict above WARN and isn't used in pricing."""
+    clearly disagreed it was right 15 of 18 times (Dec 15-27; the 51 of 55 first quoted was a grading error, MISTAKES #79),
+    and nobody it listed Out played (0 of 830). The pick's own status, then teammates averaging 20+ minutes. It never sets a verdict above WARN and isn't used in pricing."""
     if not official:
         return []
     from .newsfeed import name_key
@@ -863,6 +891,7 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
     inj = inj.assign(abbr=inj.team_name.map(full2abbr), may_return=may_return(inj, now)) if not inj.empty else inj
     status = {_norm(p): s for p, s in zip(inj.player, inj.status)} if not inj.empty else {}
     box = box.assign(_n=box.player.map(_norm)).sort_values("game_date")
+    cur_team = box.groupby("_n").team.last()
     res = []
     for p in picks.itertuples(index=False):
         out = []
@@ -884,7 +913,8 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
         tb = box[box.team == team]
         dates = sorted(tb.game_date.unique())
         last2 = set(dates[-2:])
-        out += official_notes(p.player, team, tb, status, official or {})
+        mates = tb[tb._n.map(cur_team) == team]     # MISTAKES #81: a player traded away is nobody's teammate here
+        out += official_notes(p.player, team, mates, status, official or {})
         late = [t for t in p.game.split(" @ ") if t in (unfiled or set())]
         if late and live is None:      # MISTAKES #77: the second night of a back-to-back is filed the same afternoon
             out.append(("WARN", f"no official injury report yet from {' or '.join(late)}: \"not listed\" proves nothing. "
@@ -985,6 +1015,9 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
                 out_tonight = {n for n, s in status.items() if s in OUT}                       # MISTAKES #55
                 for msg in returning_teammate(g[g.team == team], tb, p.stat, p.line, dates, out_tonight):  # #54
                     out.append(("WARN", msg))
+                if team not in (unfiled or set()):
+                    for msg in cleared_teammate(g[g.team == team], mates, p.stat, p.line, dates, status, official or {}):
+                        out.append(("WARN", msg))     # MISTAKES #80
         if p.side == "under" and not is_live:
             dis = disabled_under(p.stat)              # MISTAKES #64
             if dis:
@@ -1249,6 +1282,7 @@ INFO_FLAGS = [
     (r"new starter: started the last game|^likely replacement starter", "replacement starter"),
     (r"no longer on the roster|^new teammate", "a trade or roster change"),
     (r"^returning teammate", "a returning teammate"),
+    (r"^cleared teammate", "a teammate back tonight"),
     (r"has no DK props today", "a teammate with no DK props"),
     (r"^official injury report", "the official injury report disagrees with ESPN"),
     (r"^no official injury report yet", "no injury report filed yet"),
