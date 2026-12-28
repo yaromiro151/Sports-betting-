@@ -1,0 +1,77 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,foul3_late,period,starter,team_lead
+False,"POR @ DET (5:28 - 2nd, 27-50)",Ausar Thompson,DET,ast,5.5,-120,-110,3.0,13.0,16.8,3.0,3.1,0.54,-0.006,-0.064,False,False,1.0,False,1.0,False,2,1,23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Ja Morant,POR,ast,4.5,-154,120,2.0,14.0,18.2,3.0,2.9,0.509,-0.098,0.037,False,False,1.0,False,0.0,False,2,1,-23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Daniss Jenkins,DET,ast,4.5,114,-145,3.0,7.0,13.3,2.0,2.3,0.612,0.145,-0.204,True,True,1.0,False,2.0,False,2,1,23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Kevin Huerter,DET,ast,4.5,130,-166,2.0,10.0,15.8,3.0,1.9,0.308,-0.127,0.068,False,True,1.0,False,0.0,False,2,0,23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Deni Avdija,POR,ast,3.5,-135,105,2.0,11.0,17.1,2.0,2.9,0.713,0.139,-0.201,False,False,1.0,False,2.0,False,2,1,-23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Jrue Holiday,POR,ast,2.5,-135,105,1.0,12.0,18.2,2.0,2.4,0.629,0.055,-0.117,False,True,1.0,False,0.0,False,2,0,-23.0
+True,"POR @ DET (5:28 - 2nd, 27-50)",Paul Reed Jr,DET,ast,2.5,-115,-115,1.0,11.0,13.4,2.0,1.0,0.269,-0.266,0.196,True,True,1.0,False,0.0,False,2,1,23.0
+True,"POR @ DET (5:28 - 2nd, 27-50)",Paul Reed Jr,DET,pts,17.5,-115,-115,9.0,11.0,13.4,9.0,6.8,0.273,-0.262,0.192,False,True,1.0,False,0.0,False,2,1,23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Deni Avdija,POR,pts,16.5,-110,-120,5.0,11.0,17.1,12.0,11.0,0.418,-0.106,0.036,False,False,1.0,False,2.0,False,2,1,-23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Ausar Thompson,DET,pts,14.5,-130,100,9.0,13.0,16.8,6.0,7.4,0.67,0.105,-0.17,False,False,1.0,False,1.0,False,2,1,23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Isaiah Joe,DET,pts,14.5,-105,-125,5.0,11.0,15.1,10.0,8.1,0.316,-0.196,0.128,False,True,1.0,False,0.0,False,2,1,23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Scoot Henderson,POR,pts,11.5,-115,-115,5.0,8.0,13.7,7.0,6.4,0.444,-0.091,0.021,False,True,1.0,False,0.0,False,2,0,-23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Ja Morant,POR,pts,11.5,-110,-120,4.0,14.0,18.2,8.0,10.5,0.717,0.194,-0.263,False,False,1.0,False,0.0,False,2,1,-23.0
+True,"POR @ DET (5:28 - 2nd, 27-50)",Toumani Camara,POR,pts,10.5,-110,-120,6.0,14.0,19.0,5.0,8.1,0.831,0.307,-0.376,False,False,1.0,False,0.0,False,2,1,-23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Kevin Huerter,DET,pts,9.5,-140,110,5.0,10.0,15.8,5.0,6.2,0.673,0.089,-0.149,False,True,1.0,False,0.0,False,2,0,23.0
+True,"POR @ DET (5:28 - 2nd, 27-50)",Duncan Robinson,DET,pts,9.5,-120,-110,6.0,9.0,14.2,4.0,7.6,0.883,0.337,-0.406,True,False,1.0,False,3.0,False,2,1,23.0
+True,"POR @ DET (5:28 - 2nd, 27-50)",Jrue Holiday,POR,pts,8.5,-130,100,4.0,12.0,18.2,5.0,8.3,0.837,0.272,-0.337,False,True,1.0,False,0.0,False,2,0,-23.0
+True,"POR @ DET (5:28 - 2nd, 27-50)",Daniss Jenkins,DET,pts,7.5,-120,-110,0.0,7.0,13.3,8.0,5.7,0.246,-0.299,0.23,False,True,1.0,False,2.0,False,2,1,23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Donovan Clingan,POR,pts,6.5,-130,100,3.0,11.0,15.0,4.0,5.9,0.772,0.207,-0.272,False,False,1.0,False,3.0,False,2,1,-23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Paul Reed Jr,DET,reb,10.5,-130,100,6.0,11.0,13.4,5.0,4.3,0.413,-0.152,0.087,False,True,1.0,False,0.0,False,2,1,23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Deni Avdija,POR,reb,9.5,-110,-120,5.0,11.0,17.1,5.0,4.4,0.435,-0.089,0.019,False,False,1.0,False,2.0,False,2,1,-23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Ausar Thompson,DET,reb,7.5,-154,120,5.0,13.0,16.8,3.0,4.9,0.799,0.193,-0.253,False,False,1.0,False,1.0,False,2,1,23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Donovan Clingan,POR,reb,7.5,-135,105,4.0,11.0,15.0,4.0,5.6,0.729,0.154,-0.217,False,False,1.0,False,3.0,False,2,1,-23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Toumani Camara,POR,reb,4.5,-160,124,3.0,14.0,19.0,2.0,2.9,0.733,0.118,-0.18,False,False,1.0,False,0.0,False,2,1,-23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Duncan Robinson,DET,reb,2.5,-154,120,2.0,9.0,14.2,1.0,1.3,0.702,0.096,-0.156,True,False,1.0,False,3.0,False,2,1,23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Kevin Huerter,DET,reb,2.5,-120,-110,1.0,10.0,15.8,2.0,1.6,0.472,-0.074,0.005,True,True,1.0,False,0.0,False,2,0,23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Isaiah Joe,DET,reb,2.5,-110,-120,1.0,11.0,15.1,2.0,1.2,0.33,-0.194,0.125,True,True,1.0,False,0.0,False,2,1,23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Jrue Holiday,POR,reb,2.5,110,-140,1.0,12.0,18.2,2.0,2.2,0.602,0.125,-0.185,False,True,1.0,False,0.0,False,2,0,-23.0
+True,"POR @ DET (5:28 - 2nd, 27-50)",Ja Morant,POR,reb,2.5,135,-175,0.0,14.0,18.2,3.0,1.4,0.174,-0.252,0.19,False,False,1.0,False,0.0,False,2,1,-23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Isaiah Joe,DET,3pm,2.5,-180,140,1.0,11.0,15.1,2.0,1.5,0.409,-0.234,0.174,True,True,1.0,False,0.0,False,2,1,23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Duncan Robinson,DET,3pm,2.5,-166,130,2.0,9.0,14.2,1.0,1.7,0.728,0.104,-0.163,True,False,1.0,False,3.0,False,2,1,23.0
+True,"POR @ DET (5:28 - 2nd, 27-50)",Toumani Camara,POR,3pm,2.5,124,-160,2.0,14.0,19.0,1.0,1.8,0.752,0.306,-0.368,False,False,1.0,False,0.0,False,2,1,-23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Kevin Huerter,DET,3pm,1.5,-140,110,1.0,10.0,15.8,1.0,0.8,0.522,-0.061,0.002,True,True,1.0,False,0.0,False,2,0,23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Daniss Jenkins,DET,3pm,1.5,145,-188,0.0,7.0,13.3,2.0,0.8,0.213,-0.195,0.135,True,True,1.0,False,2.0,False,2,1,23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Scoot Henderson,POR,3pm,0.5,-175,135,0.0,8.0,13.7,1.0,0.7,0.465,-0.171,0.109,False,True,1.0,False,0.0,False,2,0,-23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Deni Avdija,POR,3pm,0.5,-140,110,0.0,11.0,17.1,1.0,0.8,0.499,-0.084,0.025,False,False,1.0,False,2.0,False,2,1,-23.0
+False,"POR @ DET (5:28 - 2nd, 27-50)",Ja Morant,POR,3pm,0.5,-135,105,0.0,14.0,18.2,1.0,0.8,0.512,-0.062,-0.0,False,False,1.0,False,0.0,False,2,1,-23.0
+False,"ATL @ SA (Halftime, 41-65)",Dylan Harper,SA,ast,6.5,-188,145,5.0,16.0,14.1,2.0,2.5,0.66,0.007,-0.068,True,False,1.46,False,0.0,False,2,1,24.0
+False,"ATL @ SA (Halftime, 41-65)",Stephon Castle,SA,ast,4.5,-130,100,2.0,16.0,14.2,3.0,2.2,0.364,-0.202,0.136,False,False,2.18,True,0.0,False,2,1,24.0
+False,"ATL @ SA (Halftime, 41-65)",Kingston Flemings,ATL,ast,3.5,105,-135,1.0,16.0,13.5,3.0,1.9,0.309,-0.179,0.117,False,True,1.0,False,2.0,False,2,1,-24.0
+False,"ATL @ SA (Halftime, 41-65)",Tobias Harris,SA,ast,2.5,-175,135,2.0,13.0,11.8,1.0,1.0,0.589,-0.047,-0.015,True,True,1.8,True,0.0,False,2,0,24.0
+False,"ATL @ SA (Halftime, 41-65)",Nickeil Alexander-Walker,ATL,ast,2.5,140,-180,1.0,16.0,14.2,2.0,1.1,0.298,-0.118,0.059,False,False,1.0,False,0.0,False,2,1,-24.0
+False,"ATL @ SA (Halftime, 41-65)",Stephon Castle,SA,pts,26.5,-120,-110,19.0,16.0,14.2,8.0,9.7,0.661,0.116,-0.185,False,False,2.18,True,0.0,False,2,1,24.0
+False,"ATL @ SA (Halftime, 41-65)",Dylan Harper,SA,pts,22.5,-110,-120,14.0,16.0,14.1,9.0,9.3,0.531,0.007,-0.076,False,False,1.46,False,0.0,False,2,1,24.0
+False,"ATL @ SA (Halftime, 41-65)",Tobias Harris,SA,pts,15.5,-105,-125,10.0,13.0,11.8,6.0,5.8,0.486,-0.027,-0.041,False,True,1.8,True,0.0,False,2,0,24.0
+False,"ATL @ SA (Halftime, 41-65)",Kingston Flemings,ATL,pts,12.5,-105,-125,8.0,16.0,13.5,5.0,5.1,0.533,0.02,-0.088,False,True,1.0,False,2.0,False,2,1,-24.0
+False,"ATL @ SA (Halftime, 41-65)",Nickeil Alexander-Walker,ATL,pts,11.5,-130,100,3.0,16.0,14.2,9.0,7.8,0.379,-0.186,0.121,False,False,1.0,False,0.0,False,2,1,-24.0
+True,"ATL @ SA (Halftime, 41-65)",Dyson Daniels,ATL,pts,11.5,100,-130,9.0,19.0,15.4,3.0,5.2,0.834,0.334,-0.399,False,False,1.0,False,0.0,False,2,1,-24.0
+False,"ATL @ SA (Halftime, 41-65)",Onyeka Okongwu,ATL,pts,8.5,-130,100,3.0,16.0,13.6,6.0,5.9,0.511,-0.055,-0.011,False,False,1.0,False,2.0,False,2,1,-24.0
+False,"ATL @ SA (Halftime, 41-65)",Julian Champagnie,SA,pts,8.5,-120,-110,5.0,12.0,12.3,4.0,4.6,0.62,0.074,-0.144,False,True,1.0,False,0.0,False,2,1,24.0
+False,"ATL @ SA (Halftime, 41-65)",Zuby Ejiofor,ATL,pts,8.5,-110,-120,4.0,10.0,9.1,5.0,3.6,0.298,-0.226,0.156,False,True,1.0,False,1.0,False,2,0,-24.0
+False,"ATL @ SA (Halftime, 41-65)",Devin Vassell,SA,pts,7.5,-105,-125,2.0,17.0,14.5,6.0,4.7,0.336,-0.176,0.109,False,False,1.0,False,1.0,False,2,1,24.0
+True,"ATL @ SA (Halftime, 41-65)",Jock Landale,ATL,pts,6.5,-120,-110,2.0,8.0,7.8,5.0,3.3,0.252,-0.294,0.224,False,True,1.0,False,1.0,False,2,0,-24.0
+False,"ATL @ SA (Halftime, 41-65)",Luguentz Dort,ATL,pts,6.5,-115,-115,2.0,16.0,13.2,5.0,4.7,0.475,-0.06,-0.009,False,True,1.0,False,1.0,False,2,1,-24.0
+False,"ATL @ SA (Halftime, 41-65)",Carter Bryant,SA,pts,4.5,-125,-105,2.0,10.0,9.4,3.0,2.7,0.476,-0.079,0.012,False,True,1.0,False,1.0,False,2,0,24.0
+False,"ATL @ SA (Halftime, 41-65)",Luke Kornet,SA,pts,4.5,105,-135,2.0,11.0,7.6,3.0,1.8,0.271,-0.216,0.154,False,True,1.0,False,0.0,False,2,1,24.0
+False,"ATL @ SA (Halftime, 41-65)",Dyson Daniels,ATL,reb,9.5,-115,-115,6.0,19.0,15.4,4.0,4.1,0.539,0.004,-0.074,False,False,1.0,False,0.0,False,2,1,-24.0
+False,"ATL @ SA (Halftime, 41-65)",Onyeka Okongwu,ATL,reb,9.5,105,-135,6.0,16.0,13.6,4.0,3.8,0.491,0.003,-0.065,False,False,1.0,False,2.0,False,2,1,-24.0
+False,"ATL @ SA (Halftime, 41-65)",Julian Champagnie,SA,reb,7.5,130,-166,5.0,12.0,12.3,3.0,2.7,0.475,0.04,-0.099,False,True,1.0,False,0.0,False,2,1,24.0
+False,"ATL @ SA (Halftime, 41-65)",Devin Vassell,SA,reb,6.5,-110,-120,5.0,17.0,14.5,2.0,2.4,0.649,0.125,-0.194,True,False,1.0,False,1.0,False,2,1,24.0
+False,"ATL @ SA (Halftime, 41-65)",Tobias Harris,SA,reb,6.5,-105,-125,4.0,13.0,11.8,3.0,3.5,0.629,0.116,-0.184,False,True,1.8,True,0.0,False,2,0,24.0
+False,"ATL @ SA (Halftime, 41-65)",Dylan Harper,SA,reb,6.5,135,-175,4.0,16.0,14.1,3.0,2.5,0.435,0.009,-0.071,False,False,1.46,False,0.0,False,2,1,24.0
+True,"ATL @ SA (Halftime, 41-65)",Luke Kornet,SA,reb,5.5,-130,100,3.0,11.0,7.6,3.0,1.8,0.274,-0.291,0.226,False,True,1.0,False,0.0,False,2,1,24.0
+False,"ATL @ SA (Halftime, 41-65)",Zuby Ejiofor,ATL,reb,5.5,110,-140,3.0,10.0,9.1,3.0,2.2,0.364,-0.112,0.052,False,True,1.0,False,1.0,False,2,0,-24.0
+False,"ATL @ SA (Halftime, 41-65)",Stephon Castle,SA,reb,5.5,140,-180,3.0,16.0,14.2,3.0,2.3,0.385,-0.032,-0.028,False,False,2.18,True,0.0,False,2,1,24.0
+False,"ATL @ SA (Halftime, 41-65)",Luguentz Dort,ATL,reb,4.5,-120,-110,3.0,16.0,13.2,2.0,1.9,0.528,-0.018,-0.051,False,True,1.0,False,1.0,False,2,1,-24.0
+False,"ATL @ SA (Halftime, 41-65)",Nickeil Alexander-Walker,ATL,reb,2.5,100,-130,1.0,16.0,14.2,2.0,1.3,0.357,-0.143,0.077,False,False,1.0,False,0.0,False,2,1,-24.0
+False,"ATL @ SA (Halftime, 41-65)",Stephon Castle,SA,3pm,3.5,-175,135,3.0,16.0,14.2,1.0,1.3,0.658,0.022,-0.083,True,False,2.18,True,0.0,False,2,1,24.0
+False,"ATL @ SA (Halftime, 41-65)",Tobias Harris,SA,3pm,2.5,110,-140,2.0,13.0,11.8,1.0,0.7,0.47,-0.006,-0.053,True,True,1.8,True,0.0,False,2,0,24.0
+False,"ATL @ SA (Halftime, 41-65)",Dylan Harper,SA,3pm,2.5,124,-160,2.0,16.0,14.1,1.0,0.7,0.457,0.01,-0.072,True,False,1.46,False,0.0,False,2,1,24.0
+False,"ATL @ SA (Halftime, 41-65)",Nickeil Alexander-Walker,ATL,3pm,2.5,130,-166,1.0,16.0,14.2,2.0,1.2,0.311,-0.123,0.065,False,False,1.0,False,0.0,False,2,1,-24.0
+False,"ATL @ SA (Halftime, 41-65)",Julian Champagnie,SA,3pm,1.5,-166,130,1.0,12.0,12.3,1.0,1.0,0.574,-0.05,-0.009,True,True,1.0,False,0.0,False,2,1,24.0
+False,"ATL @ SA (Halftime, 41-65)",Onyeka Okongwu,ATL,3pm,1.5,-154,120,1.0,16.0,13.6,1.0,0.8,0.521,-0.085,0.024,False,False,1.0,False,2.0,False,2,1,-24.0
+False,"ATL @ SA (Halftime, 41-65)",Devin Vassell,SA,3pm,0.5,-166,130,0.0,17.0,14.5,1.0,0.6,0.428,-0.196,0.138,True,False,1.0,False,1.0,False,2,1,24.0
+False,"ATL @ SA (Halftime, 41-65)",Luguentz Dort,ATL,3pm,0.5,-140,110,0.0,16.0,13.2,1.0,0.7,0.452,-0.132,0.072,False,True,1.0,False,1.0,False,2,1,-24.0
+False,"ATL @ SA (Halftime, 41-65)",Carter Bryant,SA,3pm,0.5,-105,-125,0.0,10.0,9.4,1.0,0.5,0.37,-0.142,0.075,True,True,1.0,False,1.0,False,2,0,24.0
