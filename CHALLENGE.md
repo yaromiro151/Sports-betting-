@@ -16,6 +16,9 @@ months or lose it all". It started at $443.34. It replaces step 5 and the Rules 
 - **Steps:** grade, then `consensus nba`, `newsfeed snapshot`, `funmode shortlist <day>`, `preflight <day> --csv
   history/fun/<day>.csv`, `funmode select <day>`, auditor, dashboard, message with the lowest price to accept.
 - **Stops** at $1,500, below $10, or after Feb 27.
+- **Count every fun-mode bet as placed** at the ledger price unless the user says otherwise (user, Dec 28). Don't ask
+  whether they placed it. Durant (Dec 27) was not placed on DK (they were out of town) and counts by their choice, so the
+  balance here is a tracked number, not their DraftKings balance. Never add these bets to history/dk_bets.csv unasked.
 - **Honest odds** (simulated, 3% lost per bet): about 1 in 5 to reach $1,500, about 1 in 2 to end under $50.
 
 ## Daily routine (about 11:50am ET)

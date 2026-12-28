@@ -540,3 +540,4 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
   the last game and neither ESPN nor the official report has him out or questionable now. The questionable-teammate WAIT
   (#37, #78) is unchanged; this takes over when he leaves the list.
 - Unchanged: stakes, caps, weights, bet types, every BLOCK and WAIT, fun mode.
+- **Fun-mode bets count as placed unless the user says otherwise** (user, Dec 28; CHALLENGE.md). No more "did you place it?"

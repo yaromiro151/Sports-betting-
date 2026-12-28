@@ -3,9 +3,9 @@
 | | Bets | Won | Staked | Net | Return |
 |---|---|---|---|---|---|
 | **Your bets** | 67 | 20 | $2440 | $+4228.55 | +173% |
-| **Challenge** | 14 | 6 | $246 | $-56.66 | -23% |
+| **Challenge** | 15 | 7 | $357 | $+52.16 | +15% |
 
-Challenge bankroll: $443.34 (started $500).
+Challenge bankroll: $552.16 (started $500).
 
 ## Your bets by type
 
