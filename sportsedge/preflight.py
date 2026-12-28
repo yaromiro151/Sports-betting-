@@ -1268,6 +1268,52 @@ def line_move_checks(picks: pd.DataFrame, priced: pd.DataFrame, date: str, pp: p
     return out
 
 
+def newest_consensus(date: str) -> tuple[pd.DataFrame, str]:
+    """The newest saved NBA price snapshot with games on `date` (ET; after 7 PM ET its file carries the next UTC day)."""
+    nxt = (pd.Timestamp(date) + pd.Timedelta(days=1)).strftime("%Y-%m-%d")
+    files = [f for d in (date, nxt) for f in sorted((ROOT / "history/consensus").glob(f"nba_{d}T*.csv"))]
+    for f in reversed(files):
+        c = pd.read_csv(f)
+        et = pd.to_datetime(c.commence, utc=True).dt.tz_convert("America/New_York").dt.strftime("%Y-%m-%d")
+        if (et == date).any():
+            return c[et == date], f.stem.split("_")[-1]
+    return pd.DataFrame(), ""
+
+
+def board_drift_checks(picks: pd.DataFrame, priced: pd.DataFrame, cons: pd.DataFrame, stamp: str) -> dict:
+    """{row index: [("WARN", msg)]}. MISTAKES #83 (Dec 28): the second fun-mode shortlist came from an 18:07Z snapshot, but
+    the gate judged it on the 16:33Z board, so two sides got a market-check BLOCK that DK's new price had already lifted.
+    WARN when DK's line, or its no-vig price by 3+ points, differs between the board and the newest snapshot, with the
+    market check redone at the new price. It never lifts a BLOCK."""
+    from .consensus import MIN_BOOKS, MKT_BLOCK, fair_over
+    from .pricing import implied_prob
+    out: dict = {}
+    need = {"player", "stat", "line", "over", "under"}
+    if cons.empty or priced.empty or not need <= set(priced.columns):
+        return out
+    for i, r in picks.iterrows():
+        b, c = (d[(d.player.map(_norm) == _norm(r.player)) & (d.stat == r.stat)] for d in (priced, cons))
+        b = b[b.line == float(r.line)]
+        if b.empty or c.empty:
+            continue
+        b, c = b.iloc[0], c.iloc[0]
+        if c.line != b.line:
+            out[i] = [("WARN", f"DK moved since this board: its line is {c.line:g} at {stamp[-4:]}Z, not {b.line:g}. "
+                               "The price checks here are out of date: re-price before using them")]
+            continue
+        old, new = fair_over(b.over, b.under), fair_over(c.over, c.under)
+        if pd.isna(old) or pd.isna(new) or abs(new - old) < 0.03:
+            continue
+        fair = c.sharp_over if pd.notna(c.sharp_over) else c.cons_over if c.n_books >= MIN_BOOKS else np.nan
+        price, was = (c.over, b.over) if r.side == "over" else (c.under, b.under)
+        gap = (fair if r.side == "over" else 1 - fair) - implied_prob(price)
+        redo = "" if pd.isna(gap) else (f". Market check at the new price: {gap:+.1%}, "
+                                        f"{'passes' if gap > MKT_BLOCK else 'still 3+ points worse'}")
+        out[i] = [("WARN", f"DK moved since this board: the {r.side} was {was:+.0f}, {price:+.0f} at {stamp[-4:]}Z. The "
+                           f"price checks here use the old one{redo}")]
+    return out
+
+
 # MISTAKES #70 (Dec 18): the main session labelled the 28 overrides by hand, "warning" for information BLOCKs and
 # "cleanest" for the rest. Three "cleanest" picks carried information: Sensabaugh (model 5.3 vs line 3.5), Rollins (a
 # WAIT on a questionable 34-minute Herro, who was then ruled out) and da Silva (likely replacement starter). Checklist
@@ -1392,6 +1438,9 @@ def run(date: str, wx_homes: set | None = None, extra_csv: str | None = None,
         else:                    # MISTAKES #69: a held pick's DK line moved since it was logged (the pre-tip check)
             for i, msgs in line_move_checks(nba, priced, date).items():
                 minutes_warn.setdefault(i, []).extend(msgs)
+            if not out_path(date).name.endswith("-rerun.csv"):      # MISTAKES #83
+                for i, msgs in board_drift_checks(nba, priced, *newest_consensus(date)).items():
+                    minutes_warn.setdefault(i, []).extend(msgs)
     extra = cross_checks(picks)
     for i, msgs in minutes_warn.items():
         extra.setdefault(i, []).extend(msgs)

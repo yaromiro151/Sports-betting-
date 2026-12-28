@@ -60,3 +60,25 @@ def test_a_traded_player_is_not_a_teammate_mistake81():
     assert len(msgs(box)) == 1
     moved = pd.concat([box, pd.DataFrame([{**row.to_dict(), "team": "ZZZ", "game_date": "2026-12-31"}])], ignore_index=True)
     assert msgs(moved) == []                                                 # Hachimura, LAC -> DEN
+
+
+def test_the_gate_says_when_its_board_prices_are_old_mistake83():
+    import numpy as np
+    import pandas as pd
+    from sportsedge.preflight import board_drift_checks
+    pick = dict(source="extra", game="CLE @ BOS", side="over")
+    picks = pd.DataFrame([{**pick, "player": "James Harden", "stat": "ast", "line": 6.5},
+                          {**pick, "player": "Paul George", "stat": "reb", "line": 4.5},
+                          {**pick, "player": "Jayson Tatum", "stat": "pts", "line": 27.5}])
+    board = pd.DataFrame([dict(player="James Harden", stat="ast", line=6.5, over=-121, under=-109),
+                          dict(player="Paul George", stat="reb", line=4.5, over=-112, under=-114),
+                          dict(player="Jayson Tatum", stat="pts", line=27.5, over=-111, under=-115)])
+    snap = pd.DataFrame([dict(player="James Harden", stat="ast", line=6.5, over=106, under=-139),
+                         dict(player="Paul George", stat="reb", line=4.5, over=-115, under=-111),
+                         dict(player="Jayson Tatum", stat="pts", line=26.5, over=-116, under=-110)]).assign(
+        sharp_over=[0.4919, np.nan, np.nan], cons_over=0.5, n_books=6)
+    got = board_drift_checks(picks, board, snap, "2026-12-28T1807")
+    assert set(got) == {0, 2} and all(lvl == "WARN" for v in got.values() for lvl, _ in v)   # George barely moved
+    assert "was -121, +106 at 1807Z" in got[0][0][1] and "+0.6%, passes" in got[0][0][1]
+    assert "its line is 26.5" in got[2][0][1]
+    assert board_drift_checks(picks, board, pd.DataFrame(), "") == {}

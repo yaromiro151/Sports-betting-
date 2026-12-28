@@ -999,3 +999,8 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 ## Dec 28 (pick-auditor, 16:40Z)
 - **#82: fun mode quoted a Pinnacle-only fair number as "the other books"** (Clingan Dec 27, Goodwin Dec 28; no bet affected). The shortlist and ledger
   text now name the source. Label only: the pick rule, stakes and BLOCKs are unchanged. 269 tests pass.
+- **#83: the gate judged the second fun-mode shortlist on 95-minute-old prices.** It now WARNs when DK has moved since the board and redoes the market
+  check at the new price. Never lifts a BLOCK. 270 tests pass.
+- **DK moving alone isn't a lead on the other books** (saved snapshots to Dec 27). When DK agreed with the market, moved 3+ no-vig points while the others moved
+  1 or less, and ended up the cheaper side: 110 props went 55-55 (50.0%) against 50.5% at DK's price. By the last snapshot DK had come back 1.3 points
+  and the others hadn't moved (77). DK moves of 4+ points: 54 of 121 (44.6%) against 50.5%, within noise. No edge either way.
