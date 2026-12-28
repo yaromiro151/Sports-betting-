@@ -995,3 +995,7 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 - **News-speed test, day 1:** 16 items, 192 of 240 credits, T1 3-2 (5), T2 17-18 (35). Mechanics sound; one stale starting
   status (Grayson Allen, no bet from it) and one ruling just before the watch began (Naz Reid). No conclusion.
 - **No proposals. Nothing loosened:** stakes, caps, weights, bet types and every BLOCK as set on Dec 27.
+
+## Dec 28 (pick-auditor, 16:40Z)
+- **#82: fun mode quoted a Pinnacle-only fair number as "the other books"** (Clingan Dec 27, Goodwin Dec 28; no bet affected). The shortlist and ledger
+  text now name the source. Label only: the pick rule, stakes and BLOCKs are unchanged. 269 tests pass.

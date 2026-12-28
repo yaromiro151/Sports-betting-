@@ -44,6 +44,15 @@ def test_worst_price_is_the_fair_price():
     assert F.worst_price(0.5) == -100 and F.worst_price(0.52) == -108 and F.worst_price(0.48) == 109
 
 
+def test_a_pinnacle_only_fair_number_says_so_mistake82():
+    c = F.candidates(_cons(stat="pts", line=7.5, over=-131, under=102, n_books=2, cons_over=0.5302, sharp_over=0.5711))
+    assert len(c) == 1 and c.reads[0] == 1                 # still qualifies: the label changes, not the rule
+    assert F.fair_source(c.iloc[0].to_dict()) == "Pinnacle alone (2 other books at this line: 53.0%)"
+    assert F.fair_source(F.candidates(_cons()).iloc[0].to_dict()) == "5 other books"
+    assert F.fair_source(F.candidates(_cons(sharp_over=0.51)).iloc[0].to_dict()) == "Pinnacle and 5 other books"
+    assert F.fair_source(dict(reads=1, n_books=2)) == "Pinnacle alone"       # a shortlist saved before books_fair
+
+
 def test_select_logs_once_and_needs_graded_bets(tmp_path, monkeypatch):
     monkeypatch.setattr(challenge, "PATH", tmp_path / "c.csv")
     c = F.candidates(_cons())

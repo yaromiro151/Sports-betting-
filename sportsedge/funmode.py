@@ -76,7 +76,9 @@ def candidates(cons: pd.DataFrame, now: pd.Timestamp | None = None) -> pd.DataFr
                 continue
             rows.append(dict(sport="nba", game=r.game, player=r.player, stat=r.stat, side=side, line=r.line, price=price,
                              fair=round(fair, 4), edge=round(fair - imp, 4), reads=len(reads),
-                             n_books=int(r.n_books) if pd.notna(r.n_books) else 0, commence=r.commence))
+                             n_books=int(r.n_books) if pd.notna(r.n_books) else 0, commence=r.commence,
+                             books_fair=np.nan if pd.isna(r.cons_over) else round(
+                                 r.cons_over if side == "over" else 1 - r.cons_over, 4)))
     c = pd.DataFrame(rows)
     return c.sort_values(["edge", "reads"], ascending=False).reset_index(drop=True) if len(c) else c
 
@@ -85,6 +87,17 @@ def worst_price(fair: float) -> int:
     """The lowest American price still at least fair: don't bet below it if DK has moved."""
     a = -100 * fair / (1 - fair) if fair >= 0.5 else 100 * (1 - fair) / fair
     return int(np.ceil(a))
+
+
+def fair_source(r: dict) -> str:
+    """Who the fair number comes from. MISTAKES #82: a number from Pinnacle alone was quoted as "the other books" (Clingan
+    59.2% with two books at 54%, Goodwin 57.1% with two at 53%). Changes the label only, never the pick."""
+    n, b = int(r.get("n_books") or 0), r.get("books_fair")
+    if int(r["reads"]) == 2:
+        return f"Pinnacle and {n} other books"
+    if n >= MIN_BOOKS:
+        return f"{n} other books"
+    return "Pinnacle alone" + (f" ({n} other book{'s' if n > 1 else ''} at this line: {b:.1%})" if n and pd.notna(b) else "")
 
 
 def news_problem(reasons: str) -> bool:
@@ -126,8 +139,8 @@ def select(day: str, c: pd.DataFrame, gate: pd.DataFrame) -> pd.DataFrame:
         print(f"fun mode is not betting: {st}")
         return df.iloc[0:0]
     new = pd.DataFrame([{**r, "date": day, "status": "pending", "why":
-                         f"{TAG}: DK {r['price']:+.0f} ({implied_prob(r['price']):.1%}) vs {r['fair']:.1%} fair at the "
-                         f"other books; no bet below {worst_price(r['fair']):+d}"} for r in choose(c, st["bankroll"], gate)]).reindex(columns=challenge.COLS)
+                         f"{TAG}: DK {r['price']:+.0f} ({implied_prob(r['price']):.1%}) vs {r['fair']:.1%} fair at "
+                         f"{fair_source(r)}; no bet below {worst_price(r['fair']):+d}"} for r in choose(c, st["bankroll"], gate)]).reindex(columns=challenge.COLS)
     if len(new):
         new["id"] = [f"{day}-{i + 1}" for i in range(len(new))]
         challenge.save(pd.concat([df, new], ignore_index=True))
@@ -155,6 +168,9 @@ if __name__ == "__main__":
         c.head(SHORTLIST).to_csv(DIR / f"{day}.csv", index=False)
         print(f"{len(c)} qualifying sides from {f}; top {min(len(c), SHORTLIST)} -> history/fun/{day}.csv")
         print(c.head(SHORTLIST).drop(columns=["sport", "commence"]).to_string(index=False) if len(c) else "none")
+        for r in c.head(SHORTLIST).to_dict("records"):
+            if fair_source(r).startswith("Pinnacle alone"):
+                print(f"  {r['player']} {r['stat']} {r['side']} {r['line']}: fair {r['fair']:.1%} is {fair_source(r)}")
     elif cmd == "select":
         day = sys.argv[2]
         gate = pd.read_csv(config.HISTORY_DIR / "preflight" / f"{day}-extra-{day}.csv")
