@@ -1,0 +1,44 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,foul3_late,period,starter,team_lead
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Nikola Jokic,DEN,ast,12.5,114,-145,8.0,15.0,20.1,5.0,5.4,0.548,0.081,-0.14,False,False,1.65,True,0.0,False,2,1,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Andrew Nembhard,IND,ast,7.5,-130,100,3.0,15.0,19.4,5.0,3.9,0.353,-0.212,0.147,False,False,1.0,False,0.0,False,2,1,-10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",T.J. McConnell,IND,ast,7.5,-125,-105,5.0,10.0,11.1,3.0,3.4,0.592,0.037,-0.104,False,True,1.0,False,0.0,False,2,0,-10.0
+True,"IND @ DEN (3:01 - 2nd, 39-49)",Jamal Murray,DEN,ast,4.5,-105,-125,1.0,16.0,20.7,4.0,2.4,0.244,-0.268,0.201,False,False,1.2,False,1.0,False,2,1,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Kris Dunn,DEN,ast,2.5,-188,145,1.0,12.0,13.7,2.0,1.8,0.494,-0.159,0.098,True,True,1.0,False,0.0,False,2,0,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Julian Strawther,DEN,ast,2.5,-180,140,2.0,10.0,11.6,1.0,1.3,0.693,0.05,-0.11,True,True,1.0,False,0.0,False,2,0,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Christian Braun,DEN,ast,2.5,-166,130,2.0,12.0,15.3,1.0,1.3,0.701,0.077,-0.136,True,False,1.0,False,3.0,True,2,1,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Cameron Johnson,DEN,ast,2.5,145,-188,1.0,13.0,16.3,2.0,1.2,0.335,-0.073,0.012,True,False,1.0,False,0.0,False,2,1,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Jamal Murray,DEN,pts,29.5,-125,-105,14.0,16.0,20.7,16.0,15.8,0.475,-0.081,0.013,False,False,1.2,False,1.0,False,2,1,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Nikola Jokic,DEN,pts,29.5,-120,-110,16.0,15.0,20.1,14.0,14.7,0.537,-0.008,-0.061,False,False,1.65,True,0.0,False,2,1,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Kelly Oubre Jr.,IND,pts,22.5,-120,-110,13.0,15.0,17.6,10.0,10.1,0.507,-0.039,-0.031,False,True,1.74,True,2.0,False,2,1,-10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Obi Toppin,IND,pts,13.5,-105,-125,5.0,12.0,13.6,9.0,7.5,0.35,-0.162,0.095,False,True,1.0,False,0.0,False,2,1,-10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Cameron Johnson,DEN,pts,12.5,100,-130,4.0,13.0,16.3,9.0,6.8,0.277,-0.223,0.158,False,False,1.0,False,0.0,False,2,1,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Ivica Zubac,IND,pts,11.5,-140,110,4.0,12.0,15.9,8.0,6.9,0.388,-0.195,0.136,False,False,1.0,False,1.0,False,2,1,-10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Julian Strawther,DEN,pts,11.5,-125,-105,6.0,10.0,11.6,6.0,7.0,0.63,0.074,-0.142,False,True,1.0,False,0.0,False,2,0,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Christian Braun,DEN,pts,10.5,100,-130,5.0,12.0,15.3,6.0,6.0,0.516,0.016,-0.082,False,False,1.0,False,3.0,True,2,1,10.0
+True,"IND @ DEN (3:01 - 2nd, 39-49)",Andrew Nembhard,IND,pts,9.5,-130,100,0.0,15.0,19.4,10.0,6.2,0.146,-0.419,0.354,False,False,1.0,False,0.0,False,2,1,-10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Jarace Walker,IND,pts,9.5,105,-135,6.0,6.0,6.9,4.0,2.7,0.285,-0.203,0.14,False,True,1.0,False,0.0,False,2,0,-10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Derrick Jones Jr.,DEN,pts,8.5,-115,-115,2.0,12.0,15.2,7.0,5.5,0.321,-0.213,0.144,False,False,1.0,False,0.0,False,2,1,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",T.J. McConnell,IND,pts,7.5,-115,-115,2.0,10.0,11.1,6.0,5.1,0.392,-0.143,0.074,False,True,1.0,False,0.0,False,2,0,-10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Kris Dunn,DEN,pts,5.5,105,-135,2.0,12.0,13.7,4.0,3.3,0.408,-0.08,0.018,False,True,1.0,False,0.0,False,2,0,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Ivica Zubac,IND,reb,12.5,100,-130,7.0,12.0,15.9,6.0,6.6,0.58,0.08,-0.145,False,False,1.0,False,1.0,False,2,1,-10.0
+True,"IND @ DEN (3:01 - 2nd, 39-49)",Nikola Jokic,DEN,reb,8.5,110,-140,2.0,15.0,20.1,7.0,4.6,0.217,-0.259,0.199,False,False,1.65,True,0.0,False,2,1,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Derrick Jones Jr.,DEN,reb,6.5,-110,-120,4.0,12.0,15.2,3.0,3.0,0.549,0.026,-0.095,False,False,1.0,False,0.0,False,2,1,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Kris Dunn,DEN,reb,4.5,-115,-115,3.0,12.0,13.7,2.0,2.3,0.626,0.091,-0.161,True,True,1.0,False,0.0,False,2,0,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Obi Toppin,IND,reb,4.5,100,-130,2.0,12.0,13.6,3.0,2.5,0.434,-0.066,0.001,False,True,1.0,False,0.0,False,2,1,-10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Cameron Johnson,DEN,reb,4.5,145,-188,2.0,13.0,16.3,3.0,2.1,0.338,-0.071,0.01,False,False,1.0,False,0.0,False,2,1,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",T.J. McConnell,IND,reb,4.5,170,-220,3.0,10.0,11.1,2.0,1.9,0.528,0.158,-0.216,False,True,1.0,False,0.0,False,2,0,-10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Christian Braun,DEN,reb,3.5,-120,-110,2.0,12.0,15.3,2.0,2.1,0.583,0.037,-0.107,True,False,1.0,False,3.0,True,2,1,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Andrew Nembhard,IND,reb,3.5,-105,-125,2.0,15.0,19.4,2.0,1.8,0.511,-0.001,-0.066,False,False,1.0,False,0.0,False,2,1,-10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Jamal Murray,DEN,reb,3.5,120,-154,1.0,16.0,20.7,3.0,2.1,0.349,-0.106,0.045,False,False,1.2,False,1.0,False,2,1,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Jarace Walker,IND,reb,2.5,-110,-120,1.0,6.0,6.9,2.0,1.6,0.461,-0.063,-0.007,False,True,1.0,False,0.0,False,2,0,-10.0
+True,"IND @ DEN (3:01 - 2nd, 39-49)",Kelly Oubre Jr.,IND,reb,2.5,-105,-125,0.0,15.0,17.6,3.0,1.7,0.257,-0.256,0.188,False,True,1.74,True,2.0,False,2,1,-10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Kelly Oubre Jr.,IND,3pm,4.5,170,-220,3.0,15.0,17.6,2.0,1.5,0.394,0.024,-0.082,False,True,1.74,True,2.0,False,2,1,-10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Jamal Murray,DEN,3pm,3.5,-130,100,2.0,16.0,20.7,2.0,1.9,0.501,-0.064,-0.001,True,False,1.2,False,1.0,False,2,1,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Cameron Johnson,DEN,3pm,2.5,170,-220,1.0,13.0,16.3,2.0,1.1,0.284,-0.086,0.028,True,False,1.0,False,0.0,False,2,1,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Obi Toppin,IND,3pm,1.5,-215,165,1.0,12.0,13.6,1.0,1.1,0.597,-0.086,0.026,False,True,1.0,False,0.0,False,2,1,-10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Nikola Jokic,DEN,3pm,1.5,-160,124,1.0,15.0,20.1,1.0,0.8,0.498,-0.118,0.056,True,False,1.65,True,0.0,False,2,1,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Christian Braun,DEN,3pm,1.5,-105,-125,1.0,12.0,15.3,1.0,0.8,0.488,-0.025,-0.043,True,False,1.0,False,3.0,True,2,1,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Jarace Walker,IND,3pm,1.5,140,-180,1.0,6.0,6.9,1.0,0.4,0.286,-0.13,0.071,False,True,1.0,False,0.0,False,2,0,-10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Andrew Nembhard,IND,3pm,1.5,165,-215,0.0,15.0,19.4,2.0,0.8,0.2,-0.177,0.117,False,False,1.0,False,0.0,False,2,1,-10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Julian Strawther,DEN,3pm,0.5,-166,130,0.0,10.0,11.6,1.0,0.8,0.507,-0.117,0.058,True,True,1.0,False,0.0,False,2,0,10.0
+False,"IND @ DEN (3:01 - 2nd, 39-49)",Derrick Jones Jr.,DEN,3pm,0.5,-130,100,0.0,12.0,15.2,1.0,0.6,0.435,-0.13,0.065,True,False,1.0,False,0.0,False,2,1,10.0
