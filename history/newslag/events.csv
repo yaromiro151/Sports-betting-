@@ -15,3 +15,4 @@ day,ts,source,game,event_id,commence,team,player,old,new,avg_min,fresh
 2026-12-27,2026-12-28T01:16:04Z,official,MEM @ LAL,63b6ce78d173fb2b424ca34daf663502,2026-12-28T02:10:00Z,LAL,Austin Reaves,q,in,36.5,True
 2026-12-27,2026-12-28T01:16:04Z,official,MEM @ LAL,63b6ce78d173fb2b424ca34daf663502,2026-12-28T02:10:00Z,MEM,Kris Murray,q,out,26.5,True
 2026-12-27,2026-12-28T01:30:04Z,official,PHI @ LAC,905903cb978f25e3d19378be9f4d166a,2026-12-28T02:10:00Z,PHI,Joel Embiid,q,in,33.0,False
+2026-12-28,2026-12-28T23:00:33Z,official,NO @ TOR,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,TOR,Jamison Battle,q,in,23.5,False
