@@ -1,0 +1,68 @@
+event_id,commence,home,away,player,stat,line,over,under
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jahmyr Gibbs,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Amon-Ra St. Brown,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Sam LaPorta,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jameson Williams,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Cam Skattebo,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Malik Nabers,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Isaiah Likely,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jameis Winston,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Isaac TeSlaa,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Tyrone Tracy Jr.,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Malachi Fields,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Detroit Lions D/ST,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,New York Giants D/ST,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Sione Vaki,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Isiah Pacheco,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Brock Wright,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Tyler Conklin,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jared Goff,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,J.J. McCarthy,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jacob Saylors,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jalin Hyatt,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Xavier Gipson,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Theo Johnson,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Tay Martin,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Devin Singletary,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Thomas Fidone,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Patrick Ricard,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Chris Manhertz,anytime_td,,,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jared Goff,pass_att,31.5,-123.0,-103.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,J.J. McCarthy,pass_att,31.5,-115.0,-111.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jared Goff,pass_cmp,22.5,-102.0,-125.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,J.J. McCarthy,pass_cmp,18.5,-106.0,-120.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jared Goff,pass_int,0.5,148.0,-190.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,J.J. McCarthy,pass_int,0.5,-134.0,105.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jared Goff,pass_tds,2.5,152.0,-196.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,J.J. McCarthy,pass_tds,1.5,129.0,-165.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jared Goff,pass_yds,257.5,-112.0,-112.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,J.J. McCarthy,pass_yds,221.5,-113.0,-111.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Malik Nabers,rec_yds,74.5,-113.0,-111.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Amon-Ra St. Brown,rec_yds,66.5,-110.0,-114.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jameson Williams,rec_yds,64.5,-112.0,-112.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Isaiah Likely,rec_yds,53.5,-114.0,-110.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Sam LaPorta,rec_yds,45.5,-111.0,-113.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Malachi Fields,rec_yds,37.5,-111.0,-113.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jahmyr Gibbs,rec_yds,35.5,-114.0,-110.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Cam Skattebo,rec_yds,8.5,-119.0,-105.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Tyrone Tracy Jr.,rec_yds,8.5,-111.0,-113.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jalin Hyatt,rec_yds,0.5,-108.0,-116.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Amon-Ra St. Brown,rec,6.5,111.0,-142.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Malik Nabers,rec,6.5,116.0,-147.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Isaiah Likely,rec,4.5,-149.0,116.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Sam LaPorta,rec,4.5,-116.0,-110.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jameson Williams,rec,4.5,108.0,-138.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jahmyr Gibbs,rec,4.5,109.0,-140.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Malachi Fields,rec,2.5,-133.0,105.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Cam Skattebo,rec,1.5,-103.0,-124.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Tyrone Tracy Jr.,rec,1.5,114.0,-146.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jalin Hyatt,rec,0.5,-125.0,-102.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jahmyr Gibbs,rush_att,20.5,-115.0,-111.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Cam Skattebo,rush_att,12.5,-111.0,-115.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Tyrone Tracy Jr.,rush_att,6.5,-111.0,-115.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,J.J. McCarthy,rush_att,2.5,-118.0,-108.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jahmyr Gibbs,rush_yds,104.5,-113.0,-111.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Cam Skattebo,rush_yds,47.5,-113.0,-111.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Tyrone Tracy Jr.,rush_yds,22.5,-117.0,-107.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,J.J. McCarthy,rush_yds,12.5,-113.0,-111.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jared Goff,rush_yds,3.5,-113.0,-111.0

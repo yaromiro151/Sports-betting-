@@ -1,0 +1,8 @@
+sport,game,player,stat,side,line,price,fair,edge,reads,n_books,commence
+nba,NO @ TOR,Collin Murray-Boyles,ast,over,2.5,105.0,0.4983,0.0104,2,4,2026-12-29T00:40:00Z
+nba,CLE @ BOS,Meleek Thomas,pts,over,8.5,106.0,0.4913,0.0058,2,4,2026-12-29T01:10:00Z
+nba,GS @ PHX,Jordan Goodwin,pts,over,7.5,-131.0,0.5711,0.004,1,2,2026-12-29T02:10:00Z
+nba,CLE @ BOS,Donovan Mitchell,reb,under,4.5,-150.0,0.6026,0.0026,1,2,2026-12-29T01:10:00Z
+nba,NO @ TOR,Immanuel Quickley,reb,over,3.5,-114.0,0.5347,0.002,2,6,2026-12-29T00:40:00Z
+nba,CLE @ BOS,Sam Merrill,3pm,over,2.5,116.0,0.4644,0.0014,2,6,2026-12-29T01:10:00Z
+nba,MIN @ DEN,Jaden McDaniels,pts,under,18.5,-112.0,0.5295,0.0012,2,3,2026-12-29T03:40:00Z
