@@ -1,0 +1,17 @@
+last issue with the team still 'not submitted': {'CLE': '17:45', 'DEN': '19:45', 'GS': '19:45', 'MIN': '19:45'}
+
+23:00:33 official Jamison Battle (TOR) q->in | NO @ TOR tip 00:40 team ok True | played 22 min
+    official: 15:00 Questionable, 23:00 Probable, 23:15 Available
+    pulls: ['news+0@23:00', 'news+3@23:03', 'news+10@23:10', 'close@00:35']
+
+regulars whose official class changed or who were first listed Out / Available during the day, with no event:
+   ('Anthony Edwards', 'MIN', 33.8, False) 20:00 Out | played 0
+   ('Bones Hyland', 'MIN', 25.0, False) 20:00 Out | played 0
+   ('Stephen Curry', 'GS', 31.0, True) 20:00 Out | played 0
+   ("De'Anthony Melton", 'GS', 25.0, False) 20:00 Out | played 0
+   ('DeMar DeRozan', 'DEN', 21.0, False) 20:00 Out | played 0
+   ('Draymond Green', 'GS', 26.0, True) 20:00 Out | played 0
+   ('Rui Hachimura', 'DEN', 31.0, False) 20:00 Doubtful, 01:45 Out | played 0
+   ('Jaylon Tyson', 'CLE', 26.5, False) 18:00 Out | played 0
+   ('Jonathan Kuminga', 'MIN', 34.0, True) 20:00 Out | played 0
+   ('Terrence Shannon Jr.', 'MIN', 27.5, False) 20:00 Out | played 0

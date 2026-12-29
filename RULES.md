@@ -541,3 +541,9 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
   (#37, #78) is unchanged; this takes over when he leaves the list.
 - Unchanged: stakes, caps, weights, bet types, every BLOCK and WAIT, fun mode.
 - **Fun-mode bets count as placed unless the user says otherwise** (user, Dec 28; CHALLENGE.md). No more "did you place it?"
+
+## Dec 29 (review of Dec 28; process check only, nothing loosened)
+- **Halftime watchers run from the repo:** `python -m sportsedge.halftime watch <teams> --tag <tag>`, one per row of
+  `halftime plan`, started at that row's `start_from` or later (MISTAKES #84). It takes its wait from the tip time and
+  refuses a start that would end before the half.
+- Unchanged: stakes, caps, weights, bet types, every BLOCK and WAIT, fun mode, the news-speed test.

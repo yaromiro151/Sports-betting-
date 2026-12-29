@@ -1,0 +1,51 @@
+notor NO @ TOR (3:22 - 2nd, 45-39) 3.37 min left
+clebos CLE @ BOS (3:21 - 2nd, 45-52) 3.35 min left
+gsphx GS @ PHX (3:54 - 2nd, 38-46) 3.90 min left
+minden MIN @ DEN (3:47 - 2nd, 56-34) 3.78 min left
+
+4 games, 174 lines, 152 not stale
+Brier model 0.2398 DK 0.2379; claimed model 0.453 DK 0.483 actual 0.500
+  CLE @ BOS  n  44 model 0.2324 DK 0.2440 model better
+  GS @ PHX   n  37 model 0.2502 DK 0.2377 DK better
+  MIN @ DEN  n  33 model 0.2548 DK 0.2336 DK better
+  NO @ TOR   n  38 model 0.2253 DK 0.2348 model better
+  weight 0.00: Brier 0.2379
+  weight 0.10: Brier 0.2371
+  weight 0.20: Brier 0.2365
+  weight 0.30: Brier 0.2361
+  weight 0.50: Brier 0.2361
+  model under 40%: n 54, model 0.328, DK 0.434, hit 0.407
+
+10%+ edge overs: 12, 8-4, units +3.35
+10%+ edge unders: 24, 9-15, units -7.41
+
+playbook overs (coded): 0, 0-0, units +0.00
+Empty DataFrame
+Columns: [file, gname, player, stat, line, over, under, now, need, exp_left, final, model_over, dk_over, edge_over, team_lead, mins, final_min, stake_010, stake_020]
+Index: []
+
+props anyway (fail only the score filter): 5, 4-1, units +2.30
+  file     gname           player stat  line  over  now  need  exp_left  final  model_over  edge_over  team_lead    filt  over_profit  stake_010  stake_020  final_min
+ notor  NO @ TOR       Saddiq Bey  pts  14.5   110  9.0   6.0       7.5   16.0       0.679      0.203        6.0   up 6+     1.100000          0          5       23.0
+ notor  NO @ TOR   Ja'Kobe Walter  pts  10.5  -125  6.0   5.0       6.2    9.0       0.670      0.115       -6.0 down 6+    -1.000000          0          0       21.0
+clebos CLE @ BOS      Sam Merrill  reb   4.5  -215  4.0   1.0       2.5    6.0       0.890      0.208       -7.0 down 6+     0.465116          0          4       32.0
+clebos CLE @ BOS    Derrick White  pts   8.5  -115  3.0   6.0       7.2   12.0       0.648      0.113        7.0   up 6+     0.869565          0          0       33.0
+ gsphx  GS @ PHX Brandon Williams  pts  20.5  -115 14.0   7.0       8.7   34.0       0.678      0.143       -8.0 down 6+     0.869565          0          0       22.0
+  down 6+: 3, 2-1, units +0.33
+  up 6+: 2, 2-0, units +1.97
+
+rest of game / projection (not stale, one per player-stat)
+  3pm: n 42, actual 54 / projected 38.3 = 1.41
+  ast: n 26, actual 61 / projected 55.5 = 1.10
+  pts: n 41, actual 323 / projected 308.1 = 1.05
+  reb: n 43, actual 111 / projected 120.4 = 0.92
+minutes left, starter=0: n 18, bias +0.7, MAE 2.9
+minutes left, starter=1: n 36, bias +1.9, MAE 3.3
+
+pooled Dec 16-28 (no NBA Dec 24): 3562 lines
+  weight 0.00: Brier 0.24355
+  weight 0.10: Brier 0.24331
+  weight 0.20: Brier 0.24330
+  weight 0.30: Brier 0.24353
+  best weight (0.05 grid): 0.15 (0.24327)
+  model under 40%: n 1169, model 0.329, DK 0.449, hit 0.423

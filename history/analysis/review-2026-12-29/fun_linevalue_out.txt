@@ -1,0 +1,6 @@
+days: 23 from 2026-12-04 to 2026-12-28
+fun-mode qualifying sides: n 140, days 21 | with a close at the line 111: edge at pick +0.54%, at close -0.26% (95% -0.63% to +0.08%), still 0%+ at close 50% | DK's own close -1.45% (111) | result 61-71, -13.35u, -10.1%
+  ... shortlist (top 14): n 135, days 21 | with a close at the line 106: edge at pick +0.57%, at close -0.21% (95% -0.58% to +0.14%), still 0%+ at close 51% | DK's own close -1.42% (106) | result 58-69, -14.06u, -11.1%
+  ... day's top side: n 21, days 21 | with a close at the line 17: edge at pick +1.38%, at close -0.25% (95% -1.85% to +0.95%), still 0%+ at close 65% | DK's own close -1.18% (17) | result 7-14, -7.44u, -35.4%
+  ... 1%+ edge: n 21, days 13 | with a close at the line 17: edge at pick +1.55%, at close -0.01% (95% -1.57% to +1.18%), still 0%+ at close 65% | DK's own close -0.84% (17) | result 9-11, -2.34u, -11.7%
+every side -150 to +130: n 10167, days 23 | with a close at the line 8350: edge at pick -3.23%, at close -3.19% (95% -3.20% to -3.17%), still 0%+ at close 7% | DK's own close -3.18% (8499) | result 4790-4931, -611.62u, -6.3%

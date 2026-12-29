@@ -1,0 +1,13 @@
+exit / short NO  Yves Missi 6 min (last-10 19), starter 0: no listing
+exit / short NO  Bryce McGowens 7 min (last-10 20), starter 0: no listing
+back / new   TOR  Jamison Battle 22 min: official 16:33 Questionable; espn 16:33 Day-To-Day; official 17:36 Questionable; espn 17:36 Day-To-Day; official 18:07 Questionable; espn 18:07 Day-To-Day; official 00:00 Available; official 00:31 Available
+exit / short CLE  Meleek Thomas 6 min (last-10 20), starter 0: no listing
+new absence  GS  Draymond Green (26 min, last played 2026-12-27): espn 16:33 Out; espn 17:36 Out; espn 18:07 Out; official 00:00 Out; espn 00:00 Out; official 00:31 Out; espn 00:31 Out
+new absence  GS  Stephen Curry (28 min, last played 2026-12-27): espn 16:33 Out; espn 17:36 Out; espn 18:07 Out; official 00:00 Out; espn 00:00 Out; official 00:31 Out; espn 00:31 Out
+new absence  GS  Al Horford (16 min, last played 2026-12-27): espn 16:33 Out; espn 17:36 Out; espn 18:07 Out; official 00:00 Out; espn 00:00 Out; official 00:31 Out; espn 00:31 Out
+back / new   GS  Graham Ike 16 min: no listing
+back / new   GS  Malevy Leons 21 min: no listing
+exit / short PHX  Collin Gillespie 17 min (last-10 27), starter 0: no listing
+exit / short DEN  Derrick Jones Jr. 6 min (last-10 26), starter 1: no listing
+new absence  MIN  Jonathan Kuminga (32 min, last played 2026-12-27): espn 16:33 Day-To-Day; espn 17:36 Day-To-Day; espn 18:07 Day-To-Day; official 00:00 Out; espn 00:00 Out; official 00:31 Out; espn 00:31 Out
+back / new   MIN  Donte DiVincenzo 21 min: espn 16:33 Out; espn 17:36 Out; espn 18:07 Out

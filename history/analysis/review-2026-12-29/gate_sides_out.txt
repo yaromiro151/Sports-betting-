@@ -1,0 +1,42 @@
+== 1. model sides: 1-0, +0.83u (1), VOID 0
+    game       player stat  side  line  price  mu  final  min  starter result   profit verdict
+GS @ PHX Will Richard  pts under   7.5 -121.0 4.9    4.0 15.0        1      W 0.826446   BLOCK
+BLOCK: role changed: 12 min last 3 vs 18 season (new role = new history) | BLOCK: fresh absence: Draymond Green (26 min) just went out (played the team's last game); 7 of this player's 29 games were without him; usage may rise | BLOCK: fresh absence: Stephen Curry (31 min) just went out (played the team's last game); 13 of this player's 29 games were without him; usage may rise | BLOCK: pregame points under: this bet type is off (history/learned.json disables nba pts under; the weekly learn, LEARNING.md). Not a single or a parlay leg; only the user or the weekly learn turns it back on | BLOCK: raw edge 31% on a pregame under: NBA unders at 20%+ raw edge went 15-17, -4.1u (model 79%, hit 47%; user OK Dec 13) | WARN: no official injury report yet from GS: "not listed" proves nothing. Hold until it's filed, then re-run the news snapshot and this check | WARN: cold run (points): 3.6 a game l
+
+== 2. fun-mode shortlists
+
+16:33Z list: 3-4, -1.30u (7), VOID 0 | close vs price, mean: fair -0.0115 DK no-vig -0.0058 (5 with a close at the line)
+     game               player stat  side  line  price  fair  edge  dk_close  fair_close  clv_fair  clv_dk  final  min result  profit
+ NO @ TOR Collin Murray-Boyles  ast  over   2.5  105.0 0.498 0.010    -128.0       0.506     0.019   0.037    2.0 30.0      L  -1.000
+CLE @ BOS        Meleek Thomas  pts  over   8.5  106.0 0.491 0.006    -105.0       0.469    -0.016  -0.002    2.0  6.0      L  -1.000
+ GS @ PHX       Jordan Goodwin  pts  over   7.5 -131.0 0.571 0.004       NaN         NaN       NaN     NaN    1.0 23.0      L  -1.000
+CLE @ BOS     Donovan Mitchell  reb under   4.5 -150.0 0.603 0.003       NaN         NaN       NaN     NaN    3.0 36.0      W   0.667
+ NO @ TOR    Immanuel Quickley  reb  over   3.5 -114.0 0.535 0.002    -134.0       0.536     0.003   0.004    4.0 30.0      W   0.877
+CLE @ BOS          Sam Merrill  3pm  over   2.5  116.0 0.464 0.001     116.0       0.449    -0.014  -0.029    5.0 32.0      W   1.160
+MIN @ DEN      Jaden McDaniels  pts under  18.5 -112.0 0.530 0.001    -108.0       0.479    -0.049  -0.039   25.0 34.0      L  -1.000
+
+18:07Z list: 2-4, -1.97u (6), VOID 0 | close vs price, mean: fair 0.0008 DK no-vig -0.0176 (5 with a close at the line)
+     game           player stat  side  line  price  fair  edge  dk_close  fair_close  clv_fair  clv_dk  final  min result  profit
+CLE @ BOS    Derrick White  pts  over  14.5 -105.0 0.529 0.017     101.0       0.505    -0.007  -0.043   12.0 33.0      L  -1.000
+CLE @ BOS Payton Pritchard  reb  over   2.5 -114.0 0.543 0.010    -110.0       0.537     0.004  -0.042    3.0 34.0      W   0.877
+CLE @ BOS     James Harden  ast  over   6.5  106.0 0.494 0.008    -101.0       0.494     0.008  -0.016    4.0 36.0      L  -1.000
+ NO @ TOR   Ja'Kobe Walter  ast  over   1.5 -130.0 0.571 0.005       NaN         NaN       NaN     NaN    0.0 21.0      L  -1.000
+ NO @ TOR     Allen Graves  pts  over   7.5 -107.0 0.521 0.004    -127.0       0.509    -0.008   0.010    2.0 18.0      L  -1.000
+ GS @ PHX  Dejounte Murray  reb under   3.5  115.0 0.468 0.003     100.0       0.472     0.007   0.003    2.0 30.0      W   1.150
+
+== 3. White O14.5 pts, break-even at -105: 0.5122
+1633Z DK -125 | no-vig: DK 0.5239, Pinnacle 0.5371, 6 others 0.5187, fair 0.5279 | minus 51.22%: fair +0.0157, Pinnacle +0.0249, others +0.0065, DK +0.0117
+1807Z DK -105 | no-vig: DK 0.4833, Pinnacle 0.5371, 6 others 0.5204, fair 0.5287 | minus 51.22%: fair +0.0166, Pinnacle +0.0249, others +0.0082, DK -0.0289
+0000Z DK +101 | no-vig: DK 0.4690, Pinnacle 0.5061, 6 others 0.4999, fair 0.5030 | minus 51.22%: fair -0.0092, Pinnacle -0.0061, others -0.0123, DK -0.0432
+0031Z DK +101 | no-vig: DK 0.4690, Pinnacle 0.5061, 6 others 0.5034, fair 0.5047 | minus 51.22%: fair -0.0075, Pinnacle -0.0061, others -0.0088, DK -0.0432
+
+== 4. White before Dec 28: 30 games, 30.6 min, 11.9 shots, 14.0 pts, over 14.5 14; last 5 17.0, last 10 17.2; wins by 10+: 13.4 pts, over 7 of 16; wins by 14: this game's margin
+shots, makes, 3s last 6:  game_date  opp  min  fgm  fga  3pm  tpa  ftm  pts
+2026-12-13  BKN 36.0    8   18    3   10    3 22.0
+2026-12-14  WSH 31.0    8   18    3    8    4 23.0
+2026-12-18 UTAH 27.0    3    5    3    4    2 11.0
+2026-12-20  DET 36.0    6   16    3    9    1 16.0
+2026-12-23  POR 38.0    4   15    1    7    6 15.0
+2026-12-25  MIA 23.0    8   12    2    4    2 20.0
+Dec 28:  min  fgm  fga  3pm  tpa  ftm  fta  pts  ast
+33.0    4   10    2    5    2    2 12.0  7.0

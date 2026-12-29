@@ -1,0 +1,43 @@
+score-filter lines by night and side:
+                     n   W  units
+night      filt                  
+2026-12-20 down 6+   7   1  -5.29
+           up 6+     4   4   3.28
+2026-12-21 down 6+   5   2  -1.30
+           up 6+    14  10   4.57
+2026-12-22 up 6+     2   2   1.86
+2026-12-23 down 6+   8   4  -0.81
+           up 6+    14  11   6.40
+2026-12-25 down 6+   2   0  -2.00
+           up 6+     5   0  -5.00
+2026-12-26 down 6+   1   1   0.95
+           up 6+     4   3   1.23
+2026-12-27 down 6+   7   3  -1.60
+           up 6+     9   6   1.63
+2026-12-28 down 6+   3   2   0.33
+           up 6+     2   2   1.97
+Dec 20-28 down 6+: n 33, 13-20, hit 0.394 (95% 0.247-0.563), break-even 0.548, units -9.70, return -0.294 (95% by line -0.585 to +0.013; by team-game, 21 clusters: -0.621 to +0.007)
+  Dec 20-27 down 6+ (the Dec 28 review's sample): n 30, 11-19, hit 0.367 (95% 0.219-0.545), break-even 0.543, units -10.04, return -0.335 (95% by line -0.638 to -0.021; by team-game, 18 clusters: -0.684 to -0.013)
+  Dec 28 down 6+: n 3, 2-1, hit 0.667 (95% 0.208-0.939), break-even 0.591, units +0.33, return +0.112 (95% by line -1.000 to +0.870)
+Dec 20-28 up 6+: n 54, 38-16, hit 0.704 (95% 0.572-0.809), break-even 0.546, units +15.93, return +0.295 (95% by line +0.061 to +0.515; by team-game, 31 clusters: +0.079 to +0.521)
+  Dec 20-27 up 6+ (the Dec 28 review's sample): n 52, 36-16, hit 0.692 (95% 0.557-0.801), break-even 0.547, units +13.96, return +0.269 (95% by line +0.028 to +0.496; by team-game, 29 clusters: +0.044 to +0.496)
+  Dec 28 up 6+: n 2, 2-0, hit 1.000 (95% 0.342-1.000), break-even 0.506, units +1.97, return +0.985 (95% by line +0.870 to +1.100)
+
+up 6+ by lead:
+         n   W  units
+lead_b               
+6-9     15  12   7.30
+10-14   24  17   7.82
+15+     15   9   0.82
+up 6+ by stat:
+       n   W  units
+stat               
+3pm    6   5   3.94
+pts   34  23   8.72
+reb   14  10   3.27
+up 6+ model said 0.696 DK no-vig 0.512 hit 0.704
+up 6+ coded stake at 0.10 (sum of $): 0 ; at 0.20: 41
+up 6+ losses by one (final within 1 of the line): 8 of 16
+
+up 6+ original (Nov 25 - Dec 8) + Dec 20-28: n 86, 53-33, hit 0.616 (95% 0.511-0.712), break-even 0.544, units +11.73, return +0.136 (95% by line -0.056 to +0.329; by team-game, 42 clusters: -0.056 to +0.339)
+down 6+ original + Dec 20-28: n 58, 28-30, hit 0.483 (95% 0.359-0.608), break-even 0.544, units -6.96, return -0.120 (95% by line -0.351 to +0.116; by team-game, 34 clusters: -0.385 to +0.115)

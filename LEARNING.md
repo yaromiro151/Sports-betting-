@@ -1004,3 +1004,22 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 - **DK moving alone isn't a lead on the other books** (saved snapshots to Dec 27). When DK agreed with the market, moved 3+ no-vig points while the others moved
   1 or less, and ended up the cheaper side: 110 props went 55-55 (50.0%) against 50.5% at DK's price. By the last snapshot DK had come back 1.3 points
   and the others hadn't moved (77). DK moves of 4+ points: 54 of 121 (44.6%) against 50.5%, within noise. No edge either way.
+
+## Learning coach review 2026-12-29 (Mon Dec 28: 4 NBA, NYG @ DET; full write-up: history/reviews/2026-12-29.md)
+- **Fun-mode bet 2 lost:** White O14.5 pts (12), $138 at -105, bank $414.16 (7-9). Bad luck, not a mistake: 33 minutes, 4 of 10
+  shooting. The price wasn't good either: fair closed at 50.5% against 51.2% paid (-0.7 points; it was +1.7 at the pick), DK's
+  own close 46.9%. DK moved first and the other books followed. One bet, no rule change.
+- **Fun mode's edge doesn't last to the close** (23 saved days, Dec 4-28; analysis/review-2026-12-29/fun_linevalue.py): 111 sides
+  averaged +0.5 points at the pick, -0.3 at the last snapshot (-0.6 to +0.1), -1.5 against DK's own close. Every side at DK's
+  price: -3.2. So it halves DK's cut or better, and has no edge, as fun mode says.
+- **The hot-run WARN says nothing about DK's price:** 1,911 overs with the last 5 at 1.15x+ the season hit 47.8% against
+  DK's 49.2%, the same gap as everyone else's. It stays a check on our own model (its model overs: 12-28).
+- **Mistake #84 (coded, 4 tests):** a halftime watcher started too early ran out before the half; caught by hand. New
+  `halftime watch` and `start_from`.
+- **As if bet:** 1 model side, 1-0 (BLOCKed). Shortlists 3-4 and 2-4. NBA BLOCKs Dec 6-28: 167-189, -47.99u on 312 priced.
+- **Halftime:** 4 of 4 games, no playbook over. Score filter at $0 went 4-1: up 6+ is 38-16 on 54 (+30%), down 6+ 13-20 on 33 (-29%,
+  interval now -62% to +1%). Live model 0.2398 against DK's 0.2379 (152); pooled 3,562 lines, best weight 0.15 (0.00-0.33).
+- **NFL model vs DK:** 3,270 props, 17 slates, best weight 0.00 (0.00-0.05). **Rotowire minutes:** 4.96 against 4.73 (1,026).
+- **News-speed test, day 2:** one item, no paper bet. It missed Kuminga (34 min), ruled out at 20:00Z, before the watch began.
+  Second day in a row (Naz Reid). Proposed: start the watch with the 11:47 run.
+- **Nothing loosened:** stakes, caps, weights, bet types and every BLOCK as set on Dec 27.

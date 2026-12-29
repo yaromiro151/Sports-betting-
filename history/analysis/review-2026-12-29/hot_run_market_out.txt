@@ -1,0 +1,14 @@
+overs: 6378 days 23 2026-12-04 to 2026-12-28
+<0.80                  n  1102  hit 0.474  DK no-vig 0.492  gap -0.018 (95% -0.049 to +0.012)  return -9.1%
+0.80-0.95              n  1342  hit 0.473  DK no-vig 0.497  gap -0.024 (95% -0.052 to +0.004)  return -10.7%
+0.95-1.05              n  1067  hit 0.489  DK no-vig 0.499  gap -0.009 (95% -0.040 to +0.022)  return -8.4%
+1.05-1.15              n   953  hit 0.495  DK no-vig 0.496  gap -0.001 (95% -0.034 to +0.032)  return -6.6%
+1.15-1.35              n  1166  hit 0.473  DK no-vig 0.494  gap -0.021 (95% -0.055 to +0.013)  return -10.2%
+1.35+                  n   745  hit 0.486  DK no-vig 0.489  gap -0.003 (95% -0.046 to +0.043)  return -6.0%
+points only:
+  <0.80                n   251  hit 0.470  DK no-vig 0.497  gap -0.027 (95% -0.087 to +0.038)  return -10.6%
+  0.80-0.95            n   428  hit 0.493  DK no-vig 0.499  gap -0.006 (95% -0.053 to +0.040)  return -6.9%
+  0.95-1.05            n   349  hit 0.496  DK no-vig 0.502  gap -0.006 (95% -0.062 to +0.050)  return -7.0%
+  1.05-1.15            n   306  hit 0.484  DK no-vig 0.500  gap -0.017 (95% -0.075 to +0.041)  return -9.0%
+  1.15-1.35            n   322  hit 0.506  DK no-vig 0.501  gap +0.005 (95% -0.045 to +0.057)  return -4.4%
+  1.35+                n   183  hit 0.492  DK no-vig 0.499  gap -0.007 (95% -0.083 to +0.066)  return -7.3%

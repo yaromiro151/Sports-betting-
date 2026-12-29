@@ -7,7 +7,10 @@
 
     python -m sportsedge.halftime NY,CHA,CHI,ORL --tag 7pm
 
-Coverage (MISTAKES #71, #73): `plan <date>` lists the tip waves (one watcher per row), `due <teams>` is a watcher's
+    python -m sportsedge.halftime watch CLE,BOS --tag clebos      # wait for the half, then the same run
+
+Coverage (MISTAKES #71, #73, #84): `plan <date>` lists the tip waves (one watcher per row, `start_from` = the earliest
+start that still lasts to the half), `watch <teams> --tag <tag>` is the watcher, `due <teams>` is a watcher's
 trigger (exit 0 once every listed game is in the last 4 minutes of the 2nd quarter or at halftime, or as soon as one
 reaches halftime or the 3rd; Dec 22 review), and `gaps <date>` lists games with no snapshot the next morning.
 """
@@ -15,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import os
+import time
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -105,6 +109,7 @@ def run(teams: list[str], tag: str, date: str | None = None, min_edge: float = L
 
 HALF_AFTER_MIN = 70        # minutes from tip to the late 2nd quarter (Dec 18 snapshots: 01:10Z tips, half ~02:07Z)
 WATCH_LIMIT_MIN = 120      # a background watcher runs at most 2 hours
+HALF_SLACK_MIN = 15        # keep watching this long past the expected late 2nd quarter
 
 
 def waves(board: pd.DataFrame) -> pd.DataFrame:
@@ -113,7 +118,7 @@ def waves(board: pd.DataFrame) -> pd.DataFrame:
     (tip 01:10Z, with four other games) has no halftime snapshot, the second night running a game was missed (ATL @
     DEN, Dec 17), and a 2-hour watcher started at the 00:10Z first tip ends before the 01:10Z games reach the half.
     Pass a wave's `teams` straight to `run` so no team is typed from memory."""
-    cols = ["tip_utc", "tip_et", "games", "teams", "half_et", "first_tip_watcher_covers"]
+    cols = ["tip_utc", "tip_et", "games", "teams", "half_et", "start_from", "first_tip_watcher_covers"]
     if board is None or board.empty or not {"commence", "away", "home"} <= set(board.columns):
         return pd.DataFrame(columns=cols)
     g = board.drop_duplicates(["away", "home"]).assign(tip=lambda d: pd.to_datetime(d.commence, utc=True))
@@ -126,9 +131,59 @@ def waves(board: pd.DataFrame) -> pd.DataFrame:
         rows.append(dict(tip_utc=tip.strftime("%H:%MZ"), tip_et=et.strftime("%-I:%M %p"),
                          games=", ".join(f"{a} @ {h}" for a, h in zip(x.away, x.home)), teams=",".join(teams),
                          half_et=half.tz_convert("America/New_York").strftime("%-I:%M %p"),
-                         first_tip_watcher_covers=bool(half + pd.Timedelta(minutes=15)
+                         start_from=watch_start(tip).strftime("%H:%MZ"),
+                         first_tip_watcher_covers=bool(half + pd.Timedelta(minutes=HALF_SLACK_MIN)
                                                        <= first + pd.Timedelta(minutes=WATCH_LIMIT_MIN))))
     return pd.DataFrame(rows, columns=cols)
+
+
+def watch_start(tip: pd.Timestamp) -> pd.Timestamp:
+    """MISTAKES #84: the earliest a 2-hour watcher can start and still be running HALF_SLACK_MIN after this tip's late
+    2nd quarter."""
+    return tip + pd.Timedelta(minutes=HALF_AFTER_MIN + HALF_SLACK_MIN - WATCH_LIMIT_MIN)
+
+
+def watch_seconds(board: pd.DataFrame, teams: list[str], now: pd.Timestamp) -> tuple[int, str]:
+    """MISTAKES #84: (how long a watcher for `teams` must wait, what to say). The wait comes from the board's tip time,
+    never a typed number: on Dec 28 the CLE @ BOS watcher (tip 01:10Z) was started at 00:01Z with a typed 7,100 seconds
+    and ran out at 01:59Z with 6:06 left in the 2nd quarter. 0 seconds = don't start: the teams aren't on the board, the
+    half is over, or a 2-hour watcher started now would end too early (the message says when to start it)."""
+    want = {t.upper() for t in teams}
+    if board is None or board.empty or not {"commence", "away", "home"} <= set(board.columns):
+        return 0, "no props board to read the tip from"
+    g = board[board.away.isin(want) | board.home.isin(want)]
+    gone = want - set(g.away) - set(g.home)
+    if gone or g.empty:
+        return 0, f"not on the day's props board: {', '.join(sorted(gone or want))}"
+    last = pd.to_datetime(g.commence, utc=True).max()
+    end = last + pd.Timedelta(minutes=HALF_AFTER_MIN + HALF_SLACK_MIN)
+    secs = int((end - now).total_seconds())
+    if secs <= 0:
+        return 0, f"the half is over (tip {last:%H:%M}Z)"
+    if secs > WATCH_LIMIT_MIN * 60:
+        return 0, (f"TOO EARLY for a {last:%H:%M}Z tip: a watcher lasts {WATCH_LIMIT_MIN} minutes and the half needs one "
+                   f"until {end:%H:%M}Z. Start it at {watch_start(last):%H:%M}Z or later (MISTAKES #84)")
+    return secs, f"watching {', '.join(sorted(want))} until {end:%H:%M}Z (tip {last:%H:%M}Z)"
+
+
+def watch(teams: list[str], date: str, poll_s: int = 60) -> bool:
+    """MISTAKES #73 / #84: wait for the `due_report` trigger, at most `watch_seconds`. True = take the snapshot now."""
+    f = ROOT / f"data/props_{date}.csv"
+    secs, msg = watch_seconds(pd.read_csv(f) if f.exists() else pd.DataFrame(), teams, pd.Timestamp.now(tz="UTC"))
+    print(msg, flush=True)
+    end, lines = time.time() + secs, []
+    while time.time() < end:
+        try:
+            code, lines = due_report(L.live_games(), teams)
+        except Exception as ex:                                   # one failed poll isn't the end of the watch
+            code, lines = 1, [f"poll failed: {type(ex).__name__}"]
+        if code == 0:
+            print("\n".join(lines), flush=True)
+            return True
+        time.sleep(poll_s)
+    if secs:
+        print("TIMEOUT, no snapshot taken: " + " | ".join(lines), flush=True)
+    return False
 
 
 def snapshot_gaps(date: str, data_dir: Path | None = None) -> list[str]:
@@ -153,8 +208,9 @@ def snapshot_gaps(date: str, data_dir: Path | None = None) -> list[str]:
 WATCHER_NOTE = ("One watcher per row: a watcher fires once and takes one snapshot, so every tip time needs its own, even "
                 "when first_tip_watcher_covers is True (that only says a watcher started at the first tip is still "
                 "running at that row's half). Dec 20: one watcher for WSH @ BKN and HOU @ TOR, 30 minutes apart, "
-                "missed WSH @ BKN's half (MISTAKES #73).\nWatcher for a row: until python -m sportsedge.halftime due "
-                "<teams>; do sleep 60; done; then python -m sportsedge.halftime <teams> --tag <tag>")
+                "missed WSH @ BKN's half (MISTAKES #73).\nWatcher for a row: python -m sportsedge.halftime watch <teams> --tag "
+                "<tag>, in the background, at start_from or later: it lasts 2 hours at most, so an earlier one can end "
+                "before the half (Dec 28, MISTAKES #84). It polls `halftime due`, then takes the snapshot.")
 
 
 def plan_text(board: pd.DataFrame, date: str = "") -> str:
@@ -220,11 +276,16 @@ def main(argv=None):
             gaps = snapshot_gaps(date)
             print(f"games with no halftime snapshot on {date}: " + (", ".join(gaps) if gaps else "none"))
         return
+    wait = bool(argv) and argv[0] == "watch"     # python -m sportsedge.halftime watch CLE,BOS --tag clebos
+    argv = argv[1:] if wait else argv
     ap = argparse.ArgumentParser()
     ap.add_argument("teams", help="comma separated team abbreviations")
     ap.add_argument("--tag", required=True)
     ap.add_argument("--date", default=None)
     a = ap.parse_args(argv)
+    if wait and not watch([t for t in a.teams.split(",") if t],
+                          a.date or datetime.now(ZoneInfo("America/New_York")).strftime("%Y-%m-%d")):
+        raise SystemExit(1)
     res = run([t for t in a.teams.split(",") if t], a.tag, a.date)
     pd.set_option("display.width", 250)
     pd.set_option("display.max_colwidth", 160)
