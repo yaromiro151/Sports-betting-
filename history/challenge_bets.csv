@@ -15,4 +15,4 @@ id,date,sport,game,player,stat,side,line,price,stake,model_p,why,status,final,pr
 2026-12-14-1,2026-12-14,nba,PHI @ ORL,Wendell Carter Jr,reb,over,7.5,-129.0,9.0,0.725,Model 72% vs DK 58%; hit 70% of last 10; usage +7% from injuries,lost,7.0,-9.0
 2026-12-27-1,2026-12-27,nba,OKC @ HOU,Kevin Durant,ast,under,3.5,-102.0,111.0,,Fun mode: DK -102 (50.5%) vs 51.8% fair at the other books; no bet below -107,won,3.0,108.82
 2026-12-28-1,2026-12-28,nba,CLE @ BOS,Derrick White,pts,over,14.5,-105.0,138.0,,Fun mode: DK -105 (51.2%) vs 52.9% fair at Pinnacle and 6 other books; no bet below -112,lost,12.0,-138.0
-2026-12-29-1,2026-12-29,nba,ORL @ CHA,Jalen Suggs,ast,under,5.5,-117.0,104.0,,Fun mode: DK -117 (53.9%) vs 54.9% fair at Pinnacle and 6 other books; no bet below -121,pending,,
+2026-12-29-1,2026-12-29,nba,ORL @ CHA,Jalen Suggs,ast,under,5.5,-117.0,104.0,,Fun mode: DK -117 (53.9%) vs 54.9% fair at Pinnacle and 6 other books; no bet below -121,won,3.0,88.89
