@@ -1,1 +1,8 @@
 sport,game,player,stat,side,line,price,fair,edge,reads,n_books,commence,books_fair
+nba,WSH @ TOR,Ja'Kobe Walter,pts,under,12.5,-107.0,0.5256,0.0087,2,5,2026-12-31T00:40:00Z,0.514
+nba,BOS @ CHI,Neemias Queta,pts,under,11.5,103.0,0.501,0.0084,1,4,2026-12-31T01:10:00Z,0.501
+nba,WSH @ TOR,Carlton Carrington,ast,under,2.5,121.0,0.4605,0.008,1,3,2026-12-31T00:40:00Z,0.4605
+nba,NO @ DET,Zion Williamson,pts,under,23.5,-123.0,0.5567,0.0051,1,1,2026-12-31T00:10:00Z,0.5203
+nba,NO @ DET,Zion Williamson,reb,under,5.5,111.0,0.4766,0.0027,2,6,2026-12-31T00:10:00Z,0.4855
+nba,HOU @ GS,Yaxel Lendeborg,pts,under,18.5,-105.0,0.5145,0.0023,2,4,2026-12-31T03:10:00Z,0.5148
+nba,NY @ UTAH,Svi Mykhailiuk,reb,under,2.5,-116.0,0.5391,0.0021,1,4,2026-12-31T02:10:00Z,0.5391

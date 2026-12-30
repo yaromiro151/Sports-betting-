@@ -40,3 +40,5 @@ day,ts,source,game,event_id,commence,team,player,old,new,avg_min,fresh
 2026-12-30,2026-12-30T21:15:23Z,official,HOU @ GS,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,HOU,Kevin Durant,in,out,33.5,True
 2026-12-30,2026-12-30T21:15:23Z,official,HOU @ GS,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,HOU,Fred VanVleet,in,out,29.6,True
 2026-12-30,2026-12-30T22:00:23Z,official,NO @ DET,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,NO,Michael Porter Jr.,q,out,32.9,True
+2026-12-30,2026-12-30T22:57:33Z,espn,WSH @ TOR,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,TOR,Immanuel Quickley,q,out,32.5,True
+2026-12-30,2026-12-30T23:12:33Z,espn,BOS @ CHI,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,CHI,Nic Claxton,q,in,24.0,True
