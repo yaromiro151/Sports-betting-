@@ -1,0 +1,47 @@
+back / new   ATL  Corey Kispert 23 min: official 16:48 Questionable; espn 16:48 Day-To-Day; official 23:25 Available; official 23:47 Available
+back / new   ATL  CJ McCollum 18 min: official 16:48 Questionable; espn 16:48 Out; official 23:25 Available; official 23:47 Available
+exit / short CHI  Patrick Williams 6 min (last-10 20), starter 0: no listing
+exit / short CHI  Caleb Wilson 19 min (last-10 30), starter 0: no listing
+new absence  CHA  Royce O'Neale (18 min, last played 2026-12-27): no listing
+exit / short CHA  Ryan Kalkbrenner 12 min (last-10 22), starter 0: no listing
+back / new   CHA  Moussa Diabate 31 min: official 16:48 Probable; espn 16:48 Out; official 23:25 Available; official 23:47 Available
+back / new   CHA  Naz Reid 31 min: official 16:48 Probable; espn 16:48 Day-To-Day; official 23:25 Available; official 23:47 Available
+new absence  IND  Braden Smith (16 min, last played 2026-12-27): no listing
+back / new   IND  Pascal Siakam 33 min: official 16:48 Questionable; espn 16:48 Day-To-Day; official 23:25 Available; official 23:47 Available
+back / new   IND  Aaron Nesmith 35 min: no listing
+back / new   LAC  Brandon Ingram 35 min: no listing
+back / new   LAC  Baba Miller 19 min: official 16:48 Questionable; espn 16:48 Day-To-Day; official 23:25 Available; official 23:47 Available
+exit / short MIA  Andrew Wiggins 6 min (last-10 20), starter 0: no listing
+exit / short MIA  Bobby Portis 4 min (last-10 17), starter 0: no listing
+exit / short MIA  Ryan Conwell 4 min (last-10 21), starter 0: no listing
+back / new   MIA  Myron Gardner 26 min: no listing
+back / new   MIA  Tim Hardaway Jr. 18 min: no listing
+back / new   SA  Victor Wembanyama 28 min: official 16:48 Questionable; espn 16:48 Day-To-Day; official 23:25 Questionable; espn 23:25 Day-To-Day; official 23:47 Questionable; espn 23:47 Day-To-Day
+new absence  MIL  Ryan Rollins (28 min, last played 2026-12-27): official 23:25 Out; espn 23:25 Out; official 23:47 Out; espn 23:47 Out
+exit / short MIL  Pete Nance 11 min (last-10 23), starter 0: no listing
+back / new   MIL  Ousmane Dieng 23 min: no listing
+new absence  OKC  Micah Peavy (17 min, last played 2026-12-27): no listing
+exit / short OKC  Josh Dix 4 min (last-10 16), starter 0: no listing
+back / new   OKC  Isaiah Hartenstein 32 min: no listing
+back / new   OKC  Alex Caruso 29 min: no listing
+back / new   OKC  Shai Gilgeous-Alexander 35 min: no listing
+exit / short BKN  Grant Nelson 9 min (last-10 15), starter 0: no listing
+exit / short BKN  Noah Clowney 8 min (last-10 21), starter 0: no listing
+exit / short BKN  Keon Ellis 3 min (last-10 17), starter 0: no listing
+exit / short BKN  Egor Demin 13 min (last-10 21), starter 0: no listing
+new absence  POR  Jayson Kent (18 min, last played 2026-12-27): official 23:25 Questionable; official 23:47 Questionable
+exit / short POR  Gary Trent Jr. 10 min (last-10 16), starter 0: no listing
+exit / short POR  Scoot Henderson 14 min (last-10 27), starter 0: no listing
+exit / short POR  Sidy Cissoko 11 min (last-10 23), starter 0: no listing
+back / new   POR  Damian Lillard 26 min: official 16:48 Questionable; espn 16:48 Out; official 23:25 Available; official 23:47 Available
+back / new   POR  Robert Williams III 17 min: no listing
+new absence  PHI  Jaylen Brown (29 min, last played 2026-12-27): official 23:25 Out; espn 23:25 Out; official 23:47 Out; espn 23:47 Out
+exit / short PHI  Dean Wade 15 min (last-10 26), starter 0: no listing
+exit / short PHI  Kentavious Caldwell-Pope 9 min (last-10 23), starter 0: no listing
+back / new   PHI  LeBron James 23 min: official 16:48 Questionable; espn 16:48 Day-To-Day; official 23:25 Questionable; espn 23:25 Day-To-Day; official 23:47 Questionable; espn 23:47 Day-To-Day
+back / new   PHI  Labaron Philon Jr. 15 min: no listing
+exit / short SAC  Zach LaVine 20 min (last-10 31), starter 1: no listing
+back / new   SAC  Alex Karaban 16 min: no listing
+new absence  HOU  Tari Eason (26 min, last played 2026-12-27): official 23:25 Questionable; espn 23:25 Day-To-Day; official 23:47 Questionable; espn 23:47 Day-To-Day
+exit / short LAL  Collin Sexton 8 min (last-10 16), starter 0: no listing
+back / new   LAL  Luka Doncic 35 min: official 16:48 Questionable; espn 16:48 Day-To-Day; official 23:25 Questionable; espn 23:25 Day-To-Day; official 23:47 Questionable; espn 23:47 Day-To-Day

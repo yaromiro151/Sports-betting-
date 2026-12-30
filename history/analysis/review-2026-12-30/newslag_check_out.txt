@@ -1,0 +1,64 @@
+last issue with the team still 'not submitted': {}
+
+17:00:36 official CJ McCollum (ATL) q->in | CHI @ ATL tip 00:10 team ok True | played 18 min
+    official: 15:00 Questionable, 17:00 Probable, 22:15 Available
+    pulls: ['news+0@17:00', 'news+3@17:03', 'news+10@17:10', 'news+0@22:14']
+
+17:45:36 official Baba Miller (LAC) q->in | LAC @ IND tip 00:10 team ok True | played 19 min
+    official: 15:00 Questionable, 17:45 Probable, 22:45 Available
+    pulls: ['news+0@17:45', 'news+3@17:48', 'news+10@17:55', 'news+0@22:29']
+
+17:45:36 official Darius Garland (LAC) q->out | LAC @ IND tip 00:10 team ok True | played 0 min
+    official: 15:00 Questionable, 17:45 Doubtful, 22:45 Out
+    pulls: ['news+0@17:45', 'news+3@17:48', 'news+10@17:55', 'news+0@22:29']
+
+18:00:36 official Ryan Rollins (MIL) in->out | MIL @ OKC tip 01:10 team ok True | played 0 min
+    official: 18:00 Out
+    pulls: ['news+0@18:00', 'news+3@18:03', 'news+10@18:10', 'close@01:05']
+
+21:00:47 official Jaylen Brown (PHI) q->out | PHI @ SAC tip 03:10 team ok True | played 0 min
+    official: 18:00 Questionable, 21:00 Out
+    pulls: ['news+0@21:00', 'news+3@21:03', 'news+10@21:10', 'news+0@02:30']
+
+21:00:47 official Damian Lillard (POR) q->in | BKN @ POR tip 03:10 team ok True | played 26 min
+    official: 15:00 Questionable, 21:00 Available
+    pulls: ['news+0@21:00', 'news+3@21:03', 'news+10@21:10', 'news+0@01:14']
+
+22:14:47 espn     Corey Kispert (ATL) q->in | CHI @ ATL tip 00:10 team ok True | played 23 min
+    official: 15:00 Questionable, 22:15 Available
+    pulls: ['news+0@22:14', 'news+3@22:17', 'news+10@22:24', 'close@00:05']
+
+22:29:47 espn     Pascal Siakam (IND) q->in | LAC @ IND tip 00:10 team ok True | played 33 min
+    official: 15:00 Questionable, 22:30 Available
+    pulls: ['news+0@22:29', 'news+3@22:32', 'news+10@22:39', 'close@00:05']
+
+00:14:53 espn     Victor Wembanyama (SA) q->in | SA @ MEM tip 01:10 team ok True | played 28 min
+    official: 15:00 Questionable, 00:15 Available
+    pulls: ['news+0@00:14', 'news+0@00:15', 'news+3@00:17', 'news+3@00:18']
+
+00:15:53 official Kris Murray (MEM) q->out | SA @ MEM tip 01:10 team ok True | played 0 min
+    official: 15:00 Questionable, 00:15 Out
+    pulls: ['news+0@00:15', 'news+3@00:17', 'news+3@00:18', 'news+10@00:24']
+
+01:14:00 espn     Donovan Clingan (POR) q->in | BKN @ POR tip 03:10 team ok True | played 29 min
+    official: 15:00 Questionable, 01:15 Available
+    pulls: ['news+0@01:14', 'news+3@01:17', 'news+10@01:24', 'close@03:05']
+
+02:09:00 espn     Tari Eason (HOU) q->out | HOU @ LAL tip 03:40 team ok True | played 0 min
+    official: 20:30 Questionable, 02:45 Out
+    pulls: ['news+0@02:09', 'news+3@02:12', 'news+10@02:19', 'news+0@02:38']
+
+02:30:00 espn     LeBron James (PHI) q->in | PHI @ SAC tip 03:10 team ok True | played 23 min
+    official: 15:00 Questionable, 02:30 Available
+    pulls: ['news+0@02:30', 'news+0@02:31', 'news+3@02:33', 'news+3@02:34']
+
+02:31:00 official Joel Embiid (PHI) q->in | PHI @ SAC tip 03:10 team ok True | played 28 min
+    official: 15:00 Questionable, 02:30 Available
+    pulls: ['news+0@02:31', 'news+3@02:33', 'news+3@02:34', 'news+10@02:40']
+
+02:38:08 espn     Luka Doncic (LAL) q->in | HOU @ LAL tip 03:40 team ok True | played 35 min
+    official: 15:00 Questionable, 02:45 Available
+    pulls: ['news+0@02:38', 'news+3@02:41', 'news+10@02:48', 'close@03:35']
+
+regulars whose official class changed or who were first listed Out / Available during the day, with no event:
+   ('Nic Claxton', 'CHI', 23.0, True) 15:00 Questionable, 16:15 Probable, 22:15 Available | played 27.0

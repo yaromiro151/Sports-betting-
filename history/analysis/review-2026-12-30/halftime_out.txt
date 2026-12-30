@@ -1,0 +1,80 @@
+row1 CHI @ ATL (27.0 - 2nd, 50-42) nan min left
+row1 LAC @ IND (1.6 - 2nd, 67-48) nan min left
+row1 ORL @ CHA (4:06 - 2nd, 37-41) 4.10 min left
+row2 MIA @ DAL (4:25 - 2nd, 33-55) 4.42 min left
+row2 MIL @ OKC (Halftime, 47-62) nan min left
+row2 SA @ MEM (44.0 - 2nd, 63-35) nan min left
+row3 BKN @ POR (3:07 - 2nd, 46-60) 3.12 min left
+row3 PHI @ SAC (3:33 - 2nd, 51-28) 3.55 min left
+row4 HOU @ LAL (3:53 - 2nd, 46-49) 3.88 min left
+
+9 games, 382 lines, 360 not stale
+Brier model 0.2371 DK 0.2432; claimed model 0.479 DK 0.489 actual 0.494
+  BKN @ POR  n  40 model 0.2022 DK 0.2384 model better
+  CHI @ ATL  n  40 model 0.2704 DK 0.2500 DK better
+  HOU @ LAL  n  39 model 0.2182 DK 0.2407 model better
+  LAC @ IND  n  39 model 0.2151 DK 0.2357 model better
+  MIA @ DAL  n  39 model 0.2315 DK 0.2268 DK better
+  MIL @ OKC  n  44 model 0.2568 DK 0.2607 model better
+  ORL @ CHA  n  43 model 0.2358 DK 0.2383 model better
+  PHI @ SAC  n  35 model 0.2289 DK 0.2411 model better
+  SA @ MEM   n  41 model 0.2700 DK 0.2542 DK better
+  weight 0.00: Brier 0.2432
+  weight 0.10: Brier 0.2415
+  weight 0.20: Brier 0.2401
+  weight 0.30: Brier 0.2389
+  weight 0.50: Brier 0.2372
+  model under 40%: n 101, model 0.326, DK 0.432, hit 0.366
+
+10%+ edge overs: 46, 30-16, units +10.26
+10%+ edge unders: 48, 31-17, units +11.46
+
+playbook overs (coded): 6, 4-2, units +1.19
+file     gname           player stat  line  over  under  now  need  exp_left  final  model_over  dk_over  edge_over  team_lead  mins  final_min  stake_010  stake_020
+row1 ORL @ CHA Kevin Porter Jr.  reb   4.5  -130    100  3.0   2.0       3.0    3.0       0.757 0.530612      0.191       -4.0  13.0       24.0          0          3
+row1 ORL @ CHA  Dennis Schroder  pts  14.5  -110   -120  9.0   6.0       7.4   13.0       0.674 0.489879      0.150        4.0  13.0       28.0          0          1
+row1 ORL @ CHA         Naz Reid  pts  19.5  -115   -115 10.0  10.0      12.0   20.0       0.659 0.500000      0.124        4.0  15.0       31.0          0          0
+row1 ORL @ CHA   Brandon Miller  reb   4.5  -160    124  3.0   2.0       3.2    7.0       0.776 0.579560      0.160        4.0  14.0       26.0          0          1
+row1 ORL @ CHA         Naz Reid  reb   9.5  -105   -125  5.0   5.0       5.7   10.0       0.613 0.479695      0.101        4.0  15.0       31.0          0          0
+row4 HOU @ LAL   Quentin Grimes  pts  10.5  -135    105  6.0   5.0       6.7   21.0       0.726 0.540791      0.151        3.0  10.0       30.0          0          1
+
+props anyway (fail only the score filter): 20, 12-8, units +1.84
+file     gname            player stat  line  over  now  need  exp_left  final  model_over  edge_over  team_lead    filt  over_profit  stake_010  stake_020  final_min
+row1 CHI @ ATL     Luguentz Dort  reb   2.5  -166  2.0   1.0       1.9    3.0       0.820      0.195       -8.0 down 6+     0.602410          0          4       29.0
+row1 LAC @ IND       Brook Lopez  reb   6.5  -160  5.0   2.0       3.2    7.0       0.774      0.158       19.0   up 6+     0.625000          0          1       23.0
+row2 MIA @ DAL      Santi Aldama  3pm   2.5   100  2.0   1.0       1.1    4.0       0.602      0.102       22.0   up 6+     1.000000          0          0       32.0
+row2 MIA @ DAL     Naji Marshall  pts   9.5  -125  5.0   5.0       6.5   15.0       0.707      0.152       22.0   up 6+     0.800000          0          1       24.0
+row2 MIL @ OKC   Brayden Burries  pts  22.5   100 15.0   8.0       9.4   24.0       0.635      0.135      -15.0 down 6+     1.000000          0          1       37.0
+row2 MIL @ OKC      Jared McCain  pts  21.5   105 13.0   9.0       9.9   16.0       0.587      0.100       15.0   up 6+    -1.000000          0          0       32.0
+row2  SA @ MEM Victor Wembanyama  pts  26.5  -105 15.0  12.0      14.1   25.0       0.639      0.127       28.0   up 6+    -1.000000          0          0       28.0
+row2  SA @ MEM      Dylan Harper  reb   4.5  -188  4.0   1.0       2.6    6.0       0.893      0.240       28.0   up 6+     0.531915          0          5       33.0
+row2  SA @ MEM    Stephon Castle  pts  21.5   100 15.0   7.0       9.3   19.0       0.723      0.223       28.0   up 6+    -1.000000          0          5       29.0
+row2  SA @ MEM    Stephon Castle  reb   6.5  -145  5.0   2.0       2.8    6.0       0.725      0.133       28.0   up 6+    -1.000000          0          0       29.0
+row3 BKN @ POR      Jrue Holiday  pts  13.5  -115  7.0   7.0       8.5   23.0       0.662      0.127       14.0   up 6+     0.869565          0          0       30.0
+row3 BKN @ POR       Deni Avdija  pts  26.5  -120 16.0  11.0      15.2   34.0       0.766      0.220       14.0   up 6+     0.833333          0          4       36.0
+row3 BKN @ POR     Julius Randle  pts  23.5   100 12.0  12.0      13.9   26.0       0.631      0.131      -14.0 down 6+     1.000000          0          0       35.0
+row3 PHI @ SAC      Tyrese Maxey  pts  22.5  -115 12.0  11.0      13.1   18.0       0.648      0.113       23.0   up 6+    -1.000000          0          0       23.0
+row3 PHI @ SAC  Darius Acuff Jr.  reb   6.5   100  5.0   2.0       2.7    6.0       0.701      0.201      -23.0 down 6+    -1.000000          0          4       30.0
+row3 BKN @ POR   Trey Murphy III  pts   7.5  -115  2.0   6.0       7.8   10.0       0.712      0.177      -14.0 down 6+     0.869565          0          2       29.0
+row3 PHI @ SAC      LeBron James  pts  14.5  -125  8.0   7.0       9.0   16.0       0.704      0.149       23.0   up 6+     0.800000          0          0       23.0
+row3 PHI @ SAC       Zach LaVine  reb   5.5  -110  4.0   2.0       2.5    5.0       0.667      0.143      -23.0 down 6+    -1.000000          0          0       20.0
+row3 BKN @ POR   Trey Murphy III  reb   3.5  -110  2.0   2.0       2.3    6.0       0.640      0.116      -14.0 down 6+     0.909091          0          0       29.0
+row3 BKN @ POR    Day'Ron Sharpe  reb  11.5  -105  7.0   5.0       5.8    9.0       0.615      0.103      -14.0 down 6+    -1.000000          0          0       29.0
+  down 6+: 8, 5-3, units +1.38
+  up 6+: 12, 7-5, units +0.46
+
+rest of game / projection (not stale, one per player-stat)
+  3pm: n 107, actual 112 / projected 92.6 = 1.21
+  ast: n 54, actual 113 / projected 111.3 = 1.02
+  pts: n 108, actual 804 / projected 789.7 = 1.02
+  reb: n 91, actual 229 / projected 264.9 = 0.86
+minutes left, starter=0: n 38, bias -0.5, MAE 3.8
+minutes left, starter=1: n 89, bias +0.2, MAE 2.9
+
+pooled Dec 16-29 (no NBA Dec 24): 3922 lines
+  weight 0.00: Brier 0.24352
+  weight 0.10: Brier 0.24314
+  weight 0.20: Brier 0.24300
+  weight 0.30: Brier 0.24311
+  best weight (0.05 grid): 0.20 (0.24300)
+  model under 40%: n 1270, model 0.329, DK 0.448, hit 0.419

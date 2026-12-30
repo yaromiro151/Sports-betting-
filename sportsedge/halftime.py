@@ -210,7 +210,8 @@ WATCHER_NOTE = ("One watcher per row: a watcher fires once and takes one snapsho
                 "running at that row's half). Dec 20: one watcher for WSH @ BKN and HOU @ TOR, 30 minutes apart, "
                 "missed WSH @ BKN's half (MISTAKES #73).\nWatcher for a row: python -m sportsedge.halftime watch <teams> --tag "
                 "<tag>, in the background, at start_from or later: it lasts 2 hours at most, so an earlier one can end "
-                "before the half (Dec 28, MISTAKES #84). It polls `halftime due`, then takes the snapshot.")
+                "before the half (Dec 28, MISTAKES #84). Don't put a wait in front of it: the wait counts against the "
+                "same 2 hours. It polls `halftime due`, then takes the snapshot.")
 
 
 def plan_text(board: pd.DataFrame, date: str = "") -> str:

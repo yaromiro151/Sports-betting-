@@ -551,3 +551,11 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
   rules, 240-credit daily cap and verdict date. News from before Dec 29 comes from the shorter window, so note that split
   in the verdict.
 - Unchanged: stakes, caps, weights, bet types, every BLOCK and WAIT, fun mode.
+
+## Dec 30 (review of Dec 29; process check only, nothing loosened)
+- **A live pick no longer gets a pregame injury-report WARN about someone already on the floor** (`preflight.on_court`, MISTAKES #85).
+  Pregame checks are unchanged.
+- **Start a halftime watcher at its `start_from`, with no wait in front:** the wait counts against the same 2 hours.
+- **Open, needs the user's OK:** the halftime score filter as a WARN for teams up 6-14 (history/reviews/2026-12-30.md, section 10). Until then it
+  stays a BLOCK for every team up or down 6+.
+- Unchanged: stakes, caps, weights, bet types, every BLOCK and WAIT, fun mode.

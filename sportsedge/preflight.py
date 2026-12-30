@@ -852,23 +852,34 @@ def official_disagrees(espn: str, official: str) -> bool:
     return official == "Questionable" and espn not in ("Questionable", "Day-To-Day", "Doubtful")
 
 
-def official_notes(player: str, team: str, tb: pd.DataFrame, status: dict, official: dict) -> list[tuple[str, str]]:
+def on_court(live: pd.DataFrame | None) -> set:
+    """MISTAKES #85: everyone with minutes in a live snapshot (`mins`), by normalised name."""
+    if live is None or live.empty or not {"player", "mins"} <= set(live.columns):
+        return set()
+    return set(live[pd.to_numeric(live.mins, errors="coerce") > 0].player.map(_norm))
+
+
+def official_notes(player: str, team: str, tb: pd.DataFrame, status: dict, official: dict,
+                   playing: set | None = None) -> list[tuple[str, str]]:
     """Dec 27 (user OK, decision 2): the official NBA injury report as a second source, WARN only. Where it and ESPN
     clearly disagreed it was right 15 of 18 times (Dec 15-27; the 51 of 55 first quoted was a grading error, MISTAKES #79),
-    and nobody it listed Out played (0 of 830). The pick's own status, then teammates averaging 20+ minutes. It never sets a verdict above WARN and isn't used in pricing."""
+    and nobody it listed Out played (0 of 830). The pick's own status, then teammates averaging 20+ minutes. It never sets a verdict above WARN and isn't used in pricing.
+    `playing` (`on_court`, live picks only): a report saved before the tip says nothing about a man already on the floor.
+    MISTAKES #85: at the Dec 29 HOU @ LAL half the gate said "Luka Doncic Questionable"; he had played 14 minutes."""
     if not official:
         return []
+    playing = playing or set()
     from .newsfeed import name_key
     out = []
     mine = official.get(name_key(player))
-    if mine and official_disagrees(status.get(_norm(player), ""), mine[0]):
+    if mine and _norm(player) not in playing and official_disagrees(status.get(_norm(player), ""), mine[0]):
         out.append(("WARN", f"official injury report ({mine[1]:.0f}h old) has {player} {mine[0]}; ESPN has him "
                             f"{status.get(_norm(player)) or 'not listed'}: check before betting"))
     if len(tb):
         for n, qg in tb.groupby("_n"):
             who = qg.player.iloc[-1]
             hit = official.get(name_key(who))
-            if n == _norm(player) or not hit or regular_minutes(qg) < 20:
+            if n == _norm(player) or not hit or n in playing or regular_minutes(qg) < 20:
                 continue
             if official_disagrees(status.get(n, ""), hit[0]):
                 out.append(("WARN", f"official injury report ({hit[1]:.0f}h old) has teammate {who} {hit[0]} "
@@ -914,7 +925,7 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
         dates = sorted(tb.game_date.unique())
         last2 = set(dates[-2:])
         mates = tb[tb._n.map(cur_team) == team]     # MISTAKES #81: a player traded away is nobody's teammate here
-        out += official_notes(p.player, team, mates, status, official or {})
+        out += official_notes(p.player, team, mates, status, official or {}, on_court(live))
         late = [t for t in p.game.split(" @ ") if t in (unfiled or set())]
         if late and live is None:      # MISTAKES #77: the second night of a back-to-back is filed the same afternoon
             out.append(("WARN", f"no official injury report yet from {' or '.join(late)}: \"not listed\" proves nothing. "

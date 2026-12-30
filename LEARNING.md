@@ -1023,3 +1023,23 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 - **News-speed test, day 2:** one item, no paper bet. It missed Kuminga (34 min), ruled out at 20:00Z, before the watch began.
   Second day in a row (Naz Reid). Proposed: start the watch with the 11:47 run.
 - **Nothing loosened:** stakes, caps, weights, bet types and every BLOCK as set on Dec 27.
+
+## Learning coach review 2026-12-30 (Tue Dec 29: 9 NBA; full write-up: history/reviews/2026-12-30.md)
+- **Fun-mode bet 3 won:** Suggs U5.5 ast (3), $104 at -117, bank $503.05 (8-9). Fair closed at 54.7% against 53.9% paid (+0.8 points; +0.9
+  at the pick), DK's own close 50.5%. The three bets average +0.5 at the close.
+- **Fun mode's edge at the close,** 24 saved days: 113 sides, +0.5 points at the pick, -0.2 at the last look (-0.6 to +0.1). Shortlists as
+  if bet 1-1 and 7-7. The held sides went 5-2, the rest 2-5: one night.
+- **Halftime score filter, up 6+, the agreed re-test (66 new lines):** 45-21, +24.8% (+3.5% to +46.8% by team-game; -4% to +48% by night). After
+  the bar was set 18-9, +19.6% (27). With the build sample 60-38, +12% (-6% to +32%). Every graded line since Nov 25, with Dec 10-19, which
+  earlier pools left out: 103-60, +16.4% (163; +2% to +30%). Not one night or one team. Up 6-14: 31-10 new, 67-32 in all. Up 15+: 14-11 and 36-28,
+  about even. The coded stake is $0 on all 66. **Proposed, not changed:** BLOCK to WARN for up 6-14 only.
+- **Score filter, down 6+:** 18-23, -20% (41); every graded line 53-47, -2% (100). Not the trap the Dec 28 review called it; the BLOCK stays.
+- **Playbook overs at $0:** 4-2; since the minutes blend 33-33, -5.79u (66 of 100).
+- **Live model:** 0.2371 against DK's 0.2432 (360), its best night. Pooled 3,922 lines: best weight 0.21 (0.02-0.39), 0.10 scores the same. Threes
+  run 1.08x the projection (1.01-1.16; 1,044): `LIVE_CAL` 0.93 looks too low, but the refit's gain still touches zero. Watch list.
+- **Mistake #85 (coded, 2 tests):** a live pick got a pregame "Questionable" WARN about a teammate already on the floor.
+- **`halftime watch`, first live use:** 4 rows, 9 of 9 games, about 30 minutes to spare. A wait in front of it uses up its 2 hours: the plan's note says so.
+- **News-speed test, day 3** (first with the 11:47 AM start): 15 items, 6 before the old start, all matching the official report. T1 4-5, -9.5% (9);
+  T2 35-29, +3.7% (64); close vs price -2.0% on both.
+- **Sources:** official Out 0 of 931, ESPN Out 17 of 722, clear disagreements 16 of 19. Rotowire minutes 4.96 against 4.74 (1,115).
+- **Nothing loosened:** stakes, caps, weights, bet types and every BLOCK as set on Dec 27.
