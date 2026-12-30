@@ -1,0 +1,40 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,foul3_late,period,starter,team_lead
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Amen Thompson,HOU,ast,6.5,-188,145,5.0,16.0,20.7,2.0,2.9,0.725,0.072,-0.133,False,False,1.0,False,2.0,False,2,1,-3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Fred VanVleet,HOU,ast,5.5,124,-160,2.0,11.0,16.5,4.0,2.8,0.312,-0.135,0.073,False,False,1.0,False,0.0,False,2,1,-3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Austin Reaves,LAL,ast,4.5,-135,105,2.0,15.0,21.2,3.0,2.8,0.484,-0.09,0.028,False,False,1.0,False,1.0,False,2,1,3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Kevin Durant,HOU,ast,3.5,-195,150,2.0,13.0,19.1,2.0,2.1,0.578,-0.083,0.022,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Luka Doncic,LAL,pts,38.5,-110,-120,18.0,14.0,20.4,21.0,21.6,0.511,-0.013,-0.056,False,False,1.28,False,1.0,False,2,1,3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Alperen Sengun,HOU,pts,23.5,-125,-105,11.0,16.0,21.5,13.0,14.8,0.611,0.056,-0.123,False,False,1.0,False,0.0,False,2,1,-3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Austin Reaves,LAL,pts,23.5,-120,-110,9.0,15.0,21.2,15.0,14.7,0.469,-0.076,0.007,False,False,1.0,False,1.0,False,2,1,3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Kevin Durant,HOU,pts,20.5,-120,-110,8.0,13.0,19.1,13.0,12.2,0.434,-0.112,0.043,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Amen Thompson,HOU,pts,15.5,-125,-105,6.0,16.0,20.7,10.0,10.0,0.497,-0.058,-0.009,False,False,1.0,False,2.0,False,2,1,-3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Fred VanVleet,HOU,pts,12.5,-110,-120,5.0,11.0,16.5,8.0,6.9,0.383,-0.141,0.071,False,False,1.0,False,0.0,False,2,1,-3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Reed Sheppard,HOU,pts,11.5,-120,-110,8.0,8.0,10.7,4.0,5.5,0.736,0.19,-0.259,False,True,1.0,False,0.0,False,2,0,-3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Quentin Grimes,LAL,pts,10.5,-135,105,6.0,10.0,14.5,5.0,6.7,0.726,0.151,-0.214,False,True,1.0,False,0.0,False,2,0,3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Marcus Smart,HOU,pts,9.5,-120,-110,6.0,7.0,10.4,4.0,4.0,0.531,-0.015,-0.055,False,True,1.0,False,3.0,False,2,0,-3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Jake LaRavia,LAL,pts,9.5,110,-140,5.0,9.0,14.6,5.0,4.4,0.429,-0.047,-0.012,False,False,1.0,False,0.0,False,2,1,3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Jabari Smith Jr,HOU,pts,8.5,-110,-120,0.0,15.0,19.4,9.0,7.4,0.34,-0.184,0.115,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Walker Kessler,LAL,pts,7.5,105,-135,1.0,14.0,19.4,7.0,6.2,0.42,-0.068,0.006,False,False,1.0,False,1.0,False,2,1,3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Walker Kessler,LAL,reb,12.5,100,-130,6.0,14.0,19.4,7.0,6.9,0.496,-0.004,-0.061,False,False,1.0,False,1.0,False,2,1,3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Alperen Sengun,HOU,reb,11.5,-130,100,6.0,16.0,21.5,6.0,6.2,0.536,-0.029,-0.036,False,False,1.0,False,0.0,False,2,1,-3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Amen Thompson,HOU,reb,7.5,-140,110,4.0,16.0,20.7,4.0,4.4,0.594,0.01,-0.07,False,False,1.0,False,2.0,False,2,1,-3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Jabari Smith Jr,HOU,reb,7.5,-120,-110,4.0,15.0,19.4,4.0,4.0,0.53,-0.016,-0.053,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Luka Doncic,LAL,reb,4.5,100,-130,1.0,14.0,20.4,4.0,3.0,0.343,-0.157,0.092,False,False,1.28,False,1.0,False,2,1,3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Jake LaRavia,LAL,reb,4.5,105,-135,2.0,9.0,14.6,3.0,2.4,0.42,-0.068,0.006,False,False,1.0,False,0.0,False,2,1,3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Quentin Grimes,LAL,reb,3.5,130,-166,2.0,10.0,14.5,2.0,1.7,0.484,0.049,-0.108,False,True,1.0,False,0.0,False,2,0,3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Austin Reaves,LAL,reb,2.5,-188,145,1.0,15.0,21.2,2.0,2.0,0.572,-0.08,0.019,False,False,1.0,False,1.0,False,2,1,3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Fred VanVleet,HOU,reb,2.5,-115,-115,1.0,11.0,16.5,2.0,1.4,0.39,-0.145,0.075,False,False,1.0,False,0.0,False,2,1,-3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Kevin Durant,HOU,reb,2.5,-110,-120,0.0,13.0,19.1,3.0,2.0,0.313,-0.211,0.142,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Matisse Thybulle,LAL,reb,2.5,154,-200,1.0,12.0,15.1,2.0,1.4,0.397,0.003,-0.063,False,False,1.0,False,0.0,False,2,1,3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Luka Doncic,LAL,3pm,4.5,100,-130,2.0,14.0,20.4,3.0,2.6,0.423,-0.077,0.012,False,False,1.28,False,1.0,False,2,1,3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Reed Sheppard,HOU,3pm,2.5,-188,145,2.0,8.0,10.7,1.0,1.2,0.624,-0.029,-0.032,False,True,1.0,False,0.0,False,2,0,-3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Quentin Grimes,LAL,3pm,2.5,-125,-105,2.0,10.0,14.5,1.0,1.1,0.617,0.062,-0.129,False,True,1.0,False,0.0,False,2,0,3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Fred VanVleet,HOU,3pm,2.5,-110,-120,1.0,11.0,16.5,2.0,1.3,0.359,-0.165,0.096,False,False,1.0,False,0.0,False,2,1,-3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Marcus Smart,HOU,3pm,2.5,-110,-120,2.0,7.0,10.4,1.0,0.8,0.5,-0.024,-0.046,False,True,1.0,False,3.0,False,2,0,-3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Austin Reaves,LAL,3pm,2.5,105,-135,1.0,15.0,21.2,2.0,1.3,0.364,-0.124,0.062,False,False,1.0,False,1.0,False,2,1,3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Jake LaRavia,LAL,3pm,1.5,130,-166,1.0,9.0,14.6,1.0,0.7,0.446,0.011,-0.07,False,False,1.0,False,0.0,False,2,1,3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Alperen Sengun,HOU,3pm,1.5,145,-188,1.0,16.0,21.5,1.0,0.7,0.465,0.057,-0.118,False,False,1.0,False,0.0,False,2,1,-3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Kevin Durant,HOU,3pm,1.5,160,-210,0.0,13.0,19.1,2.0,0.7,0.162,-0.222,0.16,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Jabari Smith Jr,HOU,3pm,1.5,180,-238,0.0,15.0,19.4,2.0,0.9,0.245,-0.112,0.051,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Matisse Thybulle,LAL,3pm,0.5,-120,-110,0.0,12.0,15.1,1.0,0.7,0.461,-0.085,0.016,False,False,1.0,False,0.0,False,2,1,3.0
+False,"HOU @ LAL (3:53 - 2nd, 46-49)",Amen Thompson,HOU,3pm,0.5,180,-238,0.0,16.0,20.7,1.0,0.3,0.235,-0.122,0.061,False,False,1.0,False,2.0,False,2,1,-3.0
