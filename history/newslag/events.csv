@@ -36,3 +36,4 @@ day,ts,source,game,event_id,commence,team,player,old,new,avg_min,fresh
 2026-12-30,2026-12-30T17:45:11Z,official,WSH @ TOR,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,WSH,Will Riley,q,out,24.0,True
 2026-12-30,2026-12-30T20:00:16Z,official,PHI @ PHX,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,PHI,Joel Embiid,in,out,31.6,True
 2026-12-30,2026-12-30T20:00:16Z,official,PHI @ PHX,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,PHI,LeBron James,in,out,32.5,True
+2026-12-30,2026-12-30T20:18:16Z,espn,PHI @ PHX,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,PHI,Jaylen Brown,q,in,32.2,True

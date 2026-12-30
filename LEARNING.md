@@ -1043,3 +1043,12 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   T2 35-29, +3.7% (64); close vs price -2.0% on both.
 - **Sources:** official Out 0 of 931, ESPN Out 17 of 722, clear disagreements 16 of 19. Rotowire minutes 4.96 against 4.74 (1,115).
 - **Nothing loosened:** stakes, caps, weights, bet types and every BLOCK as set on Dec 27.
+
+## Dec 30 variability study (user request; history/analysis/variability-2026-12-30/findings.md)
+- 35,295 player-games, three seasons, 9,676 DK lines. Game-to-game swings are mostly counting luck (71% in points, 86% in threes) and minutes.
+- **Signals that predict the next game:** starting or not, teammates out, minutes and volume trend, a little recent form. All together they
+  cut 1-5% of the error left after his own average. Opponent is near zero. Home and past games against the team are zero.
+- **None beat DK** (52 tests, 0 under the bar; combined -2.3% on 736 walk-forward). Cleared the line 5 of 5: over 49.8% v 53.0% priced, -11.7% (285).
+- **Floors and ceilings work** (`sportsedge/ranges.py`, information only): floors said 86%, hit 85% (4,750).
+- **Live points spread is too narrow** (0.05, measured 0.13): 65%+ sure on points said 73%, hit 50% (725). Fix proposed, waiting for the user.
+- Watch: rebounds overs -12.6% v unders -0.5% (2,588, every line); threes overs from the study projection (about 90, one of 16 slices).
