@@ -1,0 +1,129 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,foul3_late,period,starter,team_lead
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Josh Giddey,CHI,ast,10.5,100,-130,6.0,15.0,15.6,5.0,4.7,0.464,-0.036,-0.029,False,False,1.0,False,2.0,False,2,1,8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Dyson Daniels,ATL,ast,5.5,110,-140,2.0,14.0,16.0,4.0,2.4,0.246,-0.23,0.17,False,False,1.0,False,1.0,False,2,1,-8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Tre Jones,CHI,ast,4.5,105,-135,2.0,10.0,10.0,3.0,2.0,0.316,-0.172,0.109,False,True,1.0,False,0.0,False,2,0,8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Nickeil Alexander-Walker,ATL,ast,3.5,-135,105,2.0,14.0,15.9,2.0,1.5,0.432,-0.143,0.081,False,False,1.0,False,2.0,False,2,1,-8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",C.J. McCollum,ATL,ast,2.5,120,-154,1.0,9.0,10.5,2.0,1.3,0.369,-0.086,0.025,False,True,1.0,False,0.0,False,2,0,-8.0
+True,"CHI @ ATL (27.0 - 2nd, 50-42)",Nickeil Alexander-Walker,ATL,pts,18.5,-120,-110,6.0,14.0,15.9,13.0,9.5,0.221,-0.324,0.255,False,False,1.0,False,2.0,False,2,1,-8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Kingston Flemings,ATL,pts,17.5,-105,-125,11.0,14.0,15.2,7.0,6.5,0.455,-0.057,-0.011,False,True,2.27,True,2.0,False,2,1,-8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Matas Buzelis,CHI,pts,14.5,-135,105,8.0,15.0,15.0,7.0,8.3,0.643,0.069,-0.131,False,False,1.0,False,0.0,False,2,1,8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Norman Powell,CHI,pts,13.5,-130,100,4.0,14.0,14.2,10.0,9.1,0.416,-0.149,0.084,False,False,1.0,False,3.0,True,2,1,8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Josh Giddey,CHI,pts,12.5,-120,-110,7.0,15.0,15.6,6.0,6.0,0.514,-0.032,-0.038,False,False,1.0,False,2.0,False,2,1,8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Caleb Wilson,CHI,pts,12.5,-115,-115,6.0,11.0,11.9,7.0,7.1,0.518,-0.017,-0.052,False,False,1.0,False,0.0,False,2,0,8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Dyson Daniels,ATL,pts,11.5,-130,100,6.0,14.0,16.0,6.0,5.2,0.405,-0.16,0.095,False,False,1.0,False,1.0,False,2,1,-8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Tre Jones,CHI,pts,10.5,-135,105,5.0,10.0,10.0,6.0,6.0,0.52,-0.055,-0.007,False,True,1.0,False,0.0,False,2,0,8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Onyeka Okongwu,ATL,pts,10.5,-105,-125,3.0,13.0,13.9,8.0,6.3,0.316,-0.197,0.129,False,False,1.0,False,3.0,True,2,1,-8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Zuby Ejiofor,ATL,pts,8.5,-125,-105,4.0,14.0,12.0,5.0,4.4,0.434,-0.121,0.053,False,True,1.0,False,1.0,False,2,0,-8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Nic Claxton,CHI,pts,8.5,-105,-125,4.0,13.0,13.2,5.0,5.1,0.537,0.025,-0.093,False,True,1.0,False,2.0,False,2,1,8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Isaac Okoro,CHI,pts,6.5,-145,114,4.0,7.0,11.0,3.0,3.7,0.669,0.077,-0.136,False,True,1.0,False,0.0,False,2,1,8.0
+True,"CHI @ ATL (27.0 - 2nd, 50-42)",Luguentz Dort,ATL,pts,6.5,-105,-125,0.0,15.0,15.2,7.0,4.9,0.249,-0.263,0.195,False,True,1.0,False,1.0,False,2,1,-8.0
+True,"CHI @ ATL (27.0 - 2nd, 50-42)",Patrick Williams,CHI,pts,6.5,100,-130,6.0,6.0,7.8,1.0,3.0,0.929,0.429,-0.494,False,True,1.0,False,0.0,False,2,0,8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",C.J. McCollum,ATL,pts,5.5,-105,-125,0.0,9.0,10.5,6.0,5.0,0.386,-0.126,0.059,False,True,1.0,False,0.0,False,2,0,-8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Josh Giddey,CHI,reb,8.5,-110,-120,5.0,15.0,15.6,4.0,3.9,0.506,-0.018,-0.052,False,False,1.0,False,2.0,False,2,1,8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Nic Claxton,CHI,reb,8.5,110,-140,5.0,13.0,13.2,4.0,3.4,0.435,-0.041,-0.018,False,True,1.0,False,2.0,False,2,1,8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Onyeka Okongwu,ATL,reb,8.5,120,-154,5.0,13.0,13.9,4.0,3.8,0.5,0.046,-0.107,False,False,1.0,False,3.0,True,2,1,-8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Matas Buzelis,CHI,reb,6.5,100,-130,4.0,15.0,15.0,3.0,2.8,0.506,0.006,-0.071,False,False,1.0,False,0.0,False,2,1,8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Zuby Ejiofor,ATL,reb,5.5,-115,-115,3.0,14.0,12.0,3.0,2.7,0.484,-0.051,-0.019,False,True,1.0,False,1.0,False,2,0,-8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Nickeil Alexander-Walker,ATL,reb,4.5,-110,-120,3.0,14.0,15.9,2.0,2.0,0.571,0.047,-0.116,False,False,1.0,False,2.0,False,2,1,-8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Kingston Flemings,ATL,reb,3.5,-145,114,2.0,14.0,15.2,2.0,1.7,0.493,-0.099,0.04,False,True,2.27,True,2.0,False,2,1,-8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Caleb Wilson,CHI,reb,3.5,135,-175,1.0,11.0,11.9,3.0,2.0,0.324,-0.101,0.04,False,False,1.0,False,0.0,False,2,0,8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Norman Powell,CHI,reb,3.5,160,-210,2.0,14.0,14.2,2.0,1.3,0.373,-0.011,-0.051,False,False,1.0,False,3.0,True,2,1,8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",C.J. McCollum,ATL,reb,2.5,-210,160,2.0,9.0,10.5,1.0,1.4,0.716,0.038,-0.1,False,True,1.0,False,0.0,False,2,0,-8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Luguentz Dort,ATL,reb,2.5,-166,130,2.0,15.0,15.2,1.0,1.9,0.82,0.195,-0.254,False,True,1.0,False,1.0,False,2,1,-8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Caleb Wilson,CHI,3pm,2.5,-135,105,2.0,11.0,11.9,1.0,1.0,0.564,-0.01,-0.052,False,False,1.0,False,0.0,False,2,0,8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Nickeil Alexander-Walker,ATL,3pm,2.5,-125,-105,1.0,14.0,15.9,2.0,1.3,0.357,-0.198,0.13,False,False,1.0,False,2.0,False,2,1,-8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Norman Powell,CHI,3pm,1.5,-220,170,1.0,14.0,14.2,1.0,1.0,0.588,-0.099,0.041,False,False,1.0,False,3.0,True,2,1,8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Kingston Flemings,ATL,3pm,1.5,165,-215,1.0,14.0,15.2,1.0,0.4,0.331,-0.046,-0.014,False,True,2.27,True,2.0,False,2,1,-8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Matas Buzelis,CHI,3pm,0.5,-200,154,0.0,15.0,15.0,1.0,0.8,0.518,-0.148,0.088,False,False,1.0,False,0.0,False,2,1,8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Luguentz Dort,ATL,3pm,0.5,-195,150,0.0,15.0,15.2,1.0,0.8,0.488,-0.173,0.112,False,True,1.0,False,1.0,False,2,1,-8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Onyeka Okongwu,ATL,3pm,0.5,-166,130,0.0,13.0,13.9,1.0,0.7,0.473,-0.151,0.093,False,False,1.0,False,3.0,True,2,1,-8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Josh Giddey,CHI,3pm,0.5,-125,-105,0.0,15.0,15.6,1.0,0.4,0.339,-0.217,0.149,False,False,1.0,False,2.0,False,2,1,8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",C.J. McCollum,ATL,3pm,0.5,-110,-120,0.0,9.0,10.5,1.0,0.6,0.408,-0.116,0.047,False,True,1.0,False,0.0,False,2,0,-8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Isaac Okoro,CHI,3pm,0.5,114,-145,0.0,7.0,11.0,1.0,0.4,0.302,-0.165,0.106,False,True,1.0,False,0.0,False,2,1,8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Zuby Ejiofor,ATL,3pm,0.5,145,-188,0.0,14.0,12.0,1.0,0.4,0.312,-0.096,0.035,False,True,1.0,False,1.0,False,2,0,-8.0
+False,"CHI @ ATL (27.0 - 2nd, 50-42)",Dyson Daniels,ATL,3pm,0.5,250,-345,0.0,14.0,16.0,1.0,0.1,0.132,-0.154,0.093,False,False,1.0,False,1.0,False,2,1,-8.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Dennis Schroder,CHA,ast,6.5,105,-135,4.0,13.0,17.1,3.0,3.1,0.547,0.059,-0.121,False,True,1.0,False,0.0,False,2,1,4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Anthony Black,ORL,ast,4.5,-130,100,2.0,11.0,16.1,3.0,2.4,0.406,-0.159,0.094,False,True,1.0,False,0.0,False,2,0,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Jalen Suggs,ORL,ast,4.5,110,-140,1.0,15.0,20.0,4.0,2.6,0.275,-0.201,0.141,False,False,1.0,False,2.0,False,2,1,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Naz Reid,CHA,ast,4.5,110,-140,3.0,15.0,21.5,2.0,2.1,0.585,0.108,-0.168,False,False,1.25,False,0.0,False,2,1,4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Brandon Miller,CHA,ast,4.5,124,-160,3.0,14.0,20.4,2.0,2.4,0.631,0.184,-0.246,False,False,1.0,False,3.0,False,2,1,4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Kevin Porter Jr.,ORL,ast,4.5,135,-175,3.0,13.0,14.9,2.0,2.1,0.565,0.139,-0.201,False,True,1.0,False,1.0,False,2,0,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Moussa Diabate,CHA,ast,3.5,130,-166,2.0,14.0,18.4,2.0,1.5,0.434,-0.001,-0.058,False,False,1.0,False,0.0,False,2,1,4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Desmond Bane,ORL,ast,2.5,-105,-125,1.0,11.0,18.2,2.0,1.5,0.429,-0.083,0.015,False,False,1.0,False,3.0,False,2,1,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Nikola Vucevic,ORL,ast,2.5,154,-200,1.0,12.0,15.2,2.0,1.3,0.372,-0.022,-0.039,False,True,1.0,False,0.0,False,2,1,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Tristan da Silva,ORL,ast,2.5,175,-230,1.0,15.0,20.6,2.0,1.0,0.276,-0.087,0.027,False,True,1.0,False,1.0,False,2,1,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Naz Reid,CHA,pts,19.5,-115,-115,10.0,15.0,21.5,10.0,12.0,0.659,0.124,-0.194,False,False,1.25,False,0.0,False,2,1,4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Jalen Suggs,ORL,pts,16.5,-110,-120,7.0,15.0,20.0,10.0,9.0,0.409,-0.115,0.045,False,False,1.0,False,2.0,False,2,1,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Dennis Schroder,CHA,pts,14.5,-110,-120,9.0,13.0,17.1,6.0,7.4,0.674,0.15,-0.219,False,True,1.0,False,0.0,False,2,1,4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Brandon Miller,CHA,pts,14.5,-105,-125,4.0,14.0,20.4,11.0,11.4,0.533,0.021,-0.089,False,False,1.0,False,3.0,False,2,1,4.0
+True,"ORL @ CHA (4:06 - 2nd, 37-41)",Kevin Porter Jr.,ORL,pts,13.5,-110,-120,8.0,13.0,14.9,6.0,9.6,0.828,0.305,-0.374,False,True,1.0,False,1.0,False,2,0,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Tristan da Silva,ORL,pts,13.5,-105,-125,5.0,15.0,20.6,9.0,9.0,0.505,-0.007,-0.06,False,True,1.0,False,1.0,False,2,1,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Grayson Allen,CHA,pts,12.5,100,-130,5.0,11.0,16.9,8.0,8.4,0.549,0.049,-0.115,False,True,1.0,False,3.0,False,2,1,4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Desmond Bane,ORL,pts,11.5,-110,-120,2.0,11.0,18.2,10.0,9.4,0.449,-0.075,0.006,False,False,1.0,False,3.0,False,2,1,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Nikola Vucevic,ORL,pts,10.5,-120,-110,6.0,12.0,15.2,5.0,5.4,0.582,0.036,-0.106,False,True,1.0,False,0.0,False,2,1,-4.0
+True,"ORL @ CHA (4:06 - 2nd, 37-41)",Anthony Black,ORL,pts,10.5,-115,-115,2.0,11.0,16.1,9.0,6.3,0.229,-0.306,0.236,False,True,1.0,False,0.0,False,2,0,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Wendell Carter Jr,ORL,pts,10.5,100,-130,4.0,11.0,17.6,7.0,6.6,0.46,-0.04,-0.025,False,False,1.0,False,2.0,False,2,1,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Moussa Diabate,CHA,pts,9.5,-105,-125,4.0,14.0,18.4,6.0,6.0,0.511,-0.001,-0.067,False,False,1.0,False,0.0,False,2,1,4.0
+True,"ORL @ CHA (4:06 - 2nd, 37-41)",Grant Williams,CHA,pts,4.5,-105,-125,0.0,6.0,9.5,5.0,3.3,0.261,-0.251,0.183,False,True,1.0,False,1.0,False,2,0,4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Naz Reid,CHA,reb,9.5,-105,-125,5.0,15.0,21.5,5.0,5.7,0.613,0.101,-0.168,False,False,1.25,False,0.0,False,2,1,4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Nikola Vucevic,ORL,reb,7.5,-110,-120,4.0,12.0,15.2,4.0,4.5,0.6,0.077,-0.146,False,True,1.0,False,0.0,False,2,1,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Moussa Diabate,CHA,reb,7.5,120,-154,2.0,14.0,18.4,6.0,5.1,0.393,-0.062,0.001,False,False,1.0,False,0.0,False,2,1,4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Wendell Carter Jr,ORL,reb,6.5,-115,-115,2.0,11.0,17.6,5.0,4.2,0.406,-0.129,0.059,False,False,1.0,False,2.0,False,2,1,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Tristan da Silva,ORL,reb,5.5,-120,-110,3.0,15.0,20.6,3.0,2.8,0.501,-0.044,-0.025,False,True,1.0,False,1.0,False,2,1,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Anthony Black,ORL,reb,5.5,-115,-115,3.0,11.0,16.1,3.0,2.8,0.511,-0.024,-0.046,False,True,1.0,False,0.0,False,2,0,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Brandon Miller,CHA,reb,4.5,-160,124,3.0,14.0,20.4,2.0,3.2,0.776,0.16,-0.222,False,False,1.0,False,3.0,False,2,1,4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Kevin Porter Jr.,ORL,reb,4.5,-130,100,3.0,13.0,14.9,2.0,3.0,0.757,0.191,-0.257,False,True,1.0,False,1.0,False,2,0,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Dennis Schroder,CHA,reb,4.5,114,-145,3.0,13.0,17.1,2.0,2.2,0.613,0.146,-0.205,False,True,1.0,False,0.0,False,2,1,4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Jalen Suggs,ORL,reb,3.5,-145,114,1.0,15.0,20.0,3.0,2.9,0.532,-0.06,0.001,False,False,1.0,False,2.0,False,2,1,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Ryan Kalkbrenner,CHA,reb,2.5,-154,120,1.0,4.0,8.0,2.0,2.1,0.595,-0.011,-0.05,False,True,1.0,False,1.0,False,2,0,4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Naz Reid,CHA,3pm,3.5,130,-166,2.0,15.0,21.5,2.0,1.7,0.452,0.017,-0.076,False,False,1.25,False,0.0,False,2,1,4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Tristan da Silva,ORL,3pm,2.5,-160,124,1.0,15.0,20.6,2.0,1.9,0.5,-0.115,0.053,False,True,1.0,False,1.0,False,2,1,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Grayson Allen,CHA,3pm,2.5,124,-160,1.0,11.0,16.9,2.0,1.6,0.427,-0.019,-0.043,False,True,1.0,False,3.0,False,2,1,4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Desmond Bane,ORL,3pm,1.5,-110,-120,0.0,11.0,18.2,2.0,1.8,0.469,-0.055,-0.014,False,False,1.0,False,3.0,False,2,1,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Dennis Schroder,CHA,3pm,1.5,-105,-125,1.0,13.0,17.1,1.0,0.7,0.469,-0.043,-0.025,False,True,1.0,False,0.0,False,2,1,4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Nikola Vucevic,ORL,3pm,1.5,105,-135,1.0,12.0,15.2,1.0,0.7,0.454,-0.034,-0.028,False,True,1.0,False,0.0,False,2,1,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Brandon Miller,CHA,3pm,1.5,135,-175,0.0,14.0,20.4,2.0,1.3,0.345,-0.081,0.019,False,False,1.0,False,3.0,False,2,1,4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Jalen Suggs,ORL,3pm,1.5,135,-175,0.0,15.0,20.0,2.0,0.9,0.226,-0.199,0.138,False,False,1.0,False,2.0,False,2,1,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Grant Williams,CHA,3pm,0.5,-175,135,0.0,6.0,9.5,1.0,0.7,0.453,-0.183,0.122,False,True,1.0,False,1.0,False,2,0,4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Anthony Black,ORL,3pm,0.5,-140,110,0.0,11.0,16.1,1.0,0.6,0.43,-0.154,0.094,False,True,1.0,False,0.0,False,2,0,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Wendell Carter Jr,ORL,3pm,0.5,100,-130,0.0,11.0,17.6,1.0,0.4,0.325,-0.175,0.109,False,False,1.0,False,2.0,False,2,1,-4.0
+False,"ORL @ CHA (4:06 - 2nd, 37-41)",Kevin Porter Jr.,ORL,3pm,0.5,160,-210,0.0,13.0,14.9,1.0,0.7,0.465,0.08,-0.142,False,True,1.0,False,1.0,False,2,0,-4.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",T.J. McConnell,IND,ast,5.5,114,-145,3.0,10.0,8.7,3.0,2.4,0.407,-0.06,0.001,False,True,1.0,False,1.0,False,2,0,-19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Aaron Nesmith,IND,ast,3.5,-195,150,3.0,16.0,16.0,1.0,1.6,0.761,0.1,-0.161,False,False,1.0,False,1.0,False,2,1,-19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Brandon Ingram,LAC,ast,3.5,-115,-115,2.0,16.0,14.2,2.0,1.6,0.462,-0.073,0.004,True,False,1.16,False,3.0,True,2,1,19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Pascal Siakam,IND,ast,2.5,-115,-115,1.0,14.0,15.8,2.0,1.4,0.399,-0.135,0.066,False,False,1.13,False,2.0,False,2,1,-19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Keaton Wagler,LAC,ast,2.5,-105,-125,1.0,14.0,13.0,2.0,1.1,0.294,-0.218,0.151,True,True,1.63,True,0.0,False,2,1,19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Pascal Siakam,IND,pts,22.5,-110,-120,11.0,14.0,15.8,12.0,11.3,0.436,-0.088,0.019,False,False,1.13,False,2.0,False,2,1,-19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Keaton Wagler,LAC,pts,20.5,-130,100,12.0,14.0,13.0,9.0,7.7,0.369,-0.196,0.131,False,True,1.63,True,0.0,False,2,1,19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Brandon Ingram,LAC,pts,18.5,-110,-120,10.0,16.0,14.2,9.0,7.9,0.396,-0.128,0.059,False,False,1.16,False,3.0,True,2,1,19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Aaron Gordon,LAC,pts,17.5,-110,-120,11.0,14.0,14.3,7.0,6.5,0.453,-0.07,0.001,False,False,2.08,True,2.0,False,2,1,19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Ivica Zubac,IND,pts,15.5,-120,-110,9.0,16.0,15.1,7.0,7.2,0.538,-0.007,-0.062,False,False,1.0,False,0.0,False,2,1,-19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Kelly Oubre Jr.,IND,pts,14.5,-130,100,8.0,17.0,15.6,7.0,7.7,0.583,0.018,-0.083,False,True,1.0,False,1.0,False,2,1,-19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Aaron Nesmith,IND,pts,12.5,100,-130,5.0,16.0,16.0,8.0,7.0,0.398,-0.102,0.037,False,False,1.0,False,1.0,False,2,1,-19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Baba Miller,LAC,pts,11.5,105,-135,7.0,10.0,9.6,5.0,4.4,0.436,-0.052,-0.01,False,True,1.0,False,0.0,False,2,0,19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Obi Toppin,IND,pts,10.5,105,-135,5.0,8.0,8.5,6.0,4.9,0.373,-0.115,0.052,False,True,1.0,False,0.0,False,2,0,-19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Andrew Nembhard,IND,pts,8.5,-105,-125,2.0,14.0,15.5,7.0,5.3,0.304,-0.208,0.14,False,False,1.0,False,1.0,False,2,1,-19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Kobe Sanders,LAC,pts,7.5,-125,-105,3.0,11.0,11.4,5.0,3.9,0.349,-0.206,0.139,False,True,1.0,False,0.0,False,2,1,19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Brook Lopez,LAC,pts,5.5,-115,-115,0.0,14.0,13.5,6.0,6.1,0.531,-0.004,-0.066,False,True,1.0,False,1.0,False,2,1,19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",T.J. McConnell,IND,pts,4.5,100,-130,0.0,10.0,8.7,5.0,3.7,0.311,-0.189,0.123,False,True,1.0,False,1.0,False,2,0,-19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Ivica Zubac,IND,reb,9.5,-145,114,5.0,16.0,15.1,5.0,5.3,0.561,-0.031,-0.028,False,False,1.0,False,0.0,False,2,1,-19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Aaron Gordon,LAC,reb,8.5,100,-130,6.0,14.0,14.3,3.0,3.3,0.603,0.103,-0.169,False,False,2.08,True,2.0,False,2,1,19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Brook Lopez,LAC,reb,6.5,-160,124,5.0,14.0,13.5,2.0,3.2,0.774,0.158,-0.22,True,True,1.0,False,1.0,False,2,1,19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Baba Miller,LAC,reb,4.5,-175,135,3.0,10.0,9.6,2.0,2.2,0.62,-0.016,-0.046,True,True,1.0,False,0.0,False,2,0,19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Keaton Wagler,LAC,reb,3.5,-166,130,2.0,14.0,13.0,2.0,1.9,0.549,-0.075,0.016,True,True,1.63,True,0.0,False,2,1,19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Brandon Ingram,LAC,reb,3.5,-135,105,2.0,16.0,14.2,2.0,1.9,0.544,-0.03,-0.032,True,False,1.16,False,3.0,True,2,1,19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Obi Toppin,IND,reb,3.5,-125,-105,2.0,8.0,8.5,2.0,1.7,0.477,-0.079,0.011,False,True,1.0,False,0.0,False,2,0,-19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Pascal Siakam,IND,reb,3.5,100,-130,1.0,14.0,15.8,3.0,2.2,0.364,-0.136,0.071,False,False,1.13,False,2.0,False,2,1,-19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",T.J. McConnell,IND,reb,2.5,-215,165,2.0,10.0,8.7,1.0,1.3,0.709,0.026,-0.086,False,True,1.0,False,1.0,False,2,0,-19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Kelly Oubre Jr.,IND,reb,2.5,-166,130,1.0,17.0,15.6,2.0,1.7,0.489,-0.135,0.076,False,True,1.0,False,1.0,False,2,1,-19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Kobe Sanders,LAC,reb,2.5,154,-200,1.0,11.0,11.4,2.0,1.1,0.313,-0.081,0.02,True,True,1.0,False,0.0,False,2,1,19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Keaton Wagler,LAC,3pm,3.5,-154,120,3.0,14.0,13.0,1.0,1.1,0.604,-0.002,-0.059,True,True,1.63,True,0.0,False,2,1,19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Aaron Nesmith,IND,3pm,2.5,170,-220,1.0,16.0,16.0,2.0,1.0,0.264,-0.107,0.049,False,False,1.0,False,1.0,False,2,1,-19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Kelly Oubre Jr.,IND,3pm,1.5,-140,110,1.0,17.0,15.6,1.0,0.9,0.541,-0.043,-0.017,False,True,1.0,False,1.0,False,2,1,-19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Pascal Siakam,IND,3pm,1.5,-135,105,1.0,14.0,15.8,1.0,0.9,0.539,-0.036,-0.027,False,False,1.13,False,2.0,False,2,1,-19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Obi Toppin,IND,3pm,1.5,-125,-105,1.0,8.0,8.5,1.0,0.7,0.474,-0.082,0.014,False,True,1.0,False,0.0,False,2,0,-19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Kobe Sanders,LAC,3pm,1.5,-120,-110,1.0,11.0,11.4,1.0,0.8,0.499,-0.047,-0.023,True,True,1.0,False,0.0,False,2,1,19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Aaron Gordon,LAC,3pm,1.5,100,-130,1.0,14.0,14.3,1.0,0.5,0.373,-0.127,0.062,True,False,2.08,True,2.0,False,2,1,19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Brook Lopez,LAC,3pm,0.5,-154,120,0.0,14.0,13.5,1.0,0.8,0.516,-0.09,0.03,True,True,1.0,False,1.0,False,2,1,19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Andrew Nembhard,IND,3pm,0.5,-135,105,0.0,14.0,15.5,1.0,0.6,0.436,-0.138,0.076,False,False,1.0,False,1.0,False,2,1,-19.0
+False,"LAC @ IND (1.6 - 2nd, 67-48)",Brandon Ingram,LAC,3pm,0.5,-130,100,0.0,16.0,14.2,1.0,0.5,0.355,-0.21,0.145,True,False,1.16,False,3.0,True,2,1,19.0
