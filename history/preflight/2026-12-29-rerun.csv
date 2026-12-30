@@ -1,0 +1,2 @@
+source,sport,game,team,player,stat,side,line,verdict,reasons,board
+challenge,nba,ORL @ CHA,ORL,Jalen Suggs,ast,under,5.5,WARN,"WARN: shrunk edge -2.6% at DK -117 is under the 1.5% bar (staking.single: p 0.514, stake $0); quote these, not a blend toward another book | PASS: if overridden: caution only (policy, market or edge-size checks; no news or role verdict).",priced_2026-12-29-pretip.csv
