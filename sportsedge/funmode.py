@@ -55,6 +55,10 @@ def stake(bank: float, price: float = -110) -> float:
     return float(min(max(1.0, round(STAKE_F * bank)), need, np.floor(bank)))
 
 
+CAND_COLS = ["sport", "game", "player", "stat", "side", "line", "price", "fair", "edge", "reads", "n_books", "commence",
+             "books_fair"]
+
+
 def candidates(cons: pd.DataFrame, now: pd.Timestamp | None = None) -> pd.DataFrame:
     """Every qualifying side on a consensus snapshot, best edge first. `now` drops games already started."""
     d = cons[cons.over.notna() & cons.under.notna()].copy()
@@ -79,8 +83,9 @@ def candidates(cons: pd.DataFrame, now: pd.Timestamp | None = None) -> pd.DataFr
                              n_books=int(r.n_books) if pd.notna(r.n_books) else 0, commence=r.commence,
                              books_fair=np.nan if pd.isna(r.cons_over) else round(
                                  r.cons_over if side == "over" else 1 - r.cons_over, 4)))
-    c = pd.DataFrame(rows)
-    return c.sort_values(["edge", "reads"], ascending=False).reset_index(drop=True) if len(c) else c
+    # an empty list keeps its header: Dec 30's shortlist had no side, and the gate crashed on a file with no columns
+    c = pd.DataFrame(rows, columns=CAND_COLS)
+    return c.sort_values(["edge", "reads"], ascending=False).reset_index(drop=True)
 
 
 def worst_price(fair: float) -> int:
@@ -173,8 +178,11 @@ if __name__ == "__main__":
                 print(f"  {r['player']} {r['stat']} {r['side']} {r['line']}: fair {r['fair']:.1%} is {fair_source(r)}")
     elif cmd == "select":
         day = sys.argv[2]
+        c = pd.read_csv(DIR / f"{day}.csv")
+        if c.empty:
+            sys.exit("no bets: no side qualifies on the shortlist")
         gate = pd.read_csv(config.HISTORY_DIR / "preflight" / f"{day}-extra-{day}.csv")
-        new = select(day, pd.read_csv(DIR / f"{day}.csv"), gate)
+        new = select(day, c, gate)
         print(status(day=day))
         print(new[["id", "game", "player", "stat", "side", "line", "price", "stake", "status", "why"]].to_string(index=False)
               if len(new) else "no bets")

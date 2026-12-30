@@ -79,3 +79,16 @@ def test_the_old_selector_is_off_in_fun_mode(tmp_path, monkeypatch):
     monkeypatch.setattr(challenge, "PATH", tmp_path / "c.csv")
     with pytest.raises(RuntimeError, match="fun mode"):
         challenge.select("2026-12-27")
+
+
+def test_a_day_with_no_qualifying_side_still_goes_through_the_gate(tmp_path):
+    """Dec 30: the 11:47 shortlist was empty, and preflight --csv crashed on a file with no header."""
+    from sportsedge import funmode as F, preflight as PF
+    cons = pd.DataFrame([dict(game="AAA @ BBB", commence="2030-01-01T00:00:00Z", player="No Edge", stat="ast", line=5.5,
+                              over=-120, under=-120, sharp_over=0.50, cons_over=0.50, n_books=6)])
+    c = F.candidates(cons)
+    assert c.empty and list(c.columns) == F.CAND_COLS
+    f = tmp_path / "2030-01-01.csv"
+    c.to_csv(f, index=False)
+    assert PF.load_picks("2030-01-01", str(f)).empty
+    assert F.choose(pd.read_csv(f), 500.0, pd.DataFrame(columns=["player", "stat", "side", "line", "verdict", "reasons"])) == []
