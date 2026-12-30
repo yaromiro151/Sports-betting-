@@ -276,6 +276,11 @@ def price_live(board: pd.DataFrame, box_now: pd.DataFrame, season_box: pd.DataFr
 #   - order: bench players first (+12.5% in both months, 126 lines), then threes (+10%), then points needing 8+
 # Inside these filters the model edge did not help in November, so the 10% live minimum stays as it is.
 HT_MAX_LEAD = 5
+# User OK, Dec 30 ("Yes stop blocking half time over"): an over that passes everything else on a team up 6-14 is shown
+# with a WARN, at a $0 stake. The -10% above didn't repeat: 31-10 on new lines Dec 20-29, 67-32 on every graded line
+# (history/reviews/2026-12-30.md, section 8). Up 15+ (36-28, +4%) and down 6+ (53-47, -2%) stay BLOCKs.
+HT_LEAD_BLOCK = 15
+HT_LEAD_CAUTION = True
 HT_STATS = ("pts", "3pm", "reb")
 HT_SKIP_NEED = {"pts": (3, 4), "reb": (3, 4)}
 HT_PLUS = (111, 150)
@@ -312,7 +317,10 @@ def halftime_why(row, min_edge: float | None = LIVE_MIN_EDGE) -> list[str]:
     if pd.isna(lead):
         why.append("score unknown")
     elif lead > HT_MAX_LEAD:
-        why.append(f"team up {lead:.0f}: halftime overs on teams up 6+ lost 8-10% (starters rest, the pace slows)")
+        why.append(f"team up {lead:.0f}: " + (
+            "overs on teams up 6-14 went 67-32 since Nov 25, but the lead split was picked after the results: $0 stake"
+            if lead < HT_LEAD_BLOCK else
+            "halftime overs on teams up 15+ only broke even (36-28, +4%, starters rest and the pace slows)"))
     elif lead < -HT_MAX_LEAD:
         why.append(f"team down {-lead:.0f}: halftime overs on teams down 6+ broke even (0%)")
     if need > exp_left:
@@ -328,6 +336,15 @@ def halftime_why(row, min_edge: float | None = LIVE_MIN_EDGE) -> list[str]:
     return why
 
 
+def lead_caution(row, min_edge: float | None = LIVE_MIN_EDGE) -> bool:
+    """An over on a team up 6-14 that fails nothing else in the playbook: shown with a WARN at a $0 stake (user OK,
+    Dec 30). `halftime_why` still lists the lead, so these never count as playbook overs in the record."""
+    lead = team_lead_of(row)
+    if not HT_LEAD_CAUTION or pd.isna(lead) or not HT_MAX_LEAD < lead < HT_LEAD_BLOCK:
+        return False
+    return all(w.startswith("team up") for w in halftime_why(row, min_edge))
+
+
 def ht_tier(row) -> int:
     """1 bench threes, 2 other bench, 3 starter threes, 4 starter points needing 8+, 5 the rest."""
     bench = bool(row.get("role", False))
@@ -339,16 +356,19 @@ def ht_tier(row) -> int:
 
 
 def halftime_playbook(priced: pd.DataFrame, min_edge: float = LIVE_MIN_EDGE) -> pd.DataFrame:
-    """The priced live board plus team_lead, ht_ok, ht_why and ht_tier; playbook overs first, best tier first."""
+    """The priced live board plus team_lead, ht_ok, ht_caution (team up 6-14 and nothing else wrong: WARN, $0), ht_why
+    and ht_tier; playbook overs first, then the caution lines, best tier first."""
     if priced.empty:
-        return priced.assign(team_lead=[], ht_ok=[], ht_why=[], ht_tier=[])
+        return priced.assign(team_lead=[], ht_ok=[], ht_caution=[], ht_why=[], ht_tier=[])
     df = priced.copy()
     df["team_lead"] = [team_lead_of(r) for _, r in df.iterrows()]
     whys = [halftime_why(r, min_edge) for _, r in df.iterrows()]
     df["ht_ok"] = [not w for w in whys]
+    df["ht_caution"] = [lead_caution(r, min_edge) for _, r in df.iterrows()]
     df["ht_why"] = ["; ".join(w) for w in whys]
     df["ht_tier"] = [ht_tier(r) for _, r in df.iterrows()]
-    return df.sort_values(["ht_ok", "ht_tier", "edge_over"], ascending=[False, True, False]).reset_index(drop=True)
+    return df.sort_values(["ht_ok", "ht_caution", "ht_tier", "edge_over"],
+                          ascending=[False, False, True, False]).reset_index(drop=True)
 
 
 def props_anyway(board: pd.DataFrame, min_edge: float = LIVE_MIN_EDGE) -> pd.DataFrame:

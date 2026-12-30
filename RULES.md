@@ -326,6 +326,7 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
   first-half and halftime picks that miss it (tightens only):
   - overs only: live unders lost in every stat in both months (-9.0%)
   - the player's team within 5 either way. Up 6+: -8 to -10% (rule 10 at halftime: -17%, 105 lines). Down 6+: 0%.
+    **Changed Dec 30 (user OK):** up 6-14 is a WARN at a $0 stake; up 15+ and down 6+ stay BLOCKs. See the Dec 30 section.
   - need no more than the projected rest of the game; points, threes, rebounds (no assists: -10.7%)
   - skip points or rebounds needing 3-4, and prices +111 to +150
   - order: bench threes, other bench, starter threes, starter points needing 8+
@@ -556,6 +557,15 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 - **A live pick no longer gets a pregame injury-report WARN about someone already on the floor** (`preflight.on_court`, MISTAKES #85).
   Pregame checks are unchanged.
 - **Start a halftime watcher at its `start_from`, with no wait in front:** the wait counts against the same 2 hours.
-- **Open, needs the user's OK:** the halftime score filter as a WARN for teams up 6-14 (history/reviews/2026-12-30.md, section 10). Until then it
-  stays a BLOCK for every team up or down 6+.
-- Unchanged: stakes, caps, weights, bet types, every BLOCK and WAIT, fun mode.
+- Unchanged by the review: stakes, caps, weights, bet types, every BLOCK and WAIT, fun mode.
+
+## Dec 30 (user OK, "Yes stop blocking half time over"): halftime overs on teams up 6-14 are a WARN, not a BLOCK
+- **What changed:** an NBA halftime over that passes everything else in the playbook, on a team up 6-14, is shown under "With a
+  caution" and gets a WARN at the gate (`live.lead_caution`, `ht_caution` on the board). Evidence: 31-10 on new lines Dec 20-29,
+  67-32 on every graded line (history/reviews/2026-12-30.md, section 8). The lead split was picked after seeing results.
+- **The stake is always $0** on these lines, whatever the staking code says. No weight change.
+- The Dec 10 waivers (pregame role rule and pregame market check as WARNs) cover them too. Without that most would still be blocked.
+- **Still BLOCKs:** teams up 15+ (36-28, +4%), teams down 6+ (53-47, -2%), all halftime unders, assists overs, a stale row, a moved
+  line, the 10% live minimum, news and WAITs. Still no halftime parlays, and the pick-auditor still runs.
+- **Kept apart in the record:** they aren't playbook overs (`ht_ok` is unchanged), so the playbook's 100-line check stays clean.
+  `live.props_anyway` still lists them for grading. Look again at 100 new lines up 6-14 (41 through Dec 29).

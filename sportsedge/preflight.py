@@ -701,12 +701,15 @@ HT_PREGAME_RULE_WAIVED = True
 # User, Dec 10 at halftime of the 7 PM games ("Take the blocks off"): the pregame market BLOCK is a WARN for halftime
 # playbook overs. There is no live market read; the pregame one was kept "until the user decides".
 HT_PREGAME_MARKET_WAIVED = True
+# User OK, Dec 30: both waivers also cover overs on teams up 6-14 that pass everything else (`live.lead_caution`). The
+# lead itself is a WARN there and the stake is $0. News, role, foul, stale-line and edge checks are unchanged.
 
 
 def _halftime_pass(lr: dict) -> bool:
-    from .live import halftime_why
+    from .live import halftime_why, lead_caution
     per = lr.get("period")
-    return per is not None and pd.notna(per) and 1 <= int(per) <= 2 and not halftime_why(lr, min_edge=None)
+    return (per is not None and pd.notna(per) and 1 <= int(per) <= 2
+            and (not halftime_why(lr, min_edge=None) or lead_caution(lr, min_edge=None)))
 
 
 def live_checks(p, lr: dict | None) -> list:
@@ -737,17 +740,22 @@ def live_checks(p, lr: dict | None) -> list:
         out.append(("PASS", f"live edge {e:+.1%} at live DK {price:+.0f} (live model {mp:.1%}; minimum "
                             f"{LIVE_MIN_EDGE:.0%}). The edge alone isn't enough at halftime: 10%+ live overs outside "
                             "the playbook lost 3% (249 lines), inside it they won 14.6% (75), Nov 25-Dec 11"))
-    out.append(live_stake_line(p.side, lr, mp, price))
     # Halftime playbook (Dec 10 review, sportsedge/live.py): first-half and halftime live picks only
+    from .live import halftime_why, lead_caution
     per = lr.get("period")
-    if per is not None and pd.notna(per) and 1 <= int(per) <= 2:
-        from .live import halftime_why
+    first_half = per is not None and pd.notna(per) and 1 <= int(per) <= 2
+    caution = first_half and p.side == "over" and lead_caution(lr, min_edge=None)
+    if caution:
+        out.append(("PASS", "coded stake: $0. A halftime over on a team up 6-14 is shown, never staked (user OK Dec 30)"))
+    else:
+        out.append(live_stake_line(p.side, lr, mp, price))
+    if first_half:
         if p.side == "under":
             out.append(("BLOCK", "halftime playbook: live unders lost in every stat in both months (-9.0%, "
                                  "threes unders -14.9%; 1,505 halftime lines)"))
         else:
             for w in halftime_why(lr, min_edge=None):
-                out.append(("BLOCK", f"halftime playbook: {w}"))
+                out.append(("WARN" if caution else "BLOCK", f"halftime playbook: {w}"))
     if p.side == "over" and foul_trouble(lr.get("pf"), lr.get("period")):
         out.append(("WARN", foul_note(lr)))
     return out

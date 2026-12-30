@@ -55,8 +55,10 @@ def _pick(side="over", stat="3pm", line=1.5):
 def test_preflight_blocks_halftime_unders_and_playbook_misses():
     res = PF.live_checks(_pick(side="under"), _row())
     assert any(lvl == "BLOCK" and "live unders lost" in m for lvl, m in res)
-    res = PF.live_checks(_pick(), _row(game="NY @ CHA (Halftime, 62-48)", edge_over=0.2, model_over=0.735))
-    assert any(lvl == "BLOCK" and "halftime playbook: team up 14" in m for lvl, m in res)
+    res = PF.live_checks(_pick(), _row(game="NY @ CHA (Halftime, 63-48)", edge_over=0.2, model_over=0.735))
+    assert any(lvl == "BLOCK" and "halftime playbook: team up 15" in m for lvl, m in res)
+    res = PF.live_checks(_pick(), _row(game="NY @ CHA (Halftime, 48-55)", edge_over=0.2, model_over=0.735))
+    assert any(lvl == "BLOCK" and "halftime playbook: team down 7" in m for lvl, m in res)
     res = PF.live_checks(_pick(), _row())
     assert not any(lvl == "BLOCK" for lvl, m in res)
     # second half: the playbook doesn't apply (it was measured on first-half snapshots only)

@@ -87,6 +87,9 @@ def main(argv=None):
             print("\nHalftime playbook overs (close game, need <= projection, no assists; best tier first):")
             print(ht[ht.ht_ok][["game", "player", "stat", "line", "over", "now", "need", "exp_left", "team_lead",
                                 "ht_tier", "model_over", "edge_over"]].to_string(index=False))
+            print("\nWith a caution (team up 6-14, nothing else wrong; $0 stake):")
+            print(ht[ht.ht_caution][["game", "player", "stat", "line", "over", "now", "need", "exp_left", "team_lead",
+                                     "ht_tier", "model_over", "edge_over"]].to_string(index=False))
         if not priced.empty:
             good = priced[(priced.edge_over >= args.min_edge) & priced.rule10].sort_values("edge_over", ascending=False)
             print("\nLive overs (team in control, low rungs):")

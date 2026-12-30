@@ -1,9 +1,10 @@
 """Halftime props run (Dec 10 playbook, RULES.md). One call:
 1. live prices for the named teams' games (`live.check(force=teams)`), first half / halftime rows only
 2. saves the snapshot to data/nba_live_<date>_<tag>.csv
-3. the halftime playbook (`live.halftime_playbook`): close game, need <= projection, no assists, best tier first
-4. stakes from `staking.single(..., live=True)` (live cap 1%)
-5. `preflight --live` on the playbook overs; the pick-auditor runs after this, before anything reaches the user
+3. the halftime playbook (`live.halftime_playbook`): close game, need <= projection, no assists, best tier first;
+   then overs that miss it only because the team is up 6-14 (`ht_caution`: WARN, $0 stake; user OK Dec 30)
+4. stakes from `staking.single(..., live=True)` (live cap 1%); always $0 on a caution line
+5. `preflight --live` on both lists; the pick-auditor runs after this, before anything reaches the user
 
     python -m sportsedge.halftime NY,CHA,CHI,ORL --tag 7pm
 
@@ -40,6 +41,8 @@ def stakes(picks: pd.DataFrame) -> pd.DataFrame:
     for _, r in picks.iterrows():
         s = single(float(r.model_over), float(r.over), other=None if pd.isna(r.under) else float(r.under),
                    side="over", live=True)
+        if bool(r.get("ht_caution", False)):       # team up 6-14: shown, never staked (user OK Dec 30)
+            s = dict(s, stake=0.0)
         out.append(s)
     return picks.assign(p_shrunk=[s["p_shrunk"] for s in out], stake_edge=[s["edge"] for s in out],
                         stake=[s["stake"] for s in out])
@@ -84,8 +87,8 @@ def run(teams: list[str], tag: str, date: str | None = None, min_edge: float = L
         games, priced, credits = L.check(force=teams)
     missed = wave_status(games, teams)["past"]     # listed games already in the 3rd: no halftime rows (MISTAKES #73)
     if priced.empty:
-        return dict(games=games, snapshot=None, board=priced, picks=priced, preflight=pd.DataFrame(), credits=credits,
-                    missed=missed)
+        return dict(games=games, snapshot=None, board=priced, picks=priced, cautions=priced, preflight=pd.DataFrame(),
+                    credits=credits, missed=missed)
     priced = priced[priced.team.isin(teams)]
     if "period" in priced:
         priced = priced[priced.period <= 2]
@@ -93,18 +96,22 @@ def run(teams: list[str], tag: str, date: str | None = None, min_edge: float = L
     priced.to_csv(snap, index=False)
     board = L.halftime_playbook(priced, min_edge=min_edge)
     picks = stakes(board[board.ht_ok]) if board.ht_ok.any() else board[board.ht_ok].assign(stake=[])
+    cautions = stakes(board[board.ht_caution]) if board.ht_caution.any() else board[board.ht_caution].assign(stake=[])
     pf = pd.DataFrame()
-    if len(picks):
+    gate = pd.concat([x for x in (picks, cautions) if len(x)], ignore_index=True) if len(picks) + len(cautions) else picks
+    if len(gate):
         pcsv = ROOT / f"history/preflight/{date}-ht-{tag}-picks.csv"
-        pd.DataFrame(dict(sport="nba", game=picks.game.map(_game_key), player=picks.player, stat=picks.stat,
-                          side="over", line=picks.line)).to_csv(pcsv, index=False)
+        pd.DataFrame(dict(sport="nba", game=gate.game.map(_game_key), player=gate.player, stat=gate.stat,
+                          side="over", line=gate.line)).to_csv(pcsv, index=False)
         from . import preflight as PF
         pf = PF.run(date, extra_csv=str(pcsv), live_csv=str(snap))
         pf = pf[pf.source == "extra"]
         pf.to_csv(ROOT / f"history/preflight/{date}-live-{snap.stem}.csv", index=False)
     anyway = L.props_anyway(board, min_edge=min_edge) if not len(picks) else board.iloc[0:0]
-    return dict(games=games, snapshot=snap, board=board, picks=picks, preflight=pf, credits=credits, anyway=anyway,
-                missed=missed)
+    if len(anyway):
+        anyway = anyway[~anyway.ht_caution]        # already shown in the caution list
+    return dict(games=games, snapshot=snap, board=board, picks=picks, cautions=cautions, preflight=pf, credits=credits,
+                anyway=anyway, missed=missed)
 
 
 HALF_AFTER_MIN = 70        # minutes from tip to the late 2nd quarter (Dec 18 snapshots: 01:10Z tips, half ~02:07Z)
@@ -304,11 +311,14 @@ def main(argv=None):
             "model_over", "edge_over"]
     print("\nPlaybook overs:")
     print(res["picks"][cols + ["stake"]].to_string(index=False) if len(res["picks"]) else "none")
+    c = res["cautions"]
+    print("\nWith a caution (team up 6-14, nothing else wrong; $0 stake; user OK Dec 30):")
+    print(c[cols + ["stake"]].to_string(index=False) if len(c) else "none")
     if not len(res["picks"]):
         a = res.get("anyway")
         print("\nProps anyway (fail only the score filter, 10%+ edge; user OK Dec 13; no halftime parlays):")
         print(a[cols + ["ht_why"]].to_string(index=False) if a is not None and len(a) else "none")
-    near = b[~b.ht_ok & (b.ht_why.str.count(";") == 0)].head(12)
+    near = b[~b.ht_ok & ~b.ht_caution & (b.ht_why.str.count(";") == 0)].head(12)
     print("\nOne reason short:")
     print(near[cols + ["ht_why"]].to_string(index=False) if len(near) else "none")
     if len(res["preflight"]):

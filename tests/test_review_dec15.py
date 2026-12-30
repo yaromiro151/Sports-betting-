@@ -35,7 +35,8 @@ def _p(side="over", line=28.5, stat="pts"):
 
 def test_live_checks_print_the_coded_stake_with_the_other_side(monkeypatch):
     _pin_weight(monkeypatch)
-    out = PF.live_checks(_p(), _bam_row())
+    # up 16, not the real 11: since the Dec 30 user OK a line on a team up 6-14 prints $0 (tests/test_user_ok_dec30.py)
+    out = PF.live_checks(_p(), _bam_row(team_lead=16.0))
     lines = [m for lvl, m in out if m.startswith("coded stake")]
     assert len(lines) == 1
     want = staking.single(0.709, -120, other=-110, live=True)
