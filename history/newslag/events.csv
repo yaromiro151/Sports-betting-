@@ -26,3 +26,4 @@ day,ts,source,game,event_id,commence,team,player,old,new,avg_min,fresh
 2026-12-29,2026-12-29T22:29:47Z,espn,LAC @ IND,0282962cfa784857a9b7ca32edb5a172,2026-12-30T00:10:00Z,IND,Pascal Siakam,q,in,31.5,True
 2026-12-29,2026-12-30T00:14:53Z,espn,SA @ MEM,0fbfb5212bfa372cab98c23f8177d015,2026-12-30T01:10:00Z,SA,Victor Wembanyama,q,in,35.0,True
 2026-12-29,2026-12-30T00:15:53Z,official,SA @ MEM,0fbfb5212bfa372cab98c23f8177d015,2026-12-30T01:10:00Z,MEM,Kris Murray,q,out,26.5,True
+2026-12-29,2026-12-30T01:14:00Z,espn,BKN @ POR,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,POR,Donovan Clingan,q,in,27.5,True
