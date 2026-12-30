@@ -31,3 +31,6 @@ day,ts,source,game,event_id,commence,team,player,old,new,avg_min,fresh
 2026-12-29,2026-12-30T02:30:00Z,espn,PHI @ SAC,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,PHI,LeBron James,q,in,33.5,True
 2026-12-29,2026-12-30T02:31:00Z,official,PHI @ SAC,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,PHI,Joel Embiid,q,in,32.5,True
 2026-12-29,2026-12-30T02:38:08Z,espn,HOU @ LAL,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,LAL,Luka Doncic,q,in,36.5,False
+2026-12-30,2026-12-30T17:00:11Z,official,NO @ DET,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,NO,Saddiq Bey,q,out,28.4,True
+2026-12-30,2026-12-30T17:45:11Z,official,WSH @ TOR,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,WSH,Kyshawn George,q,out,33.8,False
+2026-12-30,2026-12-30T17:45:11Z,official,WSH @ TOR,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,WSH,Will Riley,q,out,24.0,True
