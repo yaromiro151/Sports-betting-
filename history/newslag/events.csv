@@ -30,3 +30,4 @@ day,ts,source,game,event_id,commence,team,player,old,new,avg_min,fresh
 2026-12-29,2026-12-30T02:09:00Z,espn,HOU @ LAL,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,HOU,Tari Eason,q,out,25.5,True
 2026-12-29,2026-12-30T02:30:00Z,espn,PHI @ SAC,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,PHI,LeBron James,q,in,33.5,True
 2026-12-29,2026-12-30T02:31:00Z,official,PHI @ SAC,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,PHI,Joel Embiid,q,in,32.5,True
+2026-12-29,2026-12-30T02:38:08Z,espn,HOU @ LAL,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,LAL,Luka Doncic,q,in,36.5,False
