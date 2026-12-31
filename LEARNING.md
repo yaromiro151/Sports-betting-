@@ -1059,3 +1059,18 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 - **Watch, not a change:** rebounds and threes are now close to DK (best weight 0.35 and 0.40, picked in-sample).
 - **Watch, not a change:** overs on a hot run plus an injury boost hit 56.4% on 195 lines, against 48.6% on 109 in the Dec 14 study.
 - Lesson: build "tonight" and the training history with the same function and test that they agree. It caught a small look-ahead.
+
+## Learning coach review 2026-12-31 (Wed Dec 30: 6 NBA; full write-up: history/reviews/2026-12-31.md)
+- **Fun-mode bet 4 won:** Queta U11.5 pts (11), $126 at +103, bank $632.83 (9-9). Fair closed at 51.0% against 49.3% paid (+1.7 points; +0.8 at the
+  pick); DK went from +103 to -107. The four bets average +1.2 at the pick and +0.8 at the close; the rule on 113 saved sides, -0.2.
+- **Mistake #88 (coded, 3 tests):** three DK names never matched the box score (Bub Carrington, Herbert Jones, Ronald Holland), so nothing checked or
+  could grade them. Carrington was third on the shortlist. Such a name is now a WAIT, and pricing prints it.
+- **Mistake #87 (coded, 2 tests):** the finished fun-mode bet stayed open until the user asked.
+- **Overs on teams up 6-14, first night of the $0 caution:** 2-1. New lines 33-11, +40.0% (44 of 100; +17% to +64% by team-game). Down 6+ 19-25 (44).
+- **Playbook overs at $0:** 1-1; since the minutes blend 34-34, -5.88u (68 of 100). Duren O10.5 (#86) had 12 in 16 minutes: the limit was real, the over won.
+- **Live model:** 0.2497 against DK's 0.2412 (226). Pooled 4,148 lines: best weight 0.20 (0.00-0.37). Threes 1.09x the projection (1,106).
+- **Rotowire minutes averaged with the last 10** miss by 4.56, against 4.78 and 4.94 alone (1,167), but add nothing to the new projection: log loss
+  -0.0001 (-0.0024 to +0.0020), 2,228 lines, 15 nights. Lesson: a better minutes number isn't a better projection when the projection already has the reason.
+- **News-speed test, day 4:** T1 4-6, -18.6% (10); T2 47-45, -2.9% (92); close vs price -1.1% and -1.6%.
+- **Sources:** official Out 0 of 980, ESPN Out 17 of 759, clear disagreements 18 of 21 to the official report.
+- **Nothing loosened, no proposals.** The new projection prices its first boards today.

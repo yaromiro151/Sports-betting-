@@ -80,3 +80,40 @@ T2,2026-12-29,2026-12-30T02:09:00Z,espn,HOU @ LAL,Tari Eason q->out,True,Alperen
 T2,2026-12-29,2026-12-30T02:09:00Z,espn,HOU @ LAL,Tari Eason q->out,True,Jabari Smith Jr,pts,over,13.5,-118.0,,1.0,-0.041284403669724745,13.0,-1.0
 T2,2026-12-29,2026-12-30T02:09:00Z,espn,HOU @ LAL,Tari Eason q->out,True,Fred VanVleet,pts,over,11.5,-108.0,,1.0,-0.037990148920614086,8.0,-1.0
 T1,2026-12-29,2026-12-30T02:38:08Z,espn,HOU @ LAL,Luka Doncic q->in,False,Reed Sheppard,3pm,under,1.5,131.0,0.4551,1.0,-0.0275390102889585,7.0,-1.0
+T2,2026-12-30,2026-12-30T17:00:11Z,official,NO @ DET,Saddiq Bey q->out,True,Jeremiah Fears,ast,over,4.5,-114.0,,0.0,-0.03169236506438544,3.0,-1.0
+T2,2026-12-30,2026-12-30T17:00:11Z,official,NO @ DET,Saddiq Bey q->out,True,Zion Williamson,ast,over,2.5,-140.0,,0.0,-0.056014246397927625,0.0,-1.0
+T2,2026-12-30,2026-12-30T17:00:11Z,official,NO @ DET,Saddiq Bey q->out,True,Jalen Green,ast,over,2.5,-130.0,,0.0,-0.051961823966065745,1.0,-1.0
+T2,2026-12-30,2026-12-30T17:00:11Z,official,NO @ DET,Saddiq Bey q->out,True,Michael Porter Jr.,ast,over,1.5,-190.0,,0.0,,,
+T2,2026-12-30,2026-12-30T17:00:11Z,official,NO @ DET,Saddiq Bey q->out,True,Derik Queen,ast,over,1.5,-184.0,,0.0,-0.06603228086206037,6.0,0.5434782608695652
+T2,2026-12-30,2026-12-30T17:00:11Z,official,NO @ DET,Saddiq Bey q->out,True,Zion Williamson,pts,over,21.5,-114.0,,0.0,,17.0,-1.0
+T2,2026-12-30,2026-12-30T17:00:11Z,official,NO @ DET,Saddiq Bey q->out,True,Michael Porter Jr.,pts,over,16.5,-119.0,,0.0,,,
+T2,2026-12-30,2026-12-30T17:00:11Z,official,NO @ DET,Saddiq Bey q->out,True,Jalen Green,pts,over,14.5,-106.0,,0.0,,19.0,0.9433962264150944
+T2,2026-12-30,2026-12-30T17:00:11Z,official,NO @ DET,Saddiq Bey q->out,True,Jeremiah Fears,pts,over,13.5,-127.0,,0.0,,8.0,-1.0
+T2,2026-12-30,2026-12-30T17:00:11Z,official,NO @ DET,Saddiq Bey q->out,True,Derik Queen,pts,over,8.5,-117.0,,0.0,,15.0,0.8547008547008548
+T2,2026-12-30,2026-12-30T17:00:11Z,official,NO @ DET,Saddiq Bey q->out,True,Michael Porter Jr.,reb,over,6.5,109.0,,0.0,,,
+T2,2026-12-30,2026-12-30T17:00:11Z,official,NO @ DET,Saddiq Bey q->out,True,Derik Queen,reb,over,5.5,-105.0,,0.0,0.02414473696928454,10.0,0.9523809523809523
+T2,2026-12-30,2026-12-30T17:00:11Z,official,NO @ DET,Saddiq Bey q->out,True,Zion Williamson,reb,over,5.5,116.0,,0.0,0.0208170946178326,5.0,-1.0
+T2,2026-12-30,2026-12-30T17:00:11Z,official,NO @ DET,Saddiq Bey q->out,True,Jeremiah Fears,reb,over,3.5,-135.0,,0.0,,3.0,-1.0
+T2,2026-12-30,2026-12-30T17:00:11Z,official,NO @ DET,Saddiq Bey q->out,True,Jalen Green,reb,over,2.5,-158.0,,0.0,,2.0,-1.0
+T2,2026-12-30,2026-12-30T20:00:16Z,official,PHI @ PHX,Joel Embiid in->out,True,Tyrese Maxey,ast,over,5.5,-113.0,,1.0,0.017215660330264004,8.0,0.8849557522123894
+T2,2026-12-30,2026-12-30T20:00:16Z,official,PHI @ PHX,Joel Embiid in->out,True,VJ Edgecombe,pts,over,14.5,-116.0,,1.0,,8.0,-1.0
+T2,2026-12-30,2026-12-30T20:00:16Z,official,PHI @ PHX,Joel Embiid in->out,True,VJ Edgecombe,reb,over,5.5,109.0,,1.0,0.0012265319505500583,4.0,-1.0
+T1,2026-12-30,2026-12-30T20:18:16Z,espn,PHI @ PHX,Jaylen Brown q->in,True,Tyrese Maxey,reb,under,3.5,108.0,0.5021,1.0,0.0669628614859159,5.0,-1.0
+T2,2026-12-30,2026-12-30T21:15:23Z,official,HOU @ GS,Kevin Durant in->out,True,Amen Thompson,ast,over,4.5,116.0,,1.0,0.04620574119351628,5.0,1.1600000000000001
+T2,2026-12-30,2026-12-30T21:15:23Z,official,HOU @ GS,Kevin Durant in->out,True,Marcus Smart,ast,over,3.5,-125.0,,1.0,0.022401172881428955,2.0,-1.0
+T2,2026-12-30,2026-12-30T21:15:23Z,official,HOU @ GS,Kevin Durant in->out,True,Alperen Sengun,pts,over,21.5,-110.0,,1.0,,17.0,-1.0
+T2,2026-12-30,2026-12-30T21:15:23Z,official,HOU @ GS,Kevin Durant in->out,True,Amen Thompson,pts,over,16.5,-114.0,,1.0,,15.0,-1.0
+T2,2026-12-30,2026-12-30T21:15:23Z,official,HOU @ GS,Kevin Durant in->out,True,Jabari Smith Jr,pts,over,14.5,-104.0,,1.0,,28.0,0.9615384615384617
+T2,2026-12-30,2026-12-30T21:15:23Z,official,HOU @ GS,Kevin Durant in->out,True,Tari Eason,pts,over,10.5,-106.0,,1.0,,,
+T2,2026-12-30,2026-12-30T21:15:23Z,official,HOU @ GS,Kevin Durant in->out,True,Alperen Sengun,reb,over,9.5,102.0,,1.0,-0.022368591885900513,10.0,1.02
+T2,2026-12-30,2026-12-30T21:15:23Z,official,HOU @ GS,Kevin Durant in->out,True,Amen Thompson,reb,over,6.5,-145.0,,1.0,,7.0,0.6896551724137931
+T2,2026-12-30,2026-12-30T21:15:23Z,official,HOU @ GS,Kevin Durant in->out,True,Jabari Smith Jr,reb,over,6.5,108.0,,1.0,0.022284763855738743,2.0,-1.0
+T2,2026-12-30,2026-12-30T21:15:23Z,official,HOU @ GS,Kevin Durant in->out,True,Tari Eason,reb,over,5.5,-121.0,,1.0,,,
+T2,2026-12-30,2026-12-30T21:15:23Z,official,HOU @ GS,Kevin Durant in->out,True,Marcus Smart,reb,over,2.5,-111.0,,1.0,0.017783253258944032,3.0,0.900900900900901
+T2,2026-12-30,2026-12-30T21:15:23Z,official,HOU @ GS,Fred VanVleet in->out,True,Kevin Durant,ast,over,4.5,110.0,,1.0,,,
+T2,2026-12-30,2026-12-30T21:15:23Z,official,HOU @ GS,Fred VanVleet in->out,True,Kevin Durant,pts,over,21.5,-114.0,,1.0,,,
+T2,2026-12-30,2026-12-30T21:15:23Z,official,HOU @ GS,Fred VanVleet in->out,True,Kevin Durant,reb,over,4.5,-102.0,,1.0,,,
+T2,2026-12-30,2026-12-30T22:57:33Z,espn,WSH @ TOR,Immanuel Quickley q->out,True,Jakob Poeltl,pts,over,12.5,-106.0,,0.0,-0.010407694371433296,19.0,0.9433962264150944
+T2,2026-12-30,2026-12-30T22:57:33Z,espn,WSH @ TOR,Immanuel Quickley q->out,True,Jakob Poeltl,reb,over,8.5,107.0,,1.0,0.020953356365248754,9.0,1.0700000000000003
+T2,2026-12-30,2026-12-30T22:57:33Z,espn,WSH @ TOR,Immanuel Quickley q->out,True,R.J. Barrett,reb,over,5.5,-153.0,,1.0,,5.0,-1.0
+T2,2026-12-30,2026-12-31T01:42:43Z,espn,HOU @ GS,Tari Eason q->out,True,Marcus Smart,pts,over,10.5,-112.0,,1.0,-0.050066251273009954,10.0,-1.0

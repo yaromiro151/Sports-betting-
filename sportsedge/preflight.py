@@ -1025,6 +1025,9 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
         m = m.iloc[(m.line - p.line).abs().argsort()] if len(m) else m
         g = box[box._n == _norm(p.player)]
         team = g.team.iloc[-1] if len(g) else "?"
+        if g.empty:        # MISTAKES #88: Carrington passed with one WARN; every check below needs his games or his team
+            out.append(("WAIT", f"no box score for \"{p.player}\": his team, news and role weren't checked. A new spelling goes "
+                                "in props.NICKNAMES (then re-run); a player with no game yet has no history to bet on"))
         if team != "?" and team not in p.game.split(" @ "):
             out.append(("BLOCK", f"data says he plays for {team}, not in {p.game}"))
         st = status.get(_norm(p.player), "")
@@ -1465,6 +1468,7 @@ INFO_FLAGS = [
     (r"^late line move", "late line move"),
     (r"QB change|stale", "QB change or stale row"),
     (r"^data says he plays for", "team mismatch"),
+    (r"^no box score for", "nobody by that name in the box scores"),
     (r"^in-game exit", "in-game exit"),
 ]
 

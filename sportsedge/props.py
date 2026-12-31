@@ -232,11 +232,23 @@ def apply_rules(cands: pd.DataFrame, box: pd.DataFrame, b2b_teams: set[str]) -> 
 
 # ---------------------------------------------------------------- pricing a DraftKings board
 
+# DraftKings' name -> the box score's, after _norm. MISTAKES #88: these three had no projection, no team, no news or role
+# check in the gate and a VOID instead of a result. `unmatched` prints any new one when a board is priced.
+NICKNAMES = {"carlton carrington": "bub carrington", "herb jones": "herbert jones", "ron holland": "ronald holland"}
+
+
 def _norm(name: str) -> str:
     import re
     n = re.sub(r"[.'’]", "", str(name)).lower()
     n = re.sub(r"\b(jr|sr|ii|iii|iv)\b", "", n)
-    return " ".join(n.split())
+    n = " ".join(n.split())
+    return NICKNAMES.get(n, n)
+
+
+def unmatched(names, box: pd.DataFrame) -> list[str]:
+    """The names on a board that no box score has: a new spelling, or a player who hasn't played this season."""
+    have = set(box.player.map(_norm))
+    return sorted({str(p) for p in names if pd.notna(p) and _norm(p) not in have})
 
 
 def old_mean(g: pd.DataFrame, s: str, defense: pd.DataFrame, league: pd.Series, opp: str, b2b: bool, usage_raw: float) -> float:
@@ -277,6 +289,9 @@ def price_board(board: pd.DataFrame, box: pd.DataFrame, defense: pd.DataFrame,
     ast_lead = (box.groupby(["team", "_n"]).ast.mean().reset_index()
                 .sort_values("ast").groupby("team").tail(1).set_index("team")._n)
     out_n = {_norm(p) for p in out_players}
+    lost = unmatched(board.player, box)
+    if lost:
+        print(f"no box score under these DK names, so not priced or checked (a spelling? add it to props.NICKNAMES): {', '.join(lost)}")
     pid = box.sort_values("game_date").groupby("_n").pid.last()
     listed = {pid[n] for n in board.player.map(_norm).unique() if n in pid.index and n not in out_n}
     day = board_day(board, box)

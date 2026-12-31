@@ -1,0 +1,5 @@
+re-pricing check at 1.00: mean |difference| from the saved number 0.0056
+3pm: n 1104, now 0.2442, best factor 1.20 (0.2404), leave-one-night-out 0.2408 (change -0.0034, 95% by night -0.0069 to +0.0002), DK 0.2385 | said 0.438, hit 0.505, DK 0.492
+ast: n 665, now 0.2488, best factor 1.15 (0.2455), leave-one-night-out 0.2462 (change -0.0025, 95% by night -0.0060 to +0.0010), DK 0.2375 | said 0.444, hit 0.496, DK 0.488
+pts: n 1264, now 0.2564, best factor 1.00 (0.2564), leave-one-night-out 0.2564 (change +0.0000, 95% by night +0.0000 to +0.0000), DK 0.2489 | said 0.499, hit 0.493, DK 0.498
+reb: n 1113, now 0.2518, best factor 1.00 (0.2518), leave-one-night-out 0.2533 (change +0.0015, 95% by night +0.0003 to +0.0028), DK 0.2459 | said 0.475, hit 0.483, DK 0.495

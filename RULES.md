@@ -585,3 +585,11 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 - **Check again** after 2,000 new lines: `mu` v `mu_old` in the morning review. If the new one is worse, tell the user.
 - The weekly weight refit still mixes picks graded with the old projection. Don't raise the weight on the new one's account without the user.
 - Next season: re-run `fit.py` there for `history/projection/last_season_<season>.csv` before opening night.
+
+## Dec 31 (review of Dec 30; process checks only, nothing loosened)
+- **A player we can't find in the box scores is a WAIT** (MISTAKES #88): his news, role and team can't be checked, so fun mode drops him. DK's
+  "Carlton Carrington", "Herb Jones" and "Ron Holland" now match (`props.NICKNAMES`). Pricing a board prints any new name it can't match.
+- **A finished fun-mode bet is graded the same night** (MISTAKES #87): `funmode final <day>`, and `funmode status` and every halftime snapshot say so when
+  one is still open.
+- **Rotowire minutes stay out of the model** (Dec 27, decision 3), averaged with the last 10 too: no gain on 2,228 lines (history/reviews/2026-12-31.md, section 5).
+- Unchanged: stakes, caps, weights, bet types, every BLOCK and WAIT, fun mode's rules.

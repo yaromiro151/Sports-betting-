@@ -1,0 +1,78 @@
+== 1. new lines alone
+up 6+, Dec 20-30: 69 lines, 47-22, hit 68.1% vs break-even 54.6%, +17.16u, +24.9% (95% by team-game +4.0% to +45.9% [39]; by night -2.0% to +47.3% [10])
+  before the bar was set (Dec 20-25): 39 lines, 27-12, hit 69.2% vs break-even 54.2%, +11.10u, +28.5% (95% by team-game -0.4% to +57.1% [22]; by night -27.6% to +64.1% [5])
+  after it (Dec 26-30): 30 lines, 20-10, hit 66.7% vs break-even 55.1%, +6.06u, +20.2% (95% by team-game -7.4% to +51.1% [17]; by night +8.6% to +47.9% [5])
+
+== 2. pooled
+build sample, Nov 25 - Dec 8: 32 lines, 15-17, hit 46.9% vs break-even 54.1%, -4.20u, -13.1% (95% by team-game -41.8% to +20.6% [11]; by night -44.4% to -0.1% [5])
+build + new: 101 lines, 62-39, hit 61.4% vs break-even 54.4%, +12.96u, +12.8% (95% by team-game -5.1% to +32.0% [50]; by night -8.0% to +31.2% [15])
+between, Dec 10-19: 65 lines, 43-22, hit 66.2% vs break-even 54.2%, +14.58u, +22.4% (95% by team-game +0.6% to +40.2% [26]; by night -2.3% to +40.1% [5])
+everything graded, Nov 25 - Dec 30: 166 lines, 105-61, hit 63.3% vs break-even 54.3%, +27.54u, +16.6% (95% by team-game +2.5% to +30.6% [76]; by night +0.8% to +29.7% [20])
+  down 6+, everything: 103 lines, 54-49, hit 52.4% vs break-even 54.0%, -3.12u, -3.0% (95% by team-game -22.1% to +14.3% [62]; by night -17.9% to +10.3% [20])
+             n   W  units
+night                    
+2026-11-25   2   0  -2.00
+2026-11-29  11   5  -1.93
+2026-12-01   2   1  -0.50
+2026-12-02  13   7   0.40
+2026-12-08   4   2  -0.17
+2026-12-10  14  11   5.97
+2026-12-12  12   9   4.61
+2026-12-14  24  16   5.79
+2026-12-16  12   5  -2.70
+2026-12-18   3   2   0.91
+2026-12-20   4   4   3.28
+2026-12-21  14  10   4.57
+2026-12-22   2   2   1.86
+2026-12-23  14  11   6.40
+2026-12-25   5   0  -5.00
+2026-12-26   4   3   1.23
+2026-12-27   9   6   1.63
+2026-12-28   2   2   1.97
+2026-12-29  12   7   0.46
+2026-12-30   3   2   0.77
+nights with a profit: 14 of 20
+
+== 3. one night, one game, one team, one player? (new lines)
+by night: 10 groups, best 2026-12-23 +6.40u, worst 2026-12-25 -5.00u; biggest share of lines 14; leave one out: +19.6% to +34.6%
+by night+game+team: 39 groups, best ('2026-12-23', 'TOR @ MEM', 'MEM') +2.44u, worst ('2026-12-29', 'SA @ MEM', 'SA') -2.47u; biggest share of lines 6; leave one out: +22.3% to +30.2%
+by team: 23 groups, best DAL +4.49u, worst SA -2.92u; biggest share of lines 10; leave one out: +19.8% to +34.0%
+by player: 51 groups, best Cameron Johnson +2.65u, worst Stephon Castle -3.05u; biggest share of lines 5; leave one out: +21.7% to +31.6%
+  without the three best team-games: 62 lines, 40-22, hit 64.5% vs break-even 54.7%, +11.06u, +17.8% (95% by team-game -2.8% to +39.4% [36]; by night -11.7% to +41.8% [9])
+  one line per player-game (the bigger edge): 60 lines, 41-19, hit 68.3% vs break-even 53.9%, +15.78u, +26.3% (95% by team-game +3.9% to +49.7% [39]; by night -3.1% to +51.0% [10])
+  up 6-9: 16 lines, 13-3, hit 81.2% vs break-even 54.5%, +8.07u, +50.4% (95% by team-game +8.3% to +83.4% [14]; by night -7.3% to +87.4% [9])
+  up 10-14: 28 lines, 20-8, hit 71.4% vs break-even 53.7%, +9.52u, +34.0% (95% by team-game +7.0% to +66.6% [13]; by night -5.0% to +60.9% [7])
+  up 15+: 25 lines, 14-11, hit 56.0% vs break-even 55.6%, -0.43u, -1.7% (95% by team-game -36.5% to +35.7% [12]; by night -34.3% to +37.9% [6])
+  everything graded, up 6-9: 35 lines, 24-11, hit 68.6% vs break-even 54.7%, +9.36u, +26.7% (95% by team-game +0.5% to +52.1% [23]; by night -7.0% to +56.3% [15])
+  everything graded, up 10-14: 67 lines, 45-22, hit 67.2% vs break-even 54.5%, +15.85u, +23.7% (95% by team-game +6.8% to +39.8% [26]; by night +2.6% to +40.8% [13])
+  everything graded, up 15+: 64 lines, 36-28, hit 56.2% vs break-even 54.0%, +2.33u, +3.6% (95% by team-game -23.4% to +29.8% [28]; by night -14.8% to +23.8% [14])
+losses by one: 10 of 22 | wins by one: 12 of 47
+
+== 4. the same nights, for comparison (Dec 20-30)
+playbook overs (team within 5): 38 lines, 22-16, hit 57.9% vs break-even 54.6%, +2.55u, +6.7% (95% by team-game -19.9% to +31.9% [29]; by night -10.1% to +24.6% [9])
+down 6+: 44 lines, 19-25, hit 43.2% vs break-even 54.5%, -9.72u, -22.1% (95% by team-game -51.5% to +4.6% [27]; by night -48.8% to +1.2% [9])
+every over, team up 6+, no filter: 1038 lines, 535-503, hit 51.5% vs break-even 52.7%, -28.35u, -2.7% (95% by team-game -9.4% to +3.9% [53]; by night -7.5% to +2.3% [10])
+every over, team within 5, no filter: 1050 lines, 510-540, hit 48.6% vs break-even 52.5%, -77.55u, -7.4% (95% by team-game -15.0% to +0.0% [56]; by night -15.5% to -1.1% [9])
+
+== 5. the coded live stake, weight 0.1 bankroll 500.0
+up 6+: lines with a stake: 0 of 69 | shrunk edge: mean -0.015 max 0.001
+  weight 0.10: 0 staked, $0 in all, P/L $+0
+  weight 0.20: 31 staked, $93 in all, P/L $+19
+  weight 0.30: 69 staked, $289 in all, P/L $+74
+  weight 0.50: 69 staked, $345 in all, P/L $+86
+  flat $5 (the 1% cap) on every line: $+86
+playbook overs, Dec 20-30: staked 0 of 38
+best weight on the model for these lines alone: 0.9 | model said 69.6%, DK 51.2%, hit 68.1%
+
+== 6. the proposal: up 6-14 as a WARN, up 15+ still BLOCKed
+new lines, up 6-14: 44 lines, 33-11, hit 75.0% vs break-even 54.0%, +17.59u, +40.0% (95% by team-game +17.2% to +64.2% [27]; by night +12.8% to +65.0% [10])
+  after the bar was set: 13 lines, 11-2, hit 84.6% vs break-even 53.8%, +7.47u, +57.4% (95% by team-game +33.0% to +89.3% [9]; by night +38.3% to +93.3% [5])
+build + new, up 6-14: 60 lines, 41-19, hit 68.3% vs break-even 54.3%, +16.56u, +27.6% (95% by team-game +9.1% to +47.6% [33]; by night +4.8% to +47.3% [14])
+build sample alone, up 6-14: 16 lines, 8-8, hit 50.0% vs break-even 55.1%, -1.03u, -6.4% (95% by team-game -25.8% to +15.9% [6]; by night -19.6% to -2.0% [4])
+build sample alone, up 15+: 16 lines, 7-9, hit 43.8% vs break-even 53.2%, -3.17u, -19.8% (95% by team-game -72.7% to +40.5% [6]; by night -100.0% to +9.5% [3])
+everything graded, up 6-14: 102 lines, 69-33, hit 67.6% vs break-even 54.6%, +25.21u, +24.7% (95% by team-game +10.3% to +38.5% [49]; by night +6.9% to +39.2% [18])
+up 6-14, by night: {'12-20': '4-0 +3.28', '12-21': '9-3 +4.83', '12-22': '2-0 +1.86', '12-23': '7-3 +3.16', '12-25': '0-3 -3.00', '12-26': '1-0 +0.91', '12-27': '4-1 +2.11', '12-28': '2-0 +1.97', '12-29': '2-0 +1.70', '12-30': '2-1 +0.77'}
+up 6-14 by stat: {'3pm': '3-1 +2.54', 'pts': '22-7 +12.25', 'reb': '8-3 +2.80'}
+all overs, up 6+ minus within 5: +4.7% (95% by game -4.5% to +13.7%)
+every over, up 6-14, no filter: 767 lines, 395-372, hit 51.5% vs break-even 52.6%, -21.24u, -2.8% (95% by team-game -10.4% to +4.9% [39]; by night -7.2% to +3.6% [10])
+every over, up 15+, no filter: 271 lines, 140-131, hit 51.7% vs break-even 53.0%, -7.11u, -2.6% (95% by team-game -16.4% to +10.5% [14]; by night -12.5% to +8.2% [7])

@@ -1,0 +1,60 @@
+last issue with the team still 'not submitted': {'CHI': '18:15', 'HOU': '21:00', 'PHI': '19:45'}
+
+17:00:11 official Saddiq Bey (NO) q->out | NO @ DET tip 00:10 team ok True | played 0 min
+    official: 15:00 Questionable, 17:00 Out
+    pulls: ['news+0@17:00', 'news+3@17:03', 'news+10@17:10', 'news+0@22:00']
+
+17:45:11 official Kyshawn George (WSH) q->out | WSH @ TOR tip 00:40 team ok True | played 0 min
+    official: 15:00 Questionable, 17:45 Out
+    pulls: ['news+0@17:45', 'news+3@17:48', 'news+10@17:55', 'news+0@22:57']
+
+17:45:11 official Will Riley (WSH) q->out | WSH @ TOR tip 00:40 team ok True | played 0 min
+    official: 15:00 Questionable, 17:45 Out
+    pulls: ['news+0@17:45', 'news+3@17:48', 'news+10@17:55', 'news+0@22:57']
+
+20:00:16 official Joel Embiid (PHI) in->out | PHI @ PHX tip 02:10 team ok True | played 0 min
+    official: 20:00 Out
+    pulls: ['news+0@20:00', 'news+3@20:03', 'news+10@20:10', 'news+0@20:18']
+
+20:00:16 official LeBron James (PHI) in->out | PHI @ PHX tip 02:10 team ok True | played 0 min
+    official: 20:00 Out
+    pulls: ['news+0@20:00', 'news+3@20:03', 'news+10@20:10', 'news+0@20:18']
+
+20:18:16 espn     Jaylen Brown (PHI) q->in | PHI @ PHX tip 02:10 team ok True | played 37 min
+    official: never listed
+    pulls: ['news+0@20:18', 'news+3@20:21', 'news+10@20:28', 'close@02:05']
+
+21:15:23 official Kevin Durant (HOU) in->out | HOU @ GS tip 03:10 team ok True | played 0 min
+    official: 21:15 Out
+    pulls: ['news+0@21:15', 'news+3@21:18', 'news+10@21:25', 'news+0@01:42']
+
+21:15:23 official Fred VanVleet (HOU) in->out | HOU @ GS tip 03:10 team ok True | played 0 min
+    official: 21:15 Out
+    pulls: ['news+0@21:15', 'news+3@21:18', 'news+10@21:25', 'news+0@01:42']
+
+22:00:23 official Michael Porter Jr. (NO) q->out | NO @ DET tip 00:10 team ok True | played 0 min
+    official: 17:00 Questionable, 22:00 Out
+    pulls: ['news+0@22:00', 'news+3@22:03', 'news+10@22:10', 'close@00:05']
+
+22:57:33 espn     Immanuel Quickley (TOR) q->out | WSH @ TOR tip 00:40 team ok True | played 0 min
+    official: 15:00 Questionable, 23:00 Doubtful, 23:15 Out
+    pulls: ['news+0@22:57', 'news+3@23:00', 'news+10@23:07', 'close@00:35']
+
+23:12:33 espn     Nic Claxton (CHI) q->in | BOS @ CHI tip 01:10 team ok True | played 28 min
+    official: 18:30 Probable, 22:45 Available
+    pulls: ['news+0@23:12', 'news+3@23:15', 'news+10@23:22', 'close@01:05']
+
+01:00:43 official Jaxson Hayes (UTAH) q->out | NY @ UTAH tip 02:10 team ok True | played 0 min
+    official: 18:30 Questionable, 01:00 Out
+    pulls: ['news+0@01:00', 'news+3@01:03', 'news+10@01:10', 'close@02:05']
+
+01:42:43 espn     Tari Eason (HOU) q->out | HOU @ GS tip 03:10 team ok True | played 0 min
+    official: 21:15 Questionable, 01:45 Out
+    pulls: ['news+0@01:42', 'news+3@01:45', 'news+10@01:52', 'news+0@02:30']
+
+02:30:43 official Alperen Sengun (HOU) q->in | HOU @ GS tip 03:10 team ok True | played 34 min
+    official: 21:15 Questionable, 02:30 Available
+    pulls: ['news+0@02:30', 'news+3@02:33', 'news+10@02:40', 'close@03:05']
+
+regulars whose official class changed or who were first listed Out / Available during the day, with no event:
+   ('Jalen Smith', 'CHI', 25.5, False) 18:30 Out | played 0

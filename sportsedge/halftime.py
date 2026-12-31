@@ -295,6 +295,9 @@ def main(argv=None):
                           a.date or datetime.now(ZoneInfo("America/New_York")).strftime("%Y-%m-%d")):
         raise SystemExit(1)
     res = run([t for t in a.teams.split(",") if t], a.tag, a.date)
+    from .funmode import overdue
+    if overdue():
+        print(overdue())
     pd.set_option("display.width", 250)
     pd.set_option("display.max_colwidth", 160)
     for g in res["games"]:

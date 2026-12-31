@@ -1,0 +1,23 @@
+exit / short DET  Tolu Smith 10 min (last-10 17), starter 0: official 16:48 Questionable; espn 16:48 Day-To-Day; official 23:20 Questionable; espn 23:20 Day-To-Day; official 00:37 Available
+back / new   DET  Jalen Duren 16 min: official 16:48 Questionable; espn 16:48 Out; official 23:20 Questionable; official 00:37 Available
+new absence  NO  Michael Porter Jr. (32 min, last played 2026-12-28): official 23:20 Out; espn 23:20 Out; official 00:37 Out; espn 00:37 Out
+new absence  NO  Saddiq Bey (24 min, last played 2026-12-28): official 16:48 Questionable; espn 16:48 Day-To-Day; official 23:20 Out; espn 23:20 Out; official 00:37 Out; espn 00:37 Out
+exit / short NO  Yves Missi 7 min (last-10 18), starter 0: no listing
+new absence  TOR  Immanuel Quickley (32 min, last played 2026-12-28): official 16:48 Questionable; espn 16:48 Day-To-Day; official 23:20 Out; espn 23:20 Out; official 00:37 Out; espn 00:37 Out
+exit / short TOR  Jamison Battle 14 min (last-10 24), starter 0: no listing
+exit / short TOR  Alijah Martin 10 min (last-10 16), starter 0: no listing
+new absence  WSH  Anthony Davis (35 min, last played 2026-12-27): official 16:48 Out; espn 16:48 Out; official 23:20 Out; espn 23:20 Out; official 00:37 Out; espn 00:37 Out
+new absence  WSH  Will Riley (25 min, last played 2026-12-27): official 16:48 Questionable; espn 16:48 Day-To-Day; official 23:20 Out; espn 23:20 Out; official 00:37 Out; espn 00:37 Out
+exit / short BOS  Jordan Walsh 7 min (last-10 17), starter 1: no listing
+exit / short CHI  Isaac Okoro 17 min (last-10 27), starter 1: no listing
+new absence  PHI  LeBron James (32 min, last played 2026-12-29): official 23:20 Out; espn 23:20 Out; official 00:37 Out; espn 00:37 Out
+new absence  PHI  Joel Embiid (31 min, last played 2026-12-29): official 23:20 Out; espn 23:20 Out; official 00:37 Out; espn 00:37 Out
+back / new   PHI  Jaylen Brown 37 min: espn 16:48 Day-To-Day
+exit / short PHX  Oso Ighodaro 13 min (last-10 22), starter 0: no listing
+new absence  UTAH  Jaxson Hayes (23 min, last played 2026-12-27): official 23:20 Questionable; espn 23:20 Day-To-Day; official 00:37 Questionable; espn 00:37 Day-To-Day
+back / new   UTAH  Mo Bamba 28 min: no listing
+new absence  GS  Gary Payton II (16 min, last played 2026-12-28): official 23:20 Questionable; espn 23:20 Day-To-Day; official 00:37 Out; espn 00:37 Out
+back / new   GS  Al Horford 19 min: no listing
+new absence  HOU  Kevin Durant (33 min, last played 2026-12-29): official 23:20 Out; espn 23:20 Out; official 00:37 Out; espn 00:37 Out
+new absence  HOU  Fred VanVleet (29 min, last played 2026-12-29): official 23:20 Out; espn 23:20 Out; official 00:37 Out; espn 00:37 Out
+back / new   HOU  Bogdan Bogdanovic 21 min: no listing

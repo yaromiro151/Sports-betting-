@@ -38,6 +38,7 @@ STAKE_F, MAX_BETS = 0.25, 1
 MIN_EDGE, WORST_READ, MIN_BOOKS = 0.0, -0.01, 3
 PRICE_LO, PRICE_HI = -150, 130
 SHORTLIST = 14
+OVER_MIN = 150                        # tip to final, with some room (`overdue`)
 TAG = "Fun mode"                      # `why` starts with it: learn.py leaves these bets out of the model's record
 DIR = config.HISTORY_DIR / "fun"
 
@@ -201,10 +202,27 @@ def grade_final(day: str) -> pd.DataFrame | None:
     return df[(df.date == day) & (df.sport == "nba")]
 
 
+def overdue(now: pd.Timestamp | None = None) -> str:
+    """MISTAKES #87: a pending bet whose game tipped more than OVER_MIN minutes ago should be graded by now. `status` and
+    every halftime snapshot print it."""
+    now = pd.Timestamp.now(tz="UTC") if now is None else now
+    df = challenge.load()
+    for r in df[df.status == "pending"].itertuples(index=False):
+        f = DIR / f"{r.date}.csv"
+        c = pd.read_csv(f) if f.exists() else pd.DataFrame(columns=CAND_COLS)
+        t = pd.to_datetime(c[c.game == r.game].commence, utc=True)
+        if len(t) and now > t.iloc[0] + pd.Timedelta(minutes=OVER_MIN):
+            return (f"GRADE THE FUN-MODE BET: {r.game} ({r.player}) should be over and the bet is still pending. "
+                    f"`python -m sportsedge.funmode final {r.date}`, then tell the user (MISTAKES #87)")
+    return ""
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
     if cmd == "status":
         print(status(day=pd.Timestamp.now(tz="America/New_York").strftime("%Y-%m-%d")))
+        if overdue():
+            print(overdue())
     elif cmd == "shortlist":
         day = sys.argv[2]
         f = sys.argv[3] if len(sys.argv) > 3 else latest_snapshot(day)
@@ -233,7 +251,8 @@ if __name__ == "__main__":
         if len(new):
             tip = pd.to_datetime(c[c.game == new.game.iloc[0]].commence.iloc[0], utc=True)
             print(f"send_later at {tip + pd.Timedelta(minutes=140):%Y-%m-%dT%H:%MZ}: `python -m sportsedge.funmode final {day}` "
-                  "in the background, then the dashboard row, day row, commit and a one-line message")
+                  "in the background with the tool's limit at 7,200,000 ms (the default is 30 minutes), then the dashboard row, "
+                  "day row, commit and a one-line message")
     elif cmd == "final":        # waits for the game to end (up to 100 minutes), then grades it
         day = sys.argv[2]
         for _ in range(100):
