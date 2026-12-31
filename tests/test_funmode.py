@@ -118,3 +118,13 @@ def test_the_bet_is_graded_when_its_game_ends(tmp_path, monkeypatch):
     g = F.grade_final("2026-12-30").iloc[0]
     assert (g.status, g.final, g.profit) == ("won", 11.0, 129.78)
     assert F.grade_final("2026-12-30").iloc[0].status == "won"       # a second run changes nothing
+
+
+def test_unfiled_injury_report_holds_a_side():
+    """Dec 31 (MISTAKES #77): Murray led the shortlist with only WARNs, one of them that NY and PHX hadn't filed."""
+    import inspect
+    from sportsedge import funmode as F, preflight as PF
+    assert F.UNFILED in inspect.getsource(PF)                      # the gate still uses these words
+    held = 'WARN: no official injury report yet from NY or PHX: "not listed" proves nothing | PASS: if overridden: caution only'
+    assert F.news_problem(held)
+    assert not F.news_problem("BLOCK: rule: role player | PASS: if overridden: caution only")

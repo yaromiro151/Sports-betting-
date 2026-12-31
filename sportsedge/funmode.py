@@ -107,10 +107,14 @@ def fair_source(r: dict) -> str:
     return "Pinnacle alone" + (f" ({n} other book{'s' if n > 1 else ''} at this line: {b:.1%})" if n and pd.notna(b) else "")
 
 
+UNFILED = "no official injury report yet"        # preflight's words for it
+
+
 def news_problem(reasons: str) -> bool:
-    """Preflight found news or a role change (an INFORMATION BLOCK) or a WAIT."""
+    """Preflight found news or a role change (an INFORMATION BLOCK) or a WAIT, or a team hasn't filed its official injury
+    report yet (MISTAKES #77's hold; Dec 31: `select` would have logged Dejounte Murray before NY and PHX filed)."""
     parts = [p.strip() for p in str(reasons).split(" | ")]
-    return any("INFORMATION BLOCK" in p or p.startswith("WAIT") for p in parts)
+    return any("INFORMATION BLOCK" in p or p.startswith("WAIT") or UNFILED in p for p in parts)
 
 
 def choose(c: pd.DataFrame, bank: float, gate: pd.DataFrame | None = None, n: int = MAX_BETS) -> list[dict]:
