@@ -45,3 +45,6 @@ day,ts,source,game,event_id,commence,team,player,old,new,avg_min,fresh
 2026-12-30,2026-12-31T01:00:43Z,official,NY @ UTAH,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,UTAH,Jaxson Hayes,q,out,23.5,True
 2026-12-30,2026-12-31T01:42:43Z,espn,HOU @ GS,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,HOU,Tari Eason,q,out,25.5,True
 2026-12-30,2026-12-31T02:30:43Z,official,HOU @ GS,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,HOU,Alperen Sengun,q,in,35.0,True
+2026-12-31,2026-12-31T18:15:31Z,official,BKN @ SAC,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,SAC,De'Andre Hunter,q,out,35.0,True
+2026-12-31,2026-12-31T18:15:31Z,official,BKN @ SAC,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,SAC,Keegan Murray,q,in,37.0,False
+2026-12-31,2026-12-31T18:36:31Z,espn,LAC @ CLE,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:10:00Z,LAC,Baba Miller,q,out,21.0,True
