@@ -27,10 +27,23 @@ DISP = P.DISPERSION
 GAME_MIN = 48.0
 
 
+BREAKS = ("STATUS_HALFTIME", "STATUS_END_PERIOD")
+CLOCK_SLACK = 2.0      # minutes a box score may run ahead of the clock before the clock is taken as wrong
+
+
+def clock_wrong(box: pd.DataFrame, game: dict) -> bool:
+    """MISTAKES #89: a player can't have played longer than the game has run."""
+    return bool(len(box) and "min" in box and float(box["min"].max()) > float(game["played"]) + CLOCK_SLACK)
+
+
 def game_clock(comp: dict) -> tuple[int, float]:
     st = comp["status"]
     period = int(st.get("period", 0))
     clock = float(st.get("clock", 0.0)) / 60.0          # minutes left in the period
+    # MISTAKES #89 (Dec 31): partway through a break ESPN can reset the clock to 12:00 while the period stays the one
+    # that just ended. Read as "12 minutes played" at the half, it doubled every projection (Wembanyama +37.6 points).
+    if (st.get("type") or {}).get("name") in BREAKS:
+        clock = 0.0
     played = min(period - 1, 3) * 12 + (12 - clock) if period <= 4 else 48 + (period - 5) * 5 + (5 - clock)
     return period, max(played, 0.0)
 
@@ -409,6 +422,11 @@ def check(event_map: dict[str, str] | None = None, force: list[str] | None = Non
         board, remaining = oddsapi.props([eid])
         if board.empty:
             continue
-        out.append(price_live(board, live_box(g["espn_id"], g), season_box, g))
+        box = live_box(g["espn_id"], g)
+        if clock_wrong(box, g):
+            print(f"CLOCK WRONG {g['away']} @ {g['home']} ({g['detail']}): ESPN's clock says {g['played']:.0f} minutes "
+                  f"played, the box score has a player at {box['min'].max():.0f}. Not priced; run it again.")
+            continue
+        out.append(price_live(board, box, season_box, g))
     priced = pd.concat(out, ignore_index=True) if out else pd.DataFrame()
     return games, priced, remaining

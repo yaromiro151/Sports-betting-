@@ -45,6 +45,8 @@ def live_state(espn_id: str) -> tuple[dict, pd.DataFrame]:
         left_q = int(mm) + int(ss) / 60
     except ValueError:
         left_q = 15.0
+    if st["type"].get("name") in ("STATUS_HALFTIME", "STATUS_END_PERIOD"):
+        left_q = 0.0                                      # MISTAKES #89: ESPN can reset the clock during a break
     played = 0.0 if period == 0 else min(60.0, (period - 1) * 15 + (15 - left_q))
     if st["type"].get("state") == "post":
         played = 60.0
