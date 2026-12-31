@@ -569,3 +569,5 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
   line, the 10% live minimum, news and WAITs. Still no halftime parlays, and the pick-auditor still runs.
 - **Kept apart in the record:** they aren't playbook overs (`ht_ok` is unchanged), so the playbook's 100-line check stays clean.
   `live.props_anyway` still lists them for grading. Look again at 100 new lines up 6-14 (41 through Dec 29).
+
+**Dec 30, minutes limits (MISTAKES #86; a tightening, no user OK needed).** Preflight reads each picked NBA player's note on his ESPN page. A stated minutes limit from the last 36 hours BLOCKs an over (pregame, fun mode and halftime). It is information, not caution: name it when the user says "no blocks". "Monitored" minutes, and any limit on an under, are a WARN.

@@ -670,6 +670,86 @@ def nba_rosters(teams) -> dict:
     return out
 
 
+# ---- Minutes limits (MISTAKES #86, Dec 30). NO @ DET halftime: Duren O10.5 pts passed at +22.5% while DET had him on
+# a minutes restriction. ESPN's injury list drops a player once he's cleared, so nothing here saw it; the note on his
+# ESPN player page did ("He'll likely have some strict minutes restrictions").
+LIMIT_RE = (r"(?:minutes?|playing[- ]time|workload)[ -](?:restrictions?|limits?|limitations?|cap)\b(?! (?:his|him|the)\b)|\bpitch count\b|"
+            r"restrictions? on his (?:minutes|workload|playing time)|"
+            r"(?:will|could|may|might|expected to) (?:\w+ ){0,2}(?:be )?limited to (?:about |around |roughly )?\d+")
+MONITORED_RE = (r"(?:minutes|workload|playing time) (?:will|could|may|might|should|(?:is|are) expected to)"
+                r"(?: \w+){0,3} (?:monitored|limited|restricted|capped|managed)")
+_NO_LIMIT_BEFORE = r"\b(?:no|not|without|never|won't|isn't|doesn't|wasn't|free of|shed)\b[^,;]{0,40}$"
+_NO_LIMIT_AFTER = r"^[^,;]{0,25}\b(?:lifted|removed|is over)\b"
+
+
+def _note_time(txt) -> pd.Timestamp:
+    """ESPN's player-page time ("Wed Dec 30 14:25:50 PST 2026") as UTC; NaT when it can't be read."""
+    m = re.match(r"\w+ (\w+ \d+ [\d:]+) (P[SD]T|E[SD]T|UTC|GMT) (\d{4})$", str(txt).strip())
+    if not m:
+        return pd.to_datetime(txt, utc=True, errors="coerce")
+    off = {"PST": 8, "PDT": 7, "EST": 5, "EDT": 4}.get(m.group(2), 0)
+    t = pd.to_datetime(f"{m.group(1)} {m.group(3)}", format="%b %d %H:%M:%S %Y", errors="coerce")
+    return t if pd.isna(t) else (t + pd.Timedelta(hours=off)).tz_localize("UTC")
+
+
+def minutes_limit(player: str, text: str) -> tuple[str, str] | None:
+    """("limit" | "monitored", the sentence) when a player's own note says his minutes are limited. A sentence that says
+    there is no limit, or that is about another player ("Caleb Wilson (hand) ... under a minutes restriction" in
+    Essengue's note), doesn't count."""
+    last = _norm(str(player).replace(" Jr.", "").replace(" Jr", "").split()[-1])
+    for kind, pat in (("limit", LIMIT_RE), ("monitored", MONITORED_RE)):
+        for sent in re.split(r"(?<=[a-z\d)]\.)\s+", str(text)):
+            for m in re.finditer(pat, sent, re.I):
+                before, after = sent[:m.start()], sent[m.end():]
+                if re.search(_NO_LIMIT_BEFORE, before, re.I) or re.search(_NO_LIMIT_AFTER, after, re.I):
+                    continue
+                named = re.findall(r"([A-Z][\w'.-]+)(?: Jr\.?)? \([a-z ]+\)", before)
+                if named and _norm(named[-1]) != last:
+                    continue
+                return kind, sent.strip()
+    return None
+
+
+def nba_player_notes(players, teams) -> dict:
+    """{normalized name: (note, UTC time)} from each picked player's ESPN page (empty on any error: check skipped)."""
+    from .sources.espn import get_json
+    base = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams"
+    page = "https://site.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/{}/overview"
+    want, out = {_norm(p) for p in players}, {}
+    try:
+        lst = get_json(base)["sports"][0]["leagues"][0]["teams"]
+        ids = {t["team"]["abbreviation"]: t["team"]["id"] for t in lst}
+        who = {_norm(a["displayName"]): a["id"] for t in teams if t in ids
+               for a in get_json(f"{base}/{ids[t]}/roster").get("athletes", [])}
+        for n in want & set(who):
+            r = get_json(page.format(who[n])).get("rotowire") or {}
+            out[n] = (f"{r.get('headline') or ''} {r.get('story') or ''}".strip(), _note_time(r.get("published")))
+    except Exception as e:
+        print(f"ESPN player notes: not read ({type(e).__name__}); minutes limits are unchecked, read them by hand")
+        return {}
+    return out
+
+
+def limit_check(player: str, side: str, notes: dict, now=None, hours: float = 36) -> tuple[str, str] | None:
+    """MISTAKES #86: a stated minutes limit BLOCKs an over (pregame or live: the minutes the model expects aren't there)
+    and is a WARN on an under (the line usually knows). "Monitored" is a WARN either way. Notes older than `hours` don't
+    count."""
+    text, when = notes.get(_norm(player), ("", pd.NaT))
+    now = pd.Timestamp.now(tz="UTC") if now is None else pd.Timestamp(now)
+    now = now.tz_localize("UTC") if now.tzinfo is None else now
+    if not text or pd.isna(when) or not now - pd.Timedelta(hours=hours) <= when <= now + pd.Timedelta(hours=1):
+        return None
+    hit = minutes_limit(player, text)
+    if hit is None:
+        return None
+    kind, sent = hit
+    head = "minutes limit" if kind == "limit" else "minutes limit possible (monitored)"
+    tail = (": the model's minutes don't know it" if side == "over"
+            else ": it helps an under, but DK's line usually knows it")
+    return ("BLOCK" if kind == "limit" and side == "over" else "WARN",
+            f"{head}: ESPN player note, {when:%b %d %H:%M}Z: \"{sent[:200]}\"{tail}")
+
+
 # ---- Live picks (Dec 9 review, MISTAKES #20). Dec 8, SA @ MEM halftime: `preflight --csv` checked Wells O11.5 pts,
 # Coward U11.5 pts and Edey O6.5 reb against the pregame board, so the edge lines quoted DK -126 / -114 / +100 and the
 # pregame model, not the live -105 / -105 / -115 and the live model. Edey had 3 fouls in 6 minutes and nothing said so.
@@ -898,11 +978,13 @@ def official_notes(player: str, team: str, tb: pd.DataFrame, status: dict, offic
 
 def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj: pd.DataFrame,
                names: dict, rosters: dict | None = None, live: pd.DataFrame | None = None,
-               now=None, official: dict | None = None, unfiled: set | None = None) -> list[list]:
+               now=None, official: dict | None = None, unfiled: set | None = None,
+               notes: dict | None = None) -> list[list]:
     """`live`: a live snapshot. Extra picks ("extra" source) are then live picks, priced from it (MISTAKES #20).
     `now`: the time for the in-game exit read (default: the clock).
     `official`: the day's official injury report (`newsfeed.official_status`), WARN only.
-    `unfiled`: teams that haven't filed theirs yet (`newsfeed.unfiled`), WARN only."""
+    `unfiled`: teams that haven't filed theirs yet (`newsfeed.unfiled`), WARN only.
+    `notes`: each picked player's ESPN page note (`nba_player_notes`), for a minutes limit (MISTAKES #86)."""
     full2abbr = {v: k for k, v in names.items()}
     exits = in_game_exits(inj, now) if live is not None else pd.DataFrame()
     exits = exits.assign(abbr=exits.team_name.map(full2abbr)) if not exits.empty else exits
@@ -925,6 +1007,9 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
             out.append(("BLOCK", f"player is {st}"))
         elif st in ("Questionable", "Day-To-Day", "Doubtful"):
             out.append(("WAIT", f"player is {st}"))
+        lim = limit_check(p.player, p.side, notes or {}, now)
+        if lim:
+            out.append(lim)
         if len(g) >= 6:
             season_min, l3_min = g["min"].mean(), g["min"].tail(3).mean()
             if season_min > 0 and (l3_min / season_min > 1.25 or l3_min / season_min < 0.75):
@@ -1341,6 +1426,7 @@ INFO_FLAGS = [
     (r"^player is (?:Out|Doubtful|Questionable|Day-To-Day|Suspension|Injured Reserve)", "his own status"),
     (r"^teammate .* questionable", "a questionable teammate"),
     (r"^role changed", "role change (minutes)"),
+    (r"^minutes limit", "a minutes limit tonight"),
     (r"^line [\d.]+ vs season avg [\d.]+: role or news changed", "line far from his season"),
     (r"^model [\d.]+ vs line [\d.]+: data error or news", "model far from the line"),
     (r"^fresh absence", "a fresh absence"),
@@ -1449,7 +1535,8 @@ def run(date: str, wx_homes: set | None = None, extra_csv: str | None = None,
         if not official:
             print(f"official injury report: none saved for {date} (run `python -m sportsedge.newsfeed snapshot` first)")
         results += nba_checks(nba, priced, box, P.load_injuries(), U.NBA_TEAM_NAMES, rosters, live, official=official,
-                              unfiled=unfiled(date))
+                              unfiled=unfiled(date),
+                              notes=nba_player_notes(nba.player.unique(), teams) if rosters else {})
         minutes_warn = minutes_assumption_checks(nba, box)      # MISTAKES #67: a `proj_min` column in --csv
         if live is not None:     # MISTAKES #68: the team's rest comes from the box, not from memory (PASS-level fact)
             for i, msgs in rest_checks(nba, box, date).items():

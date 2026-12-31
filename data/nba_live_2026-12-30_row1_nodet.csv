@@ -1,0 +1,31 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,foul3_late,period,starter,team_lead
+False,"NO @ DET (3:37 - 2nd, 48-45)",Daniss Jenkins,DET,ast,6.5,-130,100,4.0,14.0,19.0,3.0,3.2,0.557,-0.008,-0.057,False,True,1.0,False,0.0,False,2,1,-3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Ausar Thompson,DET,ast,6.5,-105,-125,3.0,12.0,17.1,4.0,3.2,0.383,-0.129,0.061,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Derik Queen,NO,ast,5.5,114,-145,4.0,11.0,13.3,2.0,1.7,0.479,0.012,-0.071,False,True,1.79,True,1.0,False,2,0,3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Isaiah Joe,DET,ast,2.5,-154,120,1.0,13.0,17.3,2.0,1.7,0.464,-0.142,0.081,False,True,1.0,False,2.0,False,2,1,-3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Zion Williamson,NO,pts,23.5,-125,-105,10.0,15.0,20.6,14.0,13.7,0.467,-0.089,0.021,False,False,1.01,False,0.0,False,2,1,3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Jalen Green,NO,pts,20.5,-105,-125,11.0,11.0,16.2,10.0,9.3,0.437,-0.075,0.007,False,False,2.01,True,2.0,False,2,1,3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Isaiah Joe,DET,pts,18.5,-105,-125,9.0,13.0,17.3,10.0,9.8,0.483,-0.029,-0.039,False,True,1.0,False,2.0,False,2,1,-3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Derik Queen,NO,pts,15.5,-135,105,10.0,11.0,13.3,6.0,7.6,0.69,0.116,-0.178,False,True,1.79,True,1.0,False,2,0,3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Jeremiah Fears,NO,pts,14.5,100,-130,6.0,15.0,20.2,9.0,9.5,0.547,0.047,-0.112,False,False,1.0,False,2.0,False,2,1,3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Ausar Thompson,DET,pts,13.5,-135,105,6.0,12.0,17.1,8.0,6.8,0.377,-0.198,0.136,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Daniss Jenkins,DET,pts,12.5,-130,100,5.0,14.0,19.0,8.0,8.6,0.564,-0.001,-0.064,False,True,1.0,False,0.0,False,2,1,-3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Duncan Robinson,DET,pts,11.5,-110,-120,3.0,9.0,15.2,9.0,7.4,0.34,-0.184,0.115,False,False,1.0,False,1.0,False,2,1,-3.0
+True,"NO @ DET (3:37 - 2nd, 48-45)",Jalen Duren,DET,pts,10.5,-125,-105,6.0,11.0,13.1,5.0,8.5,0.852,0.296,-0.364,False,False,1.0,False,3.0,False,2,1,-3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Kevin Huerter,DET,pts,7.5,-105,-125,3.0,7.0,11.4,5.0,4.4,0.434,-0.078,0.01,False,True,1.0,False,1.0,False,2,0,-3.0
+True,"NO @ DET (3:37 - 2nd, 48-45)",Paul Reed Jr,DET,pts,6.5,100,-130,0.0,6.0,9.5,7.0,3.9,0.133,-0.367,0.302,False,True,1.0,False,0.0,False,2,0,-3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Bryce McGowens,NO,pts,5.5,-130,100,2.0,10.0,11.7,4.0,4.3,0.583,0.018,-0.083,False,True,1.0,False,0.0,False,2,1,3.0
+True,"NO @ DET (3:37 - 2nd, 48-45)",Jalen Duren,DET,reb,10.5,120,-154,7.0,11.0,13.1,4.0,5.4,0.716,0.261,-0.322,False,False,1.0,False,3.0,False,2,1,-3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Derik Queen,NO,reb,7.5,-154,120,4.0,11.0,13.3,4.0,4.2,0.562,-0.044,-0.016,False,True,1.79,True,1.0,False,2,0,3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Zion Williamson,NO,reb,6.5,-120,-110,3.0,15.0,20.6,4.0,3.3,0.416,-0.13,0.06,False,False,1.01,False,0.0,False,2,1,3.0
+True,"NO @ DET (3:37 - 2nd, 48-45)",Paul Reed Jr,DET,reb,5.5,105,-135,1.0,6.0,9.5,5.0,2.4,0.123,-0.364,0.302,False,True,1.0,False,0.0,False,2,0,-3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Daniss Jenkins,DET,reb,3.5,-145,114,2.0,14.0,19.0,2.0,2.0,0.576,-0.016,-0.044,False,True,1.0,False,0.0,False,2,1,-3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Jalen Green,NO,reb,2.5,-166,130,1.0,11.0,16.2,2.0,1.8,0.502,-0.122,0.063,False,False,2.01,True,2.0,False,2,1,3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Isaiah Joe,DET,reb,2.5,-120,-110,1.0,13.0,17.3,2.0,1.4,0.387,-0.158,0.089,False,True,1.0,False,2.0,False,2,1,-3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Jeremiah Fears,NO,reb,2.5,105,-135,0.0,15.0,20.2,3.0,2.0,0.326,-0.162,0.1,False,False,1.0,False,2.0,False,2,1,3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Duncan Robinson,DET,3pm,2.5,-154,120,1.0,9.0,15.2,2.0,1.6,0.427,-0.18,0.119,False,False,1.0,False,1.0,False,2,1,-3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Isaiah Joe,DET,3pm,2.5,-145,114,1.0,13.0,17.3,2.0,1.6,0.438,-0.154,0.095,False,True,1.0,False,2.0,False,2,1,-3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Daniss Jenkins,DET,3pm,2.5,154,-200,1.0,14.0,19.0,2.0,1.3,0.356,-0.037,-0.023,False,True,1.0,False,0.0,False,2,1,-3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Jalen Green,NO,3pm,1.5,-188,145,1.0,11.0,16.2,1.0,0.8,0.52,-0.133,0.072,False,False,2.01,True,2.0,False,2,1,3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Kevin Huerter,DET,3pm,1.5,105,-135,1.0,7.0,11.4,1.0,0.7,0.448,-0.039,-0.023,False,True,1.0,False,1.0,False,2,0,-3.0
+False,"NO @ DET (3:37 - 2nd, 48-45)",Jeremiah Fears,NO,3pm,0.5,105,-135,0.0,15.0,20.2,1.0,0.5,0.367,-0.121,0.059,False,False,1.0,False,2.0,False,2,1,3.0
