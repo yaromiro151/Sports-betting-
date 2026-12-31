@@ -13,7 +13,7 @@ def _box(last5_ast: float):
         hot = g >= 7
         for team, opp in (("AAA", "BBB"), ("BBB", "AAA")):
             for name, ast in ((f"{team} Guard", last5_ast if (hot and team == "AAA") else 6.0), (f"{team} Big", 2.0)):
-                rows.append(dict(game_id=str(g), game_date=f"2026-11-{g + 1:02d}", team=team, opp=opp, player=name,
+                rows.append(dict(pid=name, game_id=str(g), game_date=f"2026-11-{g + 1:02d}", team=team, opp=opp, player=name,
                                  min=34, pts=20, reb=5, ast=ast, **{"3pm": 2}, tpa=6, fga=15, fgm=7, fta=4, oreb=1,
                                  tov=2, starter=True))
     return pd.DataFrame(rows)
@@ -30,19 +30,24 @@ def _price(box, boost):
     return props.price_board(_board(), box, d, set(), set(), set(), usage_factors=uf).iloc[0]
 
 
+# Dec 31: the board prices from projection.py; the old formula and its boost rule live on in `mu_old`, the comparison column.
 def test_big_boost_dropped_when_already_hot():
     hot = _box(9.0)                                    # last 5 at 9 vs a season of 7.25: 1.24x
     r = _price(hot, 1.10)
-    assert r.usage == 1.0 and r.usage_raw == pytest.approx(1.10)
-    assert r.mu == pytest.approx(_price(hot, 1.0).mu)
+    assert r.usage_raw == pytest.approx(1.10)
+    assert r.mu_old == pytest.approx(_price(hot, 1.0).mu_old)
 
 
 def test_boost_kept_when_not_hot_or_small():
     flat = _box(6.0)
-    r = _price(flat, 1.10)
-    assert r.usage == pytest.approx(1.10) and r.mu > _price(flat, 1.0).mu
-    small = _price(_box(9.0), 1.03)                    # small boosts were accurate with the boost (Dec 14 study)
-    assert small.usage == pytest.approx(1.03)
+    assert _price(flat, 1.10).mu_old > _price(flat, 1.0).mu_old
+    assert _price(_box(9.0), 1.03).mu_old > _price(_box(9.0), 1.0).mu_old      # small boosts were accurate with the boost
+
+
+def test_old_usage_layer_no_longer_moves_the_projection():
+    """Absences count once: inside projection.py. The usage layer only feeds the hot-run-plus-boost BLOCK."""
+    flat = _box(6.0)
+    assert _price(flat, 1.20).mu == _price(flat, 1.0).mu
 
 
 def _g(last5, season_rest=6.0, n=15):

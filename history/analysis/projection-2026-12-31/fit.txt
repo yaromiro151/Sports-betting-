@@ -1,0 +1,8 @@
+pts: 2026-27 error cut on top of his average 5.0% | spread k 0.192 | alpha 100.0 | mean actual/projected 2026-27 0.988
+    {'f1': 0.044, 'f3': 0.055, 'f5': 0.205, 'min_tr': 0.148, 'fga_tr': -0.021, 'tpa_tr': -0.066, 'luck_fga': -0.074, 'luck_tpa': -0.066, 'opp': 0.143, 'b2b': -0.013, 'ob2b': 0.011, 'rust': -0.056, 'home': 0.033, 'dvac': 0.201, 'nout': 0.068, 'start_chg': 0.171, 'starter': 0.105}
+reb: 2026-27 error cut on top of his average 3.6% | spread k 0.066 | alpha 1000.0 | mean actual/projected 2026-27 0.980
+    {'f1': 0.018, 'f3': 0.028, 'f5': 0.036, 'min_tr': 0.098, 'fga_tr': 0.012, 'tpa_tr': -0.018, 'luck_fga': 0.023, 'luck_tpa': -0.013, 'opp': 0.071, 'b2b': -0.004, 'ob2b': 0.009, 'rust': -0.024, 'home': -0.002, 'dvac': 0.083, 'nout': 0.009, 'start_chg': 0.097, 'starter': 0.065}
+ast: 2026-27 error cut on top of his average 3.8% | spread k 0.063 | alpha 1000.0 | mean actual/projected 2026-27 0.987
+    {'f1': 0.036, 'f3': 0.02, 'f5': 0.066, 'min_tr': 0.072, 'fga_tr': 0.044, 'tpa_tr': -0.022, 'luck_fga': -0.006, 'luck_tpa': 0.003, 'opp': 0.097, 'b2b': -0.013, 'ob2b': 0.007, 'rust': -0.027, 'home': 0.017, 'dvac': 0.099, 'nout': 0.024, 'start_chg': 0.089, 'starter': 0.046}
+3pm: 2026-27 error cut on top of his average 1.6% | spread k 0.096 | alpha 100.0 | mean actual/projected 2026-27 0.993
+    {'f1': 0.018, 'f3': 0.03, 'f5': 0.106, 'min_tr': 0.062, 'fga_tr': -0.025, 'tpa_tr': -0.029, 'luck_fga': -0.007, 'luck_tpa': -0.082, 'opp': 0.054, 'b2b': -0.01, 'ob2b': 0.003, 'rust': -0.022, 'home': 0.025, 'dvac': 0.052, 'nout': 0.014, 'start_chg': 0.074, 'starter': 0.019}

@@ -331,6 +331,23 @@ def may_return(inj: pd.DataFrame, now=None, hours: float = 36) -> pd.Series:
 COLD_THREES = 0.7   # Dec 9 review: was 0.6. Tatum (Dec 8) missed it at 0.61x and made 7 of 11
 
 
+def _new_model(r: dict | None) -> bool:
+    """Was this board row priced by the Dec 31 projection? (Its rows carry the spread it used.)"""
+    return r is not None and r.get("k") is not None and pd.notna(r.get("k"))
+
+
+# Dec 31 (history/analysis/projection-2026-12-31): the new projection carries far less of a cold run. In 2026-27 (not in its
+# fit), after a last 5 at or under 0.7x the season, the next game came in at 1.05x the projection for points, 1.03x for
+# rebounds and 1.03x for threes, against 1.17x, 1.13x and 1.21x with the old base. The WARNs stay; only the text changes.
+COLD_NEW = "; the projection already allows for most of it, so the cold run is never the reason for the under (checklist 11)"
+COLD_BASE_LIFT = 1.05                      # season_base_edge: re-price the under this much higher after a cold run
+
+
+def _cold_text(msg: str, m: pd.DataFrame) -> str:
+    """A cold-run WARN in the words that fit the projection that priced the board row."""
+    return msg.split("; ")[0] + COLD_NEW if len(m) and _new_model(m.iloc[0].to_dict()) else msg
+
+
 def cold_threes(g: pd.DataFrame) -> str | None:
     """Dec 7, Fears U1.5 threes: 0.2 makes a game over his last 5 against 1.0 for the season, on steady attempts
     (3.8 vs 4.2). Makes regress, attempts are the role. For cold shooters (155 player-games) the makes-based
@@ -402,11 +419,17 @@ def season_base_edge(g: pd.DataFrame, r: dict) -> str | None:
         return None
     from .props import DISPERSION, prob_at_least
     from .staking import single
-    mu_s = mu * season / (0.6 * season + 0.4 * l5)
-    p_under = 1 - prob_at_least(mu_s, DISPERSION[s], int(np.floor(line)) + 1)
+    new = _new_model(r)
+    mu_s = mu * COLD_BASE_LIFT if new else mu * season / (0.6 * season + 0.4 * l5)
+    p_under = 1 - prob_at_least(mu_s, r["k"] if new else DISPERSION[s], int(np.floor(line)) + 1)
     st = single(p_under, under, other=None if over is None or pd.isna(over) else over, side="under")
     if st["edge"] >= MIN_SHRUNK_EDGE:
         return None
+    if new:
+        return (f"edge from the last 5 only: {l5:.1f} {s} a game last 5 vs {season:.1f} season ({l5 / season:.2f}x); at "
+                f"{COLD_BASE_LIFT:.2f}x the projection (mu {mu_s:.1f}) the shrunk edge is {st['edge']:+.1%} at DK {under:+.0f}, "
+                f"under the {MIN_SHRUNK_EDGE:.1%} bar. After cold runs (0.8x or less) the next game came in up to 6% above "
+                "the projection in 2026-27, so the under edge may be the cold run")
     return (f"edge from the last 5 only: {l5:.1f} {s} a game last 5 vs {season:.1f} season ({l5 / season:.2f}x); at "
             f"the season base (mu {mu_s:.1f}) the shrunk edge is {st['edge']:+.1%} at DK {under:+.0f}, under the "
             f"{MIN_SHRUNK_EDGE:.1%} bar. After mild cold runs (0.7-0.8x) the next game came in 7-11% above the "
@@ -452,14 +475,16 @@ def hot_base_edge(g: pd.DataFrame, r: dict) -> str | None:
     from .props import DISPERSION, prob_at_least
     from .staking import single
     mu_h = mu * HOT_BASE_SHRINK
-    p_over = prob_at_least(mu_h, DISPERSION[s], int(np.floor(line)) + 1)
+    k = r["k"] if _new_model(r) else DISPERSION[s]
+    p_over = prob_at_least(mu_h, k, int(np.floor(line)) + 1)
     st = single(p_over, over, other=None if under is None or pd.isna(under) else under, side="over")
     if st["edge"] >= MIN_SHRUNK_EDGE:
         return None
     return (f"edge from a hot run: {l5:.1f} {s} a game last 5 vs {season:.1f} season ({l5 / season:.2f}x); at "
             f"{HOT_BASE_SHRINK:.2f}x the base (mu {mu_h:.1f}) the shrunk edge is {st['edge']:+.1%} at DK {over:+.0f}, "
-            f"under the {MIN_SHRUNK_EDGE:.1%} bar. After hot runs (1.2x+) the next game came in 3-4% below the model's "
-            "base (Oct-Dec, two seasons)")
+            f"under the {MIN_SHRUNK_EDGE:.1%} bar. After hot runs (1.2x+) the next game came in "
+            + ("1-7% below the projection in 2026-27" if _new_model(r) else
+               "3-4% below the model's base (Oct-Dec, two seasons)"))
 
 
 HOT_BOOST_USAGE = 1.05                      # injury boost on the board (before the Dec 14 drop)
@@ -1031,15 +1056,15 @@ def nba_checks(picks: pd.DataFrame, priced: pd.DataFrame, box: pd.DataFrame, inj
         if p.side == "under" and p.stat == "3pm":
             cold = cold_threes(g)
             if cold:
-                out.append(("WARN", cold))
+                out.append(("WARN", _cold_text(cold, m)))
         if p.side == "under" and p.stat == "pts":
             cold = cold_points(g)
             if cold:
-                out.append(("WARN", cold))
+                out.append(("WARN", _cold_text(cold, m)))
         if p.side == "under" and p.stat == "reb":
             cold = cold_rebounds(g)
             if cold:
-                out.append(("WARN", cold))
+                out.append(("WARN", _cold_text(cold, m)))
         if rosters and team in rosters and dates:
             arr, dep = roster_changes(box, team, rosters[team], dates)
             for who, old, mins, here in arr:

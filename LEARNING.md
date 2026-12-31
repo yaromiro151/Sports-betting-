@@ -1050,5 +1050,12 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
   cut 1-5% of the error left after his own average. Opponent is near zero. Home and past games against the team are zero.
 - **None beat DK** (52 tests, 0 under the bar; combined -2.3% on 736 walk-forward). Cleared the line 5 of 5: over 49.8% v 53.0% priced, -11.7% (285).
 - **Floors and ceilings work** (`sportsedge/ranges.py`, information only): floors said 86%, hit 85% (4,750).
-- **Live points spread is too narrow** (0.05, measured 0.13): 65%+ sure on points said 73%, hit 50% (725). Fix proposed, waiting for the user.
+- **Live points spread is too narrow** (0.05, measured 0.13): 65%+ sure on points said 73%, hit 50% (725). Fixed Dec 31 with the new projection (user OK).
 - Watch: rebounds overs -12.6% v unders -0.5% (2,588, every line); threes overs from the study projection (about 90, one of 16 slices).
+
+## Dec 31: the new NBA projection (user OK Dec 30; history/analysis/projection-2026-12-31/findings.md)
+- 8,633 DK lines, 32 nights: squared error down 3.0% points, 3.4% rebounds, 2.2% assists, 2.2% threes; log loss down in all four. DK still better.
+- Points: sure (65%+) on 221 lines instead of 638, and those still hit only 43-44%. Best weight against DK: 0.
+- **Watch, not a change:** rebounds and threes are now close to DK (best weight 0.35 and 0.40, picked in-sample).
+- **Watch, not a change:** overs on a hot run plus an injury boost hit 56.4% on 195 lines, against 48.6% on 109 in the Dec 14 study.
+- Lesson: build "tonight" and the training history with the same function and test that they agree. It caught a small look-ahead.

@@ -78,6 +78,9 @@ props or comparing several sportsbooks.
 - **Injury & usage** (`sportsedge/usage.py`): when a regular is OUT, his output is shared among
   teammates (more to the bigger roles; rebounds to the bigs), blended with how teammates actually
   did in games he missed. Fed into `props.price_board(..., usage_factors=...)`.
+  Since Dec 31 the projection itself handles absences; this layer only feeds a pre-bet BLOCK.
+- **NBA projection** (`sportsedge/projection.py`, Dec 31): the pregame `mu` and its spread. Weights in
+  `history/projection/`, evidence in `history/analysis/projection-2026-12-31/`.
 - **Auto-grading & track record** (`sportsedge/tracker.py`, `history/prop_picks.csv`): every card
   leg, single, under and live pick is logged and graded from box scores (VOID if the player sat).
   `python -m sportsedge record` prints hit rate and units by kind, sport and stat.

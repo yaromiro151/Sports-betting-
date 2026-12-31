@@ -571,3 +571,17 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
   `live.props_anyway` still lists them for grading. Look again at 100 new lines up 6-14 (41 through Dec 29).
 
 **Dec 30, minutes limits (MISTAKES #86; a tightening, no user OK needed).** Preflight reads each picked NBA player's note on his ESPN page. A stated minutes limit from the last 36 hours BLOCKs an over (pregame, fun mode and halftime). It is information, not caution: name it when the user says "no blocks". "Monitored" minutes, and any limit on an under, are a WARN.
+
+## Dec 31 (user OK Dec 30, "Yes to replace current nba projections"): new NBA pregame projection
+- **What changed:** `props.price_board` projects with `sportsedge/projection.py` instead of 0.6 season + 0.4 last 5 x opponent x
+  back-to-back x usage. Base = his average with last season as a prior; small fitted weights for recent form, minutes and shot trends,
+  shooting luck, opponent, rest, teammates out, starting or not. The spread is measured (`k` on the board), not the old 0.05-0.18.
+- **Why:** 2-3% less squared error and a lower log loss in all four stats on 8,633 DK lines (history/analysis/projection-2026-12-31).
+  DK's price is still better in all four: **no edge is claimed**, and a high model % on points means nothing (65%+ sure hit 43-44%).
+- **Board columns:** `mu` = new, `mu_old` = the old formula (comparison only). `usage` = the part from teammates out. `usage_raw` = the old
+  usage layer, now only for the hot-run-plus-boost BLOCK. Don't add an injury boost by hand: absences are already in `mu`.
+- **Checks:** every BLOCK, WARN and WAIT stays. The cold-run and hot-run WARNs re-price on the new numbers.
+- **Unchanged:** model weight 0.10, stakes, caps, bet-type switches, fun mode, NFL, and the halftime model (still `props.DISPERSION`).
+- **Check again** after 2,000 new lines: `mu` v `mu_old` in the morning review. If the new one is worse, tell the user.
+- The weekly weight refit still mixes picks graded with the old projection. Don't raise the weight on the new one's account without the user.
+- Next season: re-run `fit.py` there for `history/projection/last_season_<season>.csv` before opening night.

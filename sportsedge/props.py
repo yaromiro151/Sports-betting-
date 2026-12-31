@@ -18,7 +18,8 @@ from .sources.espn import get_json
 SUMMARY = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary"
 INJURIES = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries"
 STATS = ["pts", "reb", "ast", "3pm"]
-DISPERSION = {"pts": 0.05, "reb": 0.06, "ast": 0.09, "3pm": 0.18}   # variance = mu + k*mu^2
+# variance = mu + k*mu^2. Since Dec 31 only the halftime model uses these; pregame uses projection.spread (measured)
+DISPERSION = {"pts": 0.05, "reb": 0.06, "ast": 0.09, "3pm": 0.18}
 BOOST_HOT_MIN = 1.05     # usage boosts this big are dropped when the player is already running hot (Dec 14)
 BOOST_HOT_RATIO = 1.1    # last 5 at 1.1x+ the season
 RUNGS = {"pts": [10, 15, 20, 25, 30, 35, 40], "reb": [4, 6, 8, 10, 12, 14],
@@ -154,7 +155,8 @@ def prob_at_least(mu: float, k: float, rung: int) -> float:
 
 def player_model(box: pd.DataFrame, defense: pd.DataFrame, team: str, opp: str, b2b: bool,
                  min_minutes: float = 28.0) -> pd.DataFrame:
-    """Model every regular starter of `team` against `opp` on each stat's milestone rungs."""
+    """Model every regular starter of `team` against `opp` on each stat's milestone rungs.
+    Not used by any daily job; it still has the pre-Dec 31 formula. `price_board` is the live one."""
     league = defense[STATS].mean()
     tb = box[box.team == team]
     out = []
@@ -237,6 +239,25 @@ def _norm(name: str) -> str:
     return " ".join(n.split())
 
 
+def old_mean(g: pd.DataFrame, s: str, defense: pd.DataFrame, league: pd.Series, opp: str, b2b: bool, usage_raw: float) -> float:
+    """The projection used until Dec 30, 2026 (0.6 season + 0.4 last 5, times the opponent and the usage layer). Saved on the
+    board as `mu_old` so the review can keep comparing the two; nothing prices from it."""
+    season, l5 = g[s].mean(), g[s].tail(5).mean()
+    base = threes_base(g) if s == "3pm" else 0.6 * season + 0.4 * l5
+    # Dec 14 (user OK; history/analysis/market-gap-2026-12-14): a big boost on a player whose last 5 already
+    # run 1.1x+ his season came in at 0.85-0.90 of the projection (238 props); without the boost, 0.98-1.01.
+    if usage_raw >= BOOST_HOT_MIN and season > 0 and l5 >= BOOST_HOT_RATIO * season:
+        usage_raw = 1.0
+    return float(base * (defense.loc[opp, s] / league[s]) * (0.96 if b2b else 1) * usage_raw)
+
+
+def board_day(board: pd.DataFrame, box: pd.DataFrame) -> str:
+    """The board's date in New York, or the day after the last box score when the board has no tip times."""
+    if "commence" in board.columns and board.commence.notna().any():
+        return pd.to_datetime(board.commence, utc=True).min().tz_convert("America/New_York").strftime("%Y-%m-%d")
+    return (pd.Timestamp(box.game_date.max()) + pd.Timedelta(days=1)).strftime("%Y-%m-%d")
+
+
 def price_board(board: pd.DataFrame, box: pd.DataFrame, defense: pd.DataFrame,
                 out_players: set[str], b2b_teams: set[str], upset_favorites: set[str],
                 usage_factors: dict | None = None) -> pd.DataFrame:
@@ -245,35 +266,37 @@ def price_board(board: pd.DataFrame, box: pd.DataFrame, defense: pd.DataFrame,
     rule_ok marks overs that pass RULES.md (center/star rebounds one rung under the average,
     high-volume threes, primary-handler assists, star points vs a below-average defense, no
     favorite-star overs in an upset spot). Unders are priced too but are singles only (rule 11).
+
+    `mu` is the Dec 31 projection (`projection.py`, user OK Dec 30) and `k` its spread. `usage` is the part that comes from
+    teammates being out; `usage_raw` is the older usage layer (`usage_factors`), kept for the hot-run-plus-boost BLOCK.
     """
+    from . import projection as J
     from .pricing import implied_prob
     league = defense[STATS].mean()
-    box = box.assign(_n=box.player.map(_norm))
+    box = box.assign(_n=box.player.map(_norm), pid=box.pid.astype(str))
     ast_lead = (box.groupby(["team", "_n"]).ast.mean().reset_index()
                 .sort_values("ast").groupby("team").tail(1).set_index("team")._n)
     out_n = {_norm(p) for p in out_players}
+    pid = box.sort_values("game_date").groupby("_n").pid.last()
+    listed = {pid[n] for n in board.player.map(_norm).unique() if n in pid.index and n not in out_n}
+    day = board_day(board, box)
+    proj = J.project(box[box.game_date < day], list(board[["away", "home"]].drop_duplicates().itertuples(index=False, name=None)),
+                     day, {pid[n] for n in out_n if n in pid.index}, listed=listed).set_index("pid")
     rows = []
     for r in board.dropna(subset=["line", "over"]).itertuples(index=False):
         n = _norm(r.player)
         g = box[box._n == n].sort_values("game_date")
-        if g.empty or n in out_n:
+        if g.empty or n in out_n or pid[n] not in proj.index:      # not in proj: hasn't played a minute
             continue
         team = g.team.iloc[-1]
         opp = r.away if team == r.home else r.home
         s = r.stat
         season, l5, l3 = g[s].mean(), g[s].tail(5).mean(), g[s].tail(3).mean()
-        base = threes_base(g) if s == "3pm" else 0.6 * season + 0.4 * l5
-        mu = base * (defense.loc[opp, s] / league[s]) * (0.96 if team in b2b_teams else 1)
-        usage_raw = (usage_factors or {}).get((n, s), 1.0)    # injury & usage layer
-        usage = usage_raw
-        # Dec 14 (user OK; history/analysis/market-gap-2026-12-14): a big boost on a player whose last 5 already
-        # run 1.1x+ his season came in at 0.85-0.90 of the projection (238 props); without the boost, 0.98-1.01.
-        # The hot run already carries the absence (or is noise), so the boost counts it twice: drop it.
-        if usage_raw >= BOOST_HOT_MIN and season > 0 and l5 >= BOOST_HOT_RATIO * season:
-            usage = 1.0
-        mu *= usage
+        usage_raw = (usage_factors or {}).get((n, s), 1.0)
+        me = proj.loc[pid[n]]
+        mu, usage, k = float(me[s]), float(me[f"{s}_out"]), J.spread(s)
         rung = int(np.floor(r.line)) + 1                       # over 5.5 == 6+
-        p_over = prob_at_least(mu, DISPERSION[s], rung)
+        p_over = prob_at_least(mu, k, rung)
         tag = ("RISING" if l3 > season * 1.15 and l3 - season >= 1 else
                "FALLING" if l3 < season / 1.15 and season - l3 >= 1 else "")
         minutes = g["min"].tail(10).mean()
@@ -310,7 +333,8 @@ def price_board(board: pd.DataFrame, box: pd.DataFrame, defense: pd.DataFrame,
             edge_under=round((1 - p_over) - imp_u, 3) if pd.notna(imp_u) else np.nan,
             hit_season=round((g[s] >= rung).mean(), 2), hit_l10=round((g[s].tail(10) >= rung).mean(), 2),
             hit_l5=round((g[s].tail(5) >= rung).mean(), 2), tag=tag, rule_ok=ok, rule_note=why,
-            usage=round(usage, 3), usage_raw=round(usage_raw, 3),
+            usage=round(usage, 3), usage_raw=round(usage_raw, 3), k=k,
+            mu_old=round(old_mean(g, s, defense, league, opp, team in b2b_teams, usage_raw), 1),
             opp_rank=int(defense.loc[opp, f"{s}_rank"]), log=", ".join(str(int(x)) for x in g[s].tail(5)),
         ))
     return pd.DataFrame(rows)
