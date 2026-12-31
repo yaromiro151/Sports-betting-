@@ -44,3 +44,4 @@ day,ts,source,game,event_id,commence,team,player,old,new,avg_min,fresh
 2026-12-30,2026-12-30T23:12:33Z,espn,BOS @ CHI,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,CHI,Nic Claxton,q,in,24.0,True
 2026-12-30,2026-12-31T01:00:43Z,official,NY @ UTAH,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,UTAH,Jaxson Hayes,q,out,23.5,True
 2026-12-30,2026-12-31T01:42:43Z,espn,HOU @ GS,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,HOU,Tari Eason,q,out,25.5,True
+2026-12-30,2026-12-31T02:30:43Z,official,HOU @ GS,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,HOU,Alperen Sengun,q,in,35.0,True
