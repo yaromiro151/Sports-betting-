@@ -24,6 +24,7 @@ chance at the goal: with no edge, small bets can't get there, they just pay DK's
 from __future__ import annotations
 
 import sys
+import time
 
 import numpy as np
 import pandas as pd
@@ -157,6 +158,49 @@ def latest_snapshot(day: str):
     return fs[-1] if fs else None
 
 
+def espn_box(game: str, day: str) -> tuple[bool, dict]:
+    """(is it final, {(player, stat): value}) for one game from ESPN's box score."""
+    from .sources.espn import get_json
+    base = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba"
+    stats, out = {"PTS": "pts", "REB": "reb", "AST": "ast", "3PT": "3pm"}, {}
+    for e in get_json(f"{base}/scoreboard", {"dates": day.replace("-", "")}).get("events", []):
+        t = {c["homeAway"]: c["team"]["abbreviation"] for c in e["competitions"][0]["competitors"]}
+        if game != f"{t.get('away')} @ {t.get('home')}":
+            continue
+        if not e["status"]["type"].get("completed"):
+            return False, {}
+        for tm in get_json(f"{base}/summary", {"event": e["id"]})["boxscore"]["players"]:
+            for a in tm["statistics"][0]["athletes"]:
+                if a.get("stats"):
+                    d = dict(zip(tm["statistics"][0]["labels"], a["stats"]))
+                    out.update({(_norm(a["athlete"]["displayName"]), s): float(str(d[k]).split("-")[0])
+                                for k, s in stats.items() if k in d})
+        return bool(out), out
+    return False, {}
+
+
+def grade_final(day: str) -> pd.DataFrame | None:
+    """Grade the day's pending bet right after its game (user, Dec 30: "Why isn't challenge account updated yet?").
+    None while the game is on; the morning run grades anything left."""
+    from . import tracker
+    df = challenge.load()
+    mine = df[(df.date == day) & (df.sport == "nba")]
+    todo = mine[mine.status == "pending"]
+    if todo.empty:
+        return mine
+    done, out = espn_box(todo.game.iloc[0], day)
+    if not done:
+        return None
+    saved = tracker._nba_finals, tracker.final_games
+    tracker._nba_finals, tracker.final_games = (lambda d: out), (lambda sport, d: {todo.game.iloc[0]} if d == day else set())
+    try:
+        challenge.grade()
+    finally:
+        tracker._nba_finals, tracker.final_games = saved
+    df = challenge.load()
+    return df[(df.date == day) & (df.sport == "nba")]
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
     if cmd == "status":
@@ -186,3 +230,21 @@ if __name__ == "__main__":
         print(status(day=day))
         print(new[["id", "game", "player", "stat", "side", "line", "price", "stake", "status", "why"]].to_string(index=False)
               if len(new) else "no bets")
+        if len(new):
+            tip = pd.to_datetime(c[c.game == new.game.iloc[0]].commence.iloc[0], utc=True)
+            print(f"send_later at {tip + pd.Timedelta(minutes=140):%Y-%m-%dT%H:%MZ}: `python -m sportsedge.funmode final {day}` "
+                  "in the background, then the dashboard row, day row, commit and a one-line message")
+    elif cmd == "final":        # waits for the game to end (up to 100 minutes), then grades it
+        day = sys.argv[2]
+        for _ in range(100):
+            try:
+                g = grade_final(day)
+            except Exception as e:
+                g = print(f"not graded yet ({type(e).__name__}), trying again")
+            if g is not None:
+                print(g[["id", "player", "stat", "side", "line", "final", "status", "profit"]].to_string(index=False))
+                print(status(day=day))
+                break
+            time.sleep(60)
+        else:
+            print("the game isn't final after 100 minutes: check it by hand")

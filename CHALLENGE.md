@@ -15,6 +15,9 @@ months or lose it all". It started at $443.34. It replaces step 5 and the Rules 
   caution-only BLOCKs about the model don't apply.
 - **Steps:** grade, then `consensus nba`, `newsfeed snapshot`, `funmode shortlist <day>`, `preflight <day> --csv
   history/fun/<day>.csv`, `funmode select <day>`, auditor, dashboard, message with the lowest price to accept.
+- **Grade it when the game ends** (Dec 30: the user had to ask why a won bet wasn't in the account yet). `funmode select`
+  prints a `send_later` time, tip + 2h20. Then run `funmode final <day>` in the background: it waits for the final and grades.
+  Update the dashboard bet and day rows, commit, and tell the user the result and balance.
 - **Stops** at $1,500, below $10, or after Feb 27.
 - **Count every fun-mode bet as placed** at the ledger price unless the user says otherwise (user, Dec 28). Don't ask
   whether they placed it. Durant (Dec 27) was not placed on DK (they were out of town) and counts by their choice, so the

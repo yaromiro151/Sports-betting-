@@ -92,3 +92,29 @@ def test_a_day_with_no_qualifying_side_still_goes_through_the_gate(tmp_path):
     c.to_csv(f, index=False)
     assert PF.load_picks("2030-01-01", str(f)).empty
     assert F.choose(pd.read_csv(f), 500.0, pd.DataFrame(columns=["player", "stat", "side", "line", "verdict", "reasons"])) == []
+
+
+def _espn(done):
+    def fake(url, params=None, retries=3):
+        if url.endswith("/scoreboard"):
+            comp = [{"homeAway": "home", "team": {"abbreviation": "CHI"}}, {"homeAway": "away", "team": {"abbreviation": "BOS"}}]
+            return {"events": [{"id": "1", "status": {"type": {"completed": done}}, "competitions": [{"competitors": comp}]}]}
+        ath = [{"athlete": {"displayName": "Neemias Queta"}, "stats": ["20", "11", "1-1", "2", "0"]}]
+        return {"boxscore": {"players": [{"statistics": [{"labels": ["MIN", "PTS", "3PT", "REB", "AST"], "athletes": ath}]}]}}
+    return fake
+
+
+def test_the_bet_is_graded_when_its_game_ends(tmp_path, monkeypatch):
+    """Dec 30: Queta's under had won, but the account only changed when the user asked."""
+    from sportsedge.sources import espn
+    monkeypatch.setattr(challenge, "PATH", tmp_path / "c.csv")
+    row = dict(id="2026-12-30-1", date="2026-12-30", sport="nba", game="BOS @ CHI", player="Neemias Queta", stat="pts",
+               side="under", line=11.5, price=103, stake=126, status="pending", why=F.TAG)
+    challenge.save(pd.DataFrame([row]).reindex(columns=challenge.COLS))
+    monkeypatch.setattr(espn, "get_json", _espn(False))
+    assert F.grade_final("2026-12-30") is None                       # still playing: nothing changes
+    assert challenge.load().status.iloc[0] == "pending"
+    monkeypatch.setattr(espn, "get_json", _espn(True))
+    g = F.grade_final("2026-12-30").iloc[0]
+    assert (g.status, g.final, g.profit) == ("won", 11.0, 129.78)
+    assert F.grade_final("2026-12-30").iloc[0].status == "won"       # a second run changes nothing
