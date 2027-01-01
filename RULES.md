@@ -593,3 +593,9 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
   one is still open.
 - **Rotowire minutes stay out of the model** (Dec 27, decision 3), averaged with the last 10 too: no gain on 2,228 lines (history/reviews/2026-12-31.md, section 5).
 - Unchanged: stakes, caps, weights, bet types, every BLOCK and WAIT, fun mode's rules.
+
+## Jan 1 (review of Dec 31; process checks only, nothing loosened)
+- **Names (MISTAKES #90):** the minutes-limit BLOCK now works for players with II or III in their name, and the official-report check reads DraftKings'
+  spellings. When `newsfeed snapshot` prints NAME CHECK, add the name to `newsfeed.SPELLINGS` and run it again before the gate.
+- **Run `newsfeed snapshot` again before the evening tips** (free, no credits), so halftime checks don't read the afternoon's report.
+- Unchanged: stakes, caps, weights, bet types, every BLOCK and WAIT, fun mode's rules.

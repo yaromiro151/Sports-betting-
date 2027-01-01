@@ -1,0 +1,30 @@
+new absence  CHA  Grant Williams (22 min, last played 2026-12-29): official 16:48 Out; espn 16:48 Out; official 19:30 Out; espn 19:30 Out
+exit / short CHA  Royce O'Neale 6 min (last-10 18), starter 0: no listing
+exit / short CHA  Ryan Kalkbrenner 12 min (last-10 22), starter 0: no listing
+new absence  ATL  Jock Landale (16 min, last played 2026-12-29): official 19:30 Out; espn 19:30 Out
+back / new   ATL  Jalen Wilson 15 min: official 16:48 Questionable; official 19:30 Available
+new absence  LAC  Baba Miller (22 min, last played 2026-12-29): official 16:48 Questionable; espn 16:48 Day-To-Day; official 19:30 Out; espn 19:30 Out
+back / new   LAC  Darius Garland 28 min: official 16:48 Questionable; espn 16:48 Out; official 19:30 Questionable; espn 19:30 Out
+exit / short IND  Braden Smith 6 min (last-10 16), starter 0: no listing
+new absence  DEN  Derrick Jones Jr. (24 min, last played 2026-12-28): official 16:48 Out; espn 16:48 Out; official 19:30 Out; espn 19:30 Out
+exit / short BKN  Noah Clowney 3 min (last-10 19), starter 0: no listing
+new absence  SAC  De'Andre Hunter (33 min, last played 2026-12-29): official 16:48 Questionable; espn 16:48 Day-To-Day; official 19:30 Out; espn 19:30 Out
+exit / short SAC  Domantas Sabonis 15 min (last-10 28), starter 1: no listing
+exit / short SAC  Emanuel Sharp 8 min (last-10 16), starter 0: no listing
+back / new   SAC  Keegan Murray 30 min: official 16:48 Questionable; espn 16:48 Out; official 19:30 Available
+new absence  LAL  Walker Kessler (32 min, last played 2026-12-29): official 19:30 Questionable; espn 19:30 Day-To-Day
+exit / short LAL  Ziaire Williams 12 min (last-10 20), starter 0: no listing
+exit / short LAL  Collin Sexton 9 min (last-10 16), starter 0: no listing
+new absence  NO  Zion Williamson (35 min, last played 2026-12-30): official 19:30 Out; espn 19:30 Out
+new absence  NO  Herbert Jones (19 min, last played 2026-12-30): official 19:30 Questionable; espn 19:30 Day-To-Day
+exit / short NO  Yves Missi 10 min (last-10 17), starter 0: no listing
+back / new   NO  Saddiq Bey 31 min: espn 16:48 Out; official 19:30 Questionable; espn 19:30 Day-To-Day
+new absence  MIA  Andrew Wiggins (18 min, last played 2026-12-29): no listing
+new absence  MIA  Bobby Portis (15 min, last played 2026-12-29): no listing
+back / new   MIA  Simone Fontecchio 17 min: no listing
+back / new   OKC  Jaylin Williams 16 min: no listing
+new absence  NY  OG Anunoby (33 min, last played 2026-12-30): no listing
+new absence  NY  Landry Shamet (29 min, last played 2026-12-30): no listing
+new absence  PHX  Dejounte Murray (24 min, last played 2026-12-30): no listing
+exit / short PHX  Khaman Maluach 14 min (last-10 22), starter 1: no listing
+back / new   PHX  Jamaree Bouyea 20 min: no listing

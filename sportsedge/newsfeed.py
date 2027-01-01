@@ -38,6 +38,10 @@ COLS = ["ts_utc", "day", "source", "report", "gdate", "game", "team", "player", 
 # Rotowire abbreviations that differ from ours (ESPN's)
 RW_ABBR = {"SAS": "SA", "GSW": "GS", "NYK": "NY", "NOP": "NO", "UTA": "UTAH", "WAS": "WSH", "PHO": "PHX"}
 _SUFFIX = re.compile(r"(iii|ii|iv|jr|sr)$")
+# "first last" in plain letters -> the box score's name, where the two differ (MISTAKES #90; DraftKings' are in
+# props.NICKNAMES). `same_man` prints the next one.
+SPELLINGS = {"christopher cenac": "Chris Cenac", "yanickonan niederhauser": "Yanic Konan Niederhauser"}
+NOT_THE_SAME = {"jordanmiller"}   # shares a team and last name with a player in the box (Baba Miller); looked up Jan 1
 
 
 def _letters(s: str) -> str:
@@ -52,8 +56,31 @@ def name_key(name: str) -> str:
     else:
         parts = name.split()
         first, last = (parts[0], " ".join(parts[1:])) if len(parts) > 1 else ("", name)
+    from .props import NICKNAMES
+    plain = f"{_letters(first)} {_SUFFIX.sub('', _letters(last))}"
+    if plain in SPELLINGS or plain in NICKNAMES:
+        first, last = (SPELLINGS.get(plain) or NICKNAMES[plain]).split(" ", 1)
     # order-free, so 'Yang,Hansen' (report: family name first) meets Rotowire's 'Yang Hansen'
     return "".join(sorted([_letters(first), _SUFFIX.sub("", _letters(last))]))
+
+
+def same_man(listed: pd.DataFrame, box: pd.DataFrame) -> list[str]:
+    """MISTAKES #90: a listed player (columns player, team, key) whose key no box score has, while the box has the same letters
+    in another order, or the same last name on his team under a key nobody listed has: most likely one man written two ways,
+    so every news check misses him. Players who haven't played this season and Rotowire's initials don't count."""
+    b = box.sort_values("game_date").drop_duplicates("player", keep="last")
+    def last(n):
+        n = re.sub(r"(?<=[a-z.])\s*(Jr|Sr|II|III|IV)\.?$", "", str(n)).split()
+        return _letters(n[-1]) if n else ""
+    rows = [(p, t, name_key(p)) for p, t in zip(b.player, b.team)]
+    have, here, out = {k for _, _, k in rows}, set(listed.key.dropna()), set()
+    for r in listed[listed.player.notna()].itertuples():
+        if r.key in have or r.key in NOT_THE_SAME or _INITIAL.match(str(r.player)):
+            continue
+        for p, t, k in rows:
+            if sorted(k) == sorted(str(r.key)) or (t == r.team and k not in here and last(p) == last(r.player)):
+                out.add(f"{r.player} ({r.team}) is probably {p}")
+    return sorted(out)
 
 
 def team_abbr(name: str) -> str | None:
@@ -164,7 +191,9 @@ def parse_report(text: str) -> pd.DataFrame:
     if len(d):
         d["team"] = d.team.map(lambda t: team_abbr(t) if isinstance(t, str) else None)
         d["key"] = d.player.map(lambda p: name_key(p) if isinstance(p, str) else None)
-        d["player"] = d.player.map(lambda p: " ".join(reversed(p.split(",", 1))) if isinstance(p, str) else None)
+        # the PDF text runs words together: 'PorterJr.,Michael' -> 'Michael Porter Jr.'
+        d["player"] = d.player.map(lambda p: " ".join(reversed(re.sub(r"(?<=[a-z])(Jr\.?|Sr\.?|II|III|IV),", r" \1,", p).split(",", 1)))
+                                   if isinstance(p, str) else None)
     return d
 
 
@@ -277,6 +306,17 @@ def snapshot(day: date | None = None, now: datetime | None = None, save: bool = 
     if save and len(out):
         out.to_csv(LOG, mode="a", header=not LOG.exists(), index=False)
     return out
+
+
+def name_warning(listed: pd.DataFrame) -> str:
+    """The line to print after a snapshot when a listed player looks like someone in the box scores under another spelling."""
+    try:
+        from .props import load_boxscores
+        d = datetime.now(ET).date()
+        hit = same_man(listed, load_boxscores(d.year + (d.month >= 7)))
+    except Exception as ex:
+        return f"name check not run ({type(ex).__name__})"
+    return (f"NAME CHECK, no news check can see these until they're in newsfeed.SPELLINGS: {'; '.join(hit)}") if hit else ""
 
 
 def unfiled(day: str, log: pd.DataFrame | None = None) -> set:
@@ -423,6 +463,9 @@ def grade(day: str, box: pd.DataFrame | None = None, log: pd.DataFrame | None = 
     if len(lu):
         st = today.set_index("key")["starter"]
         res["starters_right"] = f"{int(sum(bool(st.get(k, False)) for k in lu.key))}/{len(lu)}"
+    names = same_man(log, box)
+    if names:
+        res["name_check"] = names
     return res
 
 
@@ -434,6 +477,9 @@ if __name__ == "__main__":
         print(out.groupby("source").size().to_string())
         q = out[(out.source == "official") & out.status.isin(["Questionable", "Doubtful"])]
         print(q[["game", "team", "player", "status"]].to_string(index=False))
+        warn = name_warning(out)
+        if warn:
+            print(warn)
     elif cmd == "grade":
         import json
         tips = tip_times(sys.argv[2])   # grade what was known before each tip; {} falls back to the day's last snapshot

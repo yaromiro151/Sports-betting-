@@ -18,7 +18,7 @@ def test_parser_reads_gleague_available_rows_as_printed():
     d = N.parse_report(text).set_index("player")
     assert d.loc["Tre Donaldson", "status"] == "Available"
     assert d.loc["Tre Donaldson", "reason"] == "GLeague-Two-Way"
-    assert d.loc["Christopher CenacJr.", "reason"] == "GLeague-OnAssignment"
+    assert d.loc["Christopher Cenac Jr.", "reason"] == "GLeague-OnAssignment"
     assert all(N.GLEAGUE.search(r) for r in ["GLeague-Two-Way", "G League - On Assignment"])
     assert not N.GLEAGUE.search("Injury/Illness-LowBackSpasms")
 

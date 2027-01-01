@@ -1074,3 +1074,17 @@ Sources: history/reviews/outside_research.md (WC2026 agents, KellyBench, Foresig
 - **News-speed test, day 4:** T1 4-6, -18.6% (10); T2 47-45, -2.9% (92); close vs price -1.1% and -1.6%.
 - **Sources:** official Out 0 of 980, ESPN Out 17 of 759, clear disagreements 18 of 21 to the official report.
 - **Nothing loosened, no proposals.** The new projection prices its first boards today.
+
+## Learning coach review 2027-01-01 (Thu Dec 31: 9 NBA; full write-up: history/reviews/2027-01-01.md)
+- **Fun-mode bet 5 won:** Flemings O3.5 reb (5), $158 at +118, bank $819.27 (10-9). The other books said 46.7% against 45.9% paid at the pick, 44.8% at
+  2:30 PM (-1.0 points). The five bets average +1.1 at the pick and +0.4 at the last look; the rule on 121 saved sides, -0.2.
+- **New projection, day 1 (382 of 2,000 lines):** log loss 0.690 new, 0.715 old, 0.683 DK; better than the old one in all four stats and 7 of 9 games. Too early.
+- **Overs on teams up 6-14:** 1-2. New lines 34-13, +35.2% (47 of 100; +13% to +58% by team-game). Up 15+ 16-12, +1% (28). Down 6+ 19-27, -25% (46).
+- **Playbook overs at $0:** 2-2; since the minutes blend 36-36, -6.06u (72 of 100).
+- **Live model:** 0.2537 against DK's 0.2422 (361), a poor night. Pooled 4,509 lines: best weight 0.18 (0.00-0.35). A threes refit clears zero for the
+  first time (-0.0034, -0.0066 to -0.0003; 1,199 of 1,500 lines), still behind DK. Wait.
+- **Mistake #90 (coded, 11 tests):** the minutes-limit BLOCK skipped II and III names (Trey Murphy III), and the official-report check missed DK's three
+  spellings. Lesson: a name fix has to reach every lookup, so one list now feeds both keys.
+- **News-speed test, day 5:** T1 4-10, -41.8% (14); T2 61-66, -9.1% (127); close vs price -0.3% and -1.9%.
+- **Sources:** official Out 0 of 1,046, ESPN Out 18 of 816, Questionable 57 of 107, ESPN Day-To-Day 62 of 132. Rotowire minutes 4.93 against 4.75 (1,267).
+- **Nothing loosened, no proposals.**

@@ -117,3 +117,45 @@ T2,2026-12-30,2026-12-30T22:57:33Z,espn,WSH @ TOR,Immanuel Quickley q->out,True,
 T2,2026-12-30,2026-12-30T22:57:33Z,espn,WSH @ TOR,Immanuel Quickley q->out,True,Jakob Poeltl,reb,over,8.5,107.0,,1.0,0.020953356365248754,9.0,1.0700000000000003
 T2,2026-12-30,2026-12-30T22:57:33Z,espn,WSH @ TOR,Immanuel Quickley q->out,True,R.J. Barrett,reb,over,5.5,-153.0,,1.0,,5.0,-1.0
 T2,2026-12-30,2026-12-31T01:42:43Z,espn,HOU @ GS,Tari Eason q->out,True,Marcus Smart,pts,over,10.5,-112.0,,1.0,-0.050066251273009954,10.0,-1.0
+T2,2026-12-31,2026-12-31T18:15:31Z,official,BKN @ SAC,De'Andre Hunter q->out,True,Darius Acuff Jr.,ast,over,7.5,108.0,,1.0,-0.04045959366959295,5.0,-1.0
+T2,2026-12-31,2026-12-31T18:15:31Z,official,BKN @ SAC,De'Andre Hunter q->out,True,Domantas Sabonis,ast,over,3.5,-129.0,,1.0,0.005464515173814077,3.0,-1.0
+T2,2026-12-31,2026-12-31T18:15:31Z,official,BKN @ SAC,De'Andre Hunter q->out,True,Zach LaVine,ast,over,2.5,120.0,,1.0,-0.04918403193398013,1.0,-1.0
+T2,2026-12-31,2026-12-31T18:15:31Z,official,BKN @ SAC,De'Andre Hunter q->out,True,Darius Acuff Jr.,pts,over,23.5,-107.0,,0.0,-0.016908212560386437,25.0,0.9345794392523366
+T2,2026-12-31,2026-12-31T18:15:31Z,official,BKN @ SAC,De'Andre Hunter q->out,True,Domantas Sabonis,pts,over,14.5,-110.0,,0.0,,8.0,-1.0
+T2,2026-12-31,2026-12-31T18:15:31Z,official,BKN @ SAC,De'Andre Hunter q->out,True,Domantas Sabonis,reb,over,11.5,-131.0,,1.0,-0.06608165179012082,7.0,-1.0
+T2,2026-12-31,2026-12-31T18:15:31Z,official,BKN @ SAC,De'Andre Hunter q->out,True,Keegan Murray,reb,over,3.5,116.0,,1.0,,4.0,1.1600000000000001
+T2,2026-12-31,2026-12-31T18:15:31Z,official,BKN @ SAC,De'Andre Hunter q->out,True,Darius Acuff Jr.,reb,over,3.5,125.0,,0.0,-0.01020126826578438,2.0,-1.0
+T2,2026-12-31,2026-12-31T18:15:31Z,official,BKN @ SAC,De'Andre Hunter q->out,True,Zach LaVine,reb,over,3.5,129.0,,0.0,,6.0,1.29
+T1,2026-12-31,2026-12-31T19:00:43Z,official,LAC @ CLE,Keaton Wagler q->in,True,Aaron Gordon,reb,under,5.5,113.0,0.4918,0.0,,6.0,-1.0
+T2,2026-12-31,2026-12-31T20:00:43Z,official,NY @ PHX,OG Anunoby in->out,True,Jalen Brunson,ast,over,6.5,108.0,,0.0,,6.0,-1.0
+T2,2026-12-31,2026-12-31T20:00:43Z,official,NY @ PHX,OG Anunoby in->out,True,Josh Hart,ast,over,5.5,108.0,,0.0,,3.0,-1.0
+T2,2026-12-31,2026-12-31T20:00:43Z,official,NY @ PHX,OG Anunoby in->out,True,Karl-Anthony Towns,ast,over,3.5,-106.0,,0.0,-0.02169199713341491,3.0,-1.0
+T2,2026-12-31,2026-12-31T20:00:43Z,official,NY @ PHX,OG Anunoby in->out,True,Mikal Bridges,ast,over,2.5,-171.0,,0.0,,2.0,-1.0
+T2,2026-12-31,2026-12-31T20:00:43Z,official,NY @ PHX,OG Anunoby in->out,True,Jalen Brunson,pts,over,25.5,-121.0,,0.0,,24.0,-1.0
+T2,2026-12-31,2026-12-31T20:00:43Z,official,NY @ PHX,OG Anunoby in->out,True,Karl-Anthony Towns,pts,over,19.5,-111.0,,0.0,,24.0,0.900900900900901
+T2,2026-12-31,2026-12-31T20:00:43Z,official,NY @ PHX,OG Anunoby in->out,True,Mikal Bridges,pts,over,14.5,-110.0,,0.0,,15.0,0.9090909090909092
+T2,2026-12-31,2026-12-31T20:00:43Z,official,NY @ PHX,OG Anunoby in->out,True,Josh Hart,pts,over,8.5,100.0,,0.0,,9.0,1.0
+T2,2026-12-31,2026-12-31T20:00:43Z,official,NY @ PHX,OG Anunoby in->out,True,Karl-Anthony Towns,reb,over,12.5,-136.0,,0.0,-0.06412002600485633,20.0,0.7352941176470589
+T2,2026-12-31,2026-12-31T20:00:43Z,official,NY @ PHX,OG Anunoby in->out,True,Josh Hart,reb,over,6.5,-145.0,,0.0,,2.0,-1.0
+T2,2026-12-31,2026-12-31T20:00:43Z,official,NY @ PHX,OG Anunoby in->out,True,Mikal Bridges,reb,over,3.5,-103.0,,0.0,0.026918194582708277,1.0,-1.0
+T2,2026-12-31,2026-12-31T20:00:43Z,official,NY @ PHX,OG Anunoby in->out,True,Jalen Brunson,reb,over,2.5,-118.0,,0.0,0.008365737762462189,2.0,-1.0
+T2,2026-12-31,2026-12-31T20:00:43Z,official,NY @ PHX,Landry Shamet in->out,True,OG Anunoby,ast,over,2.5,138.0,,0.0,,,
+T2,2026-12-31,2026-12-31T20:00:43Z,official,NY @ PHX,Landry Shamet in->out,True,OG Anunoby,pts,over,15.5,-103.0,,0.0,,,
+T2,2026-12-31,2026-12-31T20:00:43Z,official,NY @ PHX,Landry Shamet in->out,True,OG Anunoby,reb,over,5.5,112.0,,0.0,,,
+T2,2026-12-31,2026-12-31T23:15:54Z,espn,LAL @ NO,Walker Kessler q->out,True,Luka Doncic,pts,over,33.5,-111.0,,1.0,,36.0,0.900900900900901
+T2,2026-12-31,2026-12-31T23:15:54Z,espn,LAL @ NO,Walker Kessler q->out,True,Quentin Grimes,pts,over,10.5,-127.0,,0.0,,12.0,0.7874015748031495
+T2,2026-12-31,2026-12-31T23:15:54Z,espn,LAL @ NO,Walker Kessler q->out,True,Matisse Thybulle,pts,over,5.5,100.0,,1.0,-0.019675254742771986,3.0,-1.0
+T2,2026-12-31,2026-12-31T23:15:54Z,espn,LAL @ NO,Walker Kessler q->out,True,Luka Doncic,reb,over,6.5,-128.0,,1.0,-0.05427461843463155,8.0,0.78125
+T2,2026-12-31,2026-12-31T23:15:54Z,espn,LAL @ NO,Walker Kessler q->out,True,Austin Reaves,reb,over,4.5,114.0,,1.0,,3.0,-1.0
+T1,2026-12-31,2027-01-01T00:00:54Z,official,NY @ PHX,Jalen Brunson q->in,True,Josh Hart,ast,over,4.5,-117.0,0.5648,0.0,0.014969620476092627,3.0,-1.0
+T1,2026-12-31,2027-01-01T00:00:54Z,official,NY @ PHX,Jalen Brunson q->in,True,Karl-Anthony Towns,reb,under,13.5,-108.0,0.5509,1.0,,20.0,-1.0
+T1,2026-12-31,2027-01-01T00:00:54Z,official,NY @ PHX,Jalen Brunson q->in,True,Mikal Bridges,3pm,under,2.5,-125.0,0.5862,1.0,0.05680580979385752,5.0,-1.0
+T2,2026-12-31,2027-01-01T00:15:54Z,official,LAL @ NO,Michael Porter Jr. q->out,True,Saddiq Bey,ast,over,2.5,122.0,,0.0,,0.0,-1.0
+T2,2026-12-31,2027-01-01T00:15:54Z,official,LAL @ NO,Michael Porter Jr. q->out,True,Saddiq Bey,pts,over,14.5,-116.0,,0.0,-0.03495958980419689,13.0,-1.0
+T2,2026-12-31,2027-01-01T00:15:54Z,official,LAL @ NO,Michael Porter Jr. q->out,True,Saddiq Bey,reb,over,3.5,-157.0,,0.0,,6.0,0.6369426751592355
+T2,2026-12-31,2027-01-01T00:15:54Z,official,LAL @ NO,Michael Porter Jr. q->out,True,Jalen Green,reb,over,3.5,123.0,,0.0,0.03241628092000576,2.0,-1.0
+T2,2026-12-31,2027-01-01T01:16:00Z,official,NY @ PHX,Dejounte Murray q->out,True,Miles Bridges,ast,over,2.5,-118.0,,1.0,-0.06860349060513021,5.0,0.847457627118644
+T2,2026-12-31,2027-01-01T01:16:00Z,official,NY @ PHX,Dejounte Murray q->out,True,Miles Bridges,pts,over,16.5,-115.0,,1.0,,12.0,-1.0
+T2,2026-12-31,2027-01-01T01:16:00Z,official,NY @ PHX,Dejounte Murray q->out,True,Miles Bridges,reb,over,6.5,100.0,,1.0,-0.021186440677966212,5.0,-1.0
+T2,2026-12-31,2027-01-01T01:16:00Z,official,NY @ PHX,Dejounte Murray q->out,True,Ryan Dunn,reb,over,4.5,-150.0,,1.0,-0.04963363185552516,6.0,0.6666666666666665
+T2,2026-12-31,2027-01-01T01:16:00Z,official,NY @ PHX,Dejounte Murray q->out,True,Devin Booker,reb,over,2.5,-172.0,,1.0,-0.06952854294607391,6.0,0.5813953488372094

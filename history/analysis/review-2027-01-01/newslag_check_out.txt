@@ -1,0 +1,60 @@
+last issue with the team still 'not submitted': {'NO': '18:45', 'NY': '19:45', 'PHX': '20:00'}
+
+18:15:31 official De'Andre Hunter (SAC) q->out | BKN @ SAC tip 23:10 team ok True | played 0 min
+    official: 15:00 Questionable, 18:15 Out
+    pulls: ['news+0@18:15', 'news+3@18:18', 'news+10@18:25', 'close@23:05']
+
+18:15:31 official Keegan Murray (SAC) q->in | BKN @ SAC tip 23:10 team ok True | played 30 min
+    official: 15:00 Questionable, 18:15 Available
+    pulls: ['news+0@18:15', 'news+3@18:18', 'news+10@18:25', 'close@23:05']
+
+18:36:31 espn     Baba Miller (LAC) q->out | LAC @ CLE tip 20:10 team ok True | played 0 min
+    official: 15:00 Questionable, 19:00 Out
+    pulls: ['news+0@18:36', 'news+3@18:39', 'news+10@18:46', 'news+0@19:00']
+
+19:00:43 official Keaton Wagler (LAC) q->in | LAC @ CLE tip 20:10 team ok True | played 21 min
+    official: 15:00 Questionable, 19:00 Available
+    pulls: ['news+0@19:00', 'news+3@19:03', 'news+10@19:10', 'news+0@19:45']
+
+19:00:43 official Zion Williamson (NO) in->out | LAL @ NO tip 01:10 team ok True | played 0 min
+    official: 19:00 Out
+    pulls: ['news+0@19:00', 'news+3@19:03', 'news+10@19:10', 'news+0@23:15']
+
+19:45:43 official Darius Garland (LAC) q->in | LAC @ CLE tip 20:10 team ok True | played 28 min
+    official: 15:00 Questionable, 19:45 Available
+    pulls: ['news+0@19:45', 'news+3@19:48', 'news+10@19:55', 'close@20:05']
+
+20:00:43 official OG Anunoby (NY) in->out | NY @ PHX tip 02:10 team ok True | played 0 min
+    official: 20:00 Out
+    pulls: ['news+0@20:00', 'news+3@20:03', 'news+10@20:10', 'news+0@00:00']
+
+20:00:43 official Landry Shamet (NY) in->out | NY @ PHX tip 02:10 team ok True | played 0 min
+    official: 20:00 Out
+    pulls: ['news+0@20:00', 'news+3@20:03', 'news+10@20:10', 'news+0@00:00']
+
+23:15:54 espn     Walker Kessler (LAL) q->out | LAL @ NO tip 01:10 team ok True | played 0 min
+    official: 19:15 Questionable, 23:15 Out
+    pulls: ['news+0@23:15', 'news+3@23:18', 'news+10@23:25', 'news+0@00:15']
+
+00:00:54 official Jalen Brunson (NY) q->in | NY @ PHX tip 02:11 team ok True | played 37 min
+    official: 20:00 Questionable, 00:00 Available
+    pulls: ['news+0@00:00', 'news+3@00:03', 'news+10@00:10', 'news+0@01:16']
+
+00:15:54 official Herbert Jones (NO) q->out | LAL @ NO tip 01:10 team ok True | played 0 min
+    official: 19:00 Questionable, 00:15 Out
+    pulls: ['news+0@00:15', 'news+3@00:18', 'news+10@00:25', 'news+0@00:46']
+
+00:15:54 official Michael Porter Jr. (NO) q->out | LAL @ NO tip 01:10 team ok True | played 0 min
+    official: 19:00 Questionable, 00:15 Out
+    pulls: ['news+0@00:15', 'news+3@00:18', 'news+10@00:25', 'news+0@00:46']
+
+00:46:00 official Saddiq Bey (NO) q->in | LAL @ NO tip 01:10 team ok True | played 31 min
+    official: 19:00 Questionable, 00:45 Available
+    pulls: ['news+0@00:46', 'news+3@00:49', 'news+10@00:56', 'close@01:05']
+
+01:16:00 official Dejounte Murray (PHX) q->out | NY @ PHX tip 02:11 team ok True | played 0 min
+    official: 00:15 Questionable, 01:15 Out
+    pulls: ['news+0@01:16', 'news+3@01:19', 'news+10@01:26', 'close@02:05']
+
+regulars whose official class changed or who were first listed Out / Available during the day, with no event:
+   ('Dillon Brooks', 'PHX', 31.0, False) 20:15 Out | played 0

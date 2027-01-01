@@ -1,0 +1,66 @@
+r1_ht2 SA @ CHA (Halftime, 55-58) nan min left
+r2_ht LAC @ CLE (Halftime, 63-65) nan min left
+r2_ht MIL @ ATL (Halftime, 46-56) nan min left
+r2_ht ORL @ IND (Halftime, 61-46) nan min left
+r3_ht DEN @ MIN (Halftime, 53-53) nan min left
+r4_ht BKN @ SAC (Halftime, 66-52) nan min left
+r5_ht LAL @ NO (Halftime, 69-59) nan min left
+r5_ht MIA @ OKC (0.0 - 2nd, 54-56) nan min left
+r6_ht NY @ PHX (Halftime, 52-71) nan min left
+
+9 games, 369 lines, 361 not stale
+Brier model 0.2537 DK 0.2422; claimed model 0.476 DK 0.492 actual 0.493
+  BKN @ SAC  n  40 model 0.2455 DK 0.2345 DK better
+  DEN @ MIN  n  42 model 0.2933 DK 0.2558 DK better
+  LAC @ CLE  n  43 model 0.2554 DK 0.2456 DK better
+  LAL @ NO   n  27 model 0.2679 DK 0.2708 model better
+  MIA @ OKC  n  36 model 0.2590 DK 0.2456 DK better
+  MIL @ ATL  n  50 model 0.2848 DK 0.2470 DK better
+  NY @ PHX   n  40 model 0.2229 DK 0.2235 model better
+  ORL @ IND  n  43 model 0.2501 DK 0.2396 DK better
+  SA @ CHA   n  40 model 0.2003 DK 0.2253 model better
+  weight 0.00: Brier 0.2422
+  weight 0.10: Brier 0.2425
+  weight 0.20: Brier 0.2430
+  weight 0.30: Brier 0.2437
+  weight 0.50: Brier 0.2457
+  model under 40%: n 105, model 0.333, DK 0.437, hit 0.400
+
+10%+ edge overs: 24, 12-12, units -1.58
+10%+ edge unders: 37, 21-16, units +2.60
+
+playbook overs (coded): 4, 2-2, units -0.18
+  file     gname         player stat  line  over  under  now  need  exp_left  final  model_over  dk_over  edge_over  team_lead  mins  final_min  stake_010  stake_020
+r1_ht2  SA @ CHA  Grayson Allen  pts  16.5  -115   -115 11.0   6.0       8.1   18.0       0.737 0.500000      0.202        3.0  14.0       29.0          0          3
+r1_ht2  SA @ CHA Stephon Castle  pts  25.5  -105   -125 17.0   9.0      10.9   28.0       0.660 0.479695      0.148       -3.0  16.0       35.0          0          1
+ r2_ht LAC @ CLE    Brook Lopez  pts  14.5   100   -130  9.0   6.0       7.4    9.0       0.671 0.469388      0.171       -2.0  13.0       18.0          0          2
+ r2_ht LAC @ CLE    Sam Merrill  reb   6.5   100   -130  5.0   2.0       2.5    6.0       0.664 0.469388      0.164        2.0  15.0       31.0          0          2
+
+props anyway (fail only the score filter): 8, 3-5, units -2.26
+ file     gname            player stat  line  over  now  need  exp_left  final  model_over  edge_over  team_lead    filt  over_profit  stake_010  stake_020  final_min
+r2_ht ORL @ IND  Tristan da Silva  pts  11.5   110  6.0   6.0       7.0   11.0       0.633      0.156       15.0   up 6+    -1.000000          0          2       27.0
+r2_ht ORL @ IND     Aaron Nesmith  pts  20.5   100 14.0   7.0       8.7   20.0       0.676      0.176      -15.0 down 6+    -1.000000          0          3       25.0
+r2_ht ORL @ IND Wendell Carter Jr  pts  11.5  -105  7.0   5.0       6.0   16.0       0.651      0.139       15.0   up 6+     0.952381          0          0       25.0
+r4_ht BKN @ SAC   Trey Murphy III  pts  24.5  -105 17.0   8.0      10.4   23.0       0.714      0.202       14.0   up 6+    -1.000000          0          4       31.0
+r4_ht BKN @ SAC  Domantas Sabonis  pts  12.5  -115  8.0   5.0       6.9    8.0       0.739      0.204      -14.0 down 6+    -1.000000          0          3       15.0
+r5_ht  LAL @ NO       Luka Doncic  pts  39.5  -120 24.0  16.0      20.0   36.0       0.694      0.148       10.0   up 6+    -1.000000          0          0       37.0
+r5_ht  LAL @ NO     Austin Reaves  pts  28.5  -105 17.0  12.0      14.0   33.0       0.632      0.120       10.0   up 6+     0.952381          0          0       37.0
+r6_ht  NY @ PHX      Devin Booker  pts  33.5  -120 21.0  13.0      16.1   37.0       0.685      0.139       19.0   up 6+     0.833333          0          0       37.0
+  down 6+: 2, 0-2, units -2.00
+  up 6+: 6, 3-3, units -0.26
+
+rest of game / projection (not stale, one per player-stat)
+  3pm: n 95, actual 85 / projected 87.5 = 0.97
+  ast: n 63, actual 130 / projected 127.3 = 1.02
+  pts: n 112, actual 826 / projected 807.2 = 1.02
+  reb: n 91, actual 215 / projected 246.0 = 0.87
+minutes left, starter=0: n 30, bias +0.5, MAE 2.2
+minutes left, starter=1: n 87, bias -1.0, MAE 2.8
+
+pooled Dec 16-31 (no NBA Dec 24): 4509 lines
+  weight 0.00: Brier 0.24330
+  weight 0.10: Brier 0.24300
+  weight 0.20: Brier 0.24293
+  weight 0.30: Brier 0.24310
+  best weight (0.05 grid): 0.20 (0.24293)
+  model under 40%: n 1444, model 0.329, DK 0.446, hit 0.420

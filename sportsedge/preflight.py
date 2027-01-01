@@ -721,15 +721,15 @@ def minutes_limit(player: str, text: str) -> tuple[str, str] | None:
     """("limit" | "monitored", the sentence) when a player's own note says his minutes are limited. A sentence that says
     there is no limit, or that is about another player ("Caleb Wilson (hand) ... under a minutes restriction" in
     Essengue's note), doesn't count."""
-    last = _norm(str(player).replace(" Jr.", "").replace(" Jr", "").split()[-1])
+    mine = set(_norm(player).split())       # MISTAKES #90: ESPN writes "Murphy (ankle)"; "III" used to be read as his last name
     for kind, pat in (("limit", LIMIT_RE), ("monitored", MONITORED_RE)):
         for sent in re.split(r"(?<=[a-z\d)]\.)\s+", str(text)):
             for m in re.finditer(pat, sent, re.I):
                 before, after = sent[:m.start()], sent[m.end():]
                 if re.search(_NO_LIMIT_BEFORE, before, re.I) or re.search(_NO_LIMIT_AFTER, after, re.I):
                     continue
-                named = re.findall(r"([A-Z][\w'.-]+)(?: Jr\.?)? \([a-z ]+\)", before)
-                if named and _norm(named[-1]) != last:
+                named = re.findall(r"([A-Z][\w'.-]+)(?: (?:Jr\.?|Sr\.?|II|III|IV))? \([a-z ]+\)", before)
+                if named and _norm(named[-1]) not in mine:
                     continue
                 return kind, sent.strip()
     return None
