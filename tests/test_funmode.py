@@ -128,3 +128,23 @@ def test_unfiled_injury_report_holds_a_side():
     held = 'WARN: no official injury report yet from NY or PHX: "not listed" proves nothing | PASS: if overridden: caution only'
     assert F.news_problem(held)
     assert not F.news_problem("BLOCK: rule: role player | PASS: if overridden: caution only")
+
+
+def test_select_looks_at_dk_again_before_logging_mistake91(capsys):
+    """Jan 1: Duncan Robinson U13.5 was -108 in the snapshot and -123 two minutes later. Fair 52.8% needs -111 or better."""
+    c = pd.concat([F.candidates(_cons(player="Duncan Robinson", stat="pts", line=13.5, over=-118, under=-108,
+                                      cons_over=0.4813, sharp_over=0.4621)),
+                   F.candidates(_cons(player="P Two", game="C @ D", cons_over=0.505))], ignore_index=True)
+    gate = c[["player", "stat", "side", "line"]].assign(reasons="")
+    two = pd.DataFrame([dict(player="P Two", stat="reb", line=5.5, over=102, under=-130)])
+
+    def dk(under, line=13.5):
+        rob = pd.DataFrame([dict(player="Duncan Robinson", stat="pts", line=line, over=-102, under=under)])
+        return lambda game: rob if game == "A @ B" else two
+
+    got = F.choose(F.confirm(c, 819.27, gate, dk(-123)), 819.27, gate)
+    assert [(g["player"], g["price"]) for g in got] == [("P Two", 102)]           # next side, at tonight's price
+    assert "DK was -108, now -123, worse than -111" in capsys.readouterr().out
+    assert F.choose(F.confirm(c, 819.27, gate, dk(-110)), 819.27, gate)[0]["price"] == -110     # moved, still fair
+    assert F.choose(F.confirm(c, 819.27, gate, dk(-108, 12.5)), 819.27, gate)[0]["player"] == "P Two"     # line moved
+    assert F.confirm(c, 819.27, gate, lambda game: pd.DataFrame()).empty          # DK has taken everything down

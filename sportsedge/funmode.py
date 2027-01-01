@@ -19,7 +19,7 @@ chance at the goal: with no edge, small bets can't get there, they just pay DK's
     python -m sportsedge.funmode status
     python -m sportsedge.funmode shortlist <day> [snapshot.csv]    # -> history/fun/<day>.csv
     python -m sportsedge.preflight <day> --csv history/fun/<day>.csv
-    python -m sportsedge.funmode select <day>                      # logs to history/challenge_bets.csv
+    python -m sportsedge.funmode select <day> ["Held Player" ...]  # looks at DK again, logs to history/challenge_bets.csv
 """
 from __future__ import annotations
 
@@ -138,6 +138,38 @@ def choose(c: pd.DataFrame, bank: float, gate: pd.DataFrame | None = None, n: in
     return out
 
 
+def dk_now(game: str) -> pd.DataFrame:
+    """DK's main prop lines for one game right now (4 credits)."""
+    from .sources import oddsapi as O
+    ids = [e["id"] for e in O.events()
+           if f"{O.TEAM_ABBR.get(e['away_team'])} @ {O.TEAM_ABBR.get(e['home_team'])}" == game]
+    return O.props(ids)[0] if ids else pd.DataFrame()
+
+
+def confirm(c: pd.DataFrame, bank: float, gate: pd.DataFrame, quotes=dk_now) -> pd.DataFrame:
+    """MISTAKES #91: the user places the bet by hand, so the price must still be up when it is logged. Looks at DK again
+    for the side `choose` would take: its price is refreshed, or the side is dropped and the next one is looked at."""
+    c = c.copy()
+    while True:
+        pick = choose(c, bank, gate)
+        if not pick:
+            return c
+        r = pick[0]
+        i = c[(c.player == r["player"]) & (c.stat == r["stat"]) & (c.side == r["side"]) & (c.line == r["line"])].index[0]
+        q = quotes(r["game"])
+        q = q[(q.player.map(_norm) == _norm(r["player"])) & (q.stat == r["stat"]) & (q.line == r["line"])] if len(q) else q
+        price = float(q[r["side"]].iloc[0]) if len(q) and pd.notna(q[r["side"]].iloc[0]) else np.nan
+        # the lower of the two reads, as in `candidates` (fair is their average when there are two)
+        low = min(r["books_fair"], 2 * r["fair"] - r["books_fair"]) if r["reads"] == 2 else r["fair"]
+        if (pd.notna(price) and PRICE_LO <= price <= PRICE_HI and r["fair"] - implied_prob(price) >= MIN_EDGE
+                and low - implied_prob(price) >= WORST_READ):
+            c.loc[i, ["price", "edge"]] = [price, round(r["fair"] - implied_prob(price), 4)]
+            return c
+        print(f"dropped {r['player']} {r['stat']} {r['side']} {r['line']}: DK was {r['price']:+.0f}, now "
+              + (f"{price:+.0f}, worse than {worst_price(r['fair']):+d}" if pd.notna(price) else "the line is gone"))
+        c = c.drop(index=i)
+
+
 def select(day: str, c: pd.DataFrame, gate: pd.DataFrame) -> pd.DataFrame:
     """Pick, size and log the day's bets in the Challenge ledger (once a day)."""
     df = challenge.load()
@@ -248,6 +280,10 @@ if __name__ == "__main__":
         if c.empty:
             sys.exit("no bets: no side qualifies on the shortlist")
         gate = pd.read_csv(config.HISTORY_DIR / "preflight" / f"{day}-extra-{day}.csv")
+        skip = [_norm(x) for x in sys.argv[3:] if not x.startswith("--")]        # sides the pick-auditor holds or drops
+        c = c[~c.player.map(_norm).isin(skip)]
+        if not (challenge.load().date == day).any():
+            c = confirm(c, status(day=day)["bankroll"], gate)
         new = select(day, c, gate)
         print(status(day=day))
         print(new[["id", "game", "player", "stat", "side", "line", "price", "stake", "status", "why"]].to_string(index=False)

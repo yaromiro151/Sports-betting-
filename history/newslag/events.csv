@@ -59,3 +59,8 @@ day,ts,source,game,event_id,commence,team,player,old,new,avg_min,fresh
 2026-12-31,2027-01-01T00:15:54Z,official,LAL @ NO,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,NO,Michael Porter Jr.,q,out,32.9,True
 2026-12-31,2027-01-01T00:46:00Z,official,LAL @ NO,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,NO,Saddiq Bey,q,in,28.4,True
 2026-12-31,2027-01-01T01:16:00Z,official,NY @ PHX,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,PHX,Dejounte Murray,q,out,27.2,True
+2027-01-01,2027-01-01T16:57:09Z,espn,SA @ WSH,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,WSH,Anthony Davis,out,in,34.6,True
+2027-01-01,2027-01-01T17:15:09Z,official,SA @ WSH,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,SA,Stephon Castle,in,out,32.5,True
+2027-01-01,2027-01-01T17:15:09Z,official,SA @ WSH,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,SA,Julian Champagnie,in,out,32.0,True
+2027-01-01,2027-01-01T18:00:09Z,official,LAC @ TOR,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,LAC,Baba Miller,q,out,21.0,True
+2027-01-01,2027-01-01T18:00:09Z,official,LAC @ TOR,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,LAC,Darius Garland,in,out,31.2,True

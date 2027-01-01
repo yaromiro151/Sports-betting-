@@ -14,7 +14,9 @@ months or lose it all". It started at $443.34. It replaces step 5 and the Rules 
 - **Still checked:** preflight and the pick-auditor. A news or role problem (INFORMATION BLOCK or WAIT) drops the pick;
   caution-only BLOCKs about the model don't apply.
 - **Steps:** grade, then `consensus nba`, `newsfeed snapshot`, `funmode shortlist <day>`, `preflight <day> --csv
-  history/fun/<day>.csv`, `funmode select <day>`, auditor, dashboard, message with the lowest price to accept.
+  history/fun/<day>.csv`, `funmode select <day>` (it looks at DK again first: a price or line that has moved past the lowest
+  price to accept drops the side, MISTAKES #91), auditor, dashboard, message with the lowest price to accept. If the auditor
+  holds or drops the side, take its row off the ledger and run `funmode select <day> "<player>"` for the next one.
 - **Grade it when the game ends** (Dec 30: the user had to ask why a won bet wasn't in the account yet). `funmode select`
   prints a `send_later` time, tip + 2h20. Then run `funmode final <day>` in the background: it waits for the final and grades.
   Update the dashboard bet and day rows, commit, and tell the user the result and balance.
