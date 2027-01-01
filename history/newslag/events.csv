@@ -55,3 +55,5 @@ day,ts,source,game,event_id,commence,team,player,old,new,avg_min,fresh
 2026-12-31,2026-12-31T20:00:43Z,official,NY @ PHX,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:10:00Z,NY,Landry Shamet,in,out,28.1,True
 2026-12-31,2026-12-31T23:15:54Z,espn,LAL @ NO,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,LAL,Walker Kessler,q,out,34.0,True
 2026-12-31,2027-01-01T00:00:54Z,official,NY @ PHX,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,NY,Jalen Brunson,q,in,37.5,True
+2026-12-31,2027-01-01T00:15:54Z,official,LAL @ NO,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,NO,Herbert Jones,q,out,23.2,True
+2026-12-31,2027-01-01T00:15:54Z,official,LAL @ NO,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,NO,Michael Porter Jr.,q,out,32.9,True
