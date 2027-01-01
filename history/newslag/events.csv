@@ -68,3 +68,6 @@ day,ts,source,game,event_id,commence,team,player,old,new,avg_min,fresh
 2027-01-01,2027-01-01T19:15:14Z,official,BOS @ UTAH,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,BOS,Mitchell Robinson,q,out,20.5,True
 2027-01-01,2027-01-01T21:00:23Z,official,SA @ WSH,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,WSH,Alex Sarr,q,in,30.0,True
 2027-01-01,2027-01-01T21:00:23Z,official,SA @ WSH,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,WSH,Will Riley,q,out,24.0,True
+2027-01-01,2027-01-01T23:00:34Z,official,LAC @ TOR,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,TOR,Immanuel Quickley,q,in,32.5,True
+2027-01-01,2027-01-01T23:00:34Z,official,LAC @ TOR,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,TOR,Jakob Poeltl,q,out,29.5,True
+2027-01-01,2027-01-01T23:00:34Z,official,PHI @ MIL,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,MIL,Ryan Rollins,q,out,29.0,False
