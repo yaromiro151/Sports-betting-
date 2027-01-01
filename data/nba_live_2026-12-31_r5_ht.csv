@@ -1,0 +1,65 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,foul3_late,period,starter,team_lead
+False,"LAL @ NO (Halftime, 69-59)",Luka Doncic,LAL,ast,10.5,-166,130,7.0,19.0,18.7,4.0,4.5,0.583,-0.041,-0.018,False,False,1.25,False,1.0,False,2,1,10.0
+False,"LAL @ NO (Halftime, 69-59)",Austin Reaves,LAL,ast,6.5,105,-135,4.0,18.0,18.3,3.0,2.8,0.501,0.013,-0.075,False,False,1.33,False,0.0,False,2,1,10.0
+False,"LAL @ NO (Halftime, 69-59)",Jeremiah Fears,NO,ast,4.5,-160,124,2.0,20.0,18.3,3.0,2.4,0.408,-0.207,0.145,False,False,1.25,False,1.0,False,2,1,-10.0
+False,"LAL @ NO (Halftime, 69-59)",Derik Queen,NO,ast,3.5,-145,114,2.0,17.0,13.5,2.0,1.3,0.372,-0.219,0.16,False,True,1.15,False,2.0,False,2,1,-10.0
+False,"LAL @ NO (Halftime, 69-59)",Luka Doncic,LAL,pts,39.5,-120,-110,24.0,19.0,18.7,16.0,20.0,0.694,0.148,-0.217,False,False,1.25,False,1.0,False,2,1,10.0
+False,"LAL @ NO (Halftime, 69-59)",Jalen Green,NO,pts,31.5,100,-130,21.0,21.0,17.6,11.0,11.1,0.508,0.008,-0.074,False,False,1.99,True,1.0,False,2,1,-10.0
+False,"LAL @ NO (Halftime, 69-59)",Austin Reaves,LAL,pts,28.5,-105,-125,17.0,18.0,18.3,12.0,14.0,0.632,0.12,-0.188,False,False,1.33,False,0.0,False,2,1,10.0
+False,"LAL @ NO (Halftime, 69-59)",Jeremiah Fears,NO,pts,20.5,-125,-105,12.0,20.0,18.3,9.0,9.4,0.537,-0.019,-0.049,False,False,1.25,False,1.0,False,2,1,-10.0
+False,"LAL @ NO (Halftime, 69-59)",Derik Queen,NO,pts,16.5,-125,-105,10.0,17.0,13.5,7.0,7.2,0.53,-0.026,-0.042,False,True,1.15,False,2.0,False,2,1,-10.0
+False,"LAL @ NO (Halftime, 69-59)",Jake LaRavia,LAL,pts,16.5,105,-135,13.0,13.0,13.2,4.0,5.3,0.715,0.227,-0.289,False,False,3.66,True,1.0,False,2,1,10.0
+False,"LAL @ NO (Halftime, 69-59)",Saddiq Bey,NO,pts,11.5,-120,-110,5.0,13.0,12.6,7.0,6.0,0.396,-0.149,0.08,False,True,1.0,False,2.0,False,2,0,-10.0
+False,"LAL @ NO (Halftime, 69-59)",Quentin Grimes,LAL,pts,8.5,-120,-110,3.0,17.0,15.3,6.0,5.9,0.509,-0.036,-0.033,False,True,1.0,False,1.0,False,2,0,10.0
+False,"LAL @ NO (Halftime, 69-59)",Bryce McGowens,NO,pts,5.5,-115,-115,1.0,16.0,12.0,5.0,3.7,0.312,-0.223,0.153,False,True,1.0,False,2.0,False,2,1,-10.0
+True,"LAL @ NO (Halftime, 69-59)",Trendon Watford,NO,pts,3.5,-125,-105,0.0,11.0,9.9,4.0,2.6,0.263,-0.292,0.225,False,True,1.0,False,1.0,False,2,1,-10.0
+False,"LAL @ NO (Halftime, 69-59)",Derik Queen,NO,reb,9.5,114,-145,5.0,17.0,13.5,5.0,4.1,0.383,-0.085,0.026,False,True,1.15,False,2.0,False,2,1,-10.0
+False,"LAL @ NO (Halftime, 69-59)",Luka Doncic,LAL,reb,7.5,130,-166,4.0,19.0,18.7,4.0,3.3,0.413,-0.022,-0.037,False,False,1.25,False,1.0,False,2,1,10.0
+False,"LAL @ NO (Halftime, 69-59)",Trendon Watford,NO,reb,5.5,-160,124,4.0,11.0,9.9,2.0,2.2,0.614,-0.002,-0.06,False,True,1.0,False,1.0,False,2,1,-10.0
+False,"LAL @ NO (Halftime, 69-59)",Bryce McGowens,NO,reb,4.5,165,-215,3.0,16.0,12.0,2.0,1.4,0.412,0.035,-0.095,False,True,1.0,False,2.0,False,2,1,-10.0
+False,"LAL @ NO (Halftime, 69-59)",Saddiq Bey,NO,reb,3.5,-188,145,2.0,13.0,12.6,2.0,1.8,0.527,-0.126,0.065,False,True,1.0,False,2.0,False,2,0,-10.0
+False,"LAL @ NO (Halftime, 69-59)",Jeremiah Fears,NO,reb,3.5,120,-154,1.0,20.0,18.3,3.0,2.0,0.311,-0.143,0.082,False,False,1.25,False,1.0,False,2,1,-10.0
+False,"LAL @ NO (Halftime, 69-59)",Jalen Green,NO,reb,2.5,-145,114,1.0,21.0,17.6,2.0,1.6,0.453,-0.139,0.08,False,False,1.99,True,1.0,False,2,1,-10.0
+False,"LAL @ NO (Halftime, 69-59)",Matisse Thybulle,LAL,reb,2.5,154,-200,1.0,10.0,11.4,2.0,1.1,0.297,-0.097,0.036,True,False,1.0,False,1.0,False,2,1,10.0
+False,"LAL @ NO (Halftime, 69-59)",Luka Doncic,LAL,3pm,4.5,-180,140,3.0,19.0,18.7,2.0,2.4,0.599,-0.044,-0.015,True,False,1.25,False,1.0,False,2,1,10.0
+False,"LAL @ NO (Halftime, 69-59)",Jalen Green,NO,3pm,3.5,-188,145,3.0,21.0,17.6,1.0,1.2,0.635,-0.018,-0.043,False,False,1.99,True,1.0,False,2,1,-10.0
+False,"LAL @ NO (Halftime, 69-59)",Austin Reaves,LAL,3pm,3.5,175,-230,2.0,18.0,18.3,2.0,1.3,0.355,-0.009,-0.052,True,False,1.33,False,0.0,False,2,1,10.0
+False,"LAL @ NO (Halftime, 69-59)",Saddiq Bey,NO,3pm,0.5,-188,145,0.0,13.0,12.6,1.0,0.7,0.458,-0.195,0.134,False,True,1.0,False,2.0,False,2,0,-10.0
+False,"LAL @ NO (Halftime, 69-59)",Quentin Grimes,LAL,3pm,0.5,-175,135,0.0,17.0,15.3,1.0,0.8,0.501,-0.135,0.074,True,True,1.0,False,1.0,False,2,0,10.0
+False,"LAL @ NO (Halftime, 69-59)",Jeremiah Fears,NO,3pm,0.5,105,-135,0.0,20.0,18.3,1.0,0.4,0.319,-0.169,0.107,False,False,1.25,False,1.0,False,2,1,-10.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Shai Gilgeous-Alexander,OKC,ast,8.5,-145,114,6.0,17.0,18.0,3.0,3.5,0.604,0.012,-0.071,False,False,0.79,False,2.0,False,2,1,2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Davion Mitchell,MIA,ast,6.5,-135,105,3.0,17.0,17.4,4.0,3.5,0.442,-0.133,0.07,False,False,1.0,False,2.0,False,2,1,-2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Giannis Antetokounmpo,MIA,ast,6.5,110,-140,4.0,17.0,16.7,3.0,2.7,0.478,0.002,-0.061,False,False,0.85,False,2.0,False,2,1,-2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Isaiah Hartenstein,OKC,ast,3.5,130,-166,2.0,13.0,13.6,2.0,1.6,0.462,0.027,-0.086,False,False,1.0,False,3.0,True,2,1,2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Bam Adebayo,MIA,ast,2.5,-115,-115,1.0,16.0,16.7,2.0,1.4,0.388,-0.147,0.077,False,False,1.5,False,0.0,False,2,1,-2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Alex Caruso,OKC,ast,2.5,114,-145,1.0,14.0,13.2,2.0,1.4,0.4,-0.068,0.008,False,True,1.0,False,0.0,False,2,1,2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Shai Gilgeous-Alexander,OKC,pts,29.5,-120,-110,12.0,17.0,18.0,18.0,15.4,0.334,-0.211,0.142,False,False,0.79,False,2.0,False,2,1,2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Giannis Antetokounmpo,MIA,pts,25.5,-105,-125,12.0,17.0,16.7,14.0,13.5,0.455,-0.057,-0.011,False,False,0.85,False,2.0,False,2,1,-2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Bam Adebayo,MIA,pts,23.5,-130,100,14.0,16.0,16.7,10.0,10.8,0.565,-0.0,-0.065,False,False,1.5,False,0.0,False,2,1,-2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Jared McCain,OKC,pts,17.5,-115,-115,9.0,15.0,15.8,9.0,9.0,0.501,-0.034,-0.036,False,True,1.0,False,1.0,False,2,1,2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Bennett Stirtz,OKC,pts,12.5,-125,-105,9.0,14.0,12.5,4.0,5.8,0.764,0.209,-0.276,False,True,1.0,False,0.0,False,2,0,2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Aday Mara,OKC,pts,12.5,-105,-125,6.0,15.0,14.6,7.0,6.8,0.485,-0.027,-0.04,False,True,1.0,False,1.0,False,2,1,2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Klay Thompson,MIA,pts,12.5,105,-135,6.0,14.0,13.4,7.0,7.2,0.535,0.047,-0.109,False,False,1.0,False,0.0,False,2,1,-2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Davion Mitchell,MIA,pts,11.5,-120,-110,5.0,17.0,17.4,7.0,6.8,0.494,-0.051,-0.018,False,False,1.0,False,2.0,False,2,1,-2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Pelle Larsson,MIA,pts,9.5,-105,-125,5.0,16.0,14.0,5.0,5.4,0.577,0.065,-0.132,False,True,1.0,False,1.0,False,2,0,-2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Ryan Conwell,MIA,pts,8.5,-140,110,6.0,9.0,8.5,3.0,3.7,0.675,0.091,-0.151,False,True,1.0,False,1.0,False,2,0,-2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Alex Caruso,OKC,pts,7.5,-120,-110,3.0,14.0,13.2,5.0,4.8,0.495,-0.05,-0.019,False,True,1.0,False,0.0,False,2,1,2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Isaiah Hartenstein,OKC,pts,3.5,-140,110,0.0,13.0,13.6,4.0,3.6,0.458,-0.126,0.066,False,False,1.0,False,3.0,True,2,1,2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Giannis Antetokounmpo,MIA,reb,14.5,114,-145,8.0,17.0,16.7,7.0,6.5,0.448,-0.019,-0.04,False,False,0.85,False,2.0,False,2,1,-2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Aday Mara,OKC,reb,7.5,-115,-115,3.0,15.0,14.6,5.0,3.9,0.36,-0.175,0.105,False,True,1.0,False,1.0,False,2,1,2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Bam Adebayo,MIA,reb,6.5,110,-140,2.0,16.0,16.7,5.0,3.5,0.284,-0.193,0.133,False,False,1.5,False,0.0,False,2,1,-2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Jared McCain,OKC,reb,5.5,-145,114,4.0,15.0,15.8,2.0,2.2,0.615,0.024,-0.083,False,True,1.0,False,1.0,False,2,1,2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Isaiah Hartenstein,OKC,reb,5.5,-115,-115,1.0,13.0,13.6,5.0,4.1,0.385,-0.15,0.08,False,False,1.0,False,3.0,True,2,1,2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Alex Caruso,OKC,reb,2.5,-140,110,1.0,14.0,13.2,2.0,1.7,0.495,-0.088,0.028,False,True,1.0,False,0.0,False,2,1,2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Davion Mitchell,MIA,reb,2.5,120,-154,1.0,17.0,17.4,2.0,1.2,0.317,-0.138,0.077,False,False,1.0,False,2.0,False,2,1,-2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Jared McCain,OKC,3pm,4.5,120,-154,3.0,15.0,15.8,2.0,1.6,0.442,-0.013,-0.048,False,True,1.0,False,1.0,False,2,1,2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Klay Thompson,MIA,3pm,3.5,-125,-105,2.0,14.0,13.4,2.0,1.8,0.468,-0.087,0.019,False,False,1.0,False,0.0,False,2,1,-2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Bam Adebayo,MIA,3pm,2.5,-110,-120,2.0,16.0,16.7,1.0,0.8,0.492,-0.032,-0.037,False,False,1.5,False,0.0,False,2,1,-2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Shai Gilgeous-Alexander,OKC,3pm,1.5,-188,145,1.0,17.0,18.0,1.0,1.0,0.589,-0.064,0.003,False,False,0.79,False,2.0,False,2,1,2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Bennett Stirtz,OKC,3pm,1.5,-160,124,1.0,14.0,12.5,1.0,1.0,0.581,-0.034,-0.028,False,True,1.0,False,0.0,False,2,0,2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Alex Caruso,OKC,3pm,1.5,-135,105,1.0,14.0,13.2,1.0,0.8,0.511,-0.063,0.001,False,True,1.0,False,0.0,False,2,1,2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Ryan Conwell,MIA,3pm,1.5,105,-135,1.0,9.0,8.5,1.0,0.8,0.487,-0.001,-0.062,False,True,1.0,False,1.0,False,2,0,-2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Pelle Larsson,MIA,3pm,1.5,145,-188,1.0,16.0,14.0,1.0,0.6,0.427,0.019,-0.08,False,True,1.0,False,1.0,False,2,0,-2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Davion Mitchell,MIA,3pm,0.5,-160,124,0.0,17.0,17.4,1.0,0.7,0.46,-0.155,0.093,False,False,1.0,False,2.0,False,2,1,-2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Giannis Antetokounmpo,MIA,3pm,0.5,210,-280,0.0,17.0,16.7,1.0,0.3,0.218,-0.105,0.046,False,False,0.85,False,2.0,False,2,1,-2.0
+False,"MIA @ OKC (0.0 - 2nd, 54-56)",Isaiah Hartenstein,OKC,3pm,0.5,600,-1050,0.0,13.0,13.6,1.0,0.1,0.094,-0.049,-0.007,False,False,1.0,False,3.0,True,2,1,2.0
