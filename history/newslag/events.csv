@@ -74,3 +74,4 @@ day,ts,source,game,event_id,commence,team,player,old,new,avg_min,fresh
 2027-01-01,2027-01-01T23:30:34Z,official,PHI @ MIL,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,PHI,Kentavious Caldwell-Pope,q,out,23.1,True
 2027-01-01,2027-01-01T23:30:34Z,official,PHI @ MIL,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,PHI,VJ Edgecombe,q,out,33.9,True
 2027-01-01,2027-01-02T00:02:34Z,espn,DAL @ HOU,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,HOU,Tari Eason,q,in,25.5,False
+2027-01-01,2027-01-02T00:15:34Z,official,DAL @ HOU,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,HOU,Marcus Smart,q,out,22.5,True
