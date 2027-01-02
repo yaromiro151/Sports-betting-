@@ -1,0 +1,41 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,foul3_late,period,starter,team_lead
+False,"DAL @ HOU (Halftime, 64-47)",Kevin Durant,HOU,ast,5.5,-120,-110,4.0,17.0,17.3,2.0,2.3,0.625,0.079,-0.149,False,False,1.0,False,0.0,False,2,1,-17.0
+False,"DAL @ HOU (Halftime, 64-47)",Fred VanVleet,HOU,ast,5.5,100,-130,3.0,17.0,16.2,3.0,2.7,0.468,-0.032,-0.033,False,False,1.0,False,2.0,False,2,1,-17.0
+False,"DAL @ HOU (Halftime, 64-47)",Alperen Sengun,HOU,ast,5.5,105,-135,2.0,18.0,18.3,4.0,3.0,0.353,-0.135,0.072,False,False,1.14,False,2.0,False,2,1,-17.0
+False,"DAL @ HOU (Halftime, 64-47)",Santi Aldama,DAL,ast,5.5,175,-230,4.0,15.0,12.7,2.0,1.4,0.378,0.014,-0.075,True,True,2.17,True,0.0,False,2,0,17.0
+False,"DAL @ HOU (Halftime, 64-47)",Morez Johnson Jr.,DAL,ast,3.5,-230,175,3.0,14.0,13.8,1.0,1.4,0.714,0.017,-0.077,True,True,1.0,False,2.0,False,2,1,17.0
+False,"DAL @ HOU (Halftime, 64-47)",Amen Thompson,HOU,ast,2.5,-175,135,1.0,18.0,17.8,2.0,1.4,0.393,-0.243,0.181,False,False,1.1,False,0.0,False,2,1,-17.0
+False,"DAL @ HOU (Halftime, 64-47)",Naji Marshall,DAL,ast,2.5,-115,-115,1.0,12.0,11.5,2.0,1.2,0.332,-0.203,0.133,True,True,1.0,False,0.0,False,2,1,17.0
+False,"DAL @ HOU (Halftime, 64-47)",Alperen Sengun,HOU,pts,25.5,-110,-120,14.0,18.0,18.3,12.0,12.9,0.56,0.037,-0.106,False,False,1.14,False,2.0,False,2,1,-17.0
+False,"DAL @ HOU (Halftime, 64-47)",Santi Aldama,DAL,pts,21.5,-115,-115,15.0,15.0,12.7,7.0,7.2,0.537,0.002,-0.072,False,True,2.17,True,0.0,False,2,0,17.0
+False,"DAL @ HOU (Halftime, 64-47)",Amen Thompson,HOU,pts,18.5,100,-130,10.0,18.0,17.8,9.0,9.2,0.519,0.019,-0.084,False,False,1.1,False,0.0,False,2,1,-17.0
+False,"DAL @ HOU (Halftime, 64-47)",Kevin Durant,HOU,pts,17.5,100,-130,7.0,17.0,17.3,11.0,10.2,0.429,-0.071,0.006,False,False,1.0,False,0.0,False,2,1,-17.0
+False,"DAL @ HOU (Halftime, 64-47)",Zaccharie Risacher,DAL,pts,15.5,-125,-105,10.0,17.0,15.4,6.0,6.7,0.602,0.046,-0.114,False,True,1.5,True,1.0,False,2,1,17.0
+False,"DAL @ HOU (Halftime, 64-47)",Jabari Smith Jr,HOU,pts,11.5,-135,105,5.0,16.0,15.9,7.0,7.1,0.527,-0.047,-0.015,False,False,1.0,False,1.0,False,2,1,-17.0
+True,"DAL @ HOU (Halftime, 64-47)",Naji Marshall,DAL,pts,10.5,-120,-110,4.0,12.0,11.5,7.0,5.1,0.274,-0.271,0.202,False,True,1.0,False,0.0,False,2,1,17.0
+False,"DAL @ HOU (Halftime, 64-47)",Tari Eason,HOU,pts,7.5,-130,100,3.0,12.0,11.7,5.0,4.8,0.497,-0.068,0.003,False,True,1.0,False,1.0,False,2,0,-17.0
+True,"DAL @ HOU (Halftime, 64-47)",Moussa Cisse,DAL,pts,7.5,-110,-120,4.0,15.0,8.4,4.0,2.0,0.155,-0.369,0.3,False,True,1.0,False,1.0,False,2,1,17.0
+False,"DAL @ HOU (Halftime, 64-47)",Fred VanVleet,HOU,pts,7.5,-105,-125,2.0,17.0,16.2,6.0,5.5,0.456,-0.056,-0.012,False,False,1.0,False,2.0,False,2,1,-17.0
+False,"DAL @ HOU (Halftime, 64-47)",Morez Johnson Jr.,DAL,pts,6.5,-125,-105,2.0,14.0,13.8,5.0,4.5,0.447,-0.109,0.041,False,True,1.0,False,2.0,False,2,1,17.0
+False,"DAL @ HOU (Halftime, 64-47)",Max Christie,DAL,pts,6.5,-110,-120,3.0,7.0,7.8,4.0,3.0,0.353,-0.171,0.101,False,True,1.0,False,0.0,False,2,0,17.0
+False,"DAL @ HOU (Halftime, 64-47)",Reed Sheppard,HOU,pts,5.5,105,-135,2.0,8.0,8.6,4.0,3.8,0.507,0.019,-0.081,False,True,1.0,False,1.0,False,2,0,-17.0
+False,"DAL @ HOU (Halftime, 64-47)",Moussa Cisse,DAL,reb,10.5,-110,-120,7.0,15.0,8.4,4.0,2.9,0.339,-0.185,0.116,False,True,1.0,False,1.0,False,2,1,17.0
+False,"DAL @ HOU (Halftime, 64-47)",Alperen Sengun,HOU,reb,8.5,-105,-125,4.0,18.0,18.3,5.0,4.5,0.443,-0.069,0.001,False,False,1.14,False,2.0,False,2,1,-17.0
+False,"DAL @ HOU (Halftime, 64-47)",Morez Johnson Jr.,DAL,reb,8.5,105,-135,5.0,14.0,13.8,4.0,3.8,0.497,0.009,-0.071,False,True,1.0,False,2.0,False,2,1,17.0
+False,"DAL @ HOU (Halftime, 64-47)",Santi Aldama,DAL,reb,7.5,-130,100,5.0,15.0,12.7,3.0,2.9,0.517,-0.049,-0.017,False,True,2.17,True,0.0,False,2,0,17.0
+False,"DAL @ HOU (Halftime, 64-47)",Zaccharie Risacher,DAL,reb,6.5,124,-160,4.0,17.0,15.4,3.0,2.8,0.509,0.062,-0.124,False,True,1.5,True,1.0,False,2,1,17.0
+False,"DAL @ HOU (Halftime, 64-47)",Jabari Smith Jr,HOU,reb,5.5,-160,124,3.0,16.0,15.9,3.0,2.9,0.521,-0.094,0.032,False,False,1.0,False,1.0,False,2,1,-17.0
+False,"DAL @ HOU (Halftime, 64-47)",Amen Thompson,HOU,reb,5.5,-120,-110,2.0,18.0,17.8,4.0,3.1,0.367,-0.178,0.109,False,False,1.1,False,0.0,False,2,1,-17.0
+False,"DAL @ HOU (Halftime, 64-47)",Tari Eason,HOU,reb,4.5,-130,100,2.0,12.0,11.7,3.0,2.5,0.435,-0.13,0.065,False,True,1.0,False,1.0,False,2,0,-17.0
+False,"DAL @ HOU (Halftime, 64-47)",Kevin Durant,HOU,reb,4.5,124,-160,2.0,17.0,17.3,3.0,2.2,0.372,-0.074,0.012,False,False,1.0,False,0.0,False,2,1,-17.0
+False,"DAL @ HOU (Halftime, 64-47)",Naji Marshall,DAL,reb,2.5,-115,-115,1.0,12.0,11.5,2.0,1.1,0.305,-0.23,0.16,True,True,1.0,False,0.0,False,2,1,17.0
+False,"DAL @ HOU (Halftime, 64-47)",Fred VanVleet,HOU,reb,2.5,135,-175,1.0,17.0,16.2,2.0,1.2,0.334,-0.092,0.03,False,False,1.0,False,2.0,False,2,1,-17.0
+False,"DAL @ HOU (Halftime, 64-47)",Kevin Durant,HOU,3pm,1.5,-160,124,1.0,17.0,17.3,1.0,0.8,0.499,-0.116,0.055,False,False,1.0,False,0.0,False,2,1,-17.0
+False,"DAL @ HOU (Halftime, 64-47)",Max Christie,DAL,3pm,1.5,-145,114,1.0,7.0,7.8,1.0,0.7,0.458,-0.133,0.074,True,True,1.0,False,0.0,False,2,0,17.0
+False,"DAL @ HOU (Halftime, 64-47)",Santi Aldama,DAL,3pm,1.5,-135,105,1.0,15.0,12.7,1.0,0.7,0.477,-0.098,0.036,True,True,2.17,True,0.0,False,2,0,17.0
+False,"DAL @ HOU (Halftime, 64-47)",Tari Eason,HOU,3pm,1.5,110,-140,1.0,12.0,11.7,1.0,0.6,0.429,-0.047,-0.012,False,True,1.0,False,1.0,False,2,0,-17.0
+False,"DAL @ HOU (Halftime, 64-47)",Fred VanVleet,HOU,3pm,1.5,160,-210,0.0,17.0,16.2,2.0,1.0,0.262,-0.123,0.061,False,False,1.0,False,2.0,False,2,1,-17.0
+False,"DAL @ HOU (Halftime, 64-47)",Jabari Smith Jr,HOU,3pm,0.5,-180,140,0.0,16.0,15.9,1.0,0.8,0.503,-0.139,0.08,False,False,1.0,False,1.0,False,2,1,-17.0
+False,"DAL @ HOU (Halftime, 64-47)",Reed Sheppard,HOU,3pm,0.5,-140,110,0.0,8.0,8.6,1.0,0.8,0.489,-0.094,0.035,False,True,1.0,False,1.0,False,2,0,-17.0
+False,"DAL @ HOU (Halftime, 64-47)",Zaccharie Risacher,DAL,3pm,0.5,-140,110,0.0,17.0,15.4,1.0,0.5,0.351,-0.233,0.173,True,True,1.5,True,1.0,False,2,1,17.0
+False,"DAL @ HOU (Halftime, 64-47)",Naji Marshall,DAL,3pm,0.5,-105,-125,0.0,12.0,11.5,1.0,0.4,0.303,-0.209,0.141,True,True,1.0,False,0.0,False,2,1,17.0
