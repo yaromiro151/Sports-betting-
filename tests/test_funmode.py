@@ -1,4 +1,5 @@
-"""Fun mode for the Challenge Account (user OK Dec 27): price-picked, one bet a day, 25% of the balance."""
+"""Fun mode for the Challenge Account (user OK Dec 27): one price-picked pregame bet a day, 15% of the balance (25%
+through Jan 1), plus up to two halftime overs at 5% (user OK Jan 1)."""
 import numpy as np
 import pandas as pd
 import pytest
@@ -12,11 +13,11 @@ def _cons(**kw):
     return pd.DataFrame([{**base, **kw}])
 
 
-def test_stake_is_a_quarter_and_never_more_than_the_goal_needs():
-    assert F.stake(443.34) == 111
+def test_stake_is_15_percent_and_never_more_than_the_goal_needs():
+    assert F.stake(614.27) == 92 and F.stake(614.27, f=F.HT_STAKE_F) == 31
     assert F.stake(1450, -110) == 55                      # wins exactly the last $50
     assert F.stake(1500) == 0 and F.stake(9) == 0
-    assert F.stake(12) == 3
+    assert F.stake(12) == 2 and F.stake(12, f=F.HT_STAKE_F) == 1
 
 
 def test_a_side_needs_a_fair_price_from_solid_reads():
@@ -36,7 +37,7 @@ def test_choose_takes_the_best_checked_side():
     gate = pd.DataFrame([dict(player="P One", reasons="BLOCK: x | PASS: if overridden: INFORMATION BLOCK, not caution (y).", **row),
                          dict(player="P Two", reasons="BLOCK: rule: low volume | PASS: if overridden: caution only (z)", **row)])
     got = F.choose(c, 443.34, gate)
-    assert [(g["player"], g["stake"]) for g in got] == [("P Two", 111)]        # One has news, Three was never checked
+    assert [(g["player"], g["stake"]) for g in got] == [("P Two", 67)]        # One has news, Three was never checked
     assert F.news_problem("WAIT: player is Questionable") and not F.news_problem("WARN: thin")
 
 
@@ -58,7 +59,7 @@ def test_select_logs_once_and_needs_graded_bets(tmp_path, monkeypatch):
     c = F.candidates(_cons())
     gate = pd.DataFrame([dict(player="P One", stat="reb", side="over", line=5.5, reasons="")])
     new = F.select("2026-12-27", c, gate)
-    assert len(new) == 1 and new.stake.iloc[0] == 125 and new.why.iloc[0].startswith("Fun mode")
+    assert len(new) == 1 and new.stake.iloc[0] == 75 and new.why.iloc[0].startswith("Fun mode")
     assert len(F.select("2026-12-27", c, gate)) == 1 and len(challenge.load()) == 1
     with pytest.raises(RuntimeError, match="grade the pending"):
         F.select("2026-12-28", c, gate)

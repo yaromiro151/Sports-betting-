@@ -600,3 +600,13 @@ _Last updated: Nov 25, 2026 (after grading Nov 24: 19 NBA bets, $749 staked, $2,
 - **Run `newsfeed snapshot` again before the evening tips** (free, no credits), so halftime checks don't read the afternoon's report.
 - **Fun mode looks at DraftKings twice (MISTAKES #91):** a side is logged only if its price is still good at a second look.
 - Unchanged: stakes, caps, weights, bet types, every BLOCK and WAIT, fun mode's rules.
+
+## Jan 1 (user OK, "Yes" to one pregame pick at 15% plus up to two halftime overs at 5% each): fun mode spreads its bets
+- **What changed, from Jan 2, Challenge Account only:** the pregame pick is 15% of the balance (was 25%). Up to two halftime overs a day
+  at 5% each, one per game, only on teams up 6-14 (`live.lead_caution`). Details and steps: CHALLENGE.md, "Halftime bets".
+- **The evidence:** 37-15, +32% (+12% to +55%) on new lines Dec 20 - Jan 1, at about 54% needed. Since they were first shown on Dec 30: 6-5,
+  +1%. The lead split was picked after seeing results, so no edge is claimed.
+- **Splitting the pregame money over two pregame picks was not done:** those have no edge, so it only lowers the chance of $1,500 (22% v 31%).
+- **Review after 30 graded halftime bets:** losing money = they stop (coded).
+- **Unchanged:** the model's own stake on these lines is still $0, the 100-line check goes on, and so do every BLOCK and WAIT, the model weight, the
+  regular picks' stakes and the bets in history/dk_bets.csv.

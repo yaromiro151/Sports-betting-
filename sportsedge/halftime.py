@@ -8,7 +8,11 @@
 
     python -m sportsedge.halftime NY,CHA,CHI,ORL --tag 7pm
 
-    python -m sportsedge.halftime watch CLE,BOS --tag clebos      # wait for the half, then the same run
+    python -m sportsedge.halftime watch CLE,BOS --tag clebos      # wait for the late 2nd quarter, then the same run
+    python -m sportsedge.halftime half CLE,BOS --tag clebos_ht    # wait for the actual half (one game per job), then run
+
+Fun mode may bet a caution line (5% of the Challenge balance, user OK Jan 1): only from a `half` snapshot, after the
+pick-auditor, through `python -m sportsedge.funmode halftime <day> <tag> <audit.csv>`, before the 3rd quarter starts.
 
 Coverage (MISTAKES #71, #73, #84): `plan <date>` lists the tip waves (one watcher per row, `start_from` = the earliest
 start that still lasts to the half), `watch <teams> --tag <tag>` is the watcher, `due <teams>` is a watcher's
@@ -142,6 +146,39 @@ def waves(board: pd.DataFrame) -> pd.DataFrame:
                          first_tip_watcher_covers=bool(half + pd.Timedelta(minutes=HALF_SLACK_MIN)
                                                        <= first + pd.Timedelta(minutes=WATCH_LIMIT_MIN))))
     return pd.DataFrame(rows, columns=cols)
+
+
+HALF_SETTLE_S = 45         # DK needs a moment to repost its lines at the break
+
+
+def half_ready(games: list[dict] | None, teams: list[str]) -> tuple[bool, str]:
+    """(take the snapshot now?, where the games stand). Ready once every listed game is at the half, or one is already in
+    the 3rd quarter. With one game per job nobody waits for a slower game."""
+    want = {t.upper() for t in teams}
+    listed = [g for g in games or [] if g.get("away") in want or g.get("home") in want]
+    txt = ", ".join(f"{g.get('away')} @ {g.get('home')} ({g.get('detail', '')})" for g in listed) or "no listed game is live yet"
+    return bool(listed) and (all(at_half(g) for g in listed) or any(half_state(g) == "past" for g in listed)), txt
+
+
+def watch_half(teams: list[str], date: str, poll_s: int = 15) -> bool:
+    """Wait for the actual half (at most `watch_seconds`), then let DK repost. True = take the snapshot now."""
+    f = ROOT / f"data/props_{date}.csv"
+    secs, msg = watch_seconds(pd.read_csv(f) if f.exists() else pd.DataFrame(), teams, pd.Timestamp.now(tz="UTC"))
+    print(msg, flush=True)
+    end, txt = time.time() + secs, ""
+    while time.time() < end:
+        try:
+            ready, txt = half_ready(L.live_games(), teams)
+        except Exception as ex:                                   # one failed poll isn't the end of the watch
+            ready, txt = False, f"poll failed: {type(ex).__name__}"
+        if ready:
+            print(f"at the half: {txt}", flush=True)
+            time.sleep(HALF_SETTLE_S)
+            return True
+        time.sleep(poll_s)
+    if secs:
+        print(f"TIMEOUT, no snapshot taken: {txt}", flush=True)
+    return False
 
 
 def watch_start(tip: pd.Timestamp) -> pd.Timestamp:
@@ -284,15 +321,16 @@ def main(argv=None):
             gaps = snapshot_gaps(date)
             print(f"games with no halftime snapshot on {date}: " + (", ".join(gaps) if gaps else "none"))
         return
-    wait = bool(argv) and argv[0] == "watch"     # python -m sportsedge.halftime watch CLE,BOS --tag clebos
+    wait = bool(argv) and argv[0] in ("watch", "half")     # python -m sportsedge.halftime watch CLE,BOS --tag clebos
+    waiter = watch_half if wait and argv[0] == "half" else watch
     argv = argv[1:] if wait else argv
     ap = argparse.ArgumentParser()
     ap.add_argument("teams", help="comma separated team abbreviations")
     ap.add_argument("--tag", required=True)
     ap.add_argument("--date", default=None)
     a = ap.parse_args(argv)
-    if wait and not watch([t for t in a.teams.split(",") if t],
-                          a.date or datetime.now(ZoneInfo("America/New_York")).strftime("%Y-%m-%d")):
+    if wait and not waiter([t for t in a.teams.split(",") if t],
+                           a.date or datetime.now(ZoneInfo("America/New_York")).strftime("%Y-%m-%d")):
         raise SystemExit(1)
     res = run([t for t in a.teams.split(",") if t], a.tag, a.date)
     from .funmode import overdue
@@ -315,8 +353,11 @@ def main(argv=None):
     print("\nPlaybook overs:")
     print(res["picks"][cols + ["stake"]].to_string(index=False) if len(res["picks"]) else "none")
     c = res["cautions"]
-    print("\nWith a caution (team up 6-14, nothing else wrong; $0 stake; user OK Dec 30):")
+    print("\nWith a caution (team up 6-14, nothing else wrong; $0 coded stake; user OK Dec 30):")
     print(c[cols + ["stake"]].to_string(index=False) if len(c) else "none")
+    if len(c):
+        print("Fun mode (user OK Jan 1): send these to the pick-auditor now, save its verdicts as history/preflight/<day>-ht-"
+              f"{a.tag}-audit.csv, then `python -m sportsedge.funmode halftime <day> {a.tag} <audit.csv>` before the 3rd quarter.")
     if not len(res["picks"]):
         a = res.get("anyway")
         print("\nProps anyway (fail only the score filter, 10%+ edge; user OK Dec 13; no halftime parlays):")

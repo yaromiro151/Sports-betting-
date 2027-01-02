@@ -851,7 +851,8 @@ def live_checks(p, lr: dict | None) -> list:
     first_half = per is not None and pd.notna(per) and 1 <= int(per) <= 2
     caution = first_half and p.side == "over" and lead_caution(lr, min_edge=None)
     if caution:
-        out.append(("PASS", "coded stake: $0. A halftime over on a team up 6-14 is shown, never staked (user OK Dec 30)"))
+        out.append(("PASS", "coded stake: $0. A halftime over on a team up 6-14 gets no stake from the model (user OK Dec 30). "
+                            "Fun mode may bet it at 5% of the Challenge balance (`funmode halftime`, user OK Jan 1)"))
     else:
         out.append(live_stake_line(p.side, lr, mp, price))
     if first_half:

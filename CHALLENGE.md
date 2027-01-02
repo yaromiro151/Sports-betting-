@@ -8,7 +8,10 @@ code `sportsedge/challenge.py`, dashboard https://claude.ai/artifact/79ftw532kd7
 ## Fun mode (user OK Dec 27, 2026): $1,500 by Feb 27, 2027, or lose it all
 The user's words: "make that part of the challenge account ... I want to see if we can get to 1500$ in the next two
 months or lose it all". It started at $443.34. It replaces step 5 and the Rules section below; the rest of the routine stays.
-- **One NBA prop a day, 25% of the balance** (never more than the goal still needs). No top-ups, no drawdown brake.
+- **One pregame NBA prop a day, 15% of the balance** (25% through Jan 1; user OK Jan 1). Never more than the goal still needs. No
+  top-ups, no drawdown brake.
+- **Up to two halftime overs a day, 5% of the balance each, one per game** (user, Jan 1: "let's start adding overs that you tracked
+  ... And add half times as well", then "Yes" to these sizes). From Jan 2. See "Halftime bets" below.
 - **The pick:** the side where DK's price is best against the other books' fair price (`sportsedge/funmode.py`). No edge
   is claimed. No qualifying side, no bet.
 - **Still checked:** preflight and the pick-auditor. A news or role problem (INFORMATION BLOCK or WAIT) drops the pick;
@@ -24,7 +27,23 @@ months or lose it all". It started at $443.34. It replaces step 5 and the Rules 
 - **Count every fun-mode bet as placed** at the ledger price unless the user says otherwise (user, Dec 28). Don't ask
   whether they placed it. Durant (Dec 27) was not placed on DK (they were out of town) and counts by their choice, so the
   balance here is a tracked number, not their DraftKings balance. Never add these bets to history/dk_bets.csv unasked.
-- **Honest odds** (simulated, 3% lost per bet): about 1 in 5 to reach $1,500, about 1 in 2 to end under $50.
+- **Honest odds** (simulated from $614.27, pregame picks losing 2% a bet): reach $1,500 / end under $50 by Feb 27 is 18% / 11% if the
+  halftime overs lose 5%, 33% / 3% if they earn 12%, 47% / 1% if they keep earning 25%. One pregame bet at 25% was 31% / 35%.
+
+### Halftime bets (user OK Jan 1)
+- **Which overs:** only `live.lead_caution` lines: a team up 6-14 that fails nothing else in the playbook. Up 15+, down 6+, close games,
+  unders, assists and parlays are never bet here.
+- **Why these:** 37-15, +32% on new lines Dec 20 - Jan 1. Since they were first shown (Dec 30): 6-5, +1%. Expect far less than +32%.
+- **Steps, one background job per game:** `halftime half <AWY>,<HOM> --tag <tag>_ht` (waits for the actual half, lets DK repost, then
+  snapshots). If it lists a caution line: pick-auditor at once, write `history/preflight/<day>-ht-<tag>-audit.csv`, then
+  `funmode halftime <day> <tag> <audit.csv>`. It looks at DK again and logs only a KEEP whose live edge is still 10%+ and whose 3rd
+  quarter hasn't started.
+- **Message at once:** the pick, stake, price and lowest price to take. The user has about 10 minutes. The bet counts as placed at the
+  ledger price.
+- **Then:** dashboard bet row, commit, `send_later` in 65 minutes for `funmode final <day> "<AWY @ HOM>"`. Report its result with the balance.
+  The day row goes in once every bet of the day is graded.
+- **First come, first bet:** the first two that qualify. Later lines that night are tracked at $0, as before.
+- **Review after 30 graded halftime bets:** if they have lost money they stop (coded: `funmode.halftime_record`). Tell the user either way.
 
 ## Daily routine (about 11:50am ET)
 1. `git checkout claude/sports-prediction-setup-lbls46 && git pull`; ODDS_API_KEY comes from the

@@ -350,8 +350,8 @@ def halftime_why(row, min_edge: float | None = LIVE_MIN_EDGE) -> list[str]:
 
 
 def lead_caution(row, min_edge: float | None = LIVE_MIN_EDGE) -> bool:
-    """An over on a team up 6-14 that fails nothing else in the playbook: shown with a WARN at a $0 stake (user OK,
-    Dec 30). `halftime_why` still lists the lead, so these never count as playbook overs in the record."""
+    """An over on a team up 6-14 that fails nothing else in the playbook: shown with a WARN at a $0 coded stake (user OK,
+    Dec 30); fun mode may bet it at 5% of the Challenge balance (`funmode.halftime_bets`, user OK Jan 1). `halftime_why` still lists the lead, so these never count as playbook overs in the record."""
     lead = team_lead_of(row)
     if not HT_LEAD_CAUTION or pd.isna(lead) or not HT_MAX_LEAD < lead < HT_LEAD_BLOCK:
         return False
