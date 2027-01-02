@@ -1,0 +1,41 @@
+stale,game,player,team,stat,line,over,under,now,mins,mins_left,need,exp_left,model_over,edge_over,edge_under,rule10,role,heat,hot,pf,foul3_late,period,starter,team_lead
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Alperen Sengun,HOU,ast,6.5,110,-140,2.0,14.0,20.0,5.0,3.5,0.298,-0.178,0.119,False,False,1.04,False,1.0,False,2,1,-12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Santi Aldama,DAL,ast,5.5,135,-175,4.0,12.0,14.2,2.0,1.6,0.451,0.025,-0.087,True,True,2.36,True,0.0,False,2,0,12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Kevin Durant,HOU,ast,4.5,-188,145,3.0,13.0,18.7,2.0,2.4,0.638,-0.015,-0.046,False,False,1.0,False,0.0,False,2,1,-12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Fred VanVleet,HOU,ast,4.5,-110,-120,2.0,14.0,18.3,3.0,2.9,0.509,-0.014,-0.055,False,False,1.0,False,2.0,False,2,1,-12.0
+True,"DAL @ HOU (3:31 - 2nd, 53-41)",Amen Thompson,HOU,ast,3.5,-105,-125,1.0,17.0,21.5,3.0,1.7,0.257,-0.255,0.187,False,False,1.17,False,0.0,False,2,1,-12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Morez Johnson Jr.,DAL,ast,3.5,110,-140,2.0,13.0,16.6,2.0,1.4,0.402,-0.074,0.015,True,True,1.0,False,1.0,False,2,1,12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Reed Sheppard,HOU,ast,2.5,105,-135,1.0,7.0,9.9,2.0,1.1,0.3,-0.188,0.126,False,True,1.0,False,1.0,False,2,0,-12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Alperen Sengun,HOU,pts,24.5,-105,-125,10.0,14.0,20.0,15.0,13.8,0.407,-0.105,0.038,False,False,1.04,False,1.0,False,2,1,-12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Santi Aldama,DAL,pts,20.5,-125,-105,13.0,12.0,14.2,8.0,8.0,0.51,-0.045,-0.022,False,True,2.36,True,0.0,False,2,0,12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Amen Thompson,HOU,pts,20.5,100,-130,10.0,17.0,21.5,11.0,11.2,0.516,0.016,-0.081,False,False,1.17,False,0.0,False,2,1,-12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Kevin Durant,HOU,pts,17.5,-115,-115,5.0,13.0,18.7,13.0,11.1,0.351,-0.184,0.114,False,False,1.0,False,0.0,False,2,1,-12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Zaccharie Risacher,DAL,pts,15.5,100,-130,8.0,13.0,16.9,8.0,7.3,0.43,-0.07,0.005,False,True,1.0,False,0.0,False,2,1,12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Jabari Smith Jr,HOU,pts,13.5,-125,-105,5.0,13.0,17.8,9.0,8.3,0.435,-0.12,0.053,False,False,1.0,False,1.0,False,2,1,-12.0
+True,"DAL @ HOU (3:31 - 2nd, 53-41)",Naji Marshall,DAL,pts,9.5,-115,-115,2.0,10.0,13.1,8.0,5.6,0.234,-0.301,0.231,False,True,1.0,False,0.0,False,2,1,12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Tari Eason,HOU,pts,7.5,-130,100,3.0,9.0,12.4,5.0,5.3,0.57,0.005,-0.07,False,True,1.0,False,0.0,False,2,0,-12.0
+True,"DAL @ HOU (3:31 - 2nd, 53-41)",Moussa Cisse,DAL,pts,7.5,-125,-105,4.0,12.0,10.1,4.0,2.5,0.245,-0.31,0.242,False,True,1.0,False,1.0,False,2,1,12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Fred VanVleet,HOU,pts,7.5,-115,-115,2.0,14.0,18.3,6.0,6.5,0.579,0.044,-0.114,False,False,1.0,False,2.0,False,2,1,-12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Max Christie,DAL,pts,7.5,-105,-125,3.0,7.0,9.6,5.0,3.7,0.325,-0.187,0.119,False,True,1.0,False,0.0,False,2,0,12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Reed Sheppard,HOU,pts,7.5,100,-130,2.0,7.0,9.9,6.0,4.5,0.307,-0.193,0.127,False,True,1.0,False,1.0,False,2,0,-12.0
+True,"DAL @ HOU (3:31 - 2nd, 53-41)",Morez Johnson Jr.,DAL,pts,6.5,-120,-110,0.0,13.0,16.6,7.0,5.0,0.262,-0.284,0.215,False,True,1.0,False,1.0,False,2,1,12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Moussa Cisse,DAL,reb,9.5,-145,114,6.0,12.0,10.1,4.0,3.5,0.448,-0.144,0.085,False,True,1.0,False,1.0,False,2,1,12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Morez Johnson Jr.,DAL,reb,9.5,-115,-115,5.0,13.0,16.6,5.0,4.6,0.469,-0.066,-0.004,False,True,1.0,False,1.0,False,2,1,12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Alperen Sengun,HOU,reb,8.5,-125,-105,3.0,14.0,20.0,6.0,4.9,0.367,-0.188,0.121,False,False,1.04,False,1.0,False,2,1,-12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Santi Aldama,DAL,reb,7.5,-175,135,5.0,12.0,14.2,3.0,3.4,0.613,-0.023,-0.039,False,True,2.36,True,0.0,False,2,0,12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Amen Thompson,HOU,reb,6.5,-110,-120,2.0,17.0,21.5,5.0,3.8,0.336,-0.188,0.118,False,False,1.17,False,0.0,False,2,1,-12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Jabari Smith Jr,HOU,reb,5.5,-140,110,2.0,13.0,17.8,4.0,3.1,0.369,-0.214,0.155,False,False,1.0,False,1.0,False,2,1,-12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Zaccharie Risacher,DAL,reb,5.5,-135,105,3.0,13.0,16.9,3.0,3.0,0.547,-0.027,-0.035,False,True,1.0,False,0.0,False,2,1,12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Kevin Durant,HOU,reb,4.5,-135,105,2.0,13.0,18.7,3.0,2.6,0.455,-0.119,0.057,False,False,1.0,False,0.0,False,2,1,-12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Tari Eason,HOU,reb,4.5,-130,100,2.0,9.0,12.4,3.0,2.8,0.502,-0.063,-0.002,False,True,1.0,False,0.0,False,2,0,-12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Fred VanVleet,HOU,reb,2.5,124,-160,1.0,14.0,18.3,2.0,1.4,0.409,-0.037,-0.025,False,False,1.0,False,2.0,False,2,1,-12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Max Christie,DAL,reb,2.5,140,-180,1.0,7.0,9.6,2.0,1.2,0.348,-0.069,0.009,True,True,1.0,False,0.0,False,2,0,12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Kevin Durant,HOU,3pm,1.5,-215,165,1.0,13.0,18.7,1.0,0.9,0.54,-0.142,0.082,False,False,1.0,False,0.0,False,2,1,-12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Max Christie,DAL,3pm,1.5,-180,140,1.0,7.0,9.6,1.0,0.9,0.524,-0.119,0.059,True,True,1.0,False,0.0,False,2,0,12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Santi Aldama,DAL,3pm,1.5,-180,140,1.0,12.0,14.2,1.0,0.8,0.524,-0.119,0.06,True,True,2.36,True,0.0,False,2,0,12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Tari Eason,HOU,3pm,1.5,110,-140,1.0,9.0,12.4,1.0,0.7,0.459,-0.017,-0.042,False,True,1.0,False,0.0,False,2,0,-12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Fred VanVleet,HOU,3pm,1.5,150,-195,0.0,14.0,18.3,2.0,1.2,0.316,-0.084,0.023,False,False,1.0,False,2.0,False,2,1,-12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Jabari Smith Jr,HOU,3pm,1.5,154,-200,0.0,13.0,17.8,2.0,0.9,0.238,-0.156,0.095,False,False,1.0,False,1.0,False,2,1,-12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Reed Sheppard,HOU,3pm,1.5,160,-210,0.0,7.0,9.9,2.0,0.9,0.226,-0.159,0.097,False,True,1.0,False,1.0,False,2,0,-12.0
+True,"DAL @ HOU (3:31 - 2nd, 53-41)",Zaccharie Risacher,DAL,3pm,0.5,-195,150,0.0,13.0,16.9,1.0,0.5,0.389,-0.272,0.211,True,True,1.0,False,0.0,False,2,1,12.0
+False,"DAL @ HOU (3:31 - 2nd, 53-41)",Naji Marshall,DAL,3pm,0.5,-115,-115,0.0,10.0,13.1,1.0,0.5,0.342,-0.193,0.124,True,True,1.0,False,0.0,False,2,1,12.0
